@@ -1,0 +1,47 @@
+{
+  "URLs": [
+    "https://github.com/google-deepmind/formal-conjectures",
+    "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Millennium/NavierStokes.lean",
+    "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OpenQuantumProblems/13.lean",
+    "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OpenQuantumProblems/23.lean",
+    "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OpenQuantumProblems/35.lean",
+    "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/MonochromaticQuantumGraph.lean"
+  ],
+  "complete": false,
+  "completeWithinSelectedSnapshot": true,
+  "countsByStatus": {
+    "unknown": 5
+  },
+  "countsByType": {
+    "formalization-task": 5
+  },
+  "countsMean": "Source observations, not unique unsolved scientific problems or accepted proof targets.",
+  "dataFile": "formal-conjectures-physics-assets.jsonl.gz",
+  "deterministicGzipMtime": 0,
+  "importedCount": 5,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "limitations": [
+    "Source status, dates, formalization suitability and publication flags are source observations, not independent verification.",
+    "Metadata-only records contain no full statements. Unknown reuse rights have not been inferred from repository code licences.",
+    "API-map paragraphs and source-file assets are not atomic proof targets. Source-file path links do not establish equivalence across revisions.",
+    "No Lean compilation, proof acceptance, scientific novelty decision or cross-catalogue mathematical-equivalence review was performed."
+  ],
+  "observationSnapshot": "catalogue/snapshots/physics/observations.jsonl.gz",
+  "observedAt": "2026-11-28",
+  "originalRegistrySourceId": "formal_conjectures_physics",
+  "payloadSha256": "051147ab332a1d0e1cf984073e273705cef79949ef445b35b5fbf81cc07d0846",
+  "rawCount": 5,
+  "retrievedAt": "2026-11-28",
+  "revision": "f606af160664c5a10952e9a957b100a1cd45bbeb",
+  "revisionKind": "upstream-git-commit",
+  "rightsModes": {
+    "full-text": 5
+  },
+  "source": "Formal Conjectures physics source-file assets",
+  "sourceKey": "formal-conjectures-physics-assets",
+  "sourceRepository": "https://github.com/google-deepmind/formal-conjectures",
+  "sourceRevision": "f606af160664c5a10952e9a957b100a1cd45bbeb",
+  "sourceUrl": "https://github.com/google-deepmind/formal-conjectures"
+}

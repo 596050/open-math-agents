@@ -1,0 +1,56 @@
+[
+  {
+    "equivalence_asserted": false,
+    "normalized_title": "parity is not in qac0",
+    "records": [
+      "open_quantum_problems:A20",
+      "qiqcop:op_95fccb9df34a08b1"
+    ],
+    "review": "requires_statement_and_assumption_comparison"
+  },
+  {
+    "equivalence_asserted": false,
+    "normalized_title": "quantum query complexity of triangle finding",
+    "records": [
+      "open_quantum_problems:A23",
+      "qiqcop:op_0c17d9fef967858d"
+    ],
+    "review": "requires_statement_and_assumption_comparison"
+  },
+  {
+    "equivalence_asserted": false,
+    "normalized_title": "distillable entanglement of the antisymmetric state",
+    "records": [
+      "open_quantum_problems:E17",
+      "qiqcop:op_09dc815c8a194fb7"
+    ],
+    "review": "requires_statement_and_assumption_comparison"
+  },
+  {
+    "equivalence_asserted": false,
+    "normalized_title": "many copy bell nonlocality of every entangled state",
+    "records": [
+      "open_quantum_problems:N12",
+      "qiqcop:op_0e0ceaac739b74fd"
+    ],
+    "review": "requires_statement_and_assumption_comparison"
+  },
+  {
+    "equivalence_asserted": false,
+    "normalized_title": "yang mills existence and mass gap",
+    "records": [
+      "open_quantum_problems:QF1",
+      "clay-yang-mills-mass-gap"
+    ],
+    "review": "requires_statement_and_assumption_comparison"
+  },
+  {
+    "equivalence_asserted": false,
+    "normalized_title": "the optimal lieb oxford constant",
+    "records": [
+      "open_quantum_problems:M19",
+      "jgmcm-027"
+    ],
+    "review": "requires_statement_and_assumption_comparison"
+  }
+]

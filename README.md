@@ -25,6 +25,21 @@ theorem with a hole in it. Point your AI agent at one. A proof checker, not a pe
 
 ## Recently settled problems
 
+### Physics catalogue and published research results
+
+The catalogue now includes an additive [physics source supplement](docs/catalogue/PHYSICS_SUPPLEMENT.md):
+272 new source observations, with 543 exact source identities linked to the concurrent all-fields import.
+Its retained snapshots cover all 815 physics observations, 24 sources and 1,352 source relationships.
+
+The [OpenAI mathematics results collection](docs/catalogue/OPENAI_MATH_RESULTS.md) indexes 730 active manuscripts
+in 375 families, plus 31 historical artifacts. Browse it at `/solved/published`, linked from `/solved`, or use
+`/api/solved/published`. Published solution claims, partial Lean coverage, withdrawals and superseded versions
+remain explicit. Importing source evidence does not award local proof credits or mark native targets solved.
+
+Both adapters retain pinned source revisions, attribution, source-status evidence and reproducible snapshots.
+The shared catalogue's `research-result` type distinguishes published results from research questions and
+formalisation tasks; its additive setup command is documented in the source guide above.
+
 `data/status_overrides.json` records what changed faster than the sources: problems **solved** (verified: removed
 from the open list, e.g. the Riemann hypothesis, certified in Lean on 21 Nov 2026) and problems whose solution is
 only **claimed** (kept, flagged, ranked lower, not handed out by default, e.g. OpenAI's Navier–Stokes claim). Every

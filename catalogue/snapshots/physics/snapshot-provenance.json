@@ -1,0 +1,32 @@
+{
+  "existingImportObservation": {
+    "baseCommit": "8c7f44a95190025940192b6380ebf88d234c3475",
+    "branch": "catalogue/all-fields",
+    "note": "The exact selected source identities and source revisions are frozen here. No existing importer files are copied or changed.",
+    "repository": "https://github.com/596050/open-math-agents",
+    "workingTreeState": "uncommitted importer outputs observed read-only"
+  },
+  "nativeCatalogueObservation": {
+    "catalogFileSha256": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+    "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "originalCounts": {
+    "existingSourceIdentities": 543,
+    "nativeDeclarationLinks": 52,
+    "observations": 815,
+    "sourceLinks": 1352,
+    "sourceRegistryEntries": 24,
+    "supplementObservations": 272
+  },
+  "originalInputSha256": {
+    "data/duplicate_candidates.json": "9bf4ba5bf664204801c957e466c3a496dbccdc03497e3b058c04bb9f2637e1bd",
+    "data/ingestion_report.json": "4a026ed4d975bffe2a8963e4e6e8a396a044d84d5ee6c890cf32cc6de7bda577",
+    "data/records.jsonl": "24cbac76e1087fb5cbb0f599539ff762ad6bb7d2b77d03dd175f7cfd1a4e5c25",
+    "data/source_links.json": "8f9378b4e886ef0c48b6d53b49783f7305692925db3e0a124354ff3af4186d77",
+    "data/sources.json": "7d105fcdd90cd3da5965e470a241953e32a2f0fdcdccedee447cbaa26a8e5bf5"
+  },
+  "originalPackage": "physics_problem_catalogue",
+  "retrievedAt": "2026-11-28",
+  "reuse": "Unlicensed source records are factual metadata only. Licensed OQP statements, Physlib maps and Formal Conjectures source files retain attribution and licence files.",
+  "schemaVersion": "physics-supplement-snapshot/1"
+}

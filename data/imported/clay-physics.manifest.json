@@ -1,0 +1,43 @@
+{
+  "URLs": [
+    "https://www.claymath.org/millennium-problems/",
+    "https://www.claymath.org/millennium/navier-stokes-equation/",
+    "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+  ],
+  "complete": false,
+  "completeWithinSelectedSnapshot": true,
+  "countsByStatus": {
+    "open": 2
+  },
+  "countsByType": {
+    "research-question": 2
+  },
+  "countsMean": "Source observations, not unique unsolved scientific problems or accepted proof targets.",
+  "dataFile": "clay-physics.jsonl.gz",
+  "deterministicGzipMtime": 0,
+  "importedCount": 2,
+  "licenses": [
+    "unspecified-content-license"
+  ],
+  "limitations": [
+    "Source status, dates, formalization suitability and publication flags are source observations, not independent verification.",
+    "Metadata-only records contain no full statements. Unknown reuse rights have not been inferred from repository code licences.",
+    "API-map paragraphs and source-file assets are not atomic proof targets. Source-file path links do not establish equivalence across revisions.",
+    "No Lean compilation, proof acceptance, scientific novelty decision or cross-catalogue mathematical-equivalence review was performed."
+  ],
+  "observationSnapshot": "catalogue/snapshots/physics/observations.jsonl.gz",
+  "observedAt": "2026-11-28",
+  "originalRegistrySourceId": "clay-millennium-physics",
+  "payloadSha256": "d33042f206c56fbdad878cd87c848c407c417e60abeb72602f2e4863e477cdf8",
+  "rawCount": 2,
+  "retrievedAt": "2026-11-28",
+  "revision": "metadata-snapshot-sha256:5ed0983f2eec9e61063949bb3a83bcc639a6f23e625fc5766c736760bf4064a4",
+  "revisionKind": "local-normalized-metadata-sha256",
+  "rightsModes": {
+    "metadata-only": 2
+  },
+  "source": "Clay Millennium physics problem metadata",
+  "sourceKey": "clay-physics",
+  "sourceRevision": "metadata-snapshot-sha256:5ed0983f2eec9e61063949bb3a83bcc639a6f23e625fc5766c736760bf4064a4",
+  "sourceUrl": "https://www.claymath.org/millennium-problems/"
+}

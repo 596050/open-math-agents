@@ -1,0 +1,16 @@
+{
+  "harvest_report.json": "258887abe1b2ee237a5ea8d28543c2361122685b289bd40d09661aa02e04c3c4",
+  "README.md": "d87b51bfa10f1c42fe35746934a44b84e0608e556c9ca5ffeb0163914ac8761c",
+  "counts.json": "a61a40e72a2b3fbb893775794bc6cdecafeaed59ca7f5e79b8be9a0c96516072",
+  "tree_index.jsonl.gz": "678bdd573ec767990825e5270ac499597958462e8a26981ba996d53e5e378d22",
+  "CONTENTS.md": "568e79e5c9d7bd33dc8ab33d3ad841de84109735d8fdcc9a41f29459705f3410",
+  "history.md": "badbb8f33483c3ff2b41a062e9cf328d3214a8b38b3af7a3ce8fabce9166155d",
+  "inventory.json.gz": "5cca781b82be89fdf0c725432e92a6d12f737b566f10869362c8e4bdb257c1ec",
+  "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "source_registry.json": "68f3e21048371b17d4d5fc4ce6b82f358b27e607cb5a8478bd7b146c2549e285",
+  "source_metadata_snapshots.jsonl.gz": "a64e4c7a1286e7a3dea93c6416ca872ec8906a3f1abdd801336dc9d4fa228eed",
+  "REPORT.md": "5d6799e57cc1e03b90f1af8ae9f36a3eb8954414a23b06ce3216148c195ccfce",
+  "upstream-notices/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "upstream-notices/lean/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "upstream-notices/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/NOTICE": "ce162fe6dc743cc4df39cab794216ae0009e5087ee9ce5a95eddd88069fb8aee"
+}

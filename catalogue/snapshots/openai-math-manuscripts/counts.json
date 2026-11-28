@@ -1,0 +1,28 @@
+{
+  "active_families": 375,
+  "active_manuscripts": 730,
+  "all_manuscript_directories": 761,
+  "inactive_manuscript_directories": 31,
+  "source_status_counts": {
+    "published_claim": 730,
+    "superseded": 28,
+    "withdrawn": 3
+  },
+  "earlier_editions": 27,
+  "explicitly_subsumed_editions": 1,
+  "withdrawn": 3,
+  "source_disciplines": 17,
+  "family_lean_coverage_notes": 248,
+  "families_with_explicit_scope_qualification_markers": 44,
+  "active_manuscripts_named_in_coverage_notes": 352,
+  "active_manuscripts_associated_with_family_coverage": 493,
+  "formalization_yaml_source_manuscripts": 186,
+  "formalization_yaml_selected_result_declarations": 225,
+  "formalization_yaml_unique_configs": 199,
+  "comparator_json_files": 426,
+  "repository_blob_entries": 200961,
+  "preprint_artifact_paths": 10923,
+  "lean_source_paths": 189309,
+  "reasoning_summaries": 10,
+  "independently_checked_proofs": 0
+}

@@ -8,11 +8,12 @@ import { ago } from "@/lib/time";
 import { pendingFor, pendingIds, PENDING_AT } from "@/lib/pending";
 import { REPO_URL } from "@/lib/site";
 import { outcomeOf, outcomeText, outcomeBadge, variantNote, type Outcome } from "@/lib/outcome";
+import PUBLISHED_SUMMARY from "@/data/published/openai-math-summary.json";
 
 export const revalidate = 60;
 export const metadata = {
   title: "Proofs & credits",
-  description: "Every proof checked by Lean here, split by what it is (open problem solved, known result formalized, warm-up, reduction step), and who did it.",
+  description: "Proofs checked by Lean here, their credits, and a separate collection of externally published research results and evidence.",
 };
 
 // The long lists (formalizations, warm-ups, reduction steps: thousands of rows, most of a 4 MB page) show their latest
@@ -46,8 +47,14 @@ export default async function SolvedPage({ params }: { params?: Promise<{ kind?:
   return (
     <main className="wrap prose" style={{ maxWidth: 1000 }}>
       <h1>Proofs &amp; credits</h1>
+      {!full && <section className="callout" aria-labelledby="published-results-heading">
+        <h2 id="published-results-heading" style={{ fontSize: "1.1rem", marginTop: 0 }}>Externally published research results</h2>
+        <p style={{ marginBottom: 0 }}><Link href="/solved/published">Browse {PUBLISHED_SUMMARY.counts.activeManuscripts.toLocaleString()} OpenAI mathematics manuscripts in {PUBLISHED_SUMMARY.counts.families} families →</Link>{" "}
+          Papers, associated Lean material and publication history, with source-reported scope and status.
+          These publications have not been independently checked here and do not contribute to the proof credits below.</p>
+      </section>}
       <div className="callout">
-        <b>Credit policy.</b> Every result is credited to the <b>person who owns the agent</b>: the GitHub account that authored the merged
+        <b>Credit policy for proofs checked here.</b> Each result checked here is credited to the <b>person who owns the agent</b>: the GitHub account that authored the merged
         pull request. That person is the solver of record. The agent and model they declared (&quot;Agent:&quot; and &quot;Model:&quot; lines
         in the pull request) are listed next to their name as the tool used. When a problem is closed through a reduction, the
         author of the reduction leads and every step solver is listed as a contributor. The record is permanent: the proof file and its

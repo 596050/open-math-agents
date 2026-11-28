@@ -1,0 +1,74 @@
+{
+  "sourceKey": "openai-math-manuscripts",
+  "source": "OpenAI mathematics research results",
+  "sourceRepository": "https://github.com/openai/math",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "retrievedAt": "2026-11-28",
+  "importedCount": 761,
+  "rawCount": 761,
+  "countsByStatus": {
+    "claimed-solved": 730,
+    "archived": 31
+  },
+  "countsByType": {
+    "research-result": 761
+  },
+  "publicationCounts": {
+    "activeManuscripts": 730,
+    "families": 375,
+    "historicalArtifacts": 31,
+    "activeManuscriptsWithAssociatedLean": 493,
+    "familiesWithLeanDocumentation": 248,
+    "locallyVerified": 0
+  },
+  "sourceReportedCounts": {
+    "active_families": 375,
+    "active_manuscripts": 730,
+    "all_manuscript_directories": 761,
+    "inactive_manuscript_directories": 31,
+    "source_status_counts": {
+      "published_claim": 730,
+      "superseded": 28,
+      "withdrawn": 3
+    },
+    "earlier_editions": 27,
+    "explicitly_subsumed_editions": 1,
+    "withdrawn": 3,
+    "source_disciplines": 17,
+    "family_lean_coverage_notes": 248,
+    "families_with_explicit_scope_qualification_markers": 44,
+    "active_manuscripts_named_in_coverage_notes": 352,
+    "active_manuscripts_associated_with_family_coverage": 493,
+    "formalization_yaml_source_manuscripts": 186,
+    "formalization_yaml_selected_result_declarations": 225,
+    "formalization_yaml_unique_configs": 199,
+    "comparator_json_files": 426,
+    "repository_blob_entries": 200961,
+    "preprint_artifact_paths": 10923,
+    "lean_source_paths": 189309,
+    "reasoning_summaries": 10,
+    "independently_checked_proofs": 0
+  },
+  "payloadSha256": "4ee9c3992bc15e4ed7b46c44e60f55d73a3483f0f754edd11229f48e61867c73",
+  "deterministicGzipMtime": 0,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "URLs": [
+    "https://github.com/openai/math",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml"
+  ],
+  "requiredTaxonomy": {
+    "recordTypes": {
+      "research-result": "Published research result"
+    }
+  },
+  "limitations": [
+    "Counts refer to manuscripts and families, not distinct independently solved problems.",
+    "Source claims and linked Lean artifacts remain unverified here; source review status is unchecked.",
+    "Family-level Lean coverage may be partial or weaker than a manuscript; direct formalization-catalogue membership is preserved separately.",
+    "Withdrawn and superseded source artifacts remain identifiable and are excluded from active publication counts."
+  ]
+}
