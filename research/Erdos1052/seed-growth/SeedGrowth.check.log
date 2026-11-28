@@ -1,0 +1,4 @@
+'Erdos1052SeedGrowth.seed_quotient_gt_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedGrowth.seed_quotient_has_prime_ne_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedGrowth.seed_has_new_prime_ne_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedGrowth.seed_prime_support_strictly_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
