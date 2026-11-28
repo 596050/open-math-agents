@@ -2,7 +2,7 @@
 
 This is the consolidated, subject-indexed catalogue for this fork of Open Math Agents. It covers mathematics, computer science, physics and other academic disciplines, and retains the distinction between a research question, a formalisation task, an evaluation benchmark and a broad research agenda.
 
-The 28 November 2026 snapshot contains **109,922 canonical source records**, including **47,134 imported records from 49 collections**. The import totals come from the [source manifests](../data/imported/); canonical totals and status distributions are recorded in the [academic summary](../data/academic/summary.json). These are records, not a count of distinct unsolved problems: different formulations, historical entries, known results, benchmark tasks, published manuscripts and catalogue memberships retain their own status. Coverage is substantial but not exhaustive.
+The 28 November 2026 snapshot contains **109,956 canonical source records**, including **47,168 imported records from 55 collections**. The import totals come from the [source manifests](../data/imported/); canonical totals and status distributions are recorded in the [academic summary](../data/academic/summary.json). These are records, not a count of distinct unsolved problems: different formulations, historical entries, known results, benchmark tasks, published manuscripts and catalogue memberships retain their own status. Coverage is substantial but not exhaustive.
 
 ## Start here
 
@@ -116,6 +116,7 @@ The `academic:*` npm commands invoke `scripts/catalogue/academic_catalogue.py`; 
 | Justin Sun Prize bank | 1,067 | Metadata records; five additional source entries map to existing native records; programme availability remains unconfirmed |
 | [OpenAI manuscript index](../docs/catalogue/OPENAI_MATH_RESULTS.md) | 761 | Individual manuscript and publication-history records: 730 active source claims and 31 withdrawn or superseded artifacts; these supplement existing result-family records |
 | [Physics supplement](../docs/catalogue/PHYSICS_SUPPLEMENT.md) | 272 | Additional Kerr, historical Princeton, Clay, Physlib planning and Lean-source observations; the crosswalk also reuses existing source identities |
+| [Open research expansion](../docs/catalogue/UNSOLVED_EXPANSION_2026_11_28.md) | 34 | Nine research questions and 25 research agendas from scattering, oscillator-chain kinetics and quantum theory; dated source status, partial progress and statement needs retained |
 
 The consolidated output also includes the existing native collection and the earlier physics, science, computer-science, AIM, LPBench, numerical-linear-algebra, equational-theories and source-formalisation imports. The complete source inventory and exact pins are generated in `data/academic/` and recorded in `data/imported/*.manifest.json`.
 
@@ -140,6 +141,7 @@ python scripts/catalogue/import_lean_sources.py
 python scripts/catalogue/import_standard_sources.py
 python scripts/catalogue/import_additional_sources.py
 python scripts/catalogue/import_mathfin.py
+python scripts/catalogue/import_research_expansion.py
 python scripts/catalogue/import_prizes.py --repo-root .
 
 # The unified synchronizer also supports selected committed-snapshot sources.

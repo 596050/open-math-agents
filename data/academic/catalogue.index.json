@@ -1,122 +1,122 @@
 {
   "archives": [
     {
-      "bytes": 2110545,
-      "compressedSha256": "9b061a16ab43ccc9b1e652cb66470d44d3aed81769c34a703e13d6f5fadc216f",
-      "count": 9678,
+      "bytes": 2111941,
+      "compressedSha256": "6ae4556be934e99c464cf5ff7faee90df9a27f9a6048d473a2b506fd1cb161a7",
+      "count": 9679,
       "file": "catalogue-00001.jsonl.gz",
-      "payloadSha256": "81c894df5f2d927289dbf4f1a721ec6fedafb9d28a5b470edb8b776d80cc4cb8"
+      "payloadSha256": "3fa1e8652fdd4d06aa9b4ec804ab49e5865c8ffc3e88ef98e119cbf6625fb53e"
     },
     {
-      "bytes": 4427688,
-      "compressedSha256": "119969afee9c3d3f53b28186edb92d8b6e0c79a2428d4bd1c0fbd345a10b9ce5",
-      "count": 5290,
+      "bytes": 4429067,
+      "compressedSha256": "4017d94d9dff7fabf149ada07b019bbaa22779b1093206e9f3650415c9da76b0",
+      "count": 5289,
       "file": "catalogue-00002.jsonl.gz",
-      "payloadSha256": "6792f2300bf102ed92618de5011e4d920d2e0718a33568f21006941428ff22d1"
+      "payloadSha256": "3235cdc9cb7be03a54e8252d3ea206e32642cf750f19899f7fff27e739934606"
     },
     {
-      "bytes": 2312186,
-      "compressedSha256": "2281cba035b195abe1c5737cf1f3675249b5785e3180496b6324a8e95ca3e139",
-      "count": 6146,
+      "bytes": 2310376,
+      "compressedSha256": "9ee1676fe00b976478ab8c4b1762d1db1efb324c344ecaeeea48611204e20381",
+      "count": 6154,
       "file": "catalogue-00003.jsonl.gz",
-      "payloadSha256": "fa8e29fb51e5ee9f0a0aa6bfd0171dfb47ce81bf65067ec8ed20ce483a7c1ba7"
+      "payloadSha256": "4aa413ca238b9c9938e67ffe9606439f740f596681675764f9ed27de32764c3b"
     },
     {
-      "bytes": 1614837,
-      "compressedSha256": "43259d3164fbedad2bf7415a2dfc02cc6d214be6e5dca1687199823f63f96073",
-      "count": 7731,
+      "bytes": 1619272,
+      "compressedSha256": "b8c2bc3c1f06162284fa9b0f3e3bb888eb8ebc22ae376e5d01f6dba8e6c179d7",
+      "count": 7718,
       "file": "catalogue-00004.jsonl.gz",
-      "payloadSha256": "0e6883b4a1eee40256ab23ca78cc5e96b67d19e6a7c6ec83573409b5eb239d78"
+      "payloadSha256": "380ffe56920bd1fe39866824acf2ffc39f2b30c6e8264e8aecf0a463a2df1881"
     },
     {
-      "bytes": 2319696,
-      "compressedSha256": "e60a849b1b048919389aece7b21fa41d4b37597262e94435f64a566d8917dca7",
-      "count": 8088,
+      "bytes": 2310481,
+      "compressedSha256": "84fa73eeba92ed533a56c170da6690a6580e6fa93d94cd3b34de24f13e5f00d3",
+      "count": 8107,
       "file": "catalogue-00005.jsonl.gz",
-      "payloadSha256": "c8fa45c6998e114e4258a01c4da3b9f45919c041d1c113edb16292f9cfe59f9e"
+      "payloadSha256": "5151557586f8f51e5e3cd2406ab2d5d3e10d59dd3711beda1191031517755f48"
     },
     {
-      "bytes": 5519157,
-      "compressedSha256": "805e7c8654b2515f6653533e88c05da9a1afe4f665613c1abd258ddc6b015a4d",
+      "bytes": 5512705,
+      "compressedSha256": "e8be13d2de385cc40cfbbac5b4ad8ea4520a331b4aa879d6d15e0044f7208354",
       "count": 3345,
       "file": "catalogue-00006.jsonl.gz",
-      "payloadSha256": "151c599f20e60b83ffa14f2c0e626a1795ede92ffa00be0aa19d883a6b9a806f"
+      "payloadSha256": "428ad5c5d44c3eca475d4d60f5b27e0a7cee0d9adcdc136e51ffa6c54e92d525"
     },
     {
-      "bytes": 5499331,
-      "compressedSha256": "176cec519b78aea8f5478636914f2657a5af146bbab23fbcc23be3a9b551f65d",
-      "count": 3310,
+      "bytes": 5504944,
+      "compressedSha256": "39be100df252b730650e0a4fdb4b82027c30dd1a12b60dffa3897246d6b7d238",
+      "count": 3309,
       "file": "catalogue-00007.jsonl.gz",
-      "payloadSha256": "4a3527b98ff64def5d34ce4ce0b13babed6f4966afab7797dd0595df1e557aad"
+      "payloadSha256": "7b4b250c665bfb38d6759b6a338c5dd9eca0977fa2c0f19cd71fbd4a201ed827"
     },
     {
-      "bytes": 5474794,
-      "compressedSha256": "ac3982130b9ca5c108c5094fc22897d7c0fa8badd7d0f418e3e9aa379bc0d225",
-      "count": 3357,
-      "file": "catalogue-00008.jsonl.gz",
-      "payloadSha256": "d740224e0efb30f3aadc0efe5af97f8223afabf408c9f15d1697c0e6dabba414"
-    },
-    {
-      "bytes": 5500994,
-      "compressedSha256": "ff3a327d8d822dfa6609a3a358b39a7e368c33397de65898e80db141265bc7df",
+      "bytes": 5472580,
+      "compressedSha256": "acef49d0bfab74829e363d4ea4ddcfb57a18ce319bf964b4e2190926a1d9d330",
       "count": 3356,
+      "file": "catalogue-00008.jsonl.gz",
+      "payloadSha256": "a9602546e280e5a2789e2d596be86eef7a23f00b5f561977f614966a1a2e38ea"
+    },
+    {
+      "bytes": 5489987,
+      "compressedSha256": "095e295323acb553b3cd84b1b2bed58acfdc489e331dfc83bd7818b5bf8b804c",
+      "count": 3359,
       "file": "catalogue-00009.jsonl.gz",
-      "payloadSha256": "3e4489402f817a5d58c5f1f89e9c0d919381d6777d41e5fc22875ce34ca164da"
+      "payloadSha256": "b037add2638b538a7f93efaf83bbbb85052e310ba4f9e78dfbd0498c4fcd593c"
     },
     {
-      "bytes": 5512258,
-      "compressedSha256": "f8ad02091c6ec95a323232eb5ee9e55dd7e8949652032144e65c58ac4f1c13a1",
-      "count": 3334,
+      "bytes": 5521182,
+      "compressedSha256": "419b4a691432a5e8f3c953d5c800f2579b93e155d0d199333e11b3d7ac5943c8",
+      "count": 3331,
       "file": "catalogue-00010.jsonl.gz",
-      "payloadSha256": "a9852c55b549e279849606a6d6b8d35e9b37e6d85f1b60f8933e142750b3acb3"
+      "payloadSha256": "6c91c9eaa063c56a2f4a171b9f246a44e8c67466839c0a77016b4ad970a5b445"
     },
     {
-      "bytes": 5030295,
-      "compressedSha256": "b540ae694622a705de5653a275744f874bed041c788bb3c081f0eea88e86390b",
-      "count": 7969,
+      "bytes": 5035121,
+      "compressedSha256": "f2dfb490ce417233ea1b676e9afb110d14648056aa13eb78f0233d6a5ff4794f",
+      "count": 7927,
       "file": "catalogue-00011.jsonl.gz",
-      "payloadSha256": "fc8cc184ef3763cc1818400130be81a539c8a249653c324e01f58f4f983cf970"
+      "payloadSha256": "904d5e07154bb4f8c161ad52c1e935a5dcea90336747956900f225e7623b63ef"
     },
     {
-      "bytes": 4796827,
-      "compressedSha256": "9ccb15e6bf12a8c1603e1108ac090a7c6b8d22680a218f709ae4e9a123e29460",
-      "count": 9751,
+      "bytes": 4796086,
+      "compressedSha256": "e09bed059a395020687d452bb8b5ea3b1023db53c2b12fb13f56060f50902db4",
+      "count": 9753,
       "file": "catalogue-00012.jsonl.gz",
-      "payloadSha256": "5d2bbd7d92a02bd1f5701de7f7fb85e1c3b0fa5c44a348d06681600fce9e8d7c"
+      "payloadSha256": "b1bc432cc47dc9cbf278a518dd60fb8e8d602bf041b7a26a2c38c59a4308ece7"
     },
     {
-      "bytes": 4871681,
-      "compressedSha256": "9e88aef14c403f698561ac51229c04bf031240094712808a7fd45378bcf0d12a",
-      "count": 9626,
+      "bytes": 4869634,
+      "compressedSha256": "e917f365c21fc67e8f2349f7ba6f0f896c897e2c84772c620e6cacc178762544",
+      "count": 9628,
       "file": "catalogue-00013.jsonl.gz",
-      "payloadSha256": "3fd861ba3ec9018fb9be9891b30c6ba7d667536ff30fb97adcb5e678d0621fef"
+      "payloadSha256": "a0b4f058b9608b832036d0a52c6bbfe3054181304cca733fe4b4132e1e6d7d05"
     },
     {
-      "bytes": 4944289,
-      "compressedSha256": "eec88967d59c5b393c6eb4278a397bb8be2c08e8397f0e829afa18e09b7fa867",
-      "count": 9563,
+      "bytes": 4951566,
+      "compressedSha256": "8dfa2966c55c8fdf891236cbc3a34230e64e83fc64e01ba485ca29e72af37eb5",
+      "count": 9567,
       "file": "catalogue-00014.jsonl.gz",
-      "payloadSha256": "ddd1491f9381c316f0b8d7945e125d8c27181d18a8ebc70eaf39686c814fc1e7"
+      "payloadSha256": "ee9cbba6f1f6fe08559e6fc68e50fefb62b96e2b5882b96fc3b3a2972aed0ddb"
     },
     {
-      "bytes": 2869442,
-      "compressedSha256": "096e647a2f3852eee2fdc543ed30e9556f7c7ede07ad1177a0b2419b615b8f4f",
-      "count": 10891,
+      "bytes": 2875815,
+      "compressedSha256": "293de32bc72fbd8b5e8f918ced87837633aa52bf6523430114df03b7db73ac75",
+      "count": 10884,
       "file": "catalogue-00015.jsonl.gz",
-      "payloadSha256": "22b8b3a0d2fa8ac84c048f8269f73e201e5673184534bbb076ce5f843864746d"
+      "payloadSha256": "4bd79df6cc692b16185f22f01d5430873d5bf3987ffe75d9d51cc536f359708a"
     },
     {
-      "bytes": 1902234,
-      "compressedSha256": "682c270615356334d33ece66047e34c4830d01d02e759d0e80ef922ddaa8ded8",
-      "count": 8487,
+      "bytes": 1918123,
+      "compressedSha256": "5510f15e65f40f1c71ef046435c1972a13b79e903f9c4fab1e1231fcc3ac6f3e",
+      "count": 8550,
       "file": "catalogue-00016.jsonl.gz",
-      "payloadSha256": "3a67898bb10f1cf966dcce35577b403ab29cba57e0f98054c49239704bdf4e4f"
+      "payloadSha256": "8e7a29d0147769a002a1501a1c5af1613517c76f9fcf14fbcc45c8b224c8e7b2"
     }
   ],
   "countUnit": "source records, not deduplicated unique academic problems",
   "deterministicGzipMtime": 0,
   "maxArchiveBytes": 7340032,
-  "payloadSha256": "e6df68362c9e3203a29eb5ab7301e8083476b8d3b574acdd8e01c000a0d4e8e8",
+  "payloadSha256": "33701c7f017d68b00dad49ee60d93cb671eb750374ce5b4e53fa9f0c43eca4b5",
   "schemaVersion": "1.0.0",
-  "sourceRecords": 109922
+  "sourceRecords": 109956
 }

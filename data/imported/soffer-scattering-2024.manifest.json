@@ -1,0 +1,89 @@
+{
+  "adapterVersion": "curated-research-expansion/1",
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 10565,
+      "compressedSha256": "8fe33bf2204a39727dd8e6e7a91004a5fa7f91f949ba3a95adcdd34cf0e73655",
+      "count": 14,
+      "file": "soffer-scattering-2024.part-00001.jsonl.gz",
+      "payloadSha256": "aa036fbf41900810140e03781ab8289ed5c03a34a4e87ca8b00fa888825c94af"
+    }
+  ],
+  "author": "Avy Soffer",
+  "checkedAt": "2026-11-28",
+  "complete": false,
+  "countUnit": "author-numbered research records, including broad research agendas",
+  "countsByReadiness": {
+    "needs-model-specification": 9,
+    "precise-informal": 5
+  },
+  "deterministicGzipMtime": 0,
+  "duplicateReview": "Exact source URL/arXiv/title/DOI scan and targeted title review of both local catalogues. One DOI citation exists for the excluded §14.2 question; no exact-source match found for any imported numbered §15–16 unit. Related subject matter does not establish mathematical duplication.",
+  "exclusions": [
+    {
+      "reason": "Already represented as ext-aim-445; not included among the 14 numbered §15–16 units.",
+      "sourceLocator": "§14.2 Quantum Ping-Pong"
+    }
+  ],
+  "expectedRecords": 14,
+  "importedCount": 14,
+  "journalDoi": "10.1186/s13662-024-03831-6",
+  "journalPublicationDate": "2024-09-06",
+  "licenseEvidenceUrls": [
+    "https://arxiv.org/abs/2408.14269v1",
+    "https://arxiv.org/html/2408.14269v1",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "licenses": [
+    "CC-BY-4.0"
+  ],
+  "limitations": [
+    "The 14 entries preserve the numbered groups in sections 15–16; section 14 is outside this import.",
+    "Five records have explicit models or operator questions; nine are broad research agendas needing further specification.",
+    "Research openness is attributed to the 2024 source and the recorded targeted literature check, not independently certified.",
+    "No Lean target, proof certificate or native task is registered."
+  ],
+  "observationSnapshot": "catalogue/snapshots/unsolved-2026-11-28/observations.json",
+  "payloadSha256": "aa036fbf41900810140e03781ab8289ed5c03a34a4e87ca8b00fa888825c94af",
+  "recordTypes": {
+    "research-agenda": 9,
+    "research-question": 5
+  },
+  "researchStatuses": {
+    "open": 14
+  },
+  "retrievedAt": "2026-11-28",
+  "revisionKind": "versioned-preprint",
+  "rights": {
+    "license": "CC-BY-4.0",
+    "licenseEvidenceUrl": "https://arxiv.org/abs/2408.14269v1",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "The arXiv abstract page links CC BY4.0 and the arXiv HTML labels the version CC BY4.0. The publisher edition has different CC BY-NC-ND4.0 terms; only the arXiv edition supplies imported text."
+  },
+  "rightsModes": {
+    "full-text": 14
+  },
+  "source": "Soffer: open problems in scattering theory (2024)",
+  "sourceDocument": {
+    "edition": "arXiv:2408.14269v1",
+    "format": "html",
+    "sha256": "65a1bf6844976d33da2a82c0309ccb8c7a354e549c4663e95f7dad87f411c0eb",
+    "url": "https://arxiv.org/html/2408.14269v1"
+  },
+  "sourceKey": "soffer-scattering-2024",
+  "sourcePublicationDate": "2024-08-26",
+  "sourceRevision": "arXiv:2408.14269v1",
+  "sourceUnits": {
+    "15.1": 5,
+    "15.2": 5,
+    "16": 4
+  },
+  "sourceUrl": "https://arxiv.org/abs/2408.14269v1",
+  "statusPolicy": "Source-reported open at the dated edition; independent proof/status verification not performed. No dispatch-ready Lean statement is asserted.",
+  "title": "A New Paradigm For Scattering Theory of Linear And Nonlinear Waves: Review And Open Problems"
+}

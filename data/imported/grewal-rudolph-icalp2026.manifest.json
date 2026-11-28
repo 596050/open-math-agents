@@ -1,0 +1,77 @@
+{
+  "adapterVersion": "curated-research-expansion/1",
+  "additionalUrls": [
+    "https://arxiv.org/abs/2510.06522v1",
+    "https://tqc.iaqi.org/2026/sessions/contributed3b/index.html"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 2396,
+      "compressedSha256": "bd54c7bd2b8163439c9ba9c0a793a1cc551c37c927924b3a68844c2d1c87992e",
+      "count": 4,
+      "file": "grewal-rudolph-icalp2026.part-00001.jsonl.gz",
+      "payloadSha256": "d18ac238e3a4075b538b7ad03ace99b2b704903e841c6105bc4088d6e9b9bab7"
+    }
+  ],
+  "authors": [
+    "Sabee Grewal",
+    "Dorian Rudolph"
+  ],
+  "checkedAt": "2026-11-28",
+  "complete": false,
+  "countUnit": "numbered source question",
+  "deterministicGzipMtime": 0,
+  "expectedRecords": 4,
+  "importedCount": 4,
+  "licenseEvidenceUrls": [
+    "https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/html/LIPIcs.ICALP.2026.103/LIPIcs.ICALP.2026.103.html",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "licenses": [
+    "CC-BY-4.0"
+  ],
+  "observationSnapshot": "catalogue/snapshots/unsolved-2026-11-28/observations.json",
+  "payloadSha256": "d18ac238e3a4075b538b7ad03ace99b2b704903e841c6105bc4088d6e9b9bab7",
+  "publicationEvidenceUrl": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2026.103",
+  "recordTypes": {
+    "research-agenda": 3,
+    "research-question": 1
+  },
+  "researchStatuses": {
+    "open": 4
+  },
+  "retrievedAt": "2026-11-28",
+  "revisionKind": "published-document",
+  "rights": {
+    "attribution": "Adapted from Sabee Grewal and Dorian Rudolph, On the Pure Quantum Polynomial Hierarchy and Quantified Hamiltonian Complexity, LIPIcs ICALP2026, Article103, DOI10.4230/LIPIcs.ICALP.2026.103. CC BY4.0. Editorial titles and concise paraphrases added.",
+    "contentTreatment": "editorial-paraphrase",
+    "evidenceLocator": "Copyright and License, article front matter",
+    "evidenceUrl": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/html/LIPIcs.ICALP.2026.103/LIPIcs.ICALP.2026.103.html",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "mode": "full-text"
+  },
+  "rightsModes": {
+    "full-text": 4
+  },
+  "selectedScope": "All four grouped questions in Section 6; this is not an extraction of every claim in the paper.",
+  "source": "Grewal–Rudolph, ICALP2026 §6",
+  "sourceDate": "2026-07-01",
+  "sourceDatePrecision": "day",
+  "sourceDocument": {
+    "edition": "doi:10.4230/LIPIcs.ICALP.2026.103; sha256:609268ecc0e95ea4082e1d0bd408e4644f3dd02b324b1302e82893cbfcb7b814",
+    "format": "html",
+    "sha256": "609268ecc0e95ea4082e1d0bd408e4644f3dd02b324b1302e82893cbfcb7b814",
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/html/LIPIcs.ICALP.2026.103/LIPIcs.ICALP.2026.103.html"
+  },
+  "sourceKey": "grewal-rudolph-icalp2026",
+  "sourceRevision": "doi:10.4230/LIPIcs.ICALP.2026.103; sha256:609268ecc0e95ea4082e1d0bd408e4644f3dd02b324b1302e82893cbfcb7b814",
+  "sourceUrl": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/html/LIPIcs.ICALP.2026.103/LIPIcs.ICALP.2026.103.html",
+  "title": "On the Pure Quantum Polynomial Hierarchy and Quantified Hamiltonian Complexity",
+  "upstreamNumberedCount": 4
+}

@@ -1,0 +1,77 @@
+{
+  "adapterVersion": "curated-research-expansion/1",
+  "additionalUrls": [
+    "https://arxiv.org/abs/2204.04517v2"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 1931,
+      "compressedSha256": "8d0f544be43f9f749f4871d0654d9455a13fc455c7448c25b5f8f260a8075e8a",
+      "count": 2,
+      "file": "andrei-lemm-movassagh2026.part-00001.jsonl.gz",
+      "payloadSha256": "27257c855822778daaf1d0d3e602e7f52fdab814fc7ba7e6e166b3c02fc87f35"
+    }
+  ],
+  "authors": [
+    "Radu Andrei",
+    "Marius Lemm",
+    "Ramis Movassagh"
+  ],
+  "checkedAt": "2026-11-28",
+  "complete": false,
+  "countUnit": "section-scoped research direction",
+  "deterministicGzipMtime": 0,
+  "expectedRecords": 2,
+  "importedCount": 2,
+  "licenseEvidenceUrls": [
+    "https://arxiv.org/abs/2204.04517v2",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "licenses": [
+    "CC-BY-4.0"
+  ],
+  "observationSnapshot": "catalogue/snapshots/unsolved-2026-11-28/observations.json",
+  "payloadSha256": "27257c855822778daaf1d0d3e602e7f52fdab814fc7ba7e6e166b3c02fc87f35",
+  "recordTypes": {
+    "research-agenda": 1,
+    "research-question": 1
+  },
+  "researchStatuses": {
+    "open": 2
+  },
+  "retrievedAt": "2026-11-28",
+  "revisionKind": "versioned-preprint",
+  "rights": {
+    "attribution": "Adapted from Radu Andrei, Marius Lemm and Ramis Movassagh, The spin-one Motzkin chain is gapped for any area weight t<1, arXiv:2204.04517v2 (2026), §1.7. CC BY4.0. Editorial labels and paraphrases added.",
+    "contentTreatment": "editorial-paraphrase",
+    "evidenceLocator": "arXiv View license link",
+    "evidenceUrl": "https://arxiv.org/abs/2204.04517v2",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "mode": "full-text"
+  },
+  "rightsModes": {
+    "full-text": 2
+  },
+  "selectedScope": "The two prose directions in Section 1.7 of the May 2026 revision.",
+  "source": "Andrei–Lemm–Movassagh2026 §1.7",
+  "sourceDate": "2026-05-23",
+  "sourceDatePrecision": "day",
+  "sourceDocument": {
+    "edition": "arXiv:2204.04517v2; submitted2026-05-23; sha256:609d7fa2b0cf7d7945aae763ebc4ae4afd537b33856296c0deaa7a67b2032b36",
+    "format": "html",
+    "sha256": "609d7fa2b0cf7d7945aae763ebc4ae4afd537b33856296c0deaa7a67b2032b36",
+    "url": "https://arxiv.org/html/2204.04517v2"
+  },
+  "sourceKey": "andrei-lemm-movassagh2026",
+  "sourceRevision": "arXiv:2204.04517v2; submitted2026-05-23; sha256:609d7fa2b0cf7d7945aae763ebc4ae4afd537b33856296c0deaa7a67b2032b36",
+  "sourceUrl": "https://arxiv.org/html/2204.04517v2",
+  "title": "The spin-one Motzkin chain is gapped for any area weight t<1",
+  "upstreamNumberedCount": null,
+  "upstreamNumberingNote": "Two prose directions in §1.7, introduced as first and second; no numbered conjecture labels are invented."
+}

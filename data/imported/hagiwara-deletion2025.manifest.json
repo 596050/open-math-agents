@@ -1,0 +1,66 @@
+{
+  "adapterVersion": "curated-research-expansion/1",
+  "additionalUrls": [
+    "https://www.jstage.jst.go.jp/article/transfun/E108.A/3/E108.A_2024TAI0001/_article"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 1700,
+      "compressedSha256": "83d4a92d9a6494fc09cb6288b7cdd70bf103422fe63072486ee1e6f2ae62857b",
+      "count": 1,
+      "file": "hagiwara-deletion2025.part-00001.jsonl.gz",
+      "payloadSha256": "51a49ca1db27a2c253532511b19f50c623750ac058b25d048eb5c64c6ef12dac"
+    }
+  ],
+  "authors": [
+    "Manabu Hagiwara"
+  ],
+  "checkedAt": "2026-11-28",
+  "complete": false,
+  "countUnit": "numbered source question",
+  "deterministicGzipMtime": 0,
+  "expectedRecords": 1,
+  "importedCount": 1,
+  "licenseEvidenceUrls": [
+    "https://globals.ieice.org/en_transactions/fundamentals/10.1587/transfun.2024TAI0001/_f"
+  ],
+  "licenses": [
+    "NOASSERTION"
+  ],
+  "observationSnapshot": "catalogue/snapshots/unsolved-2026-11-28/observations.json",
+  "payloadSha256": "51a49ca1db27a2c253532511b19f50c623750ac058b25d048eb5c64c6ef12dac",
+  "recordTypes": {
+    "research-question": 1
+  },
+  "researchStatuses": {
+    "open": 1
+  },
+  "retrievedAt": "2026-11-28",
+  "revisionKind": "published-document",
+  "rights": {
+    "attribution": "Manabu Hagiwara, Introduction to Quantum Deletion Error-Correcting Codes, IEICE Transactions on Fundamentals E108-A(3),363–375(2025), DOI10.1587/transfun.2024TAI0001. Copyright IEICE. Only factual metadata and an editorial topic title are imported; source problem prose is omitted.",
+    "evidenceLocator": "Copyrights notice: original papers belong to IEICE; unauthorized use prohibited",
+    "evidenceUrl": "https://globals.ieice.org/en_transactions/fundamentals/10.1587/transfun.2024TAI0001/_f",
+    "license": "NOASSERTION",
+    "licenseUrl": null,
+    "mode": "metadata-only"
+  },
+  "rightsModes": {
+    "metadata-only": 1
+  },
+  "selectedScope": "Problem 22 in Section 5.3 only, metadata and editorial topic title; Section 5.4 has a different Problem 22.",
+  "source": "Hagiwara2025 §5",
+  "sourceDate": "2025-03-01",
+  "sourceDatePrecision": "day",
+  "sourceKey": "hagiwara-deletion2025",
+  "sourceRevision": "doi:10.1587/transfun.2024TAI0001; final publication2025-03-01; accessed2026-11-28",
+  "sourceUrl": "https://globals.ieice.org/en_transactions/fundamentals/10.1587/transfun.2024TAI0001/_f",
+  "title": "Introduction to Quantum Deletion Error-Correcting Codes",
+  "upstreamNumberedCount": 7,
+  "upstreamNumberingNote": "Numbers18,19,20,21,22,22,23. The two Problem22 entries occur in different sections. Source IDs use location; original labels are preserved."
+}

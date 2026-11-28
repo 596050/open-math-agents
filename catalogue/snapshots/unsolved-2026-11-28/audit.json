@@ -1,0 +1,710 @@
+{
+  "schemaVersion": "curated-research-expansion-audit/1",
+  "checkedAt": "2026-11-28",
+  "snapshotSha256": "fbd9ac26f8254d02127478228e594794bfff7531f61f82fad9cb63f103a68772",
+  "counts": {
+    "sources": 6,
+    "records": 34,
+    "researchQuestions": 9,
+    "researchAgendas": 25,
+    "sourceReportedOpen": 33,
+    "partiallySolved": 1,
+    "fullTextReuse": 33,
+    "metadataOnly": 1
+  },
+  "sharedLoader": {
+    "checkedAt": "2026-11-28",
+    "baseCommit": "36b53a5ee7ac2186fb41e1216d0ca82f46f61043",
+    "logicalPacks": 55,
+    "totalRecords": 47168,
+    "acceptedAdditions": 34,
+    "relatedRecordsResolved": 5,
+    "corpusDigest": "80def59b16162dcae1025f8ec3f64fc5b833667f3f31e47257a9f1822502103a",
+    "sourcePacks": [
+      {
+        "sourceKey": "andrei-lemm-movassagh2026",
+        "records": 2,
+        "payloadSha256": "27257c855822778daaf1d0d3e602e7f52fdab814fc7ba7e6e166b3c02fc87f35"
+      },
+      {
+        "sourceKey": "grewal-rudolph-icalp2026",
+        "records": 4,
+        "payloadSha256": "d18ac238e3a4075b538b7ad03ace99b2b704903e841c6105bc4088d6e9b9bab7"
+      },
+      {
+        "sourceKey": "hagiwara-deletion2025",
+        "records": 1,
+        "payloadSha256": "51a49ca1db27a2c253532511b19f50c623750ac058b25d048eb5c64c6ef12dac"
+      },
+      {
+        "sourceKey": "oberwolfach-correlated2025",
+        "records": 4,
+        "payloadSha256": "68318aa8a4100ce033a7c10dbc81e242109b736ce5f7db378de0823cb88b57d7"
+      },
+      {
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "records": 9,
+        "payloadSha256": "1eb15a8e698dd28770476b1632f06f8758f82156640b2a26e348cb5ed909490c"
+      },
+      {
+        "sourceKey": "soffer-scattering-2024",
+        "records": 14,
+        "payloadSha256": "aa036fbf41900810140e03781ab8289ed5c03a34a4e87ca8b00fa888825c94af"
+      }
+    ],
+    "leanTargets": 0,
+    "compiledProofs": 0
+  },
+  "academicProjection": {
+    "checkedAt": "2026-11-28",
+    "projectedAdditions": 34,
+    "existingRelatedRecords": 5,
+    "semanticAndSchemaErrors": 0,
+    "newRelationEdges": 7,
+    "titleDuplicateCandidates": 0,
+    "researchStatuses": {
+      "open": 33,
+      "partially-solved": 1
+    },
+    "formalizationStages": {
+      "informal-statement": 8,
+      "statement-needed": 26
+    },
+    "compiledProofs": 0,
+    "proofDispatchReady": 0
+  },
+  "tests": {
+    "curatedImportTestsPassed": 7,
+    "allPythonCatalogueTestsPassed": 114,
+    "allJavaScriptCatalogueTestsPassed": 38,
+    "academicTestsPassed": 21,
+    "sharedSharderIdempotence": "byte-for-byte unchanged across all six packs"
+  },
+  "nativeOverlap": {
+    "schemaVersion": "native-overlap-audit/2",
+    "checkedAt": "2026-11-28",
+    "repository": "596050/open-math-agents",
+    "baseCommit": "36b53a5ee7ac2186fb41e1216d0ca82f46f61043",
+    "branch": "catalogue/unsolved-research-2026-11-28",
+    "readOnly": true,
+    "snapshot": {
+      "file": "catalogue/snapshots/unsolved-2026-11-28/observations.json",
+      "sha256": "fbd9ac26f8254d02127478228e594794bfff7531f61f82fad9cb63f103a68772"
+    },
+    "selectedCanonicalRecords": 34,
+    "selectedSourceCounts": {
+      "andrei-lemm-movassagh2026": 2,
+      "grewal-rudolph-icalp2026": 4,
+      "hagiwara-deletion2025": 1,
+      "oberwolfach-correlated2025": 4,
+      "oscillator-chain-kinetics-2026": 9,
+      "soffer-scattering-2024": 14
+    },
+    "selectedPackSha256": {
+      "data/imported/andrei-lemm-movassagh2026.part-00001.jsonl.gz": "8d0f544be43f9f749f4871d0654d9455a13fc455c7448c25b5f8f260a8075e8a",
+      "data/imported/grewal-rudolph-icalp2026.part-00001.jsonl.gz": "bd54c7bd2b8163439c9ba9c0a793a1cc551c37c927924b3a68844c2d1c87992e",
+      "data/imported/hagiwara-deletion2025.part-00001.jsonl.gz": "83d4a92d9a6494fc09cb6288b7cdd70bf103422fe63072486ee1e6f2ae62857b",
+      "data/imported/oberwolfach-correlated2025.part-00001.jsonl.gz": "cebac29d6655d4e22b586b324b09e3b9d34778166d757ce51d193dd9cebeba60",
+      "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz": "d13f00bb4ed6d2b077f984ffe2563542f5456c822c4aa183fb94b47bfef2adc1",
+      "data/imported/soffer-scattering-2024.part-00001.jsonl.gz": "8fe33bf2204a39727dd8e6e7a91004a5fa7f91f949ba3a95adcdd34cf0e73655"
+    },
+    "currentImportCounts": {
+      "baseLogicalPacks": 49,
+      "baseImportedRecords": 47134,
+      "additionalLogicalPacks": 6,
+      "additionalRecords": 34,
+      "currentLogicalPacks": 55,
+      "currentImportedRecords": 47168
+    },
+    "nativeInputOccurrences": {
+      "data/catalog.json": 3925,
+      "data/extra.json": 759,
+      "data/extra2.json": 22648,
+      "data/extra3.json.gz": 35608
+    },
+    "nativeInputOccurrencesTotal": 62940,
+    "nativeAddedByInput": {
+      "data/catalog.json": 3925,
+      "data/extra.json": 759,
+      "data/extra2.json": 22648,
+      "data/extra3.json.gz": 35456
+    },
+    "nativeReconciledRecords": 62788,
+    "nativeRepeatedMathOverflowIds": 152,
+    "nativeReconciliation": {
+      "implementation": "scripts/catalogue/academic_catalogue.py::load_records",
+      "implementationSha256": "918639a6a041e43d2da906cededb88b4bf0b634b35d0aa9230c51fb15b95e910",
+      "policy": "Load catalog, extra and extra2 in order with unique IDs required. Then load extra3; when mo-{qid} already exists, retain the earlier native record and attach the additional origin rather than adding a second record.",
+      "matchesCommittedInputOverlap": true,
+      "comparisonFile": "data/academic/input-overlap.json",
+      "repeatedIdSetSha256": "2e8094b482d94dc3914478688823cc5e319846f961094bedb55716c78eef4430"
+    },
+    "nativeInputSha256": {
+      "data/catalog.json": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+      "data/extra.json": "3dd8825a7220011212001bee8c941990450d2d22a44cccec188fe515712272a9",
+      "data/extra2.json": "d85c52385b56273779f8a604937baa91146000713cdc61dbe7c27d3895c04a7b",
+      "data/extra3.json.gz": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84"
+    },
+    "method": [
+      "Use all34 canonical IDs and data from the final six generated import packs, and verify source-key/source-ID membership against the observation snapshot.",
+      "Compare exact canonical record IDs and stored source-key/source-ID pairs. Bare local question numbers are not global identifiers.",
+      "Use academic_catalogue.normalized_title for exact lexical title candidates; additionally compare compact alphanumeric titles. Neither establishes mathematical equivalence.",
+      "Compare canonical source URLs, preserving fragments. Extract arXiv identifiers with version removed and case-normalized DOI identifiers from source URLs, revisions and primary registry citation fields. Scan every retained native record field for these identifiers.",
+      "Search normalized native statement text for full selected-title phrases and full primary-source document titles; such matches require scope review.",
+      "Validate generated relatedProblemIds and duplicateCandidates against all current native and imported IDs."
+    ],
+    "counts": {
+      "exactCanonicalIdCollisions": 0,
+      "exactSourceKeyIdCollisions": 0,
+      "normalizedTitleCandidates": 0,
+      "compactTitleCandidates": 0,
+      "exactSourceUrlCandidates": 0,
+      "sourceDocumentIdentifierCandidates": 0,
+      "sourceDocumentTitleTextCandidates": 0,
+      "selectedTitleTextCandidates": 0,
+      "crossReferenceFieldOccurrences": 14,
+      "distinctCrossReferenceEdges": 7,
+      "distinctCrossReferenceTargets": 5,
+      "missingCrossReferenceTargets": 0
+    },
+    "exactIdCollisions": [],
+    "sourceKeyIdCollisions": [],
+    "titleCandidates": [],
+    "sourceUrlCandidates": [],
+    "sourceDocumentCandidates": [],
+    "selectedTitleTextCandidates": [],
+    "crossReferences": [
+      {
+        "selectedId": "ext-hagiwara-deletion2025-22-section-5.3",
+        "path": "sourceMetadata.duplicateCandidates[0]",
+        "targetId": "ext-oqp-A41",
+        "relation": "related-not-established-equivalent",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-oqp-A41",
+          "title": "Minimal length of permutation-invariant qubit codes",
+          "sourceKey": "oqp",
+          "sourceId": "A41",
+          "sourceUrl": "https://openquantumproblems.com/p/A41",
+          "file": "data/imported/oqp.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-hagiwara-deletion2025-22-section-5.3",
+        "path": "sourceMetadata.duplicateCandidates[1]",
+        "targetId": "ext-qiqcop-op_2fba72464e1b4de4",
+        "relation": "related-not-established-equivalent",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-qiqcop-op_2fba72464e1b4de4",
+          "title": "Minimal block length of permutation-invariant qubit codes",
+          "sourceKey": "qiqcop",
+          "sourceId": "op_2fba72464e1b4de4",
+          "sourceUrl": "https://qiqc-op.com/problem/op_2fba72464e1b4de4/",
+          "file": "data/imported/qiqcop.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-hagiwara-deletion2025-22-section-5.3",
+        "path": "sourceMetadata.relatedProblemIds[0]",
+        "targetId": "ext-oqp-A41",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-oqp-A41",
+          "title": "Minimal length of permutation-invariant qubit codes",
+          "sourceKey": "oqp",
+          "sourceId": "A41",
+          "sourceUrl": "https://openquantumproblems.com/p/A41",
+          "file": "data/imported/oqp.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-hagiwara-deletion2025-22-section-5.3",
+        "path": "sourceMetadata.relatedProblemIds[1]",
+        "targetId": "ext-qiqcop-op_2fba72464e1b4de4",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-qiqcop-op_2fba72464e1b4de4",
+          "title": "Minimal block length of permutation-invariant qubit codes",
+          "sourceKey": "qiqcop",
+          "sourceId": "op_2fba72464e1b4de4",
+          "sourceUrl": "https://qiqc-op.com/problem/op_2fba72464e1b4de4/",
+          "file": "data/imported/qiqcop.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i1",
+        "path": "sourceMetadata.duplicateCandidates[0]",
+        "targetId": "ext-physics-open-problems-055",
+        "relation": "related-not-identical",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-physics-open-problems-055",
+          "title": "Derivation of the phonon Boltzmann equation from a three-dimensional anharmonic crystal",
+          "sourceKey": "physics-open-problems",
+          "sourceId": "055",
+          "sourceUrl": "https://jgmcm.github.io/problems/#problem-055",
+          "file": "data/imported/physics-open-problems.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i1",
+        "path": "sourceMetadata.relatedProblemIds[0]",
+        "targetId": "ext-physics-open-problems-055",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-physics-open-problems-055",
+          "title": "Derivation of the phonon Boltzmann equation from a three-dimensional anharmonic crystal",
+          "sourceKey": "physics-open-problems",
+          "sourceId": "055",
+          "sourceUrl": "https://jgmcm.github.io/problems/#problem-055",
+          "file": "data/imported/physics-open-problems.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i2",
+        "path": "sourceMetadata.duplicateCandidates[0]",
+        "targetId": "ext-we-solve-prb_a7f66bb8e16647ac9c963a183e8cc9c3",
+        "relation": "related-not-identical",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-we-solve-prb_a7f66bb8e16647ac9c963a183e8cc9c3",
+          "title": "Weak Limits of Discrete Wave-Turbulence Spectra",
+          "sourceKey": "we-solve",
+          "sourceId": "prb_a7f66bb8e16647ac9c963a183e8cc9c3",
+          "sourceUrl": "https://github.com/We-Solve/research/blob/fb764d7b76cf6ed56746bef9385a866847dc5c05/problems/a7/prb_a7f66bb8e16647ac9c963a183e8cc9c3/problem.yaml",
+          "file": "data/imported/we-solve.part-00048.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i2",
+        "path": "sourceMetadata.relatedProblemIds[0]",
+        "targetId": "ext-we-solve-prb_a7f66bb8e16647ac9c963a183e8cc9c3",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-we-solve-prb_a7f66bb8e16647ac9c963a183e8cc9c3",
+          "title": "Weak Limits of Discrete Wave-Turbulence Spectra",
+          "sourceKey": "we-solve",
+          "sourceId": "prb_a7f66bb8e16647ac9c963a183e8cc9c3",
+          "sourceUrl": "https://github.com/We-Solve/research/blob/fb764d7b76cf6ed56746bef9385a866847dc5c05/problems/a7/prb_a7f66bb8e16647ac9c963a183e8cc9c3/problem.yaml",
+          "file": "data/imported/we-solve.part-00048.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i6",
+        "path": "sourceMetadata.duplicateCandidates[0]",
+        "targetId": "ext-physics-open-problems-079",
+        "relation": "related-not-identical",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-physics-open-problems-079",
+          "title": "The anomalous heat-conduction exponent of the symmetric FPUT-β chain",
+          "sourceKey": "physics-open-problems",
+          "sourceId": "079",
+          "sourceUrl": "https://jgmcm.github.io/problems/#problem-079",
+          "file": "data/imported/physics-open-problems.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i6",
+        "path": "sourceMetadata.relatedProblemIds[0]",
+        "targetId": "ext-physics-open-problems-079",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-physics-open-problems-079",
+          "title": "The anomalous heat-conduction exponent of the symmetric FPUT-β chain",
+          "sourceKey": "physics-open-problems",
+          "sourceId": "079",
+          "sourceUrl": "https://jgmcm.github.io/problems/#problem-079",
+          "file": "data/imported/physics-open-problems.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i7",
+        "path": "sourceMetadata.duplicateCandidates[0]",
+        "targetId": "ext-physics-open-problems-079",
+        "relation": "related-not-identical",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-physics-open-problems-079",
+          "title": "The anomalous heat-conduction exponent of the symmetric FPUT-β chain",
+          "sourceKey": "physics-open-problems",
+          "sourceId": "079",
+          "sourceUrl": "https://jgmcm.github.io/problems/#problem-079",
+          "file": "data/imported/physics-open-problems.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i7",
+        "path": "sourceMetadata.relatedProblemIds[0]",
+        "targetId": "ext-physics-open-problems-079",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-physics-open-problems-079",
+          "title": "The anomalous heat-conduction exponent of the symmetric FPUT-β chain",
+          "sourceKey": "physics-open-problems",
+          "sourceId": "079",
+          "sourceUrl": "https://jgmcm.github.io/problems/#problem-079",
+          "file": "data/imported/physics-open-problems.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i8",
+        "path": "sourceMetadata.duplicateCandidates[0]",
+        "targetId": "ext-physics-open-problems-079",
+        "relation": "related-not-identical",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-physics-open-problems-079",
+          "title": "The anomalous heat-conduction exponent of the symmetric FPUT-β chain",
+          "sourceKey": "physics-open-problems",
+          "sourceId": "079",
+          "sourceUrl": "https://jgmcm.github.io/problems/#problem-079",
+          "file": "data/imported/physics-open-problems.part-00001.jsonl.gz"
+        }
+      },
+      {
+        "selectedId": "ext-oscillator-chain-kinetics-2026-S14.I1.i8",
+        "path": "sourceMetadata.relatedProblemIds[0]",
+        "targetId": "ext-physics-open-problems-079",
+        "existsInCurrentRepository": true,
+        "target": {
+          "id": "ext-physics-open-problems-079",
+          "title": "The anomalous heat-conduction exponent of the symmetric FPUT-β chain",
+          "sourceKey": "physics-open-problems",
+          "sourceId": "079",
+          "sourceUrl": "https://jgmcm.github.io/problems/#problem-079",
+          "file": "data/imported/physics-open-problems.part-00001.jsonl.gz"
+        }
+      }
+    ],
+    "recordsChecked": [
+      {
+        "id": "ext-andrei-lemm-movassagh2026-section-1.7-first",
+        "sourceKey": "andrei-lemm-movassagh2026",
+        "sourceId": "section-1.7-first",
+        "title": "Uniform gap for higher-spin area-weighted Motzkin chains",
+        "generatedPack": "data/imported/andrei-lemm-movassagh2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-andrei-lemm-movassagh2026-section-1.7-second",
+        "sourceKey": "andrei-lemm-movassagh2026",
+        "sourceId": "section-1.7-second",
+        "title": "Extension of the Motzkin gap methods to Fredkin chains",
+        "generatedPack": "data/imported/andrei-lemm-movassagh2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-grewal-rudolph-icalp2026-1",
+        "sourceKey": "grewal-rudolph-icalp2026",
+        "sourceId": "1",
+        "title": "Complete problems beyond the pure quantum polynomial hierarchy",
+        "generatedPack": "data/imported/grewal-rudolph-icalp2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-grewal-rudolph-icalp2026-2",
+        "sourceKey": "grewal-rudolph-icalp2026",
+        "sourceId": "2",
+        "title": "Relationship between NP with a QMA oracle and QMA with a QMA oracle",
+        "generatedPack": "data/imported/grewal-rudolph-icalp2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-grewal-rudolph-icalp2026-3",
+        "sourceKey": "grewal-rudolph-icalp2026",
+        "sourceId": "3",
+        "title": "Completeness of existential-universal pure local Hamiltonian",
+        "generatedPack": "data/imported/grewal-rudolph-icalp2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-grewal-rudolph-icalp2026-4",
+        "sourceKey": "grewal-rudolph-icalp2026",
+        "sourceId": "4",
+        "title": "Stronger dimension-independent disentanglers with nearly pure outputs",
+        "generatedPack": "data/imported/grewal-rudolph-icalp2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-hagiwara-deletion2025-22-section-5.3",
+        "sourceKey": "hagiwara-deletion2025",
+        "sourceId": "22-section-5.3",
+        "title": "Permutation invariance of four-qubit single-deletion codes",
+        "generatedPack": "data/imported/hagiwara-deletion2025.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oberwolfach-correlated2025-open-session-section-1.1",
+        "sourceKey": "oberwolfach-correlated2025",
+        "sourceId": "open-session-section-1.1",
+        "title": "Improved bosonic information and particle propagation bounds",
+        "generatedPack": "data/imported/oberwolfach-correlated2025.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oberwolfach-correlated2025-open-session-section-2.1",
+        "sourceKey": "oberwolfach-correlated2025",
+        "sourceId": "open-session-section-2.1",
+        "title": "Local Hartree approximation for extended high-density bosons",
+        "generatedPack": "data/imported/oberwolfach-correlated2025.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oberwolfach-correlated2025-open-session-section-3",
+        "sourceKey": "oberwolfach-correlated2025",
+        "sourceId": "open-session-section-3",
+        "title": "Thermodynamic relative-entropy estimates for perturbative free energy",
+        "generatedPack": "data/imported/oberwolfach-correlated2025.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oberwolfach-correlated2025-wessel-section-3",
+        "sourceKey": "oberwolfach-correlated2025",
+        "sourceId": "wessel-section-3",
+        "title": "Low-temperature Gibbs-state mappings uniform in inverse temperature",
+        "generatedPack": "data/imported/oberwolfach-correlated2025.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oscillator-chain-kinetics-2026-S14.I1.i1",
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "sourceId": "S14.I1.i1",
+        "title": "Derive oscillator-chain kinetic equations on the full kinetic time scale",
+        "generatedPack": "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oscillator-chain-kinetics-2026-S14.I1.i2",
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "sourceId": "S14.I1.i2",
+        "title": "Kinetic limits for randomly forced nonlinear oscillator chains",
+        "generatedPack": "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oscillator-chain-kinetics-2026-S14.I1.i3",
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "sourceId": "S14.I1.i3",
+        "title": "Global regularity and attraction for the homogeneous oscillator-chain kinetic equation",
+        "generatedPack": "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oscillator-chain-kinetics-2026-S14.I1.i4",
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "sourceId": "S14.I1.i4",
+        "title": "Global regularity and long-time behavior for the inhomogeneous kinetic equation",
+        "generatedPack": "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oscillator-chain-kinetics-2026-S14.I1.i5",
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "sourceId": "S14.I1.i5",
+        "title": "Lowest regularity for local well-posedness of oscillator-chain kinetic equations",
+        "generatedPack": "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oscillator-chain-kinetics-2026-S14.I1.i6",
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "sourceId": "S14.I1.i6",
+        "title": "Stationary kinetic states between unequal-temperature reservoirs",
+        "generatedPack": "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oscillator-chain-kinetics-2026-S14.I1.i7",
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "sourceId": "S14.I1.i7",
+        "title": "Rigorous nondegenerate hydrodynamic limits of the kinetic wave equation",
+        "generatedPack": "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oscillator-chain-kinetics-2026-S14.I1.i8",
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "sourceId": "S14.I1.i8",
+        "title": "Nonlinear hydrodynamic limits when the collision operator is degenerate",
+        "generatedPack": "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-oscillator-chain-kinetics-2026-S7.SS2.p2.1",
+        "sourceKey": "oscillator-chain-kinetics-2026",
+        "sourceId": "S7.SS2.p2.1",
+        "title": "Classify C1 collision invariants for pinned nearest-neighbor dispersion",
+        "generatedPack": "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.1-Problem-1",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.1 Problem 1",
+        "title": "Recover the velocity of a moving potential from channel scattering data",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.1-Problem-2",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.1 Problem 2",
+        "title": "Recover a finite-duration potential perturbation from the scattering matrix",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.1-Problem-3",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.1 Problem 3",
+        "title": "Inverse scattering for periodic and quasiperiodic potentials",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.1-Problem-4",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.1 Problem 4",
+        "title": "Use a stationary auxiliary potential to reduce moving-target measurements",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.1-Problem-5",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.1 Problem 5",
+        "title": "Recover stationary and self-similar potential components from free-channel scattering",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.2-Problem-1",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.2 Problem 1",
+        "title": "Recover localized-state energies from free-to-free nonlinear scattering",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.2-Problem-2",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.2 Problem 2",
+        "title": "Recover nonlinear resonances and Fermi Golden Rule data from scattering",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.2-Problem-3",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.2 Problem 3",
+        "title": "Detect purely nonlinear interaction resonances in scattering data",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.2-Problem-4",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.2 Problem 4",
+        "title": "Construct a background potential that improves nonlinear inverse scattering",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-15.2-Problem-5",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "15.2 Problem 5",
+        "title": "Connect channel wave operators with transparency and transmission eigenvalues",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-16-Problem-1",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "16 Problem 1",
+        "title": "Exponential spatial decay of localized nonlinear and time-dependent solutions",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-16-Problem-2",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "16 Problem 2",
+        "title": "Characterize the scattering projection and lower-dimensional local decay",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-16-Problem-3",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "16 Problem 3",
+        "title": "Determine when nonlinear asymptotic states are exact solutions",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      },
+      {
+        "id": "ext-soffer-scattering-2024-16-Problem-4",
+        "sourceKey": "soffer-scattering-2024",
+        "sourceId": "16 Problem 4",
+        "title": "Recover immersed objects acoustically without reconstructing the ambient flow",
+        "generatedPack": "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      }
+    ],
+    "limitations": [
+      "This audit detects exact identifiers and lexical candidates; it is not a semantic equivalence proof or exhaustive duplicate review.",
+      "A source-document citation can concern another question in the same paper. Title equality and text overlap do not establish problem equivalence.",
+      "No research status, source solution claim or proof certificate is verified by this audit.",
+      "MathOverflow records retain unknown research status; an unanswered post is not automatically an open research problem."
+    ]
+  },
+  "importedOverlap": {
+    "checkedAt": "2026-11-28",
+    "selectedRecords": 34,
+    "existingImportedRows": 47134,
+    "selectedSourceKeys": [
+      "soffer-scattering-2024",
+      "oscillator-chain-kinetics-2026",
+      "grewal-rudolph-icalp2026",
+      "hagiwara-deletion2025",
+      "andrei-lemm-movassagh2026",
+      "oberwolfach-correlated2025"
+    ],
+    "method": "Exact canonical IDs, Unicode-normalized titles, exact source URLs, and primary arXiv/DOI identifiers in existing source/provenance fields. A document match would require scope review; absence is not a semantic uniqueness proof.",
+    "counts": {
+      "canonicalId": 0,
+      "normalizedTitle": 0,
+      "sourceUrl": 0,
+      "primaryDocumentIdentifier": 4
+    },
+    "hits": {
+      "canonicalId": [],
+      "normalizedTitle": [],
+      "sourceUrl": [],
+      "primaryDocumentIdentifier": [
+        {
+          "id": "ext-we-solve-prb_1bbea39ea4d844ce93a20df2e437ceb9",
+          "identifier": "10.4171/OWR/2025/7",
+          "title": "Counterexamples to Strongly Continuous Many-Fermion Dynamics"
+        },
+        {
+          "id": "ext-we-solve-prb_9cb5a7a9d5394e9f95c51494c3f2aeed",
+          "identifier": "10.4171/OWR/2025/7",
+          "title": "Low-Temperature Order in Quantum Heisenberg Ferromagnets"
+        },
+        {
+          "id": "ext-we-solve-prb_b4afa44f74b848608037dd871fd4296c",
+          "identifier": "10.4171/OWR/2025/7",
+          "title": "Lieb–Robinson Bounds for Nonrelativistic Fermions"
+        },
+        {
+          "id": "ext-we-solve-prb_c72cd85bf1df4176a60f9d85d5b971f5",
+          "identifier": "10.4171/OWR/2025/7",
+          "title": "Strong Continuity Without Ultraviolet Regularization"
+        }
+      ]
+    },
+    "corpusDigest": "80def59b16162dcae1025f8ec3f64fc5b833667f3f31e47257a9f1822502103a",
+    "sourceDocumentHitReview": "All four document-identifier hits are existing records from the same Oberwolfach report, with different scopes from the selected additions. Their IDs are retained in the exclusion audit."
+  },
+  "limits": [
+    "Exact-source and title checks do not establish semantic uniqueness.",
+    "Source-reported openness is not independently certified current openness.",
+    "The 34 records contain no compiled Lean statements or proofs.",
+    "The academic projection emits cross-record relations only when their targets are loaded; all seven new edges now resolve on the consolidated base."
+  ],
+  "baseCommit": "36b53a5ee7ac2186fb41e1216d0ca82f46f61043",
+  "fullAcademicProjection": {
+    "checkedAt": "2026-11-28",
+    "baseCommit": "36b53a5ee7ac2186fb41e1216d0ca82f46f61043",
+    "canonicalRecords": 109956,
+    "sources": 69,
+    "newRecords": 34,
+    "semanticAndSchemaErrors": 0,
+    "newRelationEdges": 7,
+    "canonicalPayloadSha256": "33701c7f017d68b00dad49ee60d93cb671eb750374ce5b4e53fa9f0c43eca4b5",
+    "buildElapsedSeconds": 156.8
+  },
+  "webIndexBuild": {
+    "generatedCards": 109176,
+    "visibleRecords": 109162,
+    "importedRecords": 47168,
+    "sourcePacks": 55,
+    "newCards": 34,
+    "newDetailsReassembledAndChecked": 34,
+    "allStatementsPreserved": true,
+    "metadataOnlyStatementEmpty": true,
+    "sourceClaimsUnverified": true,
+    "catalogueDigest": "80def59b16162dcae1025f8ec3f64fc5b833667f3f31e47257a9f1822502103a",
+    "buildCommand": "node --max-old-space-size=1024 scripts/build_data.mjs",
+    "buildOutcome": "passed",
+    "initialBuildAttempt": "An overlapping build process was killed with exit 137. A sequential rerun with a bounded Node heap completed successfully; no source code change was needed."
+  }
+}
