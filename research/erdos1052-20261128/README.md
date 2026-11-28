@@ -40,13 +40,10 @@ For the intended application, keep the prime set **`N = S` fixed** and insert `6
 
 The master inequality uses
 
-$$
-g(u)=
-\begin{cases}
-\dfrac4{3u-4},&u\equiv1\pmod3,\\[3pt]
-\dfrac2{3u-2},&\text{otherwise}.
-\end{cases}
-$$
+| Condition on `u` | `g(u)` |
+| --- | --- |
+| `u % 3 = 1` | `4 / (3u - 4)` |
+| Otherwise | `2 / (3u - 2)` |
 
 For `u ≥ 25000`, the file proves
 
