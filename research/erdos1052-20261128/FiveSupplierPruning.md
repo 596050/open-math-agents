@@ -2,9 +2,9 @@
 
 This helper refines the finite supplier list in **H4 of @mattdorman's PR #44346**. It removes ten of the sixteen listed primes, leaving
 
-\[
+$$
 \{113,167,191,227,239,311\}.
-\]
+$$
 
 The result uses the reduction's existing successor-closure, residue, square-divisibility, and valuation-budget facts. It is a finite structural implication. It does not prove a uniform bound on the exponent of 2, discharge H4, or solve Erdős 1052.
 
@@ -14,9 +14,9 @@ Source of the existing framework: [PR #44346 at commit c1a5bc56](https://github.
 
 Let `Q` be a finite set of natural numbers and let `q₃ ∈ Q` belong to the original list
 
-\[
+$$
 \{101,113,131,137,149,167,173,191,227,239,257,263,281,293,311,317\}.
-\]
+$$
 
 The helper retains these premises explicitly:
 
@@ -25,9 +25,9 @@ The helper retains these premises explicitly:
 - If `p ∈ Q`, `p ≠ 3`, and `p ≠ q₃`, then `p % 3 = 1`.
 - For `p ∈ Q`, no odd prime square other than a power of 5 divides `p + 1`.
 - The total 5-adic contribution satisfies
-  \[
+  $$
   \sum_{p\in Q}v_5(p+1)\le2.
-  \]
+  $$
 
 It concludes that `q₃` lies in the six-element set above. The exception for **3 itself** in the residue premise is essential: the intended residual prime set contains 3.
 
@@ -52,9 +52,9 @@ Every prime, divisibility, residue, and valuation calculation in the helper is c
 
 In PR #44346, `P` is the set of simple odd primes and
 
-\[
+$$
 Q=P\setminus\{79,157,313\}.
-\]
+$$
 
 The forced chain comes from `5⁴ + 1 = 2 · 313`, followed by `313 + 1 = 2 · 157` and `157 + 1 = 2 · 79`. The existing `strip_f3` and `stripped_five_budget` supply the residual balance and budget. The original `facts` machinery supplies successor closure and the square exclusion; `forced_f3_and_saturation` prevents an erased chain prime from being supplied again by a member of `Q`.
 
@@ -66,9 +66,9 @@ These are the interfaces needed to replace H4's sixteen-element list with the si
 
 This pruning leaves all six H3 candidates unchanged:
 
-\[
+$$
 \{23,29,41,47,59,83\}.
-\]
+$$
 
 The local hypotheses alone also admit finite residual sets for each of the six retained H4 candidates. For `q₃ = 113, 167, 191, 227, 239`, take `Q = {3, 7, 19, q₃}`; for `q₃ = 311`, take `Q = {3, 7, 13, 19, 311}`. The same four-element construction works for each H3 candidate. These are abstract models of the local premises, not unitary perfect numbers. They were checked independently from the Lean pruning proof. Further exclusions therefore need additional information from the global balance, the seed, or the Graham product estimates.
 
