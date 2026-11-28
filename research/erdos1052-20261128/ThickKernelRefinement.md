@@ -170,10 +170,10 @@ $$
 
 The file proves the required monotonicity and exact strict inequalities at the following boundaries:
 
-| Case | Boundary | `M(W,r)` for orientation | Consequence **if `2 ≤ M(W,|S|)` is established** |
+| Case | Boundary | `M(W,r)` for orientation | Consequence **if `2 ≤ M(W,card S)` is established** |
 | --- | ---: | ---: | --- |
-| 8191 is simple | 18 | 1.999996280161734 | `|S| ≤ 17` |
-| 8191 is not simple | 5 | 1.999997724219367 | `|S| ≤ 4` |
+| 8191 is simple | 18 | 1.999996280161734 | `card S ≤ 17` |
+| 8191 is not simple | 5 | 1.999997724219367 | `card S ≤ 4` |
 
 The decimals are explanatory. Lean checks exact rationals. The conclusions `card_le_seventeen` and `card_le_four` both require the corresponding master inequality as an explicit hypothesis; the file does not prove that hypothesis for a unitary perfect number.
 
