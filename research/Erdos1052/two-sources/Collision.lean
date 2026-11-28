@@ -189,4 +189,3 @@ theorem exclude_fermat36 {n z : ℕ} (pos : n ≠ 0) (bal : Balanced n)
     (by decide) (by decide) (by decide) (by decide) (by decide)
 
 end UnitaryCollision
-
