@@ -1,0 +1,6 @@
+'Erdos396BinaryHeight.two_pow_digit_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396BinaryHeight.centralBinom_two_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396BinaryHeight.digit_sum_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396BinaryHeight.witness_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396BinaryHeight.binary_test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396BinaryHeight.witness_seventeen_height' depends on axioms: [propext, Classical.choice, Quot.sound]
