@@ -1,0 +1,23 @@
+'Erdos1052Fermat55AllSmallKernels.prime_11299' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052Fermat55AllSmallKernels.divisor_11299' depends on axioms: [propext]
+'Erdos1052Fermat55AllSmallKernels.square_five_dvd_successor' depends on axioms: [propext]
+'Erdos1052Fermat55AllSmallKernels.simple_successor_square_forces_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos1052Fermat55AllSmallKernels.fermat55_divisor_forces_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos1052Fermat55AllSmallKernels.fermat55_dvd_of_factorization_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos1052Fermat55AllSmallKernels.factorization_exclude_fermat55_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos1052Fermat55AllSmallKernels.exclude_fermat55_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052Fermat55AllSmallKernels.exclude_fermat55_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052Fermat55AllSmallKernels.exclude_fermat55_kernel_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+exit 0
+seconds 8.74
