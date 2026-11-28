@@ -190,7 +190,7 @@
       "upstream": "https://github.com/SorryDB/SorryDB",
       "fork": "https://github.com/596050/SorryDB",
       "parent": "SorryDB/SorryDB",
-      "defaultBranch": "main",
+      "defaultBranch": "master",
       "status": "verified",
       "verifiedOn": "2026-11-28"
     },
@@ -238,7 +238,7 @@
       "upstream": "https://github.com/leanprover-community/mathlib4",
       "fork": "https://github.com/596050/mathlib4",
       "parent": "leanprover-community/mathlib4",
-      "defaultBranch": "main",
+      "defaultBranch": "master",
       "status": "verified",
       "verifiedOn": "2026-11-28"
     },
