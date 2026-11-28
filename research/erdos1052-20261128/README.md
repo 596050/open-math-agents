@@ -1,6 +1,17 @@
-# Erdős 1052: a mandatory smooth-element correction
+# Erdős 1052: checked research helpers
 
-This directory contains a checked finite-sum lemma and an exact rational certificate for a subcase of the current unitary-perfect-number reduction. The Lean file is [MandatorySmoothCorrection.lean](MandatorySmoothCorrection.lean).
+This directory contains two conditional Lean helpers for the unitary-perfect-number reductions. Both pass Lean 4.33.1 with warnings treated as errors and depend only on subsets of `propext`, `Classical.choice`, and `Quot.sound`. Each keeps the number-theoretic assumptions needed for its application explicit.
+
+| Helper | Checked source | Documentation | Scope |
+| --- | --- | --- | --- |
+| Mandatory smooth-element correction | [MandatorySmoothCorrection.lean](MandatorySmoothCorrection.lean) | The sections below | Eight lemmas: a finite-sum correction and an exact rational certificate for the reported `65537` subcase |
+| Coprime core and seed split | [CoreSeedSplit.lean](CoreSeedSplit.lean) | [CoreSeedSplit.md](CoreSeedSplit.md) | Nine declarations: a conditional unitary gcd split, an explicit positive-exponent balance adapter, and an exact squarefree-seed example |
+
+Neither file proves its full studied H1 or H2, supplies a checked complete number-theoretic wrapper, or resolves Erdős 1052. The separate documentation distinguishes the checked arithmetic results from the source-audited integration steps.
+
+## Mandatory smooth-element correction
+
+The following sections document the finite mandatory-element correction and its rational certificate in [MandatorySmoothCorrection.lean](MandatorySmoothCorrection.lean).
 
 **Status:** all eight public lemmas pass Lean 4.33.1 with warnings treated as errors and use only `propext`, `Classical.choice`, and `Quot.sound`. The full number-theoretic wrapper has not been compiled here. This is a research helper, not a proof of the assigned H2, an accepted desk submission, or a resolution of Erdős 1052.
 
@@ -10,7 +21,7 @@ Let `a = padicValNat 2 n` and let `S` be the odd prime factors whose squares div
 
 The new contribution is the finite mandatory-element correction and its concrete smooth-weight corollary. It exploits that reported membership to improve the existing smooth-sum estimate. The beta weights, parent bounds, and master inequality come from the existing `Erdos1052C18` reduction. The code keeps the membership assumption explicit, so the checked result is independent of the status of the reported number-theoretic lemma.
 
-The held step is:
+The step studied in this section is:
 
 ```text
 Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2
