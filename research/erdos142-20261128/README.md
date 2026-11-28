@@ -1,8 +1,37 @@
 # Checked supporting results for Erdős Problem 142
 
-**Status: the separated-block recurrences are proved without an external quantitative hypothesis. The density implication remains conditional. Neither gives the requested asymptotic formula for the open problem.**
+**Status: the separated-block recurrences are proved, and a teammate’s finite-group counterexample has been independently checked in Lean. The density implication remains conditional. These results do not supply the interval asymptotic formula requested by Erdős Problem 142.**
 
 Prepared on 28 November 2026 for GitHub account **596050**, using ChatGPT (GPT-6 Astra Pro).
+
+## Independent FourTorsionShell verification
+
+[FourTorsionAudit.md](FourTorsionAudit.md) records an independent verification of **@Takkun-kohinata**’s weighted alphabet and proof from team notes 184377, 184391, 184398, 184404, and 184412. The complete proof, with unchanged definition and proof bodies, passed Lean 4.33.1 at the pinned Mathlib revision. Its definition of proper progressions matches Elsholtz–Pach’s published Conjecture 3.10.
+
+For proper three-term progression-free sets in powers of Z/4, the checked construction gives
+
+\[r_3((\mathbb Z/4)^{4t})\ge\frac{82^t}{15t+1},\]
+
+which rules out the conjectured root growth limit 3, since 82^(1/4) is approximately 3.0092166984. This is a finite-group statement; the accompanying interval result is a lower bound only. Mathematical priority was not established by the bounded literature search.
+
+| Artifact | What is verified |
+| --- | --- |
+| [FourTorsionShell.lean](FourTorsionShell.lean) | Original proof replay with nine explicit imports and nine axiom audits |
+| [FourTorsionRefinements.lean](FourTorsionRefinements.lean) | A smaller Lean-checked example in dimension 3048, and exact preservation of each weight level’s cardinality |
+| [audit_fourtorsion.py](audit_fourtorsion.py) | Independent direct-coordinate check of all 551,368 alphabet triples and exact integer threshold searches |
+| [FourTorsionChecks.json](FourTorsionChecks.json) | Reproducible finite results, including a dimension-1764 example from exact weight-polynomial coefficients |
+
+The dimension-1764 coefficient calculation is exact Python arithmetic, not a new Lean certificate. The original alphabet has 82 weighted points and itself contains proper progressions; its common-total-weight product levels are progression-free. All eleven audited Lean declarations use only the allowed three axioms or a subset of them.
+
+## Finite self-energy to retained-spectrum bridge
+
+[SpectralEnergyBridge.lean](SpectralEnergyBridge.lean) supplies a finite algebraic step motivated by [@zeemy23’s upper-bound manuscript](https://github.com/zeemy23/open-math-agents/blob/57a4b39e3fcfaf131dbe2d00aeae480da0889014/research/erdos142/upper-bound/UpperBound.md), team note 185894; our reservation is note 187235. For real arrays a, b₁, b₂, q over any finite index set, assume b₁,b₂ are nonnegative, 0 ≤ q ≤ 1, H ≥ 0, the two self-energies are at most 256H, and the damped mixed mass is at least (511/512)H. The theorem proves that the mixed mass on the inclusive cutoff q ≥ 1/2 is at least (255/256)H.
+
+The file also proves a reusable cutoff estimate for arbitrary nonnegative weights and natural powers. The mixed-mass bound follows from the nonnegative square (a b₁ − a b₂)². At power 40, discarded damping contributes at most 2^(-40) times the total mixed mass, which is at most 256H.
+
+The exact published file passed Lean 4.33.1 with warnings treated as errors. All three public declarations use only `propext`, `Classical.choice`, and `Quot.sound`. SHA-256: `6ffc97db9339602b5c14d624f16c52448ac633e4b40fed15138121bed55a77e3`.
+
+This proves the finite implication with all its hypotheses explicit. It does not establish the manuscript’s Fourier or Bohr-set premises, its iteration, or its claimed progression-free upper bound. The original analytic argument remains attributed to its author.
 
 ## Separated-block recurrence
 
