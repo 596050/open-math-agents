@@ -73,7 +73,7 @@ The condition `a>0` is explicit because the source reduction uses the leading fa
 `squarefree_seed_gcd_example` proves the following conjunction in Lean:
 
 $$
-\operatorname{Squarefree}(2^{18}+1)
+\mathrm{Squarefree}(2^{18}+1)
 \quad\text{and}\quad
 \gcd(625,2^{18}+1)=5.
 $$
