@@ -1,6 +1,6 @@
 # Erdős 1052: checked research helpers
 
-This directory contains seven checked Lean helpers for the unitary-perfect-number reductions. All pass Lean 4.33.1 with warnings treated as errors and depend only on subsets of `propext`, `Classical.choice`, and `Quot.sound`. Each keeps the assumptions needed for its application explicit.
+This directory contains checked Lean helpers for the unitary-perfect-number reductions. All pass Lean 4.33.1 with warnings treated as errors and depend only on subsets of `propext`, `Classical.choice`, and `Quot.sound`. Each keeps the assumptions needed for its application explicit.
 
 | Helper | Checked source | Documentation | Scope |
 | --- | --- | --- | --- |
@@ -11,8 +11,14 @@ This directory contains seven checked Lean helpers for the unitary-perfect-numbe
 | Core-shift residue classification | [CoreShiftResidues.lean](CoreShiftResidues.lean) | [FivePrimeRefinements.md](FivePrimeRefinements.md) | Two endpoints: every odd core-shift prime is 1 modulo 3 throughout the positive balanced five-core family, eliminating the exceptional branch |
 | Parity-refined leaf estimate | [ParityLeafBound.lean](ParityLeafBound.lean) | [FivePrimeRefinements.md](FivePrimeRefinements.md) | Four endpoints: odd powers of two and a uniform finite product bound for prime leaves over cores 1 modulo 3 |
 | Complete core-corrected leaf certificate | [SevenLeafCorrection.lean](SevenLeafCorrection.lean) | [FivePrimeRefinements.md](FivePrimeRefinements.md) | Four endpoints: splitting the first exponent fiber proves the exact finite-mass H1 in PR #41705 for cores 7 and 31 |
+| Modulus 1995 integer certificate | [WheelLeaf1995.lean](WheelLeaf1995.lean) | [ThickKernelRefinement.md](ThickKernelRefinement.md) | Eight endpoints: bounded alpha table, small-power transitions, integer ceiling bounds, and exact aggregate coefficients at cutoffs 2100 and 25000 |
+| Generic rational fiber bridge | [WheelFiberBridge.lean](WheelFiberBridge.lean) | [ThickKernelRefinement.md](ThickKernelRefinement.md) | Integer coefficient conversion, ceiling aggregation, fourteen-factor fiber bound, geometric tail, and minimum-preserving edge inequality |
+| Concrete modulus 1995 fiber bounds | [WheelFiber1995.lean](WheelFiber1995.lean) | [ThickKernelRefinement.md](ThickKernelRefinement.md) | Checked finite-product bounds with coefficients 1.251259 and 1.250691; positive exponent, successor residue, and leaf-weight premises are explicit |
+| Rational edge contractions | [WheelEdge1995.lean](WheelEdge1995.lean) | [ThickKernelRefinement.md](ThickKernelRefinement.md) | Eight endpoints: generic integer-to-rational edge bound, explicit invalid-state fallback, envelope bounds, large multipliers, and five small powers of two |
+| Full smooth-mass budget | [SmoothKernelBudget.lean](SmoothKernelBudget.lean) | [ThickKernelRefinement.md](ThickKernelRefinement.md) | The admissibility product bounds the full Euler-product excess by 4/[2097(card+3)], together with a core-product scaling estimate |
+| Conditional thick-kernel thresholds | [ThickKernelThresholds.lean](ThickKernelThresholds.lean) | [ThickKernelRefinement.md](ThickKernelRefinement.md) | Exact rational comparisons give cardinality limits 17 and 4 only under an explicit new master-inequality hypothesis |
 
-The last helper proves a complete finite-product proposition; the other helpers provide structural or conditional arithmetic results. None proves the full five-prime uniform bound or resolves Erdős 1052. The documentation distinguishes checked implications from the unitary-perfect-number wrappers that were only source-audited here, and credits the existing reductions and team estimates they use. These are research publications, not official accepted submissions by this fork.
+Several helpers prove complete finite-product propositions; others provide structural or conditional arithmetic results. None proves the full five-prime or thick-kernel uniform exponent bound, or resolves Erdős 1052. The documentation distinguishes checked implications from the unfinished unitary-perfect-number integrations, and credits the existing reductions and team estimates they use. These are research publications, not official accepted submissions by this fork.
 
 ## Mandatory smooth-element correction
 
