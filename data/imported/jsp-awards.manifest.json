@@ -1,0 +1,38 @@
+{
+  "URLs": [
+    "https://github.com/TheJustinSunPrize/awards",
+    "https://github.com/TheJustinSunPrize/awards/blob/f6ef7124a8569d2549c2614c6cf64e8da9b32d5e/LICENSE-CONTENT"
+  ],
+  "countsByStatus": {
+    "open": 671,
+    "solved": 396
+  },
+  "countsByType": {
+    "formalization-task": 293,
+    "research-question": 774
+  },
+  "deterministicGzipMtime": 0,
+  "existingProblemMappings": {
+    "JSP-000001": "wp-riemann-hypothesis",
+    "JSP-000003": "wp-birch-and-swinnerton-dyer-conjecture",
+    "JSP-000004": "wp-hodge-conjecture",
+    "JSP-000006": "ext-oqp-QF1",
+    "JSP-000011": "BealConjecture.beal_conjecture"
+  },
+  "importedCount": 1067,
+  "licenses": [
+    "NOASSERTION"
+  ],
+  "limitations": [
+    "Metadata-only import because the content licence scope does not explicitly enumerate problems/. Statements are linked, not copied.",
+    "Source-reported Open/Solved and Lean flags are not independent proof verification. Solved problems without Lean are formalization tasks.",
+    "Title-only matches are possible-duplicate relations, not merged equivalences. Explicit existing mappings are recorded separately.",
+    "Programme eligibility and payment remain unconfirmed per contribution; pilot activation metadata is prepared."
+  ],
+  "payloadSha256": "0ba6bbe816bedc8c3cf79ab161739002ed8c88db3ee127a8bce9fc8f5950693e",
+  "rawCount": 1072,
+  "revision": "f6ef7124a8569d2549c2614c6cf64e8da9b32d5e",
+  "source": "The Justin Sun Prize problem bank",
+  "sourceKey": "jsp-awards",
+  "sourceRepository": "https://github.com/TheJustinSunPrize/awards"
+}

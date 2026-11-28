@@ -1,0 +1,62 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 1060,
+      "compressedSha256": "0787d57df1cc45f1b6b21f616567bc662fed71e8e4dbe43867ca8fa5895d7976",
+      "count": 5,
+      "file": "matbench-discovery.part-00001.jsonl.gz",
+      "payloadSha256": "d984c7a2c84130e0d0612b30c48c99d0b6f25915aefef60bb77dd1236c4d93eb"
+    }
+  ],
+  "complete": true,
+  "countUnit": "modelling task family",
+  "dataSha256": "1803e09f254f710fa1ebde23be8a1524e428bdcbed7aa9da248f6faa61ba4147",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "machine-learning": 5,
+    "materials-science": 5,
+    "physics": 5
+  },
+  "excludedCount": 1,
+  "excludedRecords": [
+    {
+      "reason": "Combined Performance Score; aggregate metric",
+      "sourceId": "cps"
+    }
+  ],
+  "importedCount": 5,
+  "licenseNotice": "MIT License\n\nCopyright (c) 2022 Janosh Riebesell\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nThe software is provided \"as is\", without warranty of any kind, express or\nimplied, including but not limited to the warranties of merchantability,\nfitness for a particular purpose and noninfringement. In no event shall the\nauthors or copyright holders be liable for any claim, damages or other\nliability, whether in an action of contract, tort or otherwise, arising from,\nout of or in connection with the software or the use or other dealings in the\nsoftware.\n",
+  "licenses": [
+    "MIT"
+  ],
+  "limitations": [
+    "All modelling task families are included; the Combined Performance Score is excluded because it aggregates other tasks.",
+    "Reference-computation agreement is a benchmark result, not experimental confirmation of materials synthesis.",
+    "Model submissions, per-structure evaluation rows, and reference datasets are not separate open problems."
+  ],
+  "payloadSha256": "d984c7a2c84130e0d0612b30c48c99d0b6f25915aefef60bb77dd1236c4d93eb",
+  "rawCount": 6,
+  "recordTypes": {
+    "benchmark": 5
+  },
+  "researchStatuses": {
+    "ongoing": 5
+  },
+  "rightsModes": {
+    "full-text": 5
+  },
+  "source": "Matbench Discovery",
+  "sourceKey": "matbench-discovery",
+  "sourceRepository": "https://github.com/janosh/matbench-discovery",
+  "sourceRevision": "0122e13d429aa8986ae23ba7b3fc93ba4cf06597",
+  "sourceUrl": "https://matbench-discovery.materialsproject.org/",
+  "uncompressedSha256": "d984c7a2c84130e0d0612b30c48c99d0b6f25915aefef60bb77dd1236c4d93eb",
+  "urls": [
+    "https://matbench-discovery.materialsproject.org/"
+  ]
+}

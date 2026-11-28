@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    {
+      "path": "docs/1000.yaml",
+      "sha256": "670c014459c736ab26c681e1f93cd4e13d4f4b71acd173ec914f1355a5842172"
+    }
+  ],
+  "repository": "leanprover-community/mathlib4",
+  "retrievedAt": "2026-11-28",
+  "revision": "02a839bc624a28155c9f37ede1e7945c955633f4",
+  "snapshotFile": "lean-mathlib1000.json.gz",
+  "snapshotSha256": "837ebc85e6f26258d03895cb80877c0772b7eb085f0486c72636a03f7cc57a82",
+  "sourceKey": "lean-mathlib1000"
+}

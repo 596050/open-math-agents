@@ -1,0 +1,1088 @@
+{
+  "as_of": "2026-11-28",
+  "schema_version": "physics-source-registry/1",
+  "sources": [
+    {
+      "id": "aim-kpz-2025",
+      "observations": [
+        {
+          "access": "retrieved_workshop_page_and_problem_pdf",
+          "authority": "Actual AIM workshop list hosted by an organizer and linked from the workshop report.",
+          "canonical_url": "https://lpetrov.cc/kpz2025/index.html",
+          "corroboration_url": "https://aimath.org/pastworkshops/roadtokpzrep.pdf",
+          "count_semantics": "numbered research-theme sections with subquestions, not 10 automatically precise conjectures",
+          "data_url": "https://lpetrov.cc/LaTeX/2025-03-19-AIM-KPZ/2025-03-19-AIM-KPZ.pdf",
+          "examples": [
+            "Multilayer PNG and KPZ fixed-point limits",
+            "Two-dimensional growth models",
+            "ASEP on graphs and trees"
+          ],
+          "format": [
+            "HTML workshop page",
+            "six-page PDF",
+            "bibliography"
+          ],
+          "id": "aim-kpz-2025",
+          "licence": {
+            "evidence": "No explicit reuse licence observed on the inspected workshop page or PDF.",
+            "ingestion": "Retain bibliographic metadata and canonical links; write original, independently checked problem statements. Obtain or verify permission before bulk copying source prose.",
+            "status": "unspecified_in_inspected_material"
+          },
+          "maintainer": "Leonid Petrov and Axel Saenz; Evan Sorensen and Hieu Trung Vu",
+          "observed_record_count": 10,
+          "role": "primary_workshop_problem_list",
+          "safe_ingestion": "Create topic records and source references; extract precisely stated subquestions and independently author formal statements. Track prerequisite lemmas from cited papers.",
+          "scope": [
+            "statistical physics",
+            "stochastic growth",
+            "KPZ",
+            "integrable probability",
+            "interacting particle systems"
+          ],
+          "source_dates": {
+            "problem_session": "2025-03-19",
+            "workshop": [
+              "2025-03-17",
+              "2025-03-21"
+            ]
+          },
+          "status_policy": "Snapshot of March 2025 questions; current literature recheck required. Workshop report explicitly says many directions needed more precise formulation.",
+          "title": "All roads to the KPZ universality class: Open Problems"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "primary_workshop_problem_list",
+      "title": "All roads to the KPZ universality class: Open Problems",
+      "url": "https://lpetrov.cc/kpz2025/index.html"
+    },
+    {
+      "id": "aim-smallscale-fluid-2023",
+      "observations": [
+        {
+          "access": "workshop_description_retrieved_in_search; direct archive returned 404 and AIMPL returned 502/inaccessible",
+          "authority": "AIM workshop; the numbered problem URL is also cited in a later fluid-dynamics research paper.",
+          "canonical_url": "https://www.aimath.org/pastworkshops/smallscalefluid.html",
+          "count_semantics": "Not counted: complete list could not be fetched in this session.",
+          "format": [
+            "HTML workshop archive",
+            "AIMPL numbered problem pages"
+          ],
+          "id": "aim-smallscale-fluid-2023",
+          "licence": {
+            "evidence": "Could not inspect AIMPL licensing; archive search text establishes no reuse licence.",
+            "ingestion": "Retain bibliographic metadata and canonical links; write original, independently checked problem statements. Obtain or verify permission before bulk copying source prose.",
+            "status": "unspecified_in_inspected_material"
+          },
+          "maintainer": "AIM; Tarek Elgindi, Aseel Farhat, Anna Mazzucato and Wojciech Ozanski",
+          "observed_record_count": null,
+          "problem_list_url": "http://aimpl.org/smallscalefluid/",
+          "role": "primary_workshop_problem_list",
+          "safe_ingestion": "Register source now; defer full text import until reachable. Retrieve exact problem pages and follow-up literature before dispatching.",
+          "sample_problem_url": "http://aimpl.org/smallscalefluid/9/",
+          "scope": [
+            "Euler and Navier-Stokes",
+            "boundary layers",
+            "inviscid limits",
+            "anomalous dissipation",
+            "singularity formation"
+          ],
+          "source_dates": {
+            "workshop": [
+              "2023-11-06",
+              "2023-11-10"
+            ]
+          },
+          "status_policy": "Workshop-date snapshot; newer paper references indicate that individual problems have generated follow-up work.",
+          "title": "Small scale dynamics in incompressible fluid flows"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "primary_workshop_problem_list",
+      "title": "Small scale dynamics in incompressible fluid flows",
+      "url": "https://www.aimath.org/pastworkshops/smallscalefluid.html"
+    },
+    {
+      "id": "aim-stochastic-fluid-2022",
+      "observations": [
+        {
+          "access": "workshop_description_retrieved_in_search; archive direct fetch failed",
+          "archive_url": "https://aimath.org/pastworkshops/stochasticfluid.html",
+          "authority": "Official AIM workshop announcement.",
+          "canonical_url": "https://aimath.org/workshops/upcoming/stochasticfluid/",
+          "count_semantics": "Description contains question groups; no complete normalized catalogue retrieved.",
+          "examples": [
+            "Blow-up with smoother initial data",
+            "Inviscid limits and boundary phenomena",
+            "Reliability of numerical approximations of weak solutions"
+          ],
+          "format": [
+            "HTML workshop description",
+            "linked problem list"
+          ],
+          "id": "aim-stochastic-fluid-2022",
+          "licence": {
+            "evidence": "No explicit reuse licence established from inspected announcement.",
+            "ingestion": "Retain bibliographic metadata and canonical links; write original, independently checked problem statements. Obtain or verify permission before bulk copying source prose.",
+            "status": "unspecified_in_inspected_material"
+          },
+          "maintainer": "AIM; Mimi Dai, Adam Larios, Alexis F Vasseur and Kazuo Yamazaki",
+          "observed_record_count": null,
+          "role": "primary_workshop_problem_list",
+          "safe_ingestion": "Extract bibliography and topic metadata, then build precise original statements with explicit regularity, domain and forcing assumptions.",
+          "scope": [
+            "stochastic fluid PDE",
+            "Euler and Navier-Stokes",
+            "MHD",
+            "blow-up",
+            "numerical verification"
+          ],
+          "source_dates": {
+            "workshop": [
+              "2022-05-02",
+              "2022-05-06"
+            ]
+          },
+          "status_policy": "2022 snapshot; its question groups include both precise targets and broad directions requiring refinement.",
+          "title": "Criticality and stochasticity in quasilinear fluid systems"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "primary_workshop_problem_list",
+      "title": "Criticality and stochasticity in quasilinear fluid systems",
+      "url": "https://aimath.org/workshops/upcoming/stochasticfluid/"
+    },
+    {
+      "id": "astro2020",
+      "observations": [
+        {
+          "access": {
+            "format": "Report HTML/PDF, themes and panel science questions",
+            "import_mode": "bibliographic_metadata_and_original_task_formulations"
+          },
+          "assessment": "Authoritative broad coverage for empirical and modelling tracks. Themes require specific data, statistical or model-based acceptance criteria.",
+          "coverage": [
+            "cosmology",
+            "dark matter",
+            "dark energy",
+            "gravitational-wave astrophysics",
+            "stellar and galaxy evolution",
+            "exoplanets"
+          ],
+          "evidence_urls": [
+            "https://www.nationalacademies.org/read/26141/chapter/2",
+            "https://science.nasa.gov/about-us/science-strategy/decadal-surveys/"
+          ],
+          "id": "astro2020",
+          "licensing": {
+            "bulk_text_reuse": "not established; link report rather than redistributing chapters"
+          },
+          "name": "Astro2020 / Pathways to Discovery",
+          "role": "community_research_agenda",
+          "url": "https://www.nationalacademies.org/read/26141/chapter/2"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "community_research_agenda",
+      "title": "Astro2020 / Pathways to Discovery",
+      "url": "https://www.nationalacademies.org/read/26141/chapter/2"
+    },
+    {
+      "id": "cern_open_data",
+      "observations": [
+        {
+          "access": {
+            "format": "Versioned data records, metadata, analysis code and experimental formats",
+            "import_mode": "data_record_and_analysis_manifest_pointers"
+          },
+          "assessment": "Useful for empirical tests and analysis reproduction. Distinguish research-grade data from educational skims; no assumption of collaboration endorsement.",
+          "coverage": [
+            "particle physics",
+            "collider data",
+            "simulation",
+            "reproducible analysis"
+          ],
+          "evidence_urls": [
+            "https://opendata.cern.ch/docs/terms-of-use",
+            "https://opendata.cern.ch/record/atlas-93919"
+          ],
+          "id": "cern_open_data",
+          "licensing": {
+            "evidence_url": "https://opendata.cern.ch/docs/terms-of-use",
+            "metadata_and_datasets": "CC0",
+            "other_content": "applicable licence per record, including software"
+          },
+          "name": "CERN Open Data",
+          "role": "experimental_data_and_analysis_resources",
+          "url": "https://opendata.cern.ch/"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "experimental_data_and_analysis_resources",
+      "title": "CERN Open Data",
+      "url": "https://opendata.cern.ch/"
+    },
+    {
+      "id": "clay-millennium-physics",
+      "observations": [
+        {
+          "access": "retrieved_both_status_pages_and_both_pdfs",
+          "authority": "Official prize-problem owner and official descriptions.",
+          "canonical_urls": [
+            "https://www.claymath.org/millennium/navier-stokes-equation/",
+            "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+          ],
+          "count_semantics": "Two official parent problems, each requiring its own formal-model specification and potentially many prerequisite tasks.",
+          "data_urls": [
+            "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+            "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf"
+          ],
+          "examples": [
+            "Navier-Stokes existence and smoothness",
+            "Yang-Mills existence and mass gap"
+          ],
+          "format": [
+            "HTML status pages",
+            "official PDF statements"
+          ],
+          "id": "clay-millennium-physics",
+          "licence": {
+            "evidence": "Pages show Clay copyright; no bulk-reuse licence established.",
+            "ingestion": "Retain bibliographic metadata and canonical links; write original, independently checked problem statements. Obtain or verify permission before bulk copying source prose.",
+            "status": "unspecified_in_inspected_material"
+          },
+          "maintainer": "Clay Mathematics Institute; Charles Fefferman; Arthur Jaffe and Edward Witten",
+          "observed_record_count": 2,
+          "role": "primary_official_problem_statements",
+          "safe_ingestion": "Create canonical parent records with citations to official statements; write original precise formalizations and map every hypothesis back to the official description.",
+          "scope": [
+            "fluid dynamics",
+            "constructive quantum field theory"
+          ],
+          "source_dates": {
+            "problem_launch_year": 2000,
+            "status_page_checked": "2026-11-28"
+          },
+          "status_policy": "Current pages show Navier-Stokes active and Yang-Mills unsolved. Site acceptance rules and prize recognition remain separate from local proof checking.",
+          "title": "Clay Millennium problems: Navier-Stokes and Yang-Mills"
+        },
+        {
+          "access": {
+            "format": "Official HTML pages and PDF statements",
+            "import_mode": "original_summary_and_link"
+          },
+          "assessment": "Authoritative targets for comparing formal statements and variants; check current status independently and distinguish official problem resolution from a claimed special case.",
+          "coverage": [
+            "Navier–Stokes existence and smoothness",
+            "Yang–Mills existence and mass gap"
+          ],
+          "evidence_urls": [
+            "https://www.claymath.org/millennium/navier-stokes-equation/",
+            "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+            "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+            "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf"
+          ],
+          "id": "clay_millennium_physics",
+          "licensing": {
+            "bulk_statement_reuse": "not established",
+            "recommended_mode": "link official PDFs and preserve authorship"
+          },
+          "name": "Clay Millennium physics-related problem statements",
+          "role": "authoritative_problem_statements",
+          "url": "https://www.claymath.org/millennium-problems/"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "primary_official_problem_statements",
+      "title": "Clay Millennium problems: Navier-Stokes and Yang-Mills",
+      "url": "https://www.claymath.org/millennium-problems/"
+    },
+    {
+      "id": "constantin-fluid-directions-2000",
+      "observations": [
+        {
+          "access": "retrieved_pdf",
+          "authority": "Author-hosted mathematical research essay.",
+          "canonical_url": "https://web.math.princeton.edu/~const/2k.pdf",
+          "count_semantics": "Essay with questions and directions, not a normalized problem database.",
+          "format": [
+            "author-hosted PDF"
+          ],
+          "id": "constantin-fluid-directions-2000",
+          "licence": {
+            "evidence": "No explicit reuse licence observed on inspected PDF.",
+            "ingestion": "Retain bibliographic metadata and canonical links; write original, independently checked problem statements. Obtain or verify permission before bulk copying source prose.",
+            "status": "unspecified_in_inspected_material"
+          },
+          "maintainer": "Peter Constantin",
+          "observed_record_count": null,
+          "role": "primary_author_research_agenda",
+          "safe_ingestion": "Use as a source of topic structure and references; only promote separately stated, current and checkable conjectures into the active task queue.",
+          "scope": [
+            "fluid PDE",
+            "regularity",
+            "stability",
+            "statistical fluid dynamics"
+          ],
+          "source_dates": {
+            "era": "circa 2000; paper references a March 2000 editorial",
+            "precise_publication_date": null
+          },
+          "status_policy": "Historical, deliberately includes both precise technical questions and broad directions; requires fresh formulation and status review.",
+          "title": "Some open problems and research directions in the mathematical study of fluid dynamics"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "primary_author_research_agenda",
+      "title": "Some open problems and research directions in the mathematical study of fluid dynamics",
+      "url": "https://web.math.princeton.edu/~const/2k.pdf"
+    },
+    {
+      "id": "deift-rmt-integrable-2017",
+      "observations": [
+        {
+          "access": "retrieved_article_and_pdf",
+          "arxiv_id": "1703.04931",
+          "authority": "Named-author problem list published by SIGMA, updating an earlier list.",
+          "canonical_url": "https://www.maths.tcd.ie/EMIS/journals/SIGMA/2017/016/",
+          "count_semantics": "Numbered problem families with updates and subquestions; no count inferred here.",
+          "doi": "10.3842/SIGMA.2017.016",
+          "examples": [
+            "KdV with almost-periodic initial data",
+            "Random-band-matrix transitions",
+            "Integrable-system asymptotics"
+          ],
+          "format": [
+            "journal HTML",
+            "PDF",
+            "TeX download linked from article"
+          ],
+          "id": "deift-rmt-integrable-2017",
+          "licence": {
+            "evidence": "SIGMA states authors retain copyright under CC BY 4.0.",
+            "evidence_url": "https://www.maths.tcd.ie/EMIS/journals/SIGMA/about.html",
+            "ingestion": "Preserve author, title, DOI, licence link and modification attribution; verify any separately credited material before reproducing.",
+            "spdx": "CC-BY-4.0",
+            "status": "journal_policy_CC_BY_4_0"
+          },
+          "maintainer": "Percy Deift / SIGMA",
+          "observed_record_count": null,
+          "pdf_url": "https://www.maths.tcd.ie/EMIS/journals/SIGMA/2017/016/sigma17-016.pdf",
+          "role": "primary_peer_reviewed_problem_list",
+          "safe_ingestion": "Use the linked TeX source to retain numbered subproblem structure; import source status dates and resolution references, then revalidate remaining open cases.",
+          "scope": [
+            "random matrices",
+            "integrable systems",
+            "random particle systems",
+            "spectral theory",
+            "statistical physics"
+          ],
+          "source_dates": {
+            "conference": "2015-06",
+            "previous_list": "2005 conference; 2008 publication",
+            "publication": "2017-03-14"
+          },
+          "status_policy": "Distinguishes previous progress from residual problems as of 2016/2017; recheck each against later research.",
+          "title": "Some Open Problems in Random Matrix Theory and the Theory of Integrable Systems. II"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "primary_peer_reviewed_problem_list",
+      "title": "Some Open Problems in Random Matrix Theory and the Theory of Integrable Systems. II",
+      "url": "https://www.maths.tcd.ie/EMIS/journals/SIGMA/2017/016/"
+    },
+    {
+      "id": "formal_conjectures_physics",
+      "observations": [
+        {
+          "access": {
+            "format": "Lean source files, categorical attributes, immutable benchmark tags",
+            "import_mode": "pinned_source_dependency"
+          },
+          "assessment": "Direct source of formal targets and known-result annotations. Missing proofs can use sorry and annotations may point to external proofs; compilation and independent target/axiom checking remain necessary.",
+          "count_kind": "Selected physics-related source files; not an exhaustive subject-filtered census",
+          "coverage": [
+            "fluid PDE",
+            "quantum information",
+            "quantum graphs"
+          ],
+          "evidence_urls": [
+            "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/NavierStokes.lean",
+            "https://github.com/google-deepmind/formal-conjectures/tree/main/FormalConjectures/OpenQuantumProblems"
+          ],
+          "id": "formal_conjectures_physics",
+          "licensing": {
+            "evidence_url": "https://github.com/google-deepmind/formal-conjectures/blob/main/README.md",
+            "other_materials": "CC-BY-4.0 with third-party exceptions",
+            "software": "Apache-2.0"
+          },
+          "name": "Formal Conjectures physics-related subset",
+          "observed_selected_file_count": 5,
+          "repository": "https://github.com/google-deepmind/formal-conjectures",
+          "role": "formal_statement_corpus",
+          "source_revision": "f606af160664c5a10952e9a957b100a1cd45bbeb",
+          "url": "https://github.com/google-deepmind/formal-conjectures"
+        },
+        {
+          "commit": "f606af160664c5a10952e9a957b100a1cd45bbeb",
+          "commit_date": "2026-11-27T14:03:49Z",
+          "files_observed": 3,
+          "format": "Lean source files, definitions and attributed declarations tagged by category",
+          "harvested_record_count": 0,
+          "id": "formal_conjectures_quantum",
+          "import_policy": "Pin toolchain, mathlib and source revision; review exact declarations and dependencies before admitting tasks. A formal statement and an unchecked placeholder are not verified proofs.",
+          "issues": [
+            "The milestone has 49 tracked issues, but the inspected OpenQuantumProblems directory contains only three Lean files.",
+            "No compilation or declaration-level completion audit performed in this catalogue harvest."
+          ],
+          "licence": {
+            "lean_software": "Apache-2.0",
+            "other_original_material": "CC-BY-4.0",
+            "scope_url": "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/README.md#licensing",
+            "third_party_material": "Subject to original source terms"
+          },
+          "name": "Formal Conjectures: OpenQuantumProblems subset",
+          "repository": "https://github.com/google-deepmind/formal-conjectures",
+          "source_paths": [
+            "FormalConjectures/OpenQuantumProblems/13.lean",
+            "FormalConjectures/OpenQuantumProblems/23.lean",
+            "FormalConjectures/OpenQuantumProblems/35.lean"
+          ],
+          "topics": [
+            "Mutually unbiased bases",
+            "SIC-POVM existence",
+            "Absolutely maximally entangled states"
+          ]
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "formal_statement_corpus",
+      "title": "Formal Conjectures physics-related subset",
+      "url": "https://github.com/google-deepmind/formal-conjectures"
+    },
+    {
+      "id": "gwosc",
+      "observations": [
+        {
+          "access": {
+            "format": "Event catalogues, strain data, tutorials and software",
+            "import_mode": "data_release_and_analysis_manifest_pointers"
+          },
+          "assessment": "Provides observational inputs for reproducibility and model-testing tasks. Store release IDs, calibration, selection and statistical assumptions with each task.",
+          "coverage": [
+            "gravitational waves",
+            "compact binaries",
+            "tests of general relativity"
+          ],
+          "evidence_urls": [
+            "https://gwosc.org/about/",
+            "https://gwosc.org/"
+          ],
+          "id": "gwosc",
+          "licensing": {
+            "data": "CC-BY-4.0",
+            "evidence_url": "https://gwosc.org/about/"
+          },
+          "name": "Gravitational Wave Open Science Center",
+          "role": "observational_data_and_analysis_resources",
+          "url": "https://gwosc.org/"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "observational_data_and_analysis_resources",
+      "title": "Gravitational Wave Open Science Center",
+      "url": "https://gwosc.org/"
+    },
+    {
+      "id": "iamp-opmp-status-2018",
+      "observations": [
+        {
+          "access": "retrieved_search_text",
+          "authority": "IAMP bulletin, with a signed contribution by the catalogue editor.",
+          "canonical_url": "https://www.iamp.org/bulletins/old-bulletins/Bulletin-April2018-print.pdf",
+          "count_semantics": "Not counted as another problem collection",
+          "format": [
+            "PDF"
+          ],
+          "id": "iamp-opmp-status-2018",
+          "licence": {
+            "evidence": "No reuse licence established from inspected bulletin metadata.",
+            "ingestion": "Retain bibliographic metadata and canonical links; write original, independently checked problem statements. Obtain or verify permission before bulk copying source prose.",
+            "status": "unspecified_in_inspected_material"
+          },
+          "maintainer": "Michael Aizenman / International Association of Mathematical Physics",
+          "observed_record_count": null,
+          "role": "primary_status_update_not_independent_catalogue",
+          "safe_ingestion": "Link as historical resolution evidence for the Princeton catalogue; do not create duplicate problem records.",
+          "scope": [
+            "mathematical physics"
+          ],
+          "source_dates": {
+            "publication": "2018-04"
+          },
+          "status_policy": "Reports that two sets of problems in the historical collection had been solved by 2018; useful evidence against importing the entire list as open.",
+          "title": "IAMP News Bulletin: Open Problems in Mathematical Physics"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "primary_status_update_not_independent_catalogue",
+      "title": "IAMP News Bulletin: Open Problems in Mathematical Physics",
+      "url": "https://www.iamp.org/bulletins/old-bulletins/Bulletin-April2018-print.pdf"
+    },
+    {
+      "id": "iqoqi_vienna",
+      "observations": [
+        {
+          "bulk_content_licence": "No explicit permissive licence established in the pages inspected",
+          "format": "HTML tables and individual problem pages",
+          "harvested_record_count": 0,
+          "id": "iqoqi_vienna",
+          "import_policy": "Reference source; import links and factual metadata or independently written summaries until full-prose permission is established.",
+          "issues": [
+            "The older univie.ac.at address was inaccessible; the current linked site uses oeaw.ac.at.",
+            "Compare actual title, statement scope and canonical URL when matching historical numeric problem identifiers.",
+            "Some entries have old last-progress dates; the current page footer is not an assurance of fresh scientific status review."
+          ],
+          "name": "IQOQI Vienna Open Quantum Problems",
+          "open_list": "https://oqp.iqoqi.oeaw.ac.at/open-quantum-problems",
+          "solved_list": "https://oqp.iqoqi.oeaw.ac.at/solved-quantum-problems",
+          "source_open_rows_observed": 29,
+          "source_rows_observed": 49,
+          "source_solved_rows_observed": 20,
+          "website": "https://oqp.iqoqi.oeaw.ac.at/"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "research_catalogue",
+      "title": "IQOQI Vienna Open Quantum Problems",
+      "url": "https://oqp.iqoqi.oeaw.ac.at/"
+    },
+    {
+      "id": "jgmcm-physics-2026",
+      "observations": [
+        {
+          "access": "retrieved_README_schema_machine_index_and_recursive_tree",
+          "authority": "Useful machine-readable secondary collection; primary-paper verification still needed.",
+          "canonical_url": "https://jgmcm.github.io/problems/",
+          "count_semantics": "Source pages, including parent problems and milestones; neither deduplicated open claims nor verified Lean statements.",
+          "format": [
+            "individual labelled UTF-8 text pages",
+            "JSONL metadata",
+            "TSV metadata",
+            "static generated data.js"
+          ],
+          "id": "jgmcm-physics-2026",
+          "licence": {
+            "evidence": "Recursive repository tree of 110 entries contained no LICENSE/COPYING/NOTICE/terms path; README and catalogue README provide no reuse grant.",
+            "ingestion": "Factual metadata only exported; do not copy full source prose without permission or a clear licence.",
+            "status": "unspecified"
+          },
+          "local_metadata_file": "jgmcm_metadata.json",
+          "maintainer": "jgmcm (GitHub account); expert editorial status not independently established",
+          "metadata_url": "https://github.com/jgmcm/problems/blob/main/catalogue/MACHINE_INDEX.jsonl",
+          "observed_record_count": 84,
+          "repository_url": "https://github.com/jgmcm/problems",
+          "role": "secondary_structured_seed_catalogue",
+          "safe_ingestion": "All 84 IDs, titles, labels, URLs and provisional status fields are available in local factual-metadata export; investigate cited primary sources and independently author each accepted statement.",
+          "scope": [
+            "condensed matter",
+            "quantum many-body",
+            "statistical mechanics",
+            "density functional theory",
+            "stochastic dynamics",
+            "adjacent exact problems"
+          ],
+          "source_commit": "6eea3514ab25dc2c3f19bc7bebbd80aef7066ce4",
+          "source_dates": {
+            "provisional_status_assessment": [
+              "2026-07-20",
+              "2026-07-21"
+            ],
+            "source_commit_date": "2026-08-01T21:14:25Z"
+          },
+          "source_urls": [
+            "https://github.com/jgmcm/problems/blob/main/catalogue/README.txt",
+            "https://github.com/jgmcm/problems/blob/main/catalogue/SCHEMA.txt"
+          ],
+          "status_policy": "Collection explicitly labels every OPEN status provisional and asks for fresh literature checks.",
+          "title": "Physics Open Problems"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "secondary_structured_seed_catalogue",
+      "title": "Physics Open Problems",
+      "url": "https://jgmcm.github.io/problems/"
+    },
+    {
+      "id": "kerrproblems",
+      "observations": [
+        {
+          "access": {
+            "bulk_data_export": "public/problems-db.json is documented, but direct fetch did not provide usable content",
+            "format": "problems/*.yaml; data/problems_provisional/*.yaml; JSON schema and export script",
+            "import_mode": "metadata_and_links"
+          },
+          "assessment": "Strong structured source with physical regime tags, dependencies and formalization suitability. Main records include source-unverified entries and provisional files must remain provisional.",
+          "count_kind": "YAML file counts; includes related and overlapping targets; not verified unique open-problem counts",
+          "coverage": [
+            "mathematical relativity",
+            "black-hole stability",
+            "cosmic censorship",
+            "spectral theory",
+            "Kerr geometry"
+          ],
+          "evidence_urls": [
+            "https://github.com/kerrproblems/Kerrproblems/blob/main/data/schema.json",
+            "https://github.com/kerrproblems/Kerrproblems/blob/main/CONTRIBUTING.md",
+            "https://github.com/kerrproblems/Kerrproblems/blob/main/LICENSE"
+          ],
+          "id": "kerrproblems",
+          "licensing": {
+            "evidence_url": "https://github.com/kerrproblems/Kerrproblems/blob/main/README.md",
+            "site_code": "MIT",
+            "statement_content": "README describes factual descriptions derived from literature; explicit full-text content grant not established"
+          },
+          "name": "Kerr Problems",
+          "observed_main_record_count": 60,
+          "observed_provisional_record_count": 100,
+          "repository": "https://github.com/kerrproblems/Kerrproblems",
+          "role": "specialist_problem_catalogue",
+          "source_revision": "329a52c526b68e9ee59bb550164cd4387d5f9205",
+          "url": "https://kerrproblems.com/"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "specialist_problem_catalogue",
+      "title": "Kerr Problems",
+      "url": "https://kerrproblems.com/"
+    },
+    {
+      "id": "open_quantum_problems",
+      "observations": [
+        {
+          "active_horizon_counts": {
+            "conceptual": 16,
+            "incremental": 56,
+            "programme": 37,
+            "sharp": 123
+          },
+          "active_record_count": 232,
+          "active_source_reported_status_counts": {
+            "claimed-solved": 37,
+            "improved": 101,
+            "open": 94
+          },
+          "archived_record_count": 10,
+          "commit": "13558d92e57c3743ce3ac5423ba015a6b1bb05c0",
+          "commit_date": "2026-11-27T23:01:11Z",
+          "format": "JavaScript ES-module data literals; String.raw LaTeX templates; statically parsed without executing repository code",
+          "harvested_record_count": 242,
+          "id": "open_quantum_problems",
+          "import_policy": "Reuse catalogue content with attribution, licence link and indication of changes. Do not upgrade source-reported claims to independently verified results.",
+          "ingestion_script": "scripts/parse_open_quantum_data.cjs",
+          "issues": [
+            "The original crossrefs.js contains the key F9 twice. The parser records a warning and preserves the last value, matching JavaScript object semantics.",
+            "The source's Lean-verified badge is author-reported; its maintainer explicitly states that builds are not rerun. It is not mapped to an independently verified status.",
+            "Cross-reference links may denote related or differently scoped problems, not equality."
+          ],
+          "licence": {
+            "attribution": "Open Problems in Quantum Mechanics for AI Agents, J.-P. Bruneton and contributors",
+            "attribution_url": "https://openquantumproblems.com/",
+            "code": "MIT",
+            "content": "CC-BY-4.0",
+            "scope_url": "https://github.com/jpbruneton/open_quantum_problems/blob/13558d92e57c3743ce3ac5423ba015a6b1bb05c0/README.md#license",
+            "third_party_caveat": "Cited papers, preprints and external Lean repositories retain their own licences."
+          },
+          "name": "Open Problems in Quantum Mechanics for AI Agents",
+          "normalized_files": [
+            "open_quantum_problems_records.json",
+            "open_quantum_problems_records.jsonl"
+          ],
+          "repository": "https://github.com/jpbruneton/open_quantum_problems",
+          "source_paths": [
+            "app/data/cat-*.js",
+            "app/data/problems.js",
+            "app/data/crossrefs.js",
+            "app/data/lean-formulations.js"
+          ],
+          "source_reported_last_catalogue_update": "2026-11-27",
+          "supporting_files": [
+            "open_quantum_problems_taxonomy.json",
+            "open_quantum_problems_ingestion_report.json",
+            "raw/open_quantum_problems/source_files_manifest.json",
+            "raw/open_quantum_problems/LICENSE",
+            "raw/open_quantum_problems/LICENSE-CONTENT"
+          ],
+          "website": "https://openquantumproblems.com/"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "research_catalogue",
+      "title": "Open Problems in Quantum Mechanics for AI Agents",
+      "url": "https://openquantumproblems.com/"
+    },
+    {
+      "id": "pdebench",
+      "observations": [
+        {
+          "access": {
+            "dataset_url": "https://doi.org/10.18419/darus-2986",
+            "format": "Python generation/evaluation code, YAML configurations, HDF5 data via DaRUS",
+            "import_mode": "benchmark_manifests_and_external_dataset_pointers"
+          },
+          "assessment": "Supports reproducible numerical tasks and solver comparisons. A benchmark improvement is not a proof of a PDE conjecture.",
+          "coverage": [
+            "fluid PDE",
+            "reaction diffusion",
+            "advection",
+            "Darcy flow",
+            "shallow water",
+            "forward and inverse modelling"
+          ],
+          "evidence_urls": [
+            "https://github.com/pdebench/PDEBench/blob/main/README.md",
+            "https://doi.org/10.18419/darus-2986"
+          ],
+          "id": "pdebench",
+          "licensing": {
+            "code": "MIT except where otherwise stated",
+            "dataset": "CC-BY-4.0 as labelled by DaRUS; confirm each version",
+            "evidence_urls": [
+              "https://github.com/pdebench/PDEBench/blob/main/LICENSE.txt",
+              "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986"
+            ]
+          },
+          "name": "PDEBench",
+          "repository": "https://github.com/pdebench/PDEBench",
+          "role": "numerical_benchmark_and_dataset",
+          "url": "https://github.com/pdebench/PDEBench"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "numerical_benchmark_and_dataset",
+      "title": "PDEBench",
+      "url": "https://github.com/pdebench/PDEBench"
+    },
+    {
+      "id": "physicsproofs",
+      "observations": [
+        {
+          "access": {
+            "bulk_data_export": "not established",
+            "format": "Website result pages with structured records; public GitHub repository is contribution intake only",
+            "import_mode": "metadata_and_links"
+          },
+          "assessment": "Useful for matching known results, conjectures, proof resources and provenance. It does not run or certify external Lean code; preserve its source-reported review/status fields without upgrading them.",
+          "count_kind": "publisher-reported results; not an imported or independently verified count",
+          "coverage": [
+            "mathematical physics",
+            "quantum information",
+            "quantum computing",
+            "quantum error correction"
+          ],
+          "evidence_urls": [
+            "https://physicsproofs.org/about",
+            "https://physicsproofs.org/contribute",
+            "https://github.com/LeanQIQCMap/mpqi-contributions/blob/main/README.md"
+          ],
+          "id": "physicsproofs",
+          "licensing": {
+            "database_content": "not established from public intake repository alone",
+            "evidence_url": "https://github.com/LeanQIQCMap/mpqi-contributions/blob/main/README.md",
+            "repository_docs": "Apache-2.0",
+            "third_party_material": "retains original terms"
+          },
+          "name": "Map of Proofs in Physics",
+          "publisher_reported_record_count": 826,
+          "repository": "https://github.com/LeanQIQCMap/mpqi-contributions",
+          "role": "mixed_result_registry",
+          "url": "https://physicsproofs.org/database"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "mixed_result_registry",
+      "title": "Map of Proofs in Physics",
+      "url": "https://physicsproofs.org/database"
+    },
+    {
+      "id": "physlib_api_maps",
+      "licence": {
+        "attribution": "Physlib contributors",
+        "content": "Apache-2.0"
+      },
+      "notes": "Map paragraphs are candidate work descriptions, not reviewed atomic theorem targets.",
+      "observed_maps": 44,
+      "observed_todo_markers": 167,
+      "retrieved_at": "2026-11-28",
+      "revision": "044fec03c76fa14d51aa542517618eeb2151d4e4",
+      "role": "formal_physics_library_and_gap_map",
+      "title": "Physlib API maps and library-gap descriptions",
+      "url": "https://github.com/leanprover-community/physlib"
+    },
+    {
+      "id": "plasma_decadal_2021",
+      "observations": [
+        {
+          "access": {
+            "format": "Report HTML/PDF and topical chapters",
+            "import_mode": "bibliographic_metadata_and_original_task_formulations"
+          },
+          "assessment": "Useful for theoretical, computational and experimental challenge discovery. Report dates and current resolution status must be retained; goals are not automatically finite formal statements.",
+          "coverage": [
+            "plasma dynamics",
+            "magnetic reconnection",
+            "turbulence",
+            "waves and shocks",
+            "fusion",
+            "space weather"
+          ],
+          "evidence_urls": [
+            "https://www.nationalacademies.org/read/25802/chapter/2",
+            "https://doi.org/10.17226/25802"
+          ],
+          "id": "plasma_decadal_2021",
+          "licensing": {
+            "bulk_text_reuse": "not established"
+          },
+          "name": "Plasma Science decadal assessment",
+          "role": "community_research_agenda",
+          "url": "https://www.nationalacademies.org/read/25802/chapter/2"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "community_research_agenda",
+      "title": "Plasma Science decadal assessment",
+      "url": "https://www.nationalacademies.org/read/25802/chapter/2"
+    },
+    {
+      "id": "princeton-aizenman-1998-1999",
+      "observations": [
+        {
+          "access": "retrieved_index_and_all_13_topic_pages",
+          "authority": "Editor-hosted collection with named contributors including Lieb, Sinai, Gallavotti, Newman, Stein, Avron and Seiler.",
+          "canonical_url": "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/",
+          "count_semantics": "topic pages, often with multiple questions; includes solved and partly solved material",
+          "examples": [
+            "Long-range order for quantum Heisenberg models",
+            "Extended states in random operators",
+            "Bose-Einstein condensation"
+          ],
+          "format": [
+            "HTML index",
+            "individual HTML pages",
+            "some TeX/PDF attachments"
+          ],
+          "id": "princeton-aizenman-1998-1999",
+          "index_url": "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/OPlist.html",
+          "licence": {
+            "evidence": "No reuse licence observed on inspected index/topic pages.",
+            "ingestion": "Retain bibliographic metadata and canonical links; write original, independently checked problem statements. Obtain or verify permission before bulk copying source prose.",
+            "status": "unspecified_in_inspected_material"
+          },
+          "local_metadata_file": "princeton_aizenman_metadata.json",
+          "maintainer": "Michael Aizenman; named contributing researchers",
+          "observed_record_count": 13,
+          "role": "primary_historical_problem_catalogue",
+          "safe_ingestion": "Import 13 bibliographic topic records; separate subquestions and resolution records before deriving exact tasks. Revalidate each unsolved subquestion.",
+          "scope": [
+            "statistical mechanics",
+            "quantum many-body systems",
+            "disordered systems",
+            "mathematical fluid dynamics",
+            "nonequilibrium",
+            "dynamical systems"
+          ],
+          "source_dates": {
+            "later_updates": "Some pages record subsequent solutions; IAMP bulletin discusses updates in April 2018",
+            "original_collection": "1998-1999"
+          },
+          "status_policy": "Historical open labels do not establish current openness. Hall conductance is explicitly marked solved; Exponents and Dimensions includes solved subclaims.",
+          "title": "Open Problems in Mathematical Physics"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "primary_historical_problem_catalogue",
+      "title": "Open Problems in Mathematical Physics",
+      "url": "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/"
+    },
+    {
+      "id": "qiqcop",
+      "observations": [
+        {
+          "commit": "6da6b3bed1dfef797f26b6899ba483a3e0a06a05",
+          "commit_date": "2026-11-06T06:07:25Z",
+          "format": "One JSON record per problem, schema qiqcop-zoo/record/3; stable op_ IDs, ULIDs and aliases",
+          "harvested_record_count": 217,
+          "id": "qiqcop",
+          "import_policy": "Factual metadata only in this harvest: IDs, titles, fields/topics, links, reference URLs, source-reported status, source revision and creation metadata. No statement, progress, comment, source prose or reference prose copied.",
+          "issues": [
+            "Binary Solved/Unsolved is a maintainer catalogue designation, not peer-review or proof certification.",
+            "metadata.createdAt can be migration/record metadata, not the date the scientific problem was posed.",
+            "Aliases and ULIDs are the same source record, not extra problems."
+          ],
+          "licence": {
+            "bulk_legacy_content_licence": "not_established",
+            "new_original_catalogue_text": "CC-BY-4.0",
+            "restriction": "Earlier content, including snapshot fc49eb0be456043fff8afb629428690e1efa7bde, is excluded from the new content grant absent rights-holder confirmation. Later edits license only the new text. LICENSING.md lists limited confirmations for specific original contributions and revisions.",
+            "scope_url": "https://github.com/Naixu-Guo/quantum-open-problems/blob/6da6b3bed1dfef797f26b6899ba483a3e0a06a05/LICENSING.md",
+            "software": "Apache-2.0"
+          },
+          "mcp_endpoint": "https://api.qiqc-op.com/mcp",
+          "name": "Quantum Information and Quantum Computation Open Problem Zoo (QIQCOP Zoo)",
+          "normalized_files": [
+            "qiqcop_metadata.json",
+            "qiqcop_metadata.jsonl"
+          ],
+          "provenance_fields": [
+            "source_commit",
+            "source_path",
+            "source_blob_sha",
+            "source_record_schema",
+            "source_revision"
+          ],
+          "public_catalogue_json": "https://qiqc-op.com/api/index.json",
+          "public_problem_json_template": "https://qiqc-op.com/api/problems/<id>.json",
+          "repository": "https://github.com/Naixu-Guo/quantum-open-problems",
+          "source_paths": [
+            "database/problems_json/<id>.json",
+            "database/tags.json",
+            "database/metadata.json"
+          ],
+          "source_reported_last_catalogue_update": "2026-11-06",
+          "source_reported_status_counts": {
+            "Solved": 38,
+            "Unsolved": 179
+          },
+          "website": "https://qiqc-op.com/"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "research_catalogue",
+      "title": "Quantum Information and Quantum Computation Open Problem Zoo (QIQCOP Zoo)",
+      "url": "https://qiqc-op.com/"
+    },
+    {
+      "id": "simon-schrodinger-2000",
+      "observations": [
+        {
+          "access": "retrieved_author_index_and_pdf; mp_arc metadata retrieved in search",
+          "authority": "Author-hosted list prepared for Mathematical Physics 2000/IAMP congress.",
+          "canonical_url": "https://math.caltech.edu/papers/bsimon/r40.pdf",
+          "count_semantics": "Original paper's listed problems; not a claim that all remain open.",
+          "examples": [
+            "Quantum transport and spectral questions",
+            "Atomic and molecular Coulomb-energy questions"
+          ],
+          "format": [
+            "author-hosted PDF",
+            "mp_arc LaTeX source"
+          ],
+          "id": "simon-schrodinger-2000",
+          "index_url": "https://math.caltech.edu/papers/bsimon/pdflist.html",
+          "licence": {
+            "evidence": "Public author PDF and source availability do not establish a reuse licence; none observed.",
+            "ingestion": "Retain bibliographic metadata and canonical links; write original, independently checked problem statements. Obtain or verify permission before bulk copying source prose.",
+            "status": "unspecified_in_inspected_material"
+          },
+          "maintainer": "Barry Simon",
+          "metadata_url": "https://web.ma.utexas.edu/mp_arc-bin/mpa?yn=00-78",
+          "observed_record_count": 15,
+          "role": "primary_author_problem_list",
+          "safe_ingestion": "Retain numbered problem provenance and original date; use current surveys/papers to classify solved parts and remaining conjectures.",
+          "scope": [
+            "spectral theory",
+            "nonrelativistic quantum mechanics",
+            "quantum transport",
+            "Coulomb energies"
+          ],
+          "source_dates": {
+            "preprint": "2000-02-17",
+            "publication_year": 2000
+          },
+          "status_policy": "Historical list requiring a fresh status audit for every problem and subcase.",
+          "title": "Schrödinger Operators in the Twenty-First Century"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "primary_author_problem_list",
+      "title": "Schrödinger Operators in the Twenty-First Century",
+      "url": "https://math.caltech.edu/papers/bsimon/r40.pdf"
+    },
+    {
+      "id": "snowmass2021",
+      "observations": [
+        {
+          "access": {
+            "format": "Topical group pages, reports and contributed white papers",
+            "import_mode": "bibliographic_metadata_and_original_task_formulations"
+          },
+          "assessment": "Broad research programme source. Extract named scientific targets and operational subquestions; do not count recommendations or entire programmes as theorem-ready problems.",
+          "coverage": [
+            "particle physics",
+            "quantum gravity",
+            "black holes",
+            "formal QFT",
+            "scattering amplitudes",
+            "lattice gauge theory",
+            "cosmology",
+            "neutrino physics"
+          ],
+          "evidence_urls": [
+            "https://atlaswww.hep.anl.gov/snowmass21/doku.php?id=theory:start",
+            "https://arxiv.org/abs/2211.05772"
+          ],
+          "id": "snowmass2021",
+          "licensing": {
+            "terms": "report-specific; no blanket corpus licence established"
+          },
+          "name": "Snowmass Theory Frontier",
+          "role": "community_research_agenda",
+          "url": "https://atlaswww.hep.anl.gov/snowmass21/doku.php?id=theory:start"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "community_research_agenda",
+      "title": "Snowmass Theory Frontier",
+      "url": "https://atlaswww.hep.anl.gov/snowmass21/doku.php?id=theory:start"
+    },
+    {
+      "id": "the_well",
+      "observations": [
+        {
+          "access": {
+            "format": "HDF5 simulation datasets with Python loaders and benchmark configurations",
+            "import_mode": "benchmark_manifests_and_external_dataset_pointers"
+          },
+          "assessment": "Supports computational experiments and surrogates. Pin dataset versions and heed documented corrected/deprecated variants; simulations are evidence rather than formal proof.",
+          "coverage": [
+            "fluid dynamics",
+            "magnetohydrodynamics",
+            "acoustic scattering",
+            "astrophysical simulations",
+            "active matter"
+          ],
+          "evidence_urls": [
+            "https://github.com/PolymathicAI/the_well/blob/master/README.md",
+            "https://polymathic-ai.org/the_well/"
+          ],
+          "id": "the_well",
+          "licensing": {
+            "code": "BSD-3-Clause",
+            "dataset": "selected inspected dataset cards CC-BY-4.0; check each dataset",
+            "evidence_urls": [
+              "https://github.com/PolymathicAI/the_well/blob/master/LICENSE",
+              "https://huggingface.co/datasets/polymathic-ai/active_matter/tree/main"
+            ]
+          },
+          "name": "The Well",
+          "repository": "https://github.com/PolymathicAI/the_well",
+          "role": "numerical_benchmark_and_dataset",
+          "url": "https://polymathic-ai.org/the_well/"
+        }
+      ],
+      "retrieved_at": "2026-11-28",
+      "role": "numerical_benchmark_and_dataset",
+      "title": "The Well",
+      "url": "https://polymathic-ai.org/the_well/"
+    }
+  ]
+}

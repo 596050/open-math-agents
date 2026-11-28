@@ -1,0 +1,63 @@
+{
+  "URLs": [
+    "https://github.com/jpbruneton/open_quantum_problems",
+    "https://github.com/jpbruneton/open_quantum_problems/blob/13558d92e57c3743ce3ac5423ba015a6b1bb05c0/LICENSE-CONTENT"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 323833,
+      "compressedSha256": "b690cce39c7822a4dcb9421e48cd51029b445d9f5dbb269927254110cc0fe4bd",
+      "count": 162,
+      "file": "oqp.part-00001.jsonl.gz",
+      "payloadSha256": "6e3e7e915baa48361231e40d4a69532a7f40249c53344da81c4543609af3ed1f"
+    },
+    {
+      "compressedBytes": 233823,
+      "compressedSha256": "1e7fee69aca4f85855828cfdce81cdf34c6e7b7a940c510969021b86d71cd145",
+      "count": 163,
+      "file": "oqp.part-00002.jsonl.gz",
+      "payloadSha256": "6386c1c39868b682a8870acf1d688bc5fdffa5e6f1147d156683986d78fbd401"
+    }
+  ],
+  "complete": true,
+  "countsByStatus": {
+    "archived": 19,
+    "candidate": 74,
+    "claimed-solved": 37,
+    "open": 94,
+    "partially-solved": 101
+  },
+  "countsByType": {
+    "research-proposal": 83,
+    "research-question": 242
+  },
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 77,
+    "physics": 325
+  },
+  "importedCount": 325,
+  "licenses": [
+    "CC-BY-4.0"
+  ],
+  "limitations": [
+    "Research statuses, claimed resolutions, and linked Lean proofs are source assertions, not independent verification.",
+    "Archived entries and withdrawn proposals are retained with archived status; AI proposals remain research-proposal records.",
+    "Static literal parsing rejects executable JavaScript; no upstream module or proof build runs."
+  ],
+  "payloadSha256": "49e23d6ed7297d544a164aefed363538e5bdbc85aad93769ac70a1c574deda02",
+  "rawCount": 325,
+  "revision": "13558d92e57c3743ce3ac5423ba015a6b1bb05c0",
+  "rightsModes": {
+    "full-text": 325
+  },
+  "source": "Open Quantum Problems",
+  "sourceKey": "oqp",
+  "sourceRepository": "https://github.com/jpbruneton/open_quantum_problems",
+  "sourceRevision": "13558d92e57c3743ce3ac5423ba015a6b1bb05c0"
+}

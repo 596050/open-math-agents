@@ -1,0 +1,35 @@
+{
+  "URLs": [
+    "https://github.com/aieconcs/econcs-bench"
+  ],
+  "checkedAt": "2026-11-28",
+  "compressedSha256": "7e0d48e08294dfd1595de38fb8f3cc717ba6402a38ef26dad2d280484a544184",
+  "countsByStatus": {
+    "claimed-solved": 5,
+    "open": 17,
+    "partially-solved": 2,
+    "solved": 1
+  },
+  "countsByType": {
+    "research-question": 25
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 25,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "Metadata and links only because content licensing is unspecified; no statement or source prose is included.",
+    "Source status, bibliographic claims, and claimed Lean coverage are not independent verification.",
+    "Claimed solutions in preprints remain claimed-solved, distinct from published solutions, partial progress, and open questions."
+  ],
+  "payloadSha256": "8a0e8583883bcedeee6ab7a2eb2d301fc79b9e2959094181ab2dd54212bade3e",
+  "rawCount": 25,
+  "revision": "09b2971fc5b6104d540b6f2a7741405166f77b5e",
+  "snapshotFiles": {
+    "econcs/metadata.json": "9c91d84953f5484b3fa893f55cdb33743e3867c3229e7c2777ecd02f0f22cc1b"
+  },
+  "source": "EconCS research challenges",
+  "sourceKey": "standard-econcs",
+  "sourceRepository": "https://github.com/aieconcs/econcs-bench"
+}

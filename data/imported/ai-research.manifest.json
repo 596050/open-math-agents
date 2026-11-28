@@ -1,0 +1,57 @@
+{
+  "adapter": "scripts/catalogue/import_cs.py",
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 77130,
+      "compressedSha256": "ebaf6054c89f98c4754ddb438c22bf548cb2a4bc48eca5d819ef07d717d6a161",
+      "count": 1000,
+      "file": "ai-research.part-00001.jsonl.gz",
+      "payloadSha256": "14284798fc63a37c1ca5e5b6966fece22997f0591efb000a6577c293545447ec"
+    }
+  ],
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 1000,
+    "machine-learning": 1000
+  },
+  "importedCount": 1000,
+  "licenses": {
+    "NOASSERTION": 1000
+  },
+  "limitations": [
+    "No content reuse licence was identified; only metadata and source links are imported.",
+    "This is a synthesized study aid; its research claims and current status need primary-source review.",
+    "Empirically open, methodologically blocked, and solved-but-impractical qualifiers are retained in sourceStatus."
+  ],
+  "payloadSha256": "14284798fc63a37c1ca5e5b6966fece22997f0591efb000a6577c293545447ec",
+  "rawCount": 1000,
+  "recordTypes": {
+    "research-agenda": 96,
+    "research-question": 904
+  },
+  "researchStatuses": {
+    "open": 696,
+    "partially-solved": 189,
+    "solved": 19,
+    "unknown": 96
+  },
+  "revision": "63481a0598c2da73298738627e296205bbae0f1c",
+  "rightsModes": {
+    "metadata-only": 1000
+  },
+  "schemaVersion": 1,
+  "source": "Samyama AI Research",
+  "sourceKey": "ai-research",
+  "sourceRepository": "https://github.com/samyama-ai/ai_research",
+  "sourceRevision": "63481a0598c2da73298738627e296205bbae0f1c",
+  "sourceUrl": "https://github.com/samyama-ai/ai_research",
+  "sourceUrls": [
+    "https://github.com/samyama-ai/ai_research",
+    "https://github.com/samyama-ai/ai_research/blob/63481a0598c2da73298738627e296205bbae0f1c/README.md"
+  ]
+}

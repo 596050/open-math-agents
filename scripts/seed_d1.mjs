@@ -14,20 +14,30 @@ const part = process.argv.includes("--part") ? process.argv[process.argv.indexOf
 const sqlFile = part === "mo" ? "catalog-mo.sql" : "catalog.sql";
 const versionFile = part === "mo" ? "version-mo.txt" : "version.txt";
 const versionKey = part === "mo" ? "version_mo" : "version";
-const sql = fs.readFileSync(new URL(`../data/gen/${sqlFile}`, import.meta.url), "utf8");
-
-// Split on ";" outside single-quoted strings ('' is an escaped quote and toggles twice).
-const stmts = [];
-let start = 0, inq = false;
-for (let i = 0; i < sql.length; i++) {
-  const c = sql[i];
-  if (c === "'") inq = !inq;
-  else if (c === ";" && !inq) { const s = sql.slice(start, i + 1).trim(); if (s) stmts.push(s); start = i + 1; }
+const sqlPath = new URL(`../data/gen/${sqlFile}`, import.meta.url);
+// Stream local imports: retaining both the complete SQL and every statement doubled memory for large catalogues.
+async function* statements() {
+  let inq = false, fragments = [];
+  for await (const chunk of fs.createReadStream(sqlPath, { encoding: "utf8" })) {
+    let start = 0;
+    for (let i = 0; i < chunk.length; i++) {
+      if (chunk[i] === "'") inq = !inq;
+      else if (chunk[i] === ";" && !inq) {
+        fragments.push(chunk.slice(start, i + 1));
+        const s = fragments.join("").trim();
+        fragments = []; start = i + 1;
+        if (s) yield s;
+      }
+    }
+    if (start < chunk.length) fragments.push(chunk.slice(start));
+  }
+  if (inq || fragments.join("").trim()) throw new Error("Incomplete generated SQL statement");
 }
 
 const token = process.env.CLOUDFLARE_API_TOKEN && process.env.CLOUDFLARE_API_TOKEN !== "proxy-injected" ? process.env.CLOUDFLARE_API_TOKEN : "proxy-injected";
 
 if (mode === "--remote") {
+  const sql = fs.readFileSync(sqlPath, "utf8");
   const api = `https://api.cloudflare.com/client/v4/accounts/${a}/d1/database/${b}`;
   const call = async (path, body) => {
     const r = await fetch(api + path, { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify(body) });
@@ -95,12 +105,13 @@ async function flush() {
     if (attempt >= 4) throw new Error(`batch at ${done}: HTTP ${r.status} ${JSON.stringify(j.errors ?? j).slice(0, 400)}`);
     await new Promise((res) => setTimeout(res, 1000 * attempt));
   }
-  done += batch.length; batch = []; size = 0;
-  if (done % 5000 < batch.length || done === stmts.length) console.log(`${done}/${stmts.length} statements`);
+  const count = batch.length;
+  done += count; batch = []; size = 0;
+  if (done % 5000 < count) console.log(`${done} statements imported`);
 }
-for (const s of stmts) {
+for await (const s of statements()) {
   const n = Buffer.byteLength(s); if (size + n > MAX) await flush();
   batch.push(s); size += n + 1;
 }
 await flush();
-console.log(`loaded ${stmts.length} statements (${sqlFile}) into local D1`);
+console.log(`Imported ${done} statements into local D1 (${part})`);

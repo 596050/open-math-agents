@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    {
+      "path": "challenges.json",
+      "sha256": "68bc20698f20de852943e4e305bc79377717eea16db40e05f47b1b827d0c7257"
+    }
+  ],
+  "repository": "proximity-prize/proximity-prize",
+  "retrievedAt": "2026-11-28",
+  "revision": "f01a44df3cf1e54bb84e554db9d77a2ce921150e",
+  "snapshotFile": "lean-proximity.json.gz",
+  "snapshotSha256": "6b455b2eab51ff654e042fd7a7ac96639823dc1ee46753219892608e81cbabe1",
+  "sourceKey": "lean-proximity"
+}

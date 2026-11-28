@@ -1,0 +1,70 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 4397,
+      "compressedSha256": "115103c6c51ffd55c23cc496b674c6dab060b14fe05eff7d36787630219ea3de",
+      "count": 23,
+      "file": "iahs23.part-00001.jsonl.gz",
+      "payloadSha256": "a46f25dad9ace32520d4ac01bf8034121a371a8ab1f6a2d6c5a99a0d2a8825fb"
+    }
+  ],
+  "complete": true,
+  "countUnit": "numbered research-agenda question",
+  "coverageEvidence": "The official IAHS page contains every question numbered 1 through 23.",
+  "dataSha256": "1ab421e2daf8ab43eb6cc4f0b92ac86ed718f99d35f853a88802bd69be62b061",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "earth-science": 23
+  },
+  "importedCount": 23,
+  "licenseEvidence": [
+    {
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "start": {
+        "date-parts": [
+          [
+            2019,
+            7,
+            2
+          ]
+        ],
+        "date-time": "2019-07-02T00:00:00Z",
+        "timestamp": 1562025600000
+      }
+    }
+  ],
+  "licenses": [
+    "CC-BY-NC-ND-4.0"
+  ],
+  "limitations": [
+    "Every numbered question in the cited edition is indexed; titles are short editorial topic labels, not the source question text.",
+    "Current solution status has not been re-reviewed since the agenda's publication; entries therefore normalize to unknown.",
+    "Full question text is linked rather than redistributed because its reuse rights are restricted or unspecified."
+  ],
+  "payloadSha256": "a46f25dad9ace32520d4ac01bf8034121a371a8ab1f6a2d6c5a99a0d2a8825fb",
+  "rawCount": 23,
+  "recordTypes": {
+    "research-agenda": 23
+  },
+  "researchStatuses": {
+    "unknown": 23
+  },
+  "rightsModes": {
+    "metadata-only": 23
+  },
+  "source": "IAHS: 23 Unsolved Problems in Hydrology",
+  "sourceKey": "iahs23",
+  "sourceRevision": "sha256:59f812cac6d0e1b882cd590f42750524917d3eb8fbb62f0c6d64c0c697f26716",
+  "sourceUrl": "https://iahs.info/Initiatives/Working-Groups/IAHS-UPH/The-23-Unsolved-Questions/",
+  "uncompressedSha256": "a46f25dad9ace32520d4ac01bf8034121a371a8ab1f6a2d6c5a99a0d2a8825fb",
+  "urls": [
+    "https://iahs.info/Initiatives/Working-Groups/IAHS-UPH/The-23-Unsolved-Questions/"
+  ]
+}

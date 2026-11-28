@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-11-28",
+  "canonical_distinct_problem_count": null,
+  "completed": [
+    "source research",
+    "licensed-content and metadata harvesting",
+    "normalization",
+    "source provenance",
+    "candidate relationships",
+    "catalogue validation tooling"
+  ],
+  "counts_mean": "Source entries and gap paragraphs, including solved, provisional, archived and overlapping records; not a count of unique open or Lean-ready problems.",
+  "exact_title_duplicate_candidate_groups": 6,
+  "formal_source_files": 5,
+  "independently_verified_proofs": 0,
+  "kerr_main": 60,
+  "kerr_provisional_directory": 100,
+  "licensed_source_content_records": 339,
+  "links_resolved_to_local_records": 1319,
+  "metadata_only_records": 476,
+  "not_implemented": [
+    "hosted website",
+    "live agent dispatch service",
+    "Lean proof worker",
+    "scientific status adjudication",
+    "canonical statement equivalence",
+    "automatic research discovery"
+  ],
+  "physlib_TODO_markers": 167,
+  "physlib_api_maps": 44,
+  "physlib_gap_paragraphs": 92,
+  "proof_dispatch_ready": 0,
+  "quantum_active": 232,
+  "quantum_archived": 10,
+  "record_kind_counts": {
+    "catalogue_entry": 603,
+    "formal_source_file": 5,
+    "historical_topic": 13,
+    "library_gap_candidate": 92,
+    "official_problem": 2,
+    "provisional_catalogue_entry": 100
+  },
+  "source_links": 1352,
+  "source_record_counts": {
+    "clay-millennium-physics": 2,
+    "formal_conjectures_physics": 5,
+    "jgmcm-physics-2026": 84,
+    "kerrproblems": 160,
+    "open_quantum_problems": 242,
+    "physlib_api_maps": 92,
+    "princeton-aizenman-1998-1999": 13,
+    "qiqcop": 217
+  },
+  "source_records": 815,
+  "source_registry_entries": 24
+}

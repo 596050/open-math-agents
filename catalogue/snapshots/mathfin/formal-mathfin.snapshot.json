@@ -1,0 +1,46 @@
+{
+  "inputs": [
+    {
+      "path": "LICENSE",
+      "sha256": "1b0a8b5c5ffab53b86ee05ce1d3c09ae61bdc50549ceb28766c1d71abee14af8"
+    },
+    {
+      "path": "MathFinFrontier/OpenProblems/CompleteMixability.lean",
+      "sha256": "827e807f2e1ce4b48df5eb986df9d3e5627ca58d78628c81ed020ead1ee2cc10"
+    },
+    {
+      "path": "MathFinFrontier/OpenProblems/KyleUniqueness.lean",
+      "sha256": "59737efc65b5a833354b9b49d1dd417f6a3c5ddb7749a54195f45890a1e3e117"
+    },
+    {
+      "path": "docs/research-problems/README.md",
+      "sha256": "7b8767a625434dbc8b5f7277d7f47c9930b8f072b81281b73353282e2118e203"
+    },
+    {
+      "path": "docs/research-problems/audit-2026-11-19.md",
+      "sha256": "7d3dae39814af7bb6d2f10301885e15eb9f49e41efb55143fa211d5ec86198cd"
+    },
+    {
+      "path": "docs/research-problems/problems.json",
+      "sha256": "bcde1cc0e5bfd2f2e085d8802e1d7f61d2fec5c3b1aeefa7e417e7c676e5f2eb"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "acb49444d061392ba86f0bcb3e2c273f63831a0c299c9afaeb9155d9a0154899"
+    },
+    {
+      "path": "lakefile.lean",
+      "sha256": "b35f247dbd21694d006507dcd0ff6ff57a1f652c3d68181ce648b0647f995ff4"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    }
+  ],
+  "repository": "formal-applied-math/formal-mathfin",
+  "retrievedAt": "2026-11-28",
+  "revision": "9f1c0ab5814f8f4be3863c43c11e9cbebf645cc4",
+  "snapshotFile": "formal-mathfin.json.gz",
+  "snapshotSha256": "cb5a57a6252b6a02a56dc26ef65d65c8a45c5645d1a2de56b881414cbc835c37",
+  "sourceKey": "formal-mathfin"
+}

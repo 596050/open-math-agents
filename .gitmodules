@@ -1,0 +1,16 @@
+[submodule "openai-math"]
+	path = corpus/solved/openai-math/upstream
+	url = https://github.com/596050/math.git
+
+[submodule "aim"]
+	path = corpus/upstream/aim
+	url = https://github.com/596050/AIM.git
+
+[submodule "lpbench"]
+	path = corpus/upstream/lpbench
+	url = https://github.com/596050/lp-bench.git
+
+[submodule "nla"]
+	path = corpus/upstream/nla
+	url = https://github.com/596050/OpenProblemsInNLA.git
+

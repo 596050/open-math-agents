@@ -1,0 +1,487 @@
+{
+  "repository": "https://github.com/aieconcs/econcs-bench",
+  "revision": "09b2971fc5b6104d540b6f2a7741405166f77b5e",
+  "checkedAt": "2026-11-28",
+  "license": "unspecified",
+  "rightsMode": "metadata-only",
+  "notes": [
+    "No repository-wide license was found at the pinned commit; no statement, reference prose, or commentary is included.",
+    "Statuses and claims are attributed to source maintainers; no proof is compiled or independently verified.",
+    "A missing upstream status field means open by the explicit README convention."
+  ],
+  "records": [
+    {
+      "sourceId": "bayesian-security-games",
+      "title": "Bayesian Security Games",
+      "contributor": "Vincent Conitzer",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "bayesian-security-games/PROBLEM.md",
+      "contentSha256": "80ce0deb98434634d92c5e403e99522d1c45b4ef9c35441985aefefc6e6d1ebb",
+      "references": []
+    },
+    {
+      "sourceId": "black-box-dsic-mechanism-design",
+      "title": "Black-Box Reductions to DSIC Mechanism Design",
+      "contributor": "Brendan Lucier",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "black-box-dsic-mechanism-design/PROBLEM.md",
+      "contentSha256": "fb166c796ce75e4b4a313b9da246be66bd32e7b381f834856dbaf080ef8e6776",
+      "references": [
+        "https://arxiv.org/abs/0909.4756.",
+        "https://arxiv.org/abs/1109.2067.",
+        "https://arxiv.org/abs/1906.10794."
+      ]
+    },
+    {
+      "sourceId": "deterministic-subadditive-ca",
+      "title": "Deterministic Subadditive CA",
+      "contributor": "Shahar Dobzinski",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "deterministic-subadditive-ca/PROBLEM.md",
+      "contentSha256": "a9e2b0913a4a5d3d794fa2297294cc278e51ac0f7fccd6788300ec891427b496",
+      "references": []
+    },
+    {
+      "sourceId": "disproving-strong-msp",
+      "title": "Disproving Strong MSP",
+      "contributor": "Anonymous Contribution",
+      "rating": "Unspecified",
+      "status": "resolved-preprint",
+      "claims": [
+        {
+          "ref": "Zhiyi Huang. Settling the Matroid Secretary Problem.",
+          "url": "https://arxiv.org/abs/2609.30421",
+          "date": "2026-09-24",
+          "venue": "arXiv preprint",
+          "outcome": "resolved",
+          "ai_assisted": true,
+          "lean": "none"
+        },
+        {
+          "ref": "Hamed Abdi, Kiarash Banihashem, MohammadTaghi Hajiaghayi, Zhiyi Huang, Danny Mittal, and Sahil Singla. As Easy as Rank One: Optimal Algorithms for Matroid Secretary and Single-Sample Matroid Prophet.",
+          "url": "https://arxiv.org/abs/2611.08869",
+          "date": "2026-11-06",
+          "venue": "arXiv preprint",
+          "outcome": "resolved",
+          "ai_assisted": true,
+          "lean": "none"
+        }
+      ],
+      "sourcePath": "disproving-strong-msp/PROBLEM.md",
+      "contentSha256": "4c55a0ac5f17d0bd66dfbbd6a88c990bfe0b4565aefb179d0aa49c555527f22e",
+      "references": [
+        "https://arxiv.org/abs/0709.4432",
+        "https://arxiv.org/abs/1107.2462",
+        "https://arxiv.org/abs/1404.4473",
+        "https://arxiv.org/abs/1411.4700",
+        "https://arxiv.org/abs/1508.00142",
+        "https://arxiv.org/abs/2609.14555",
+        "https://arxiv.org/abs/2609.17782",
+        "https://arxiv.org/abs/2609.19118",
+        "https://arxiv.org/abs/2609.20797",
+        "https://arxiv.org/abs/2609.30421",
+        "https://arxiv.org/abs/2611.08869"
+      ]
+    },
+    {
+      "sourceId": "efx-additive-existence",
+      "title": "EFX for Additive Valuations",
+      "contributor": "Simina Branzei and Ariel Procaccia",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "efx-additive-existence/PROBLEM.md",
+      "contentSha256": "c0db6cac809b10ff361dd78809c9f40f8e0250b18de2412f2f96c47ffda02c86",
+      "references": [
+        "https://arxiv.org/abs/2410.13580.",
+        "https://arxiv.org/abs/2604.18216."
+      ]
+    },
+    {
+      "sourceId": "efx-approximation-and-charity",
+      "title": "EFX Approximation, Charity, and Chores",
+      "contributor": "Simina Branzei",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "efx-approximation-and-charity/PROBLEM.md",
+      "contentSha256": "4eff14f64b3e4d03f4c9d7a735b757881d6699faf3176c18d9d221380dfb1ed8",
+      "references": [
+        "https://arxiv.org/abs/2604.18216.",
+        "https://arxiv.org/pdf/2606.08872."
+      ]
+    },
+    {
+      "sourceId": "envy-free-cake-cutting-complexity",
+      "title": "Complexity of Envy-Free Cake Cutting",
+      "contributor": "Ariel Procaccia",
+      "rating": "Unspecified",
+      "status": "partial",
+      "claims": [
+        {
+          "ref": "Qilin Ye and Yannan Bai. Cutting Down the Tower: Single-Exponential Envy-Free Cake Cutting.",
+          "url": "https://arxiv.org/abs/2609.05191",
+          "date": "2026-09-04",
+          "venue": "arXiv preprint",
+          "outcome": "partial",
+          "ai_assisted": true,
+          "lean": "none"
+        },
+        {
+          "ref": "Simon Mackenzie and Mashbat Suzuki. Exact Envy-Free Cake Cutting with Polynomial Expected Queries.",
+          "url": "https://arxiv.org/abs/2610.28535",
+          "date": "2026-10-20",
+          "venue": "arXiv preprint",
+          "outcome": "partial",
+          "ai_assisted": true,
+          "lean": "none"
+        },
+        {
+          "ref": "Alireza Farhadi and Mohammadtaghi Hajiaghayi. The Query Complexity of Envy-Free Division: Cake, Chores, and Mixed Resources.",
+          "url": "https://arxiv.org/abs/2611.11424",
+          "date": "2026-11-08",
+          "venue": "arXiv preprint",
+          "outcome": "partial",
+          "ai_assisted": true,
+          "lean": "full"
+        }
+      ],
+      "sourcePath": "envy-free-cake-cutting-complexity/PROBLEM.md",
+      "contentSha256": "ec6d5c69269f5e7c24dc17f60c7750e395be7dd2f9bfe12524059dc472f679d2",
+      "references": [
+        "https://arxiv.org/abs/2609.05191",
+        "https://arxiv.org/abs/2610.28535",
+        "https://arxiv.org/abs/2611.11424",
+        "https://github.com/farhadi94/envy-free-division"
+      ]
+    },
+    {
+      "sourceId": "existence-of-pmms-and-epistemic-pmms-for-additive-valuations",
+      "title": "Existence of PMMS and Epistemic PMMS for Additive Valuations",
+      "contributor": "Michal Feldman",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "existence-of-pmms-and-epistemic-pmms-for-additive-valuations/PROBLEM.md",
+      "contentSha256": "636ba6fcc4c7e4c35e30feaf52822ea80e8d5b32a22c5fd275a3f9df8ce3c899",
+      "references": [
+        "https://arxiv.org/abs/2606.18921"
+      ]
+    },
+    {
+      "sourceId": "informational-substitutes-complements",
+      "title": "Operational Characterizations of Informational Substitutes and Complements",
+      "contributor": "Yiling Chen",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "informational-substitutes-complements/PROBLEM.md",
+      "contentSha256": "69bb706dcb9f919c3de8718a625bcb2a8214808c67c3df30371ca5e62675d3b4",
+      "references": [
+        "https://arxiv.org/pdf/1703.08636",
+        "https://arxiv.org/pdf/2111.03153",
+        "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/b/845/files/2025/01/algorithmica10.pdf",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol094-itcs2018/LIPIcs.ITCS.2018.14/LIPIcs.ITCS.2018.14.pdf",
+        "https://faculty.chicagobooth.edu/-/media/faculty/emir-kamenica/documents/aer20181897.pdf"
+      ]
+    },
+    {
+      "sourceId": "matroid-intersection-prophet-inequality",
+      "title": "Matroid Intersection Prophet Inequalities",
+      "contributor": "Matt Weinberg",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "matroid-intersection-prophet-inequality/PROBLEM.md",
+      "contentSha256": "aeddc8711a08425861eaa6155e462f43d19448b499973731e60ccda8260de938",
+      "references": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2023.95."
+      ]
+    },
+    {
+      "sourceId": "meaning-of-a-game",
+      "title": "Meaning of a Game",
+      "contributor": "Christos Papadimitriou",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "meaning-of-a-game/PROBLEM.md",
+      "contentSha256": "0a58c8be3abb24b43d05487117faaa907f0a857b9acbd5c844eab16cb172f017",
+      "references": []
+    },
+    {
+      "sourceId": "mms-approximation-and-truthful-fair-allocation",
+      "title": "MMS Approximation and Truthful Fair Allocation",
+      "contributor": "Moshe Babaioff",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "mms-approximation-and-truthful-fair-allocation/PROBLEM.md",
+      "contentSha256": "500705ee9e6146ce658741e54a42f8c967c00815bec2e88de95caf37fdafa4fe",
+      "references": [
+        "https://arxiv.org/abs/2511.13056.",
+        "https://arxiv.org/abs/2604.27211."
+      ]
+    },
+    {
+      "sourceId": "multi-unit-dsic",
+      "title": "Multi Unit DSIC",
+      "contributor": "Noam Nisan",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "multi-unit-dsic/PROBLEM.md",
+      "contentSha256": "a68136e3d297e819c8d7edfc4c53653311839924b2969d4db4eab7535295f046",
+      "references": []
+    },
+    {
+      "sourceId": "myerson-vs-anonymous-reserve",
+      "title": "Revenue Gap Between Myerson and Anonymous Reserves",
+      "contributor": "Jerry Anunrojwong",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "myerson-vs-anonymous-reserve/PROBLEM.md",
+      "contentSha256": "14dbc291f5cb3ad1124f4538b82d467b4629b32e79e50112d94fbd7d93090c3b",
+      "references": [
+        "https://arxiv.org/abs/1507.02615",
+        "https://arxiv.org/abs/1804.00480",
+        "https://arxiv.org/abs/1811.00763",
+        "https://www.eecs.northwestern.edu/~hartline/papers/simple-auctions-EC-09.pdf"
+      ]
+    },
+    {
+      "sourceId": "online-submodular-welfare-in-random-order",
+      "title": "Online Submodular Welfare  in Random Order",
+      "contributor": "Vahab Mirrokni",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "online-submodular-welfare-in-random-order/PROBLEM.md",
+      "contentSha256": "b98dcc571990ada4dfdc6154005b8a5e1bc2ac67341a133b19e19e8e9eaae376",
+      "references": [
+        "https://arxiv.org/pdf/1712.05450"
+      ]
+    },
+    {
+      "sourceId": "pcp-for-ppad",
+      "title": "PCP for PPAD",
+      "contributor": "Aviad Rubinstein",
+      "rating": "Hard",
+      "status": "resolved-preprint",
+      "claims": [
+        {
+          "ref": "OpenAI. The PCP-for-PPAD conjecture: a quasilinear reduction.",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026/paper.pdf",
+          "date": "2026-09-25",
+          "venue": "OpenAI Math Release preprint",
+          "outcome": "resolved",
+          "ai_assisted": true,
+          "lean": "partial"
+        }
+      ],
+      "sourcePath": "pcp-for-ppad/PROBLEM.md",
+      "contentSha256": "a6d175d1ee041ef9263aed32f3e0e0b8592c40ef38a7c1a04d9cd2da4413af0e",
+      "references": [
+        "https://github.com/openai/math/blob/main/lean/OAI/Computability/GeneralizedCircuits/Mesh.lean",
+        "https://github.com/openai/math/blob/main/preprints/The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026/paper.pdf"
+      ]
+    },
+    {
+      "sourceId": "posted-pricing-multi-unit-xos",
+      "title": "Static Posted Pricing for Multi-Unit Combinatorial Auctions",
+      "contributor": "Brendan Lucier",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "posted-pricing-multi-unit-xos/PROBLEM.md",
+      "contentSha256": "c86b67014cf739233a4227c9faa5e2699914bc0588bb4c26aece98cd4239acda",
+      "references": [
+        "https://arxiv.org/abs/2007.07990.",
+        "https://arxiv.org/abs/2505.16054."
+      ]
+    },
+    {
+      "sourceId": "prophet-inequality-for-subadditive-ca",
+      "title": "Prophet Inequality for Subadditive CA",
+      "contributor": "Paul Duetting",
+      "rating": "Unspecified",
+      "status": "resolved-preprint",
+      "claims": [
+        {
+          "ref": "Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang, and Mingfei Zhao. Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions.",
+          "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/subadditive_prophet_inequalities",
+          "date": "2026-11-24",
+          "venue": "Preprint (GitHub)",
+          "outcome": "resolved",
+          "ai_assisted": true,
+          "lean": "none"
+        },
+        {
+          "ref": "Dimitris Fotakis, Konstantinos Kritharidis, Charalampos Platanos, and Thanos Tolias. Nearly Tight Bounds for Static Item Prices in Subadditive Combinatorial Auctions.",
+          "url": "https://github.com/harrisp28/Nearly-Tight-Bounds-for-Static-Item-Pricing-in-Subadditive-Combinatorial-Auctions/blob/main/subadditive.pdf",
+          "date": "2026-11-20",
+          "venue": "Preprint (GitHub)",
+          "outcome": "resolved",
+          "ai_assisted": true,
+          "lean": "none"
+        }
+      ],
+      "sourcePath": "prophet-inequality-for-subadditive-ca/PROBLEM.md",
+      "contentSha256": "da76e12e4791f307c26e0b28e45ee09efcebe6d93936d70f6f152f3c91bf074e",
+      "references": [
+        "https://arxiv.org/pdf/1411.4916",
+        "https://arxiv.org/pdf/1612.03161",
+        "https://arxiv.org/pdf/2004.09784",
+        "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/subadditive_prophet_inequalities",
+        "https://github.com/harrisp28/Nearly-Tight-Bounds-for-Static-Item-Pricing-in-Subadditive-Combinatorial-Auctions/blob/main/subadditive.pdf",
+        "https://livrepository.liverpool.ac.uk/3177238/1/Prophet",
+        "https://www.dii.uchile.cl/~jcorrea/papers/Manuscripts/2023CC.pdf"
+      ]
+    },
+    {
+      "sourceId": "query-complexity-of-tarski",
+      "title": "Query Complexity of Tarski",
+      "contributor": "Aviad Rubinstein",
+      "rating": "Hard",
+      "status": "resolved-preprint",
+      "claims": [
+        {
+          "ref": "Xi Chen, Ruiquan Gao, Yuhao Li, Aviad Rubinstein, and Mihalis Yannakakis. Tarski Fixed Points in Quasi-FPT Queries.",
+          "url": "https://arxiv.org/abs/2610.07055",
+          "date": "2026-10-05",
+          "venue": "arXiv preprint",
+          "outcome": "resolved",
+          "ai_assisted": true,
+          "lean": "none"
+        }
+      ],
+      "sourcePath": "query-complexity-of-tarski/PROBLEM.md",
+      "contentSha256": "d30187abd0af1dbe9f294fcfd0703acc2fb61c74a126fafdb5b2f03918e55935",
+      "references": [
+        "https://arxiv.org/abs/2610.07055"
+      ]
+    },
+    {
+      "sourceId": "revelation-gap-mhr-pricing",
+      "title": "Revelation Gap for MHR Pricing from One Sample",
+      "contributor": "Jason Hartline",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "revelation-gap-mhr-pricing/PROBLEM.md",
+      "contentSha256": "e83d9727da910b639a04d9503c0fc332801048dfa8a7247aed3abff19d4e905c",
+      "references": [
+        "https://arxiv.org/abs/2102.13496",
+        "https://arxiv.org/abs/2602.18038"
+      ]
+    },
+    {
+      "sourceId": "revelation-gap-public-budget-welfare",
+      "title": "Revelation Gap for Public-Budget Welfare Maximization",
+      "contributor": "Jason Hartline",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "revelation-gap-public-budget-welfare/PROBLEM.md",
+      "contentSha256": "0addceb232e966b8014c5078bb9f671ba2f7b9dd67bdc3b225bfec5c0ce105d7",
+      "references": [
+        "https://arxiv.org/abs/1804.01977"
+      ]
+    },
+    {
+      "sourceId": "revenue-optimal-dsic-auction",
+      "title": "Revenue Optimal DSIC Auction",
+      "contributor": "Yanchen Jiang, David Parkes and Tonghan Wang",
+      "rating": "Unspecified",
+      "status": "partial",
+      "claims": [
+        {
+          "ref": "Boyu Liu, Zhengyang Liu, and Zihe Wang. Optimal Multi-Item Auctions with I.I.D. Values.",
+          "url": "https://arxiv.org/abs/2610.11051",
+          "date": "2026-10-08",
+          "venue": "arXiv preprint",
+          "outcome": "partial",
+          "ai_assisted": true,
+          "lean": "none"
+        }
+      ],
+      "sourcePath": "revenue-optimal-dsic-auction/PROBLEM.md",
+      "contentSha256": "2c939e56a2c51ffbef86ac09d963099b7caf3c61aa120ddcce820abc4e2127c0",
+      "references": [
+        "https://arxiv.org/abs/2610.11051"
+      ]
+    },
+    {
+      "sourceId": "signal-preserving-explainable-information-design",
+      "title": "Signal-Preserving 2/3-Approximation for Explainable Linear Information Design",
+      "contributor": "Yiling Chen and Tao Lin",
+      "rating": "Unspecified",
+      "status": "resolved-preprint",
+      "claims": [
+        {
+          "ref": "Francesco Bacchiocchi, Tommaso Cesari, and Roberto Colomboni. No Extra Signals Needed: The Uniform Price of Explainable Information Design.",
+          "url": "https://arxiv.org/abs/2607.20364",
+          "date": "2026-07-22",
+          "venue": "arXiv preprint",
+          "outcome": "resolved",
+          "ai_assisted": "unknown",
+          "lean": "none"
+        }
+      ],
+      "sourcePath": "signal-preserving-explainable-information-design/PROBLEM.md",
+      "contentSha256": "3204462d7af06567cd9a36f03df26a66bdedca8531c8f9cdca7e562b5e5bd47b",
+      "references": [
+        "https://arxiv.org/abs/2607.20364",
+        "https://arxiv.org/pdf/2508.14196."
+      ]
+    },
+    {
+      "sourceId": "submodular-welfare-maximization-with-demand-oracle",
+      "title": "Submodular Welfare Maximization with Demand Oracle",
+      "contributor": "Renato Paes Leme",
+      "rating": "Unspecified",
+      "status": "open",
+      "claims": [],
+      "sourcePath": "submodular-welfare-maximization-with-demand-oracle/PROBLEM.md",
+      "contentSha256": "b68981564626b1dcda6d08648428f7a78572147aa57bf8dea17e44b6065d2be1",
+      "references": [
+        "https://theory.stanford.edu/~jvondrak/data/submod-improve.pdf"
+      ]
+    },
+    {
+      "sourceId": "truthful-mechanism-for-submodular-ca",
+      "title": "Truthful Mechanism for Submodular CA",
+      "contributor": "S\u00e9bastien Lahaie",
+      "rating": "Unspecified",
+      "status": "resolved-published",
+      "claims": [
+        {
+          "ref": "Aviad Rubinstein and Sahil Singla. Improved Combinatorial Auctions with and without Samples.",
+          "url": "https://arxiv.org/abs/2610.17517",
+          "date": "2026-10-13",
+          "venue": "SODA 2027 (accepted)",
+          "venue_url": "https://www.siam.org/conferences-events/siam-conferences/soda27/program/accepted-papers/",
+          "outcome": "resolved",
+          "ai_assisted": true,
+          "lean": "none"
+        }
+      ],
+      "sourcePath": "truthful-mechanism-for-submodular-ca/PROBLEM.md",
+      "contentSha256": "15987bb9b68450a692518073dfc79a4d0c624e532f68254d63c0c47a29b75ac8",
+      "references": [
+        "https://arxiv.org/abs/2610.17517",
+        "https://arxiv.org/pdf/1011.3321",
+        "https://arxiv.org/pdf/1602.08194",
+        "https://arxiv.org/pdf/2010.01420",
+        "https://www.siam.org/conferences-events/siam-conferences/soda27/program/accepted-papers/"
+      ]
+    }
+  ]
+}

@@ -29,6 +29,8 @@ env:
   NEXT_PUBLIC_GITHUB_SPONSORS_URL: ${{ vars.GITHUB_SPONSORS_URL }}
 jobs:
   deploy:
+    # A catalogue fork must configure its own account, bindings and domain before enabling deployment.
+    if: github.repository == 'lefttosolve2/open-math-agents'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

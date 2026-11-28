@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    {
+      "path": "Problems/Registry.lean",
+      "sha256": "c88f3dfc41bf3c8d2cb1b4dbad2c544be51f9df8ce2b8847822c6077174a6ae8"
+    }
+  ],
+  "repository": "lean-dojo/LeanMillenniumPrizeProblems",
+  "retrievedAt": "2026-11-28",
+  "revision": "603053dc267cf3efe422f438eb78098c0ececd6f",
+  "snapshotFile": "lean-millennium.json.gz",
+  "snapshotSha256": "c1d9c46c1ab0bf3a19eaf4c2db5c02e03849a73cc9576a05ddcf928d8486308f",
+  "sourceKey": "lean-millennium"
+}

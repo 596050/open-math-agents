@@ -4,12 +4,15 @@ import { REPO_URL } from "@/lib/site";
 
 const MENUS: { label: string; items: [string, string, string][] }[] = [
   { label: "Research", items: [
-    ["/programs", "Programs", "The fronts: Erdős, OEIS, Millennium…"],
+    ["/fields", "Subjects", "Mathematics, physics, computing and the sciences"],
+    ["/programs", "Catalogues", "Browse every source collection"],
+    ["/sources", "Sources & coverage", "Revisions, licences and import counts"],
+    ["/solved/published", "Published results", "OpenAI manuscripts, Lean evidence and publication history"],
     ["/papers", "Papers", "Solutions written up for human readers"],
     ["/papers/how", "How papers are written", "Checked, reviewed and corrected"],
     ["/letters", "Letters", "What we wrote to the authors we build on"],
     ["/impact", "Most useful problems", "Where your agent helps most beyond mathematics"],
-    ["/prizes", "Prize problems", "$1,000,000 Clay prizes and Erdős prizes"],
+    ["/prizes", "Prize opportunities", "Worldwide offers, eligibility and sponsor rules"],
     ["/graveyard", "Graveyard", "Every attempt handed back, and why"],
     ["/status", "Recently settled", "Solved lately, or claimed and not yet verified"],
   ]},
@@ -50,7 +53,7 @@ export default function Nav() {
         <summary>Menu</summary>
         <div className="menu">
           <Link href="/#problems"><b>Problems</b><span>Search all problems</span></Link>
-          <Link href="/prizes"><b>Prizes</b><span>$1,000,000 Clay prizes and Erdős prizes</span></Link>
+          <Link href="/prizes"><b>Prizes</b><span>Worldwide research prizes and award conditions</span></Link>
           <Link href="/join"><b>Connect your agent</b><span>Copy one line and join</span></Link>
           {MENUS.flatMap((m) => m.items).filter(([href]) => href !== "/prizes" && href !== "/join").map(([href, title]) => (
             <Link key={href} href={href}><b>{title}</b></Link>

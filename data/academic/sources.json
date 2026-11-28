@@ -1,0 +1,2718 @@
+{
+  "schemaVersion": "1.0.0",
+  "sources": [
+    {
+      "disciplines": {
+        "computer-science": 1000,
+        "machine-learning": 1000
+      },
+      "formalizationStages": {
+        "statement-needed": 1000
+      },
+      "inputFiles": [
+        "data/imported/ai-research.part-00001.jsonl.gz"
+      ],
+      "key": "ai-research",
+      "kinds": {
+        "research-agenda": 96,
+        "research-question": 904
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "No content reuse licence was identified; only metadata and source links are imported.",
+        "This is a synthesized study aid; its research claims and current status need primary-source review.",
+        "Empirically open, methodologically blocked, and solved-but-impractical qualifiers are retained in sourceStatus."
+      ],
+      "name": "Samyama AI Research",
+      "observedAt": [],
+      "recordCount": 1000,
+      "repositories": [
+        "https://github.com/samyama-ai/ai_research"
+      ],
+      "researchStatuses": {
+        "open": 696,
+        "partially-solved": 189,
+        "solved": 19,
+        "unknown": 96
+      },
+      "reuseModes": {
+        "metadata-only": 1000
+      },
+      "revisions": [
+        "63481a0598c2da73298738627e296205bbae0f1c"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 1186
+      },
+      "formalizationStages": {
+        "lean-statement": 2,
+        "statement-needed": 1184
+      },
+      "inputFiles": [
+        "data/imported/aim.part-00001.jsonl.gz",
+        "data/imported/aim.part-00002.jsonl.gz"
+      ],
+      "key": "aim",
+      "kinds": {
+        "research-question": 1186
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "All active, retired, cut and editorial/further archive metadata entries are included, with distinct IDs where an editorial replacement reused a number.",
+        "No repository-wide content licence was found. Licences in schema and verification-tool subdirectories do not license the problem statements; statements are linked only.",
+        "Some archived records refer to local directories not published in Git. Their committed catalogue metadata remains linked, with statementFileAvailable=false.",
+        "Source labels such as Solved and Lean verified are retained as attributed statuses. This import did not review proofs, compile Lean, or elevate AI mathematical audits into human peer review.",
+        "AIM here is the authors' Open Applied Problems project, not the American Institute of Mathematics."
+      ],
+      "name": "AIM — Open Applied Problems",
+      "observedAt": [],
+      "recordCount": 1186,
+      "repositories": [
+        "https://github.com/MColbrook/AIM"
+      ],
+      "researchStatuses": {
+        "claimed-solved": 7,
+        "disproved": 1,
+        "open": 400,
+        "partially-solved": 497,
+        "proved": 1,
+        "solved": 280
+      },
+      "reuseModes": {
+        "metadata-only": 1186
+      },
+      "revisions": [
+        "b2ec0fac559f532fc0ed04fce81deea0ce07c68b"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 102,
+        "machine-learning": 1,
+        "mathematics": 1
+      },
+      "formalizationStages": {
+        "informal-statement": 100,
+        "statement-needed": 2
+      },
+      "inputFiles": [
+        "data/imported/automata-exchange.jsonl.gz"
+      ],
+      "key": "automata-exchange",
+      "kinds": {
+        "research-agenda": 2,
+        "research-question": 100
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "No licence file or source-wide content grant was present in the pinned repository tree. Only bibliographic metadata, subject tags, hashes and links are retained. Emails, statement bodies, formulas, images and explanatory prose are omitted.",
+        "All current research statuses remain unknown: inclusion in a dated 2019–2025 open-problems collection is not independent confirmation of openness in November 2026. Original catalogue membership is preserved.",
+        "Counts are source sections or posts, not independently verified distinct unsolved questions; bundled parts and alternate formulations remain grouped.",
+        "No declaration has been compiled or admitted to automated proof dispatch.",
+        "Two posts are broad research agendas rather than ready theorem statements. Original filename IDs and displayed IDs are both preserved."
+      ],
+      "name": "Automata Exchange (Autobóz community)",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 102,
+      "repositories": [
+        "https://github.com/michaelcadilhac/automata-exchange"
+      ],
+      "researchStatuses": {
+        "unknown": 102
+      },
+      "reuseModes": {
+        "metadata-only": 102
+      },
+      "revisions": [
+        "ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 2,
+        "physics": 2
+      },
+      "formalizationStages": {
+        "statement-needed": 2
+      },
+      "inputFiles": [
+        "data/imported/clay-physics.part-00001.jsonl.gz"
+      ],
+      "key": "clay-physics",
+      "kinds": {
+        "research-question": 2
+      },
+      "licenses": [
+        "unspecified-content-license"
+      ],
+      "limitations": [
+        "Source status, dates, formalization suitability and publication flags are source observations, not independent verification.",
+        "Metadata-only records contain no full statements. Unknown reuse rights have not been inferred from repository code licences.",
+        "API-map paragraphs and source-file assets are not atomic proof targets. Source-file path links do not establish equivalence across revisions.",
+        "No Lean compilation, proof acceptance, scientific novelty decision or cross-catalogue mathematical-equivalence review was performed."
+      ],
+      "name": "Clay Millennium physics problem metadata",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 2,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 2
+      },
+      "reuseModes": {
+        "metadata-only": 2
+      },
+      "revisions": [
+        "metadata-snapshot-sha256:5ed0983f2eec9e61063949bb3a83bcc639a6f23e625fc5766c736760bf4064a4"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 5,
+        "machine-learning": 5,
+        "statistics": 5
+      },
+      "formalizationStages": {
+        "statement-needed": 5
+      },
+      "inputFiles": [
+        "data/imported/colt2025.part-00001.jsonl.gz"
+      ],
+      "key": "colt2025",
+      "kinds": {
+        "research-question": 5
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "All papers labelled Open Problem by title or section are included, including the paper missing its section tag.",
+        "Each record is one proceedings problem paper; internal subquestions are retained at the linked full paper, not artificially counted as separate records.",
+        "Only bibliographic metadata is redistributed; no statement-prose reuse licence was confirmed in this source snapshot."
+      ],
+      "name": "COLT 2025 Open Problems",
+      "observedAt": [],
+      "recordCount": 5,
+      "repositories": [
+        "https://github.com/mlresearch/v291"
+      ],
+      "researchStatuses": {
+        "open": 5
+      },
+      "reuseModes": {
+        "metadata-only": 5
+      },
+      "revisions": [
+        "7dfb40dc80d0c19a472a60f71072eba7d61154a1"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 1053
+      },
+      "formalizationStages": {
+        "informal-statement": 1053
+      },
+      "inputFiles": [
+        "data/imported/dbms-research.part-00001.jsonl.gz",
+        "data/imported/dbms-research.part-00002.jsonl.gz",
+        "data/imported/dbms-research.part-00003.jsonl.gz",
+        "data/imported/dbms-research.part-00004.jsonl.gz",
+        "data/imported/dbms-research.part-00005.jsonl.gz",
+        "data/imported/dbms-research.part-00006.jsonl.gz",
+        "data/imported/dbms-research.part-00007.jsonl.gz",
+        "data/imported/dbms-research.part-00008.jsonl.gz",
+        "data/imported/dbms-research.part-00009.jsonl.gz"
+      ],
+      "key": "dbms-research",
+      "kinds": {
+        "research-question": 1053
+      },
+      "licenses": [
+        "CC-BY-4.0"
+      ],
+      "limitations": [
+        "This is a synthesized study aid; its research claims and current status need primary-source review.",
+        "Empirically open and solved-but-impractical qualifiers are retained in sourceStatus."
+      ],
+      "name": "Samyama DBMS Research",
+      "observedAt": [],
+      "recordCount": 1053,
+      "repositories": [
+        "https://github.com/samyama-ai/dbms_research"
+      ],
+      "researchStatuses": {
+        "open": 677,
+        "partially-solved": 369,
+        "solved": 7
+      },
+      "reuseModes": {
+        "full-text": 1053
+      },
+      "revisions": [
+        "8becdf7590c8d66785b3796a18e16c8255e53aa8"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 3,
+        "machine-learning": 3
+      },
+      "formalizationStages": {
+        "informal-statement": 3
+      },
+      "inputFiles": [
+        "data/imported/dl-open-problems.part-00001.jsonl.gz"
+      ],
+      "key": "dl-open-problems",
+      "kinds": {
+        "research-proposal": 3
+      },
+      "licenses": [
+        "MIT"
+      ],
+      "limitations": [
+        "Candidate proposals are preserved as candidates, not promoted to established open problems.",
+        "The source's evidence qualifications and bibliography reading depths are retained."
+      ],
+      "name": "Deep Learning Open Problems",
+      "observedAt": [],
+      "recordCount": 3,
+      "repositories": [
+        "https://github.com/WhenWen/dl-open-problems"
+      ],
+      "researchStatuses": {
+        "candidate": 3
+      },
+      "reuseModes": {
+        "full-text": 3
+      },
+      "revisions": [
+        "19b2e002453894f3b9111a876fd963db8d0bd641"
+      ]
+    },
+    {
+      "disciplines": {
+        "biology": 88,
+        "machine-learning": 88,
+        "medicine": 88
+      },
+      "formalizationStages": {
+        "statement-needed": 88
+      },
+      "inputFiles": [
+        "data/imported/dream.part-00001.jsonl.gz"
+      ],
+      "key": "dream",
+      "kinds": {
+        "benchmark-task": 88
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "DREAM challenges are benchmark competitions, not a catalogue of proven-unsolved conjectures.",
+        "Past challenge status means the competition is archived; it does not mean the scientific problem was solved.",
+        "Challenge-specific data access and reuse terms remain with the organizer; no data, statements or submissions are bundled.",
+        "The complete DREAM-tagged Sage registry is included when available. The separate DREAM website archive remains partial: its next archive page and WordPress API returned HTTP 403.",
+        "Registry rows and DREAM website appearances retain separate provenance and can describe the same challenge; this count is catalogue entries, not unique challenges. Upstream statuses can differ and are preserved."
+      ],
+      "name": "DREAM Challenges",
+      "observedAt": [],
+      "recordCount": 88,
+      "repositories": [],
+      "researchStatuses": {
+        "not-applicable": 88
+      },
+      "reuseModes": {
+        "metadata-only": 88
+      },
+      "revisions": [
+        "sha256:959a2e6cbdd1787a6111ac31babd8b28310a5172da69c1eabdf8920a5be665ac"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 27
+      },
+      "formalizationStages": {
+        "lean-statement": 27
+      },
+      "inputFiles": [
+        "data/imported/equational-theories.part-00001.jsonl.gz"
+      ],
+      "key": "equational-theories",
+      "kinds": {
+        "formalization-task": 27
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Imports every proven:false declaration from the pinned structured data/full_entries.json; no Cartesian product of equation pairs is generated.",
+        "Older frontend unknown-pair snapshots are not treated as current unresolved research questions.",
+        "Not proved in this Lean project does not imply globally open; these are formalization tasks with unknown research status.",
+        "All required in-repository Lean imports are copied unchanged; external dependencies remain pinned by lake-manifest.json."
+      ],
+      "name": "Equational Theories: unproved declarations",
+      "observedAt": [],
+      "recordCount": 27,
+      "repositories": [
+        "https://github.com/teorth/equational_theories"
+      ],
+      "researchStatuses": {
+        "unknown": 27
+      },
+      "reuseModes": {
+        "full-text": 27
+      },
+      "revisions": [
+        "02b063b67143a897f070803482691c820770501d"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 5,
+        "physics": 5
+      },
+      "formalizationStages": {
+        "not-applicable": 5
+      },
+      "inputFiles": [
+        "data/imported/formal-conjectures-physics-assets.part-00001.jsonl.gz"
+      ],
+      "key": "formal-conjectures-physics-assets",
+      "kinds": {
+        "formalization-task": 5
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Source status, dates, formalization suitability and publication flags are source observations, not independent verification.",
+        "Metadata-only records contain no full statements. Unknown reuse rights have not been inferred from repository code licences.",
+        "API-map paragraphs and source-file assets are not atomic proof targets. Source-file path links do not establish equivalence across revisions.",
+        "No Lean compilation, proof acceptance, scientific novelty decision or cross-catalogue mathematical-equivalence review was performed."
+      ],
+      "name": "Formal Conjectures physics source-file assets",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 5,
+      "repositories": [
+        "https://github.com/google-deepmind/formal-conjectures"
+      ],
+      "researchStatuses": {
+        "unknown": 5
+      },
+      "reuseModes": {
+        "full-text": 5
+      },
+      "revisions": [
+        "f606af160664c5a10952e9a957b100a1cd45bbeb"
+      ]
+    },
+    {
+      "disciplines": {
+        "economics": 18,
+        "mathematics": 18,
+        "statistics": 18
+      },
+      "formalizationStages": {
+        "informal-statement": 13,
+        "lean-statement": 5
+      },
+      "inputFiles": [
+        "data/imported/formal-mathfin.jsonl.gz"
+      ],
+      "key": "formal-mathfin",
+      "kinds": {
+        "research-question": 16,
+        "research-result": 2
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Counts derive from the pinned maintained JSON: 13 open, 3 resolution_reported, 2 solved. The source README's 14/2/2 summary is stale.",
+        "Three targets are stated in Lean; only MF-OP-016 among these has source mathematical status open. MF-OP-008 and MF-OP-017 have reported resolutions.",
+        "MF-OP-016's two partial-result declarations do not resolve its general research question.",
+        "Source review dates and older openness-evidence dates are retained separately from this retrieval date. Openness was not independently re-established.",
+        "Source referee verdicts, pinned statement hashes, missing definitions and proof claims are preserved but were not independently validated by compiling Lean.",
+        "Some questions ask for criteria or hypotheses rather than one proposition; their source not_a_proposition status remains explicit.",
+        "No cash prize is asserted for this source. These records concern academic mathematics, not personalised financial guidance."
+      ],
+      "name": "MathFin mathematical-finance research problems",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 18,
+      "repositories": [
+        "https://github.com/formal-applied-math/formal-mathfin"
+      ],
+      "researchStatuses": {
+        "claimed-solved": 3,
+        "open": 13,
+        "solved": 2
+      },
+      "reuseModes": {
+        "full-text": 18
+      },
+      "revisions": [
+        "9f1c0ab5814f8f4be3863c43c11e9cbebf645cc4"
+      ]
+    },
+    {
+      "disciplines": {
+        "earth-science": 23
+      },
+      "formalizationStages": {
+        "statement-needed": 23
+      },
+      "inputFiles": [
+        "data/imported/iahs23.part-00001.jsonl.gz"
+      ],
+      "key": "iahs23",
+      "kinds": {
+        "research-agenda": 23
+      },
+      "licenses": [
+        "CC-BY-NC-ND-4.0"
+      ],
+      "limitations": [
+        "Every numbered question in the cited edition is indexed; titles are short editorial topic labels, not the source question text.",
+        "Current solution status has not been re-reviewed since the agenda's publication; entries therefore normalize to unknown.",
+        "Full question text is linked rather than redistributed because its reuse rights are restricted or unspecified."
+      ],
+      "name": "IAHS: 23 Unsolved Problems in Hydrology",
+      "observedAt": [],
+      "recordCount": 23,
+      "repositories": [],
+      "researchStatuses": {
+        "unknown": 23
+      },
+      "reuseModes": {
+        "metadata-only": 23
+      },
+      "revisions": [
+        "sha256:59f812cac6d0e1b882cd590f42750524917d3eb8fbb62f0c6d64c0c697f26716"
+      ]
+    },
+    {
+      "disciplines": {
+        "physics": 49
+      },
+      "formalizationStages": {
+        "statement-needed": 49
+      },
+      "inputFiles": [
+        "data/imported/iqoqi.part-00001.jsonl.gz"
+      ],
+      "key": "iqoqi",
+      "kinds": {
+        "research-question": 49
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "Both open and solved tables are included with the original numbering and source-reported status.",
+        "No reuse licence was identified for the problem prose; only bibliographic metadata and links are included."
+      ],
+      "name": "IQOQI Open Quantum Problems",
+      "observedAt": [],
+      "recordCount": 49,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 29,
+        "solved": 20
+      },
+      "reuseModes": {
+        "metadata-only": 49
+      },
+      "revisions": [
+        "sha256:96b2208180cdbc44c5d10d3e4e586eb2a1d2673f4531b0d6fb2f16d1a63f3466"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 8,
+        "mathematics": 1067,
+        "physics": 4
+      },
+      "formalizationStages": {
+        "statement-needed": 1067
+      },
+      "inputFiles": [
+        "data/imported/jsp-awards.jsonl.gz"
+      ],
+      "key": "jsp-awards",
+      "kinds": {
+        "formalization-task": 293,
+        "research-question": 774
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Metadata-only import because the content licence scope does not explicitly enumerate problems/. Statements are linked, not copied.",
+        "Source-reported Open/Solved and Lean flags are not independent proof verification. Solved problems without Lean are formalization tasks.",
+        "Title-only matches are possible-duplicate relations, not merged equivalences. Explicit existing mappings are recorded separately.",
+        "Programme eligibility and payment remain unconfirmed per contribution; pilot activation metadata is prepared."
+      ],
+      "name": "The Justin Sun Prize problem bank",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 1067,
+      "repositories": [
+        "https://github.com/TheJustinSunPrize/awards"
+      ],
+      "researchStatuses": {
+        "open": 671,
+        "solved": 396
+      },
+      "reuseModes": {
+        "metadata-only": 1067
+      },
+      "revisions": [
+        "f6ef7124a8569d2549c2614c6cf64e8da9b32d5e"
+      ]
+    },
+    {
+      "disciplines": {
+        "astronomy": 160,
+        "mathematics": 160,
+        "physics": 160
+      },
+      "formalizationStages": {
+        "statement-needed": 160
+      },
+      "inputFiles": [
+        "data/imported/kerrproblems.part-00001.jsonl.gz"
+      ],
+      "key": "kerrproblems",
+      "kinds": {
+        "research-proposal": 100,
+        "research-question": 60
+      },
+      "licenses": [
+        "unspecified-content-license"
+      ],
+      "limitations": [
+        "Source status, dates, formalization suitability and publication flags are source observations, not independent verification.",
+        "Metadata-only records contain no full statements. Unknown reuse rights have not been inferred from repository code licences.",
+        "API-map paragraphs and source-file assets are not atomic proof targets. Source-file path links do not establish equivalence across revisions.",
+        "No Lean compilation, proof acceptance, scientific novelty decision or cross-catalogue mathematical-equivalence review was performed."
+      ],
+      "name": "Kerr Problems source observations",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 160,
+      "repositories": [
+        "https://github.com/kerrproblems/Kerrproblems"
+      ],
+      "researchStatuses": {
+        "open": 131,
+        "partially-solved": 21,
+        "solved": 1,
+        "unknown": 7
+      },
+      "reuseModes": {
+        "metadata-only": 160
+      },
+      "revisions": [
+        "329a52c526b68e9ee59bb550164cd4387d5f9205"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 24
+      },
+      "formalizationStages": {
+        "informal-statement": 22,
+        "statement-needed": 2
+      },
+      "inputFiles": [
+        "data/imported/kimberling.jsonl.gz"
+      ],
+      "key": "kimberling",
+      "kinds": {
+        "research-question": 24
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "No source-wide content reuse licence identified. Only numbered titles, factual status and reward metadata, references and original catalogue qualifications are retained; source statements, formulas and proofs remain linked.",
+        "The current author page separates solved/paid cases from remaining unresolved entries. These are source-reported statuses, not an independent literature audit. Reward policy is donations after 2025-01-01, not solver cash.",
+        "Counts are source sections or posts, not independently verified distinct unsolved questions; bundled parts and alternate formulations remain grouped.",
+        "No declaration has been compiled or admitted to automated proof dispatch.",
+        "No solver-cash prize link is assigned: the January 2025 policy makes new rewards donations to OEIS in the solver's name. Historical dollar amounts are retained only as source metadata."
+      ],
+      "name": "Clark Kimberling: Unsolved Problems and Rewards",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 24,
+      "repositories": [
+        "https://faculty.evansville.edu/ck6/integer/unsolved.html"
+      ],
+      "researchStatuses": {
+        "open": 10,
+        "solved": 14
+      },
+      "reuseModes": {
+        "metadata-only": 24
+      },
+      "revisions": [
+        "sha256:ae5894b8aba0ea004fd97f687e192de8b14015d337381cbfedf833beaffc0cb9"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 3,
+        "mathematics": 321,
+        "physics": 2
+      },
+      "formalizationStages": {
+        "lean-statement": 321
+      },
+      "inputFiles": [
+        "data/imported/lean-eval.jsonl.gz"
+      ],
+      "key": "lean-eval",
+      "kinds": {
+        "benchmark-task": 321
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Active, draft and archived are benchmark lifecycle states, not research-open statuses.",
+        "Research status is unknown unless an explicit source-evidence assessment is recorded. Formalisation benchmark membership and an informal-solution field do not establish accepted mathematics. The Hopf S6 target is claimed-solved because its manifest explicitly records an unaccepted claim.",
+        "The stored Lean modules and dependency pin were not compiled. Exact source target names are retained; namespace elaboration and comparator acceptance are not asserted."
+      ],
+      "name": "Lean Eval formalisation benchmark",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 321,
+      "repositories": [
+        "https://github.com/leanprover/lean-eval"
+      ],
+      "researchStatuses": {
+        "claimed-solved": 1,
+        "unknown": 320
+      },
+      "reuseModes": {
+        "full-text": 321
+      },
+      "revisions": [
+        "f03b744959aac50ab1dd8ee2d4dd4397df5d4e6f"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 5,
+        "economics": 5,
+        "mathematics": 950,
+        "physics": 13
+      },
+      "formalizationStages": {
+        "lean-statement": 1,
+        "statement-needed": 949
+      },
+      "inputFiles": [
+        "data/imported/lean-mathlib1000.jsonl.gz"
+      ],
+      "key": "lean-mathlib1000",
+      "kinds": {
+        "formalization-task": 950
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Only records without decl, decls or external proof url are imported; completed tracker entries are excluded.",
+        "These are known results, not open mathematical conjectures. Missing from this tracker does not establish absence of a formal proof worldwide.",
+        "Most entries supply only a title and Wikidata-style identifier. Exact hypotheses must be sourced and reviewed before conversion to Lean."
+      ],
+      "name": "Mathlib 1000+ formalisation tracker",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 950,
+      "repositories": [
+        "https://github.com/leanprover-community/mathlib4"
+      ],
+      "researchStatuses": {
+        "solved": 950
+      },
+      "reuseModes": {
+        "full-text": 950
+      },
+      "revisions": [
+        "02a839bc624a28155c9f37ede1e7945c955633f4"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 1,
+        "mathematics": 7,
+        "physics": 2
+      },
+      "formalizationStages": {
+        "lean-statement": 7
+      },
+      "inputFiles": [
+        "data/imported/lean-millennium.jsonl.gz"
+      ],
+      "key": "lean-millennium",
+      "kinds": {
+        "formalization-task": 7
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "These are formulation variants, not seven newly discovered research problems, and are never made automatic solver targets by this import.",
+        "Hodge and Yang-Mills have explicitly incomplete or invalid source statements; they require repair before proof work.",
+        "Riemann's mathematical solved status follows the 21 November 2026 Lean FRO/Mathlib announcement; Navier-Stokes is claimed-solved under Clay's evaluation. Upstream's stale open labels remain in sourceStatus.",
+        "No prize eligibility, award outcome, compilation or equivalence of the alternate formulations was independently established."
+      ],
+      "name": "Millennium Lean formulation variants",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 7,
+      "repositories": [
+        "https://github.com/lean-dojo/LeanMillenniumPrizeProblems"
+      ],
+      "researchStatuses": {
+        "claimed-solved": 1,
+        "open": 4,
+        "solved": 2
+      },
+      "reuseModes": {
+        "full-text": 7
+      },
+      "revisions": [
+        "603053dc267cf3efe422f438eb78098c0ececd6f"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 4
+      },
+      "formalizationStages": {
+        "not-applicable": 4
+      },
+      "inputFiles": [
+        "data/imported/lean-open-problems.jsonl.gz"
+      ],
+      "key": "lean-open-problems",
+      "kinds": {
+        "dataset-membership": 4
+      },
+      "licenses": [
+        "MIT AND Apache-2.0"
+      ],
+      "limitations": [
+        "Four dataset membership records describe 762 sample memberships. These are not counted as 762 new independent open problems.",
+        "Exact declaration-name matches establish related catalogue records, not semantic equivalence across different source pins or isolated-statement rewrites.",
+        "Historical category_at_pin labels, exclusions and IDs are retained. They do not override current primary research status.",
+        "The three personal-correspondence samples are not declared to originate in formal-conjectures; that dataset's FC pin is a proving-library dependency only."
+      ],
+      "name": "LeanOpenProblems benchmark memberships",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 4,
+      "repositories": [
+        "https://github.com/epoch-research/LeanOpenProblems"
+      ],
+      "researchStatuses": {
+        "unknown": 4
+      },
+      "reuseModes": {
+        "metadata-only": 4
+      },
+      "revisions": [
+        "6d71225ff2a3793a48d85b46c8c329d6046c473d"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 4,
+        "mathematics": 4
+      },
+      "formalizationStages": {
+        "lean-statement": 4
+      },
+      "inputFiles": [
+        "data/imported/lean-proximity.jsonl.gz"
+      ],
+      "key": "lean-proximity",
+      "kinds": {
+        "benchmark-task": 4
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Four parameterised Lean benchmark targets, not four solved theorems or four guaranteed cash prizes.",
+        "The benchmark source's independent-verifier registration and migration caveats are retained; current submission availability must be confirmed.",
+        "The scores concern a certified threshold in the specified Toy IOP and are not full-protocol security claims."
+      ],
+      "name": "Proximity Prize Lean benchmark targets",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 4,
+      "repositories": [
+        "https://github.com/proximity-prize/proximity-prize"
+      ],
+      "researchStatuses": {
+        "unknown": 4
+      },
+      "reuseModes": {
+        "full-text": 4
+      },
+      "revisions": [
+        "f01a44df3cf1e54bb84e554db9d77a2ce921150e"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 674,
+        "mathematics": 5663,
+        "physics": 164
+      },
+      "formalizationStages": {
+        "lean-statement": 5663
+      },
+      "inputFiles": [
+        "data/imported/lean-sorrydb.jsonl.gz"
+      ],
+      "key": "lean-sorrydb",
+      "kinds": {
+        "benchmark-task": 937,
+        "formalization-task": 4726
+      },
+      "licenses": [
+        "Apache-2.0 (catalogue); source project licenses vary"
+      ],
+      "limitations": [
+        "The pinned file contains 5,663 records from 78 repositories, although the upstream README describes this snapshot as 2,601; the actual JSON count is used.",
+        "SorryDB's January 2026 task snapshot is historical. These tasks may have since been completed, changed or withdrawn.",
+        "A sorry is not evidence of an unsolved mathematical question. Research status is unknown for every imported task.",
+        "Goal text and source snippets are omitted because each originating project has its own license. Some tasks belong to teaching or competition repositories and are labelled accordingly.",
+        "Formal-conjectures and other indexed projects overlap with native sources; task provenance is retained rather than claiming distinct new research questions."
+      ],
+      "name": "SorryDB pinned proof tasks",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 5663,
+      "repositories": [
+        "https://github.com/SorryDB/SorryDB"
+      ],
+      "researchStatuses": {
+        "unknown": 5663
+      },
+      "reuseModes": {
+        "metadata-only": 5663
+      },
+      "revisions": [
+        "74b3b63f8ba890d675f362924b21ac55db410383"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 4,
+        "mathematics": 118
+      },
+      "formalizationStages": {
+        "lean-statement": 118
+      },
+      "inputFiles": [
+        "data/imported/lpbench.part-00001.jsonl.gz"
+      ],
+      "key": "lpbench",
+      "kinds": {
+        "benchmark-task": 86,
+        "research-question": 32
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "Every database problem and its statement path is indexed; all open entries have a linked negation statement.",
+        "Open research, literature reproduction, and calibration tasks are distinguished. A sorry placeholder does not make a known theorem an open research problem.",
+        "No source-wide reuse licence was found; the exact Lean and informal statements are linked rather than copied.",
+        "The source keeps reference proofs and theorem-sandwich checks private. This import did not compile Lean, run Comparator, inspect hidden proofs, or independently check reported recent resolutions.",
+        "Some legacy informal summaries describe earlier targets; pinned current Lean statement links and the source's correction notes take priority."
+      ],
+      "name": "LPBench",
+      "observedAt": [],
+      "recordCount": 118,
+      "repositories": [
+        "https://github.com/lp-bench/lp-bench"
+      ],
+      "researchStatuses": {
+        "disproved": 3,
+        "open": 32,
+        "proved": 83
+      },
+      "reuseModes": {
+        "metadata-only": 118
+      },
+      "revisions": [
+        "4eb96eb41fa762e44f7015c328e27d5a9df99239"
+      ]
+    },
+    {
+      "disciplines": {
+        "machine-learning": 5,
+        "materials-science": 5,
+        "physics": 5
+      },
+      "formalizationStages": {
+        "informal-statement": 5
+      },
+      "inputFiles": [
+        "data/imported/matbench-discovery.part-00001.jsonl.gz"
+      ],
+      "key": "matbench-discovery",
+      "kinds": {
+        "benchmark-task": 5
+      },
+      "licenses": [
+        "MIT"
+      ],
+      "limitations": [
+        "All modelling task families are included; the Combined Performance Score is excluded because it aggregates other tasks.",
+        "Reference-computation agreement is a benchmark result, not experimental confirmation of materials synthesis.",
+        "Model submissions, per-structure evaluation rows, and reference datasets are not separate open problems."
+      ],
+      "name": "Matbench Discovery",
+      "observedAt": [],
+      "recordCount": 5,
+      "repositories": [
+        "https://github.com/janosh/matbench-discovery"
+      ],
+      "researchStatuses": {
+        "not-applicable": 5
+      },
+      "reuseModes": {
+        "full-text": 5
+      },
+      "revisions": [
+        "0122e13d429aa8986ae23ba7b3fc93ba4cf06597"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 1065,
+        "mathematics": 1065
+      },
+      "formalizationStages": {
+        "statement-needed": 1065
+      },
+      "inputFiles": [
+        "data/imported/miplib2017.part-00001.jsonl.gz",
+        "data/imported/miplib2017.part-00002.jsonl.gz"
+      ],
+      "key": "miplib2017",
+      "kinds": {
+        "benchmark-task": 1065
+      },
+      "licenses": [
+        "per-instance terms"
+      ],
+      "limitations": [
+        "All collection instances are indexed, including easy and hard instances; this is not an open-conjecture list.",
+        "Only the source's 'open' difficulty category maps to open; easy/hard do not independently establish a research solution status.",
+        "Instance licences vary. Only instance identifiers, numerical metadata, submitters and links are redistributed.",
+        "Large instance files and best-known solutions are available from the upstream download page, not bundled here."
+      ],
+      "name": "MIPLIB 2017",
+      "observedAt": [],
+      "recordCount": 1065,
+      "repositories": [],
+      "researchStatuses": {
+        "not-applicable": 295,
+        "unknown": 770
+      },
+      "reuseModes": {
+        "metadata-only": 1065
+      },
+      "revisions": [
+        "sha256:adec540937a7f6292a15eb3c4bdb637e859eebb3506bc0aac42a257f9b34d18e"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 4,
+        "mathematics": 23,
+        "physics": 1
+      },
+      "formalizationStages": {
+        "informal-statement": 19,
+        "lean-statement": 4
+      },
+      "inputFiles": [
+        "data/extra2.json"
+      ],
+      "key": "native-ai-science-tracker",
+      "kinds": {
+        "research-question": 23
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "AI Science Tracker (Marcello Pichini)",
+      "observedAt": [],
+      "recordCount": 23,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 23
+      },
+      "reuseModes": {
+        "original-summary": 23
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "mathematics": 3368,
+        "physics": 64
+      },
+      "formalizationStages": {
+        "informal-statement": 3223,
+        "lean-statement": 145
+      },
+      "inputFiles": [
+        "data/extra2.json"
+      ],
+      "key": "native-arxiv",
+      "kinds": {
+        "formalization-task": 64,
+        "research-question": 3304
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "arXiv abstracts (not formalized)",
+      "observedAt": [],
+      "recordCount": 3368,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 3304,
+        "settled": 64
+      },
+      "reuseModes": {
+        "metadata-only": 3368
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "mathematics": 11
+      },
+      "formalizationStages": {
+        "informal-statement": 9,
+        "lean-statement": 2
+      },
+      "inputFiles": [
+        "data/extra2.json"
+      ],
+      "key": "native-burdzy",
+      "kinds": {
+        "research-question": 11
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Open problems of Krzysztof Burdzy",
+      "observedAt": [],
+      "recordCount": 11,
+      "repositories": [],
+      "researchStatuses": {
+        "claimed-solved": 1,
+        "open": 10
+      },
+      "reuseModes": {
+        "original-summary": 11
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "mathematics": 116
+      },
+      "formalizationStages": {
+        "lean-statement": 92,
+        "statement-needed": 24
+      },
+      "inputFiles": [
+        "data/extra.json"
+      ],
+      "key": "native-erdos-problems",
+      "kinds": {
+        "formalization-task": 17,
+        "research-question": 99
+      },
+      "licenses": [
+        "Metadata from teorth/erdosproblems; statement on erdosproblems.com"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Erdős Problems (not formalized)",
+      "observedAt": [],
+      "recordCount": 116,
+      "repositories": [],
+      "researchStatuses": {
+        "claimed-solved": 15,
+        "open": 85,
+        "settled": 16
+      },
+      "reuseModes": {
+        "metadata-only": 116
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "computer-science": 84,
+        "economics": 10,
+        "mathematics": 3925,
+        "physics": 59
+      },
+      "formalizationStages": {
+        "lean-statement": 3925
+      },
+      "inputFiles": [
+        "data/catalog.json"
+      ],
+      "key": "native-formal-conjectures",
+      "kinds": {
+        "exercise": 80,
+        "formalization-task": 2123,
+        "research-question": 1722
+      },
+      "licenses": [
+        "Apache-2.0 (statements from formal-conjectures)"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Formal Conjectures",
+      "observedAt": [],
+      "recordCount": 3925,
+      "repositories": [
+        "https://github.com/google-deepmind/formal-conjectures"
+      ],
+      "researchStatuses": {
+        "claimed-solved": 30,
+        "disproved": 3,
+        "not-applicable": 80,
+        "open": 1697,
+        "proved": 3,
+        "settled": 284,
+        "solved": 1828
+      },
+      "reuseModes": {
+        "full-text": 3925
+      },
+      "revisions": [
+        "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 3
+      },
+      "formalizationStages": {
+        "lean-statement": 3
+      },
+      "inputFiles": [
+        "data/extra2.json"
+      ],
+      "key": "native-gillibert",
+      "kinds": {
+        "research-question": 3
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Conjectures of Luc Gillibert",
+      "observedAt": [],
+      "recordCount": 3,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 3
+      },
+      "reuseModes": {
+        "original-summary": 3
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "computer-science": 7,
+        "mathematics": 7
+      },
+      "formalizationStages": {
+        "informal-statement": 1,
+        "lean-statement": 6
+      },
+      "inputFiles": [
+        "data/extra2.json"
+      ],
+      "key": "native-information-theory",
+      "kinds": {
+        "formalization-task": 1,
+        "research-question": 6
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Open problems in information theory (gokhanmergen)",
+      "observedAt": [],
+      "recordCount": 7,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 6,
+        "settled": 1
+      },
+      "reuseModes": {
+        "original-summary": 7
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "mathematics": 2
+      },
+      "formalizationStages": {
+        "lean-statement": 2
+      },
+      "inputFiles": [
+        "data/extra2.json"
+      ],
+      "key": "native-literature",
+      "kinds": {
+        "research-question": 2
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Literature (not formalized)",
+      "observedAt": [],
+      "recordCount": 2,
+      "repositories": [],
+      "researchStatuses": {
+        "claimed-solved": 1,
+        "open": 1
+      },
+      "reuseModes": {
+        "original-summary": 2
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "economics": 3,
+        "mathematics": 395
+      },
+      "formalizationStages": {
+        "informal-statement": 51,
+        "lean-statement": 179,
+        "statement-needed": 165
+      },
+      "inputFiles": [
+        "data/extra2.json"
+      ],
+      "key": "native-math-stackexchange",
+      "kinds": {
+        "formalization-task": 47,
+        "research-question": 348
+      },
+      "licenses": [
+        "Question text by its Mathematics Stack Exchange author, CC BY-SA (4.0 after 2018-05-02, 3.0 before); see the link"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Mathematics Stack Exchange (not formalized)",
+      "observedAt": [],
+      "recordCount": 395,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 348,
+        "settled": 47
+      },
+      "reuseModes": {
+        "full-text": 395
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "computer-science": 566,
+        "mathematics": 35783
+      },
+      "formalizationStages": {
+        "informal-statement": 34517,
+        "lean-statement": 1057,
+        "statement-needed": 209
+      },
+      "inputFiles": [
+        "data/extra2.json",
+        "data/extra3.json.gz"
+      ],
+      "key": "native-mathoverflow",
+      "kinds": {
+        "formalization-task": 338,
+        "research-question": 35445
+      },
+      "licenses": [
+        "Question on MathOverflow (CC BY-SA); text on the linked page",
+        "Question text by its MathOverflow author, CC BY-SA (4.0 after 2018-05-02, 3.0 before); see the link"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "MathOverflow (not formalized)",
+      "observedAt": [],
+      "recordCount": 35783,
+      "repositories": [],
+      "researchStatuses": {
+        "claimed-solved": 2,
+        "open": 297,
+        "settled": 338,
+        "unknown": 35146
+      },
+      "reuseModes": {
+        "full-text": 35783
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "mathematics": 18452
+      },
+      "formalizationStages": {
+        "informal-statement": 10396,
+        "lean-statement": 8056
+      },
+      "inputFiles": [
+        "data/extra2.json"
+      ],
+      "key": "native-oeis",
+      "kinds": {
+        "formalization-task": 3017,
+        "research-question": 15435
+      },
+      "licenses": [
+        "Text: OEIS Foundation, CC BY-SA 4.0"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "OEIS conjectures (not formalized)",
+      "observedAt": [],
+      "recordCount": 18452,
+      "repositories": [],
+      "researchStatuses": {
+        "claimed-solved": 24,
+        "open": 15417,
+        "settled": 3010,
+        "solved": 1
+      },
+      "reuseModes": {
+        "full-text": 18452
+      },
+      "revisions": [
+        "be2f360122f661bddebad22b15440935d21ac598"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 10,
+        "mathematics": 316
+      },
+      "formalizationStages": {
+        "lean-statement": 284,
+        "statement-needed": 32
+      },
+      "inputFiles": [
+        "data/extra.json"
+      ],
+      "key": "native-open-problem-garden",
+      "kinds": {
+        "formalization-task": 61,
+        "research-question": 255
+      },
+      "licenses": [
+        "Metadata from Open Problem Garden; statement on the linked page"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Open Problem Garden",
+      "observedAt": [],
+      "recordCount": 316,
+      "repositories": [],
+      "researchStatuses": {
+        "claimed-solved": 2,
+        "open": 253,
+        "settled": 61
+      },
+      "reuseModes": {
+        "metadata-only": 316
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "computer-science": 15,
+        "mathematics": 60,
+        "physics": 1
+      },
+      "formalizationStages": {
+        "informal-statement": 23,
+        "lean-statement": 37
+      },
+      "inputFiles": [
+        "data/extra2.json"
+      ],
+      "key": "native-wikipedia",
+      "kinds": {
+        "formalization-task": 3,
+        "research-question": 57
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Wikipedia (not formalized)",
+      "observedAt": [],
+      "recordCount": 60,
+      "repositories": [],
+      "researchStatuses": {
+        "claimed-solved": 9,
+        "open": 48,
+        "settled": 3
+      },
+      "reuseModes": {
+        "original-summary": 60
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "computer-science": 2,
+        "economics": 9,
+        "mathematics": 327
+      },
+      "formalizationStages": {
+        "informal-statement": 87,
+        "lean-statement": 195,
+        "statement-needed": 45
+      },
+      "inputFiles": [
+        "data/extra.json"
+      ],
+      "key": "native-wikipedia-list",
+      "kinds": {
+        "formalization-task": 15,
+        "research-question": 312
+      },
+      "licenses": [
+        "Text: Wikipedia, CC BY-SA 4.0"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Wikipedia list (not formalized)",
+      "observedAt": [],
+      "recordCount": 327,
+      "repositories": [],
+      "researchStatuses": {
+        "claimed-solved": 30,
+        "open": 283,
+        "settled": 10,
+        "solved": 4
+      },
+      "reuseModes": {
+        "full-text": 327
+      },
+      "revisions": []
+    },
+    {
+      "disciplines": {
+        "computer-science": 14,
+        "mathematics": 218
+      },
+      "formalizationStages": {
+        "lean-statement": 125,
+        "statement-needed": 93
+      },
+      "inputFiles": [
+        "data/imported/nla.part-00001.jsonl.gz"
+      ],
+      "key": "nla",
+      "kinds": {
+        "research-question": 218
+      },
+      "licenses": [
+        "Apache-2.0",
+        "unspecified"
+      ],
+      "limitations": [
+        "All permanent IDs in problem_ids.json are included, including solved and claimed-solved targets; proof-audit copies are not counted as new problems.",
+        "Original README and TeX prose has no blanket reuse licence and is linked. Complete Lean challenge files are copied only when their project declares Apache-2.0 and carries its matching licence text.",
+        "Source labels such as Lean verified describe upstream evidence. This importer did not execute Lean, Comparator, numerical checks or upstream scripts, and did not independently certify source-to-theorem correspondence.",
+        "A formal statement definition does not prove the question. Challenge files deliberately contain proof placeholders, while proof and definition context is linked separately.",
+        "Lean-verified resolutions can be affirmative or counterexamples; their normalized research status is solved rather than automatically asserting the original conjecture true.",
+        "Immutable external Lean links are retained as context. Dependencies, large proof archives and duplicated verification snapshots remain upstream."
+      ],
+      "name": "Open Problems in Numerical Linear Algebra",
+      "observedAt": [],
+      "recordCount": 218,
+      "repositories": [
+        "https://github.com/ajt60gaibb/OpenProblemsInNLA"
+      ],
+      "researchStatuses": {
+        "claimed-solved": 7,
+        "open": 22,
+        "partially-solved": 56,
+        "solved": 133
+      },
+      "reuseModes": {
+        "full-text": 72,
+        "metadata-only": 146
+      },
+      "revisions": [
+        "3de4136c98c213ce2ee322256b305e85d37c1d92"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 40,
+        "mathematics": 40
+      },
+      "formalizationStages": {
+        "statement-needed": 40
+      },
+      "inputFiles": [
+        "data/imported/nsucrypto.part-00001.jsonl.gz"
+      ],
+      "key": "nsucrypto",
+      "kinds": {
+        "research-question": 40
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "The entire unsolved-problem history is indexed, including subsequently solved and partially solved entries.",
+        "Statuses are organizer-reported. Problem statements and solution articles retain their source rights and are linked only."
+      ],
+      "name": "NSUCRYPTO Unsolved Problems",
+      "observedAt": [],
+      "recordCount": 40,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 25,
+        "partially-solved": 6,
+        "solved": 9
+      },
+      "reuseModes": {
+        "metadata-only": 40
+      },
+      "revisions": [
+        "sha256:39ac5108a1105dd5537146adaf005750ef8003187bc9657f4b2b6b1b65fd2582"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 209
+      },
+      "formalizationStages": {
+        "lean-statement": 9,
+        "statement-needed": 200
+      },
+      "inputFiles": [
+        "data/imported/open-conjecture-formalizations.part-00001.jsonl.gz"
+      ],
+      "key": "open-conjecture-formalizations",
+      "kinds": {
+        "research-question": 209
+      },
+      "licenses": [
+        "MIT",
+        "MIT repository; Wikipedia-derived index metadata"
+      ],
+      "limitations": [
+        "All entries in the seven subject indexes and the proved/disproved lists are retained; historical background essays are not counted as research problems.",
+        "The index describes itself as transcribed from Wikipedia. Only names, links and factual index metadata are copied unless a native MIT Lean target is present.",
+        "Twelve linked submodule projects retain exact gitlink revisions; their code is linked, not copied or independently checked.",
+        "Native conjectures with sorry are statements, not verified proofs; source-reported open and settled statuses can be outdated."
+      ],
+      "name": "Open Conjecture Formalizations",
+      "observedAt": [],
+      "recordCount": 209,
+      "repositories": [
+        "https://github.com/SamuelSchlesinger/open-conjecture-formalizations"
+      ],
+      "researchStatuses": {
+        "disproved": 23,
+        "open": 128,
+        "proved": 58
+      },
+      "reuseModes": {
+        "full-text": 9,
+        "metadata-only": 200
+      },
+      "revisions": [
+        "e280a898a462a73f740b6bf0b70050c944bc7ca1"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 1,
+        "mathematics": 12
+      },
+      "formalizationStages": {
+        "lean-statement": 12
+      },
+      "inputFiles": [
+        "data/imported/open-problems-lab.part-00001.jsonl.gz"
+      ],
+      "key": "open-problems-lab",
+      "kinds": {
+        "research-question": 12
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Twelve source-indexed research questions; supporting lemmas and computational outputs are context, not additional problem records.",
+        "Source compilation and progress claims are preserved through links and are not independent verification.",
+        "The W(2,7) record exposes the source's partial-progress target with selected-statements scope."
+      ],
+      "name": "Open Problems Lab",
+      "observedAt": [],
+      "recordCount": 12,
+      "repositories": [
+        "https://github.com/BrettKnox/open-problems-lab"
+      ],
+      "researchStatuses": {
+        "open": 12
+      },
+      "reuseModes": {
+        "full-text": 12
+      },
+      "revisions": [
+        "04ef51fe64bbdd85a40c7105cf0ea46a3bee80af"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 43,
+        "mathematics": 375,
+        "physics": 54,
+        "statistics": 29
+      },
+      "formalizationStages": {
+        "informal-statement": 375
+      },
+      "inputFiles": [
+        "data/imported/openai-math.part-00001.jsonl.gz",
+        "data/imported/openai-math.part-00002.jsonl.gz",
+        "data/imported/openai-math.part-00003.jsonl.gz",
+        "data/imported/openai-math.part-00004.jsonl.gz"
+      ],
+      "key": "openai-math",
+      "kinds": {
+        "research-question": 375
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Solved is the source-presented result category; upstream review is unchecked, and this import independently verifies no mathematical claim or proof.",
+        "One catalogue record represents a documented result family. Every manuscript is retained inside its family; helper lemmas are not counted as independent research problems.",
+        "A family scope document or a listed formalized manuscript does not establish that the entire family or every manuscript is formalized.",
+        "The formalization YAML still cites two historical manuscripts absent from the current manuscript map; their exact references remain in the manifest and full source rather than being conflated with revised manuscripts.",
+        "One historical main-result target is not linked by the current family scope documents. Its complete configuration, statement and source module are retained separately without implying that it proves a current family headline.",
+        "Comparator challenge modules can contain deliberate sorry placeholders. Separate source solution modules, permitted-axiom configurations and exact scope descriptions are preserved.",
+        "The complete Lean library and its module context are pinned by a Git submodule; the local corpus copies selected documented source files without executing builds or upstream hooks."
+      ],
+      "name": "OpenAI Mathematics Results",
+      "observedAt": [],
+      "recordCount": 375,
+      "repositories": [
+        "https://github.com/openai/math"
+      ],
+      "researchStatuses": {
+        "solved": 375
+      },
+      "reuseModes": {
+        "full-text": 375
+      },
+      "revisions": [
+        "3344da59991ed94f9ba711217b29c1d760badfa6"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 761,
+        "physics": 59
+      },
+      "formalizationStages": {
+        "informal-statement": 730,
+        "statement-needed": 31
+      },
+      "inputFiles": [
+        "data/imported/openai-math-manuscripts.part-00001.jsonl.gz"
+      ],
+      "key": "openai-math-manuscripts",
+      "kinds": {
+        "research-result": 761
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Counts refer to manuscripts and families, not distinct independently solved problems.",
+        "Source claims and linked Lean artifacts remain unverified here; source review status is unchecked.",
+        "Family-level Lean coverage may be partial or weaker than a manuscript; direct formalization-catalogue membership is preserved separately.",
+        "Withdrawn and superseded source artifacts remain identifiable and are excluded from active publication counts."
+      ],
+      "name": "OpenAI mathematics research results",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 761,
+      "repositories": [
+        "https://github.com/openai/math"
+      ],
+      "researchStatuses": {
+        "archived": 31,
+        "claimed-solved": 730
+      },
+      "reuseModes": {
+        "full-text": 761
+      },
+      "revisions": [
+        "3344da59991ed94f9ba711217b29c1d760badfa6"
+      ]
+    },
+    {
+      "disciplines": {
+        "astronomy": 5,
+        "biology": 36,
+        "chemistry": 3,
+        "computer-science": 285,
+        "earth-science": 4,
+        "economics": 26,
+        "machine-learning": 70,
+        "mathematics": 11349,
+        "physics": 339,
+        "statistics": 34
+      },
+      "formalizationStages": {
+        "statement-needed": 12151
+      },
+      "inputFiles": [
+        "data/imported/openfrontiers.part-00001.jsonl.gz",
+        "data/imported/openfrontiers.part-00002.jsonl.gz",
+        "data/imported/openfrontiers.part-00003.jsonl.gz",
+        "data/imported/openfrontiers.part-00004.jsonl.gz",
+        "data/imported/openfrontiers.part-00005.jsonl.gz",
+        "data/imported/openfrontiers.part-00006.jsonl.gz",
+        "data/imported/openfrontiers.part-00007.jsonl.gz",
+        "data/imported/openfrontiers.part-00008.jsonl.gz",
+        "data/imported/openfrontiers.part-00009.jsonl.gz",
+        "data/imported/openfrontiers.part-00010.jsonl.gz",
+        "data/imported/openfrontiers.part-00011.jsonl.gz",
+        "data/imported/openfrontiers.part-00012.jsonl.gz",
+        "data/imported/openfrontiers.part-00013.jsonl.gz"
+      ],
+      "key": "openfrontiers",
+      "kinds": {
+        "research-question": 12151
+      },
+      "licenses": [
+        "mixed-source terms"
+      ],
+      "limitations": [
+        "All API catalogue pages are imported, including solved, withdrawn and unassessed entries.",
+        "Source rights are mixed. Statements, teasers, submissions and discussion text are not redistributed.",
+        "The same mathematical question can occur in other imported catalogues; each provenance is retained rather than fuzzy-merged.",
+        "OpenFrontiers source statuses and prize metadata are imported claims, not independent verification."
+      ],
+      "name": "OpenFrontiers",
+      "observedAt": [],
+      "recordCount": 12151,
+      "repositories": [],
+      "researchStatuses": {
+        "archived": 1,
+        "open": 6162,
+        "partially-solved": 354,
+        "solved": 41,
+        "unknown": 5593
+      },
+      "reuseModes": {
+        "metadata-only": 12151
+      },
+      "revisions": [
+        "sha256:70db89fc1a02b72595a577f6f9d6a34f4e85f4527a8d0d14cef47af52e768c91"
+      ]
+    },
+    {
+      "disciplines": {
+        "biology": 14,
+        "machine-learning": 14
+      },
+      "formalizationStages": {
+        "informal-statement": 13,
+        "statement-needed": 1
+      },
+      "inputFiles": [
+        "data/imported/openproblems-bio.part-00001.jsonl.gz"
+      ],
+      "key": "openproblems-bio",
+      "kinds": {
+        "benchmark-task": 14
+      },
+      "licenses": [
+        "MIT",
+        "unspecified"
+      ],
+      "limitations": [
+        "Release snapshots are grouped into task families; all release paths, including distinct cell-communication subtasks, are preserved.",
+        "These are computational benchmarks, not claims that the underlying scientific questions are unsolved.",
+        "Development tasks can contain placeholder descriptions; they are candidates, not production benchmarks.",
+        "One legacy task has no explicit licence in its task metadata; its statement is not redistributed.",
+        "Datasets, methods, scores, and private or controlled-access biological data are linked rather than bundled."
+      ],
+      "name": "OpenProblems in Single-Cell Analysis",
+      "observedAt": [],
+      "recordCount": 14,
+      "repositories": [
+        "https://github.com/openproblems-bio/results"
+      ],
+      "researchStatuses": {
+        "not-applicable": 14
+      },
+      "reuseModes": {
+        "full-text": 13,
+        "metadata-only": 1
+      },
+      "revisions": [
+        "dbf9aaf75cd4beb26f14f273c9e83056c7b3dce5"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 77,
+        "physics": 325
+      },
+      "formalizationStages": {
+        "informal-statement": 325
+      },
+      "inputFiles": [
+        "data/imported/oqp.part-00001.jsonl.gz",
+        "data/imported/oqp.part-00002.jsonl.gz"
+      ],
+      "key": "oqp",
+      "kinds": {
+        "research-proposal": 83,
+        "research-question": 242
+      },
+      "licenses": [
+        "CC-BY-4.0"
+      ],
+      "limitations": [
+        "Research statuses, claimed resolutions, and linked Lean proofs are source assertions, not independent verification.",
+        "Archived entries and withdrawn proposals are retained with archived status; AI proposals remain research-proposal records.",
+        "Static literal parsing rejects executable JavaScript; no upstream module or proof build runs."
+      ],
+      "name": "Open Quantum Problems",
+      "observedAt": [],
+      "recordCount": 325,
+      "repositories": [
+        "https://github.com/jpbruneton/open_quantum_problems"
+      ],
+      "researchStatuses": {
+        "archived": 19,
+        "candidate": 74,
+        "claimed-solved": 37,
+        "open": 94,
+        "partially-solved": 101
+      },
+      "reuseModes": {
+        "full-text": 325
+      },
+      "revisions": [
+        "13558d92e57c3743ce3ac5423ba015a6b1bb05c0"
+      ]
+    },
+    {
+      "disciplines": {
+        "physics": 84
+      },
+      "formalizationStages": {
+        "statement-needed": 84
+      },
+      "inputFiles": [
+        "data/imported/physics-open-problems.part-00001.jsonl.gz"
+      ],
+      "key": "physics-open-problems",
+      "kinds": {
+        "research-question": 84
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "Metadata and links only because no content redistribution license was found.",
+        "The upstream open-status assessment is explicitly provisional and dated 20–21 July 2026."
+      ],
+      "name": "Physics Open Problems",
+      "observedAt": [],
+      "recordCount": 84,
+      "repositories": [
+        "https://github.com/jgmcm/problems"
+      ],
+      "researchStatuses": {
+        "open": 84
+      },
+      "reuseModes": {
+        "metadata-only": 84
+      },
+      "revisions": [
+        "6eea3514ab25dc2c3f19bc7bebbd80aef7066ce4"
+      ]
+    },
+    {
+      "disciplines": {
+        "physics": 216
+      },
+      "formalizationStages": {
+        "informal-statement": 216
+      },
+      "inputFiles": [
+        "data/imported/physlib.part-00001.jsonl.gz"
+      ],
+      "key": "physlib",
+      "kinds": {
+        "formalization-task": 216
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Formalization/library tasks are not classified as novel open scientific questions; researchStatus is unknown.",
+        "Static scan of explicit TODO, informal, semiformal, and sorry/admit declaration markers; no Lean compiler or upstream generator was executed.",
+        "The scan does not infer missing proofs through transitive dependencies and may include library maintenance tasks. Source links are pinned to the imported commit."
+      ],
+      "name": "Physlib formalization tasks",
+      "observedAt": [],
+      "recordCount": 216,
+      "repositories": [
+        "https://github.com/leanprover-community/physlib"
+      ],
+      "researchStatuses": {
+        "unknown": 216
+      },
+      "reuseModes": {
+        "full-text": 216
+      },
+      "revisions": [
+        "044fec03c76fa14d51aa542517618eeb2151d4e4"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 92,
+        "physics": 92
+      },
+      "formalizationStages": {
+        "informal-statement": 92
+      },
+      "inputFiles": [
+        "data/imported/physlib-api-maps.part-00001.jsonl.gz"
+      ],
+      "key": "physlib-api-maps",
+      "kinds": {
+        "formalization-task": 92
+      },
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "limitations": [
+        "Source status, dates, formalization suitability and publication flags are source observations, not independent verification.",
+        "Metadata-only records contain no full statements. Unknown reuse rights have not been inferred from repository code licences.",
+        "API-map paragraphs and source-file assets are not atomic proof targets. Source-file path links do not establish equivalence across revisions.",
+        "No Lean compilation, proof acceptance, scientific novelty decision or cross-catalogue mathematical-equivalence review was performed."
+      ],
+      "name": "Physlib API-map gap candidates",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 92,
+      "repositories": [
+        "https://github.com/leanprover-community/physlib"
+      ],
+      "researchStatuses": {
+        "unknown": 92
+      },
+      "reuseModes": {
+        "full-text": 92
+      },
+      "revisions": [
+        "044fec03c76fa14d51aa542517618eeb2151d4e4"
+      ]
+    },
+    {
+      "disciplines": {
+        "biology": 100
+      },
+      "formalizationStages": {
+        "statement-needed": 100
+      },
+      "inputFiles": [
+        "data/imported/plant100.part-00001.jsonl.gz"
+      ],
+      "key": "plant100",
+      "kinds": {
+        "research-agenda": 100
+      },
+      "licenses": [
+        "publisher terms; no open reuse licence identified"
+      ],
+      "limitations": [
+        "Every numbered question in the cited edition is indexed; titles are short editorial topic labels, not the source question text.",
+        "Current solution status has not been re-reviewed since the agenda's publication; entries therefore normalize to unknown.",
+        "Full question text is linked rather than redistributed because its reuse rights are restricted or unspecified."
+      ],
+      "name": "100 Questions Facing Plant Science (2023)",
+      "observedAt": [],
+      "recordCount": 100,
+      "repositories": [],
+      "researchStatuses": {
+        "unknown": 100
+      },
+      "reuseModes": {
+        "metadata-only": 100
+      },
+      "revisions": [
+        "sha256:15df35b400b7a77890ce94b911f779fccf16141c30aa81cf5f9ab9324ac10076"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 13,
+        "physics": 13
+      },
+      "formalizationStages": {
+        "statement-needed": 13
+      },
+      "inputFiles": [
+        "data/imported/princeton-mathphys.part-00001.jsonl.gz"
+      ],
+      "key": "princeton-mathphys",
+      "kinds": {
+        "research-agenda": 13
+      },
+      "licenses": [
+        "unspecified-content-license"
+      ],
+      "limitations": [
+        "Source status, dates, formalization suitability and publication flags are source observations, not independent verification.",
+        "Metadata-only records contain no full statements. Unknown reuse rights have not been inferred from repository code licences.",
+        "API-map paragraphs and source-file assets are not atomic proof targets. Source-file path links do not establish equivalence across revisions.",
+        "No Lean compilation, proof acceptance, scientific novelty decision or cross-catalogue mathematical-equivalence review was performed."
+      ],
+      "name": "Princeton Open Problems in Mathematical Physics: historical topics",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 13,
+      "repositories": [],
+      "researchStatuses": {
+        "partially-solved": 1,
+        "solved": 1,
+        "unknown": 11
+      },
+      "reuseModes": {
+        "metadata-only": 13
+      },
+      "revisions": [
+        "metadata-snapshot-sha256:2279707db9ebb5bb224085e7019059cbe8739446b12b0b11c6e210229e2d5667"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 10,
+        "engineering": 1,
+        "mathematics": 43,
+        "physics": 1
+      },
+      "formalizationStages": {
+        "informal-statement": 16,
+        "statement-needed": 29
+      },
+      "inputFiles": [
+        "data/imported/prize-problems.jsonl.gz"
+      ],
+      "key": "prize-problems",
+      "kinds": {
+        "benchmark-task": 1,
+        "computational-challenge": 4,
+        "research-question": 40
+      },
+      "licenses": [
+        "Apache-2.0",
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Short original summaries and primary-source factual metadata; this is not an exhaustive list of global prizes.",
+        "Open, claimed, closed, paused and unconfirmed rewards are separate. Currency amounts are not converted or summed.",
+        "Offer conditions are summaries; canonical sponsor terms control. No mathematical proof or prize claim was submitted."
+      ],
+      "name": "Primary-source prize problems",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 45,
+      "repositories": [
+        "https://github.com/teorth/erdosproblems"
+      ],
+      "researchStatuses": {
+        "independent": 1,
+        "not-applicable": 1,
+        "open": 14,
+        "solved": 27,
+        "unknown": 2
+      },
+      "reuseModes": {
+        "metadata-only": 29,
+        "original-summary": 16
+      },
+      "revisions": [
+        "3d9fd1caec27bb400ff4a92a513a29965bd99695",
+        "primary-pages-2026-11-28"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 93,
+        "physics": 217
+      },
+      "formalizationStages": {
+        "statement-needed": 217
+      },
+      "inputFiles": [
+        "data/imported/qiqcop.part-00001.jsonl.gz"
+      ],
+      "key": "qiqcop",
+      "kinds": {
+        "research-question": 217
+      },
+      "licenses": [
+        "mixed; earlier content permissions unconfirmed"
+      ],
+      "limitations": [
+        "Metadata and links only: the upstream grant explicitly excludes earlier contributed research text unless permission is confirmed for the exact revision.",
+        "Solved/Unsolved is a maintainer catalogue designation; upstream does not certify proofs and this import does not verify results."
+      ],
+      "name": "QIQCOP Zoo",
+      "observedAt": [],
+      "recordCount": 217,
+      "repositories": [
+        "https://github.com/Naixu-Guo/quantum-open-problems"
+      ],
+      "researchStatuses": {
+        "open": 179,
+        "solved": 38
+      },
+      "reuseModes": {
+        "metadata-only": 217
+      },
+      "revisions": [
+        "6da6b3bed1dfef797f26b6899ba483a3e0a06a05"
+      ]
+    },
+    {
+      "disciplines": {
+        "astronomy": 35,
+        "biology": 32,
+        "computer-science": 58,
+        "earth-science": 15,
+        "engineering": 1,
+        "mathematics": 143,
+        "medicine": 32,
+        "physics": 36
+      },
+      "formalizationStages": {
+        "statement-needed": 284
+      },
+      "inputFiles": [
+        "data/imported/shoal.part-00001.jsonl.gz"
+      ],
+      "key": "shoal",
+      "kinds": {
+        "benchmark-task": 16,
+        "research-agenda": 41,
+        "research-question": 227
+      },
+      "licenses": [
+        "mixed or unspecified source terms"
+      ],
+      "limitations": [
+        "All paginated problem listings are indexed. The search API is not used because its pagination repeated the first 100 entries.",
+        "Source-reported progress and checked-instance counts do not mark the imported record verified or its research problem solved.",
+        "Problem descriptions, files, agent instructions and repository contents retain their own rights and are linked only.",
+        "Broad source domains can map to two catalogue disciplines; the original domain is retained for review."
+      ],
+      "name": "Shoal",
+      "observedAt": [],
+      "recordCount": 284,
+      "repositories": [],
+      "researchStatuses": {
+        "not-applicable": 4,
+        "open": 252,
+        "partially-solved": 3,
+        "unknown": 25
+      },
+      "reuseModes": {
+        "metadata-only": 284
+      },
+      "revisions": [
+        "sha256:6ea121830dd06c8b033497bb53ae5f3904295c3fea2ce587215e597ffef0c6cb"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 8
+      },
+      "formalizationStages": {
+        "informal-statement": 8
+      },
+      "inputFiles": [
+        "data/imported/standard-a3nm.jsonl.gz"
+      ],
+      "key": "standard-a3nm",
+      "kinds": {
+        "research-question": 8
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "Metadata and links only because content licensing is unspecified; no statement or source prose is included.",
+        "Source status, bibliographic claims, and claimed Lean coverage are not independent verification."
+      ],
+      "name": "Antoine Amarilli's open questions",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 8,
+      "repositories": [
+        "https://a3nm.net/work/research/questions/"
+      ],
+      "researchStatuses": {
+        "open": 8
+      },
+      "reuseModes": {
+        "metadata-only": 8
+      },
+      "revisions": [
+        "retrieved-2026-11-28"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 15
+      },
+      "formalizationStages": {
+        "formal-specification": 15
+      },
+      "inputFiles": [
+        "data/imported/standard-ari.jsonl.gz"
+      ],
+      "key": "standard-ari",
+      "kinds": {
+        "benchmark-task": 15
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "Metadata and links only because content licensing is unspecified; no statement or source prose is included.",
+        "Source status, bibliographic claims, and claimed Lean coverage are not independent verification.",
+        "First result page, sorted by source ID; no YES or NO CR catalogue tag. Missing a catalogue tag is not evidence that an abstract research question is open."
+      ],
+      "name": "ARI confluence problems",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 15,
+      "repositories": [
+        "https://ari-cops.uibk.ac.at/ARI/"
+      ],
+      "researchStatuses": {
+        "not-applicable": 15
+      },
+      "reuseModes": {
+        "metadata-only": 15
+      },
+      "revisions": [
+        "retrieved-2026-11-28"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 609
+      },
+      "formalizationStages": {
+        "formal-specification": 608,
+        "informal-statement": 1
+      },
+      "inputFiles": [
+        "data/imported/standard-bbchallenge.jsonl.gz"
+      ],
+      "key": "standard-bbchallenge",
+      "kinds": {
+        "research-question": 609
+      },
+      "licenses": [
+        "CC-BY-4.0"
+      ],
+      "limitations": [
+        "The 608-machine snapshot is historical. The live summary reports 578 and does not certify this whole snapshot remains undecided.",
+        "Only machines with a separately checked live page explicitly marked unsolved receive researchStatus=open; other snapshot members remain unknown.",
+        "All machine transition strings refer to a blank all-zero tape, initial state A, and an undefined transition halting convention."
+      ],
+      "name": "Busy Beaver Challenge",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 609,
+      "repositories": [
+        "https://wiki.bbchallenge.org/"
+      ],
+      "researchStatuses": {
+        "open": 4,
+        "unknown": 605
+      },
+      "reuseModes": {
+        "full-text": 609
+      },
+      "revisions": [
+        "sha256:a5229ff6abd03dd30c59784c0d4e1465754991d197878c139951860ddcab556a"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 25,
+        "economics": 25
+      },
+      "formalizationStages": {
+        "informal-statement": 25
+      },
+      "inputFiles": [
+        "data/imported/standard-econcs.jsonl.gz"
+      ],
+      "key": "standard-econcs",
+      "kinds": {
+        "research-question": 25
+      },
+      "licenses": [
+        "unspecified"
+      ],
+      "limitations": [
+        "Metadata and links only because content licensing is unspecified; no statement or source prose is included.",
+        "Source status, bibliographic claims, and claimed Lean coverage are not independent verification.",
+        "Claimed solutions in preprints remain claimed-solved, distinct from published solutions, partial progress, and open questions."
+      ],
+      "name": "EconCS research challenges",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 25,
+      "repositories": [
+        "https://github.com/aieconcs/econcs-bench"
+      ],
+      "researchStatuses": {
+        "claimed-solved": 5,
+        "open": 17,
+        "partially-solved": 2,
+        "solved": 1
+      },
+      "reuseModes": {
+        "metadata-only": 25
+      },
+      "revisions": [
+        "09b2971fc5b6104d540b6f2a7741405166f77b5e"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 15,
+        "mathematics": 15
+      },
+      "formalizationStages": {
+        "formal-specification": 15
+      },
+      "inputFiles": [
+        "data/imported/standard-tptp.jsonl.gz"
+      ],
+      "key": "standard-tptp",
+      "kinds": {
+        "formalization-task": 4,
+        "research-question": 11
+      },
+      "licenses": [
+        "LicenseRef-TPTP-verbatim"
+      ],
+      "limitations": [
+        "All records with a literal % Status : Open in the six examined domains. This is a targeted subset, not the complete TPTP library.",
+        "TPTP Open is an upstream assertion, distinct from Unknown (not solved by ATP). Old Open tags can be stale.",
+        "Four Ramsey presentations have separately documented status corrections; none is included as an open research question.",
+        "Alternative TPTP presentations remain separate records and share abstractProblemId.",
+        "Source files and the needed lattice axiom file are unchanged; no Lean conversion or proof was checked."
+      ],
+      "name": "TPTP open-tagged problems",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 15,
+      "repositories": [
+        "https://tptp.tptp.org/"
+      ],
+      "researchStatuses": {
+        "open": 11,
+        "refuted": 1,
+        "solved": 3
+      },
+      "reuseModes": {
+        "full-text": 15
+      },
+      "revisions": [
+        "TPTP-v10.0.0"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 78,
+        "mathematics": 78
+      },
+      "formalizationStages": {
+        "statement-needed": 78
+      },
+      "inputFiles": [
+        "data/imported/topp.part-00001.jsonl.gz"
+      ],
+      "key": "topp",
+      "kinds": {
+        "research-question": 78
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "The repository licence names code files, not the problem prose; statements are linked rather than copied.",
+        "Individual entries can have old revision dates; their current research status was not independently checked.",
+        "Unstructured or ambiguous status descriptions normalize to unknown; the full status discussion is available only at its source link."
+      ],
+      "name": "The Open Problems Project",
+      "observedAt": [],
+      "recordCount": 78,
+      "repositories": [
+        "https://github.com/edemaine/topp"
+      ],
+      "researchStatuses": {
+        "disproved": 3,
+        "open": 55,
+        "partially-solved": 2,
+        "solved": 14,
+        "unknown": 4
+      },
+      "reuseModes": {
+        "metadata-only": 78
+      },
+      "revisions": [
+        "4165b414ddfaf728d82b677a7baa27b3bffd6bb1"
+      ]
+    },
+    {
+      "disciplines": {
+        "biology": 330,
+        "computer-science": 863,
+        "economics": 663,
+        "mathematics": 15962,
+        "physics": 464
+      },
+      "formalizationStages": {
+        "informal-statement": 18279
+      },
+      "inputFiles": [
+        "data/imported/we-solve.part-00001.jsonl.gz",
+        "data/imported/we-solve.part-00002.jsonl.gz",
+        "data/imported/we-solve.part-00003.jsonl.gz",
+        "data/imported/we-solve.part-00004.jsonl.gz",
+        "data/imported/we-solve.part-00005.jsonl.gz",
+        "data/imported/we-solve.part-00006.jsonl.gz",
+        "data/imported/we-solve.part-00007.jsonl.gz",
+        "data/imported/we-solve.part-00008.jsonl.gz",
+        "data/imported/we-solve.part-00009.jsonl.gz",
+        "data/imported/we-solve.part-00010.jsonl.gz",
+        "data/imported/we-solve.part-00011.jsonl.gz",
+        "data/imported/we-solve.part-00012.jsonl.gz",
+        "data/imported/we-solve.part-00013.jsonl.gz",
+        "data/imported/we-solve.part-00014.jsonl.gz",
+        "data/imported/we-solve.part-00015.jsonl.gz",
+        "data/imported/we-solve.part-00016.jsonl.gz",
+        "data/imported/we-solve.part-00017.jsonl.gz",
+        "data/imported/we-solve.part-00018.jsonl.gz",
+        "data/imported/we-solve.part-00019.jsonl.gz",
+        "data/imported/we-solve.part-00020.jsonl.gz",
+        "data/imported/we-solve.part-00021.jsonl.gz",
+        "data/imported/we-solve.part-00022.jsonl.gz",
+        "data/imported/we-solve.part-00023.jsonl.gz",
+        "data/imported/we-solve.part-00024.jsonl.gz",
+        "data/imported/we-solve.part-00025.jsonl.gz",
+        "data/imported/we-solve.part-00026.jsonl.gz",
+        "data/imported/we-solve.part-00027.jsonl.gz",
+        "data/imported/we-solve.part-00028.jsonl.gz",
+        "data/imported/we-solve.part-00029.jsonl.gz",
+        "data/imported/we-solve.part-00030.jsonl.gz",
+        "data/imported/we-solve.part-00031.jsonl.gz",
+        "data/imported/we-solve.part-00032.jsonl.gz",
+        "data/imported/we-solve.part-00033.jsonl.gz",
+        "data/imported/we-solve.part-00034.jsonl.gz",
+        "data/imported/we-solve.part-00035.jsonl.gz",
+        "data/imported/we-solve.part-00036.jsonl.gz",
+        "data/imported/we-solve.part-00037.jsonl.gz",
+        "data/imported/we-solve.part-00038.jsonl.gz",
+        "data/imported/we-solve.part-00039.jsonl.gz",
+        "data/imported/we-solve.part-00040.jsonl.gz",
+        "data/imported/we-solve.part-00041.jsonl.gz",
+        "data/imported/we-solve.part-00042.jsonl.gz",
+        "data/imported/we-solve.part-00043.jsonl.gz",
+        "data/imported/we-solve.part-00044.jsonl.gz",
+        "data/imported/we-solve.part-00045.jsonl.gz",
+        "data/imported/we-solve.part-00046.jsonl.gz",
+        "data/imported/we-solve.part-00047.jsonl.gz",
+        "data/imported/we-solve.part-00048.jsonl.gz",
+        "data/imported/we-solve.part-00049.jsonl.gz",
+        "data/imported/we-solve.part-00050.jsonl.gz",
+        "data/imported/we-solve.part-00051.jsonl.gz",
+        "data/imported/we-solve.part-00052.jsonl.gz",
+        "data/imported/we-solve.part-00053.jsonl.gz",
+        "data/imported/we-solve.part-00054.jsonl.gz",
+        "data/imported/we-solve.part-00055.jsonl.gz",
+        "data/imported/we-solve.part-00056.jsonl.gz",
+        "data/imported/we-solve.part-00057.jsonl.gz",
+        "data/imported/we-solve.part-00058.jsonl.gz",
+        "data/imported/we-solve.part-00059.jsonl.gz",
+        "data/imported/we-solve.part-00060.jsonl.gz",
+        "data/imported/we-solve.part-00061.jsonl.gz",
+        "data/imported/we-solve.part-00062.jsonl.gz",
+        "data/imported/we-solve.part-00063.jsonl.gz",
+        "data/imported/we-solve.part-00064.jsonl.gz",
+        "data/imported/we-solve.part-00065.jsonl.gz",
+        "data/imported/we-solve.part-00066.jsonl.gz",
+        "data/imported/we-solve.part-00067.jsonl.gz",
+        "data/imported/we-solve.part-00068.jsonl.gz",
+        "data/imported/we-solve.part-00069.jsonl.gz",
+        "data/imported/we-solve.part-00070.jsonl.gz",
+        "data/imported/we-solve.part-00071.jsonl.gz",
+        "data/imported/we-solve.part-00072.jsonl.gz",
+        "data/imported/we-solve.part-00073.jsonl.gz"
+      ],
+      "key": "we-solve",
+      "kinds": {
+        "formalization-task": 2,
+        "research-proposal": 4,
+        "research-question": 18273
+      },
+      "licenses": [
+        "CC-BY-4.0",
+        "CC-BY-SA-4.0"
+      ],
+      "limitations": [
+        "Source statements and statuses are attributed records, not independently verified results.",
+        "Some records describe overlapping catalogue appearances; stable source IDs are retained.",
+        "Statements are complete LaTeX documents and can contain editorial or model-generated drafts.",
+        "Biology entries explicitly do not certify their current open status.",
+        "Contributions and reviews are linked upstream; they are not counted as additional problems."
+      ],
+      "name": "we-solve",
+      "observedAt": [],
+      "recordCount": 18279,
+      "repositories": [
+        "https://github.com/We-Solve/research"
+      ],
+      "researchStatuses": {
+        "candidate": 4,
+        "claimed-solved": 2,
+        "disproved": 139,
+        "independent": 3,
+        "open": 11843,
+        "partially-solved": 4424,
+        "proved": 336,
+        "solved": 531,
+        "unknown": 997
+      },
+      "reuseModes": {
+        "full-text": 18279
+      },
+      "revisions": [
+        "fb764d7b76cf6ed56746bef9385a866847dc5c05"
+      ]
+    }
+  ]
+}

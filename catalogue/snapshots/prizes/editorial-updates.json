@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-11-28",
+  "offers": [
+    {
+      "id": "jsp-legacy-program",
+      "fields": {
+        "eligibility": {
+          "scope": "global",
+          "summary": "Eligible contributions are accepted irrespective of nationality or institutional affiliation; sponsor verification and applicable sanctions still apply.",
+          "evidenceUrls": [
+            "https://www.hejustinsun.com/prize",
+            "https://www.hejustinsun.com/prize/participation",
+            "https://www.hejustinsun.com/prize/announcements/justin-sun-prize-and-mathdb-award-first-prize-for-lean-formalization-of-the-poincar%C3%A9-conjecture"
+          ]
+        }
+      },
+      "appendEvidenceUrls": [
+        "https://www.hejustinsun.com/prize",
+        "https://www.hejustinsun.com/prize/announcements/justin-sun-prize-and-mathdb-award-first-prize-for-lean-formalization-of-the-poincar%C3%A9-conjecture"
+      ]
+    },
+    {
+      "id": "jsp-mathdb-pilot",
+      "fields": {
+        "eligibility": {
+          "scope": "global",
+          "summary": "Eligible contributions are accepted irrespective of nationality or institutional affiliation; sponsor verification and applicable sanctions still apply.",
+          "evidenceUrls": [
+            "https://www.hejustinsun.com/prize",
+            "https://www.hejustinsun.com/prize/participation",
+            "https://www.hejustinsun.com/prize/announcements/justin-sun-prize-and-mathdb-award-first-prize-for-lean-formalization-of-the-poincar%C3%A9-conjecture"
+          ]
+        }
+      },
+      "appendEvidenceUrls": [
+        "https://www.hejustinsun.com/prize",
+        "https://www.hejustinsun.com/prize/announcements/justin-sun-prize-and-mathdb-award-first-prize-for-lean-formalization-of-the-poincar%C3%A9-conjecture"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://althofer.de/collatz-prizes.html",
+      "finding": "The general deadline applies to every prize. Stochastic Prize 0 and game Prize 3 require proofs."
+    },
+    {
+      "url": "https://www.mersenne.org/legal/",
+      "finding": "The ordinary discovery award is separate from the EFF participant allocation; both share the one-year claim expiry."
+    },
+    {
+      "url": "https://www.hejustinsun.com/prize",
+      "finding": "The sponsor explicitly accepts eligible contributions regardless of nationality and institutional affiliation."
+    }
+  ]
+}

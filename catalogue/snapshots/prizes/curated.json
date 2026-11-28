@@ -1,0 +1,1878 @@
+{
+  "schemaVersion": "1.0.0",
+  "checkedAt": "2026-11-28",
+  "curationMethod": "Independently authored summaries and factual offer metadata from inspected primary sponsor pages. Payment decisions remain with sponsors.",
+  "targets": [
+    {
+      "id": "ext-prize-rule30-computational-irreducibility",
+      "title": "Rule 30 centre-column computational complexity",
+      "statement": "Settle whether computing the nth centre cell of Rule 30, started from one nonzero cell, requires linear computational effort under the challenge definitions.",
+      "sourceUrl": "https://www.rule30prize.org/",
+      "disciplines": [
+        "computer-science",
+        "mathematics"
+      ],
+      "fields": [
+        "Computability and complexity",
+        "Cellular automata"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://www.rule30prize.org/"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "The update rule is finite and directly encodable. The lower-bound target additionally needs an agreed computation model and asymptotic cost measure.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-s-combinator-universality",
+      "title": "Universality of the S combinator alone",
+      "statement": "Prove or refute computational universality of combinatory expressions using S as their only primitive, under the challenge’s reduction and encoding definitions.",
+      "sourceUrl": "https://www.combinatorprize.org/",
+      "disciplines": [
+        "computer-science",
+        "mathematics"
+      ],
+      "fields": [
+        "Computability",
+        "Combinatory logic"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://www.combinatorprize.org/"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Finite syntax and reduction are directly encodable; universality requires precise encodings and simulation theorems.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-prime-100000000-digits",
+      "title": "Construct and certify a prime with at least 100,000,000 decimal digits",
+      "statement": "Produce an explicitly identified prime integer with at least 100,000,000 decimal digits and a reproducible deterministic primality certificate.",
+      "sourceUrl": "https://www.eff.org/awards/coop",
+      "disciplines": [
+        "mathematics",
+        "computer-science"
+      ],
+      "fields": [
+        "Computational number theory"
+      ],
+      "recordType": "computational-challenge",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://www.eff.org/awards/coop"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "A concrete witness and deterministic certificate can be checked in Lean. Proving that arbitrarily large primes exist does not meet this construction challenge.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-prime-1000000000-digits",
+      "title": "Construct and certify a prime with at least 1,000,000,000 decimal digits",
+      "statement": "Produce an explicitly identified prime integer with at least 1,000,000,000 decimal digits and a reproducible deterministic primality certificate.",
+      "sourceUrl": "https://www.eff.org/awards/coop",
+      "disciplines": [
+        "mathematics",
+        "computer-science"
+      ],
+      "fields": [
+        "Computational number theory"
+      ],
+      "recordType": "computational-challenge",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://www.eff.org/awards/coop"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "A concrete witness and deterministic certificate can be checked in Lean. Proving that arbitrarily large primes exist does not meet this construction challenge.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-proximity-grand-mca",
+      "title": "Reed–Solomon grand mutual-correlated-agreement challenge",
+      "statement": "Determine the sharp distance threshold achieving the specified mutual-correlated-agreement error for constant-rate Reed–Solomon codes over smooth evaluation domains; use the complete companion-paper definitions.",
+      "sourceUrl": "https://proximityprize.org/",
+      "disciplines": [
+        "computer-science",
+        "mathematics"
+      ],
+      "fields": [
+        "Coding theory",
+        "Cryptography"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://proximityprize.org/",
+        "https://eprint.iacr.org/2026/680"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Finite-field codes and inequalities suit Lean after translating all code, agreement and asymptotic parameter definitions. Companion benchmark targets cover a more restricted protocol.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-proximity-grand-list-decoding",
+      "title": "Reed–Solomon grand list-decoding challenge",
+      "statement": "Determine the sharp distance threshold for the specified list-decoding bound on constant-rate Reed–Solomon codes and constant tuple size, under the companion-paper parameter regime.",
+      "sourceUrl": "https://proximityprize.org/",
+      "disciplines": [
+        "computer-science",
+        "mathematics"
+      ],
+      "fields": [
+        "Coding theory",
+        "Cryptography"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://proximityprize.org/",
+        "https://eprint.iacr.org/2026/680"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Finite-field codes and inequalities suit Lean after translating all code, agreement and asymptotic parameter definitions. Companion benchmark targets cover a more restricted protocol.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-v-hinted-matrix-vector",
+      "title": "v-hinted matrix–vector conjecture",
+      "statement": "Resolve Conjecture 5.2 of van den Brand, Nanongkai and Saranurak on hinted matrix–vector multiplication with its original information and time bounds.",
+      "sourceUrl": "https://sites.google.com/site/dannanongkai/open",
+      "disciplines": [
+        "computer-science"
+      ],
+      "fields": [
+        "Fine-grained complexity",
+        "Algorithms"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://sites.google.com/site/dannanongkai/open",
+        "https://arxiv.org/abs/1905.05067"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Convert the paper’s staged input model, preprocessing allowance, randomisation and asymptotic quantifiers before attempting a Lean statement.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-stochastic-collatz",
+      "title": "Stochastic 3n±1 convergence",
+      "statement": "Starting at any positive odd integer, independently choose 3n+1 or 3n−1 with equal probabilities and remove powers of two. Prove almost-sure arrival at 1.",
+      "sourceUrl": "https://althofer.de/collatz-prizes.html",
+      "disciplines": [
+        "mathematics"
+      ],
+      "fields": [
+        "Probability"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://althofer.de/collatz-prizes.html"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Integer transitions are directly encodable. Probability, divergence, or game-optimality semantics require explicit definitions matching the relevant variant.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-odd-multiplier-divergence",
+      "title": "Divergence for an odd Collatz multiplier",
+      "statement": "Decide whether some odd multiplier X≥5 and odd positive starting value diverge under n ↦ odd(Xn+1).",
+      "sourceUrl": "https://althofer.de/collatz-prizes.html",
+      "disciplines": [
+        "mathematics"
+      ],
+      "fields": [
+        "Number theory"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://althofer.de/collatz-prizes.html"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Integer transitions are directly encodable. Probability, divergence, or game-optimality semantics require explicit definitions matching the relevant variant.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-nine-n-plus-one",
+      "title": "Divergence of 9n+1 from one",
+      "statement": "Decide whether iterating n ↦ odd(9n+1), starting at 1, tends to infinity.",
+      "sourceUrl": "https://althofer.de/collatz-prizes.html",
+      "disciplines": [
+        "mathematics"
+      ],
+      "fields": [
+        "Number theory"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://althofer.de/collatz-prizes.html"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Integer transitions are directly encodable. Probability, divergence, or game-optimality semantics require explicit definitions matching the relevant variant.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-collatz-game",
+      "title": "Termination of the 3n±1 game under optimal play",
+      "statement": "Two players alternately choose odd(3n+1) or odd(3n−1); reaching 1 wins. Prove termination from every positive odd starting position under optimal play.",
+      "sourceUrl": "https://althofer.de/collatz-prizes.html",
+      "disciplines": [
+        "mathematics"
+      ],
+      "fields": [
+        "Combinatorial game theory"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://althofer.de/collatz-prizes.html"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Integer transitions are directly encodable. Probability, divergence, or game-optimality semantics require explicit definitions matching the relevant variant.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-mimc-full-round-collision",
+      "title": "MiMCSponge full-round collision challenge",
+      "statement": "Find and document a collision for the specified 220-round MiMC-Feistel sponge over either the BN254 or BLS12-381 prime field.",
+      "sourceUrl": "https://crypto.ethereum.org/bounties/mimc-hash-challenge",
+      "disciplines": [
+        "computer-science",
+        "mathematics"
+      ],
+      "fields": [
+        "Cryptography",
+        "Finite fields"
+      ],
+      "recordType": "computational-challenge",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://crypto.ethereum.org/bounties/mimc-hash-challenge"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Fixed finite-field arithmetic and a concrete pair of colliding inputs are amenable to Lean certification; reproduce the exact reference constants and padding rules.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-hutter-enwik9",
+      "title": "Hutter Prize: improved enwik9 lossless compression",
+      "statement": "Improve the combined compressor/archive size for the fixed enwik9 corpus by at least 1% while exactly reconstructing its one billion bytes within the published resource limits.",
+      "sourceUrl": "https://www.hutter1.net/prize/",
+      "disciplines": [
+        "computer-science"
+      ],
+      "fields": [
+        "Information theory",
+        "Lossless compression"
+      ],
+      "recordType": "benchmark-task",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://www.hutter1.net/prize/"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Lean can specify decoding correctness and byte accounting; actual performance and resource use require the sponsor’s executable benchmark, not a theorem alone.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-iut-essential-flaw",
+      "title": "IUT Challenger Prize: essential flaw",
+      "statement": "Establish an essential flaw in inter-universal Teichmüller theory in a qualifying peer-reviewed publication.",
+      "sourceUrl": "https://zen.ac.jp/en/lp/icp",
+      "disciplines": [
+        "mathematics"
+      ],
+      "fields": [
+        "Arithmetic geometry"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "unknown",
+      "sourceStatus": "unknown",
+      "references": [
+        "https://zen.ac.jp/en/lp/icp"
+      ],
+      "leanConversion": {
+        "readiness": "needs-definition",
+        "assessment": "curator-inference",
+        "notes": "A Lean development could isolate and test precise claims; the prize’s criterion of an essential flaw requires scholarly interpretation and sponsor review.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-strouhal-periodic-cylinder-flow",
+      "title": "Strouhal Prize: periodic flow around a cylinder",
+      "statement": "Prove existence or non-existence of nonconstant time-periodic cylinder-flow solutions of the specified incompressible Navier–Stokes boundary-value problem in the indicated Reynolds-number regime.",
+      "sourceUrl": "https://people.cs.uchicago.edu/~ridg/prizes/strouhalprize.pdf",
+      "disciplines": [
+        "mathematics",
+        "physics",
+        "engineering"
+      ],
+      "fields": [
+        "Fluid dynamics",
+        "Partial differential equations"
+      ],
+      "recordType": "research-question",
+      "researchStatus": "open",
+      "sourceStatus": "open",
+      "references": [
+        "https://people.cs.uchicago.edu/~ridg/prizes/strouhalprize.pdf"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Transcribe the precise domain, boundary data, function spaces and Reynolds-number range from the prize PDF; simulations alone are insufficient.",
+        "compiled": false
+      }
+    },
+    {
+      "id": "ext-prize-gimps-new-mersenne-prime",
+      "title": "Discover and certify a new Mersenne prime below 100 million decimal digits",
+      "statement": "Identify a previously unknown prime of the form 2^p - 1 with fewer than 100,000,000 decimal digits and provide a reproducible primality certificate.",
+      "sourceUrl": "https://www.mersenne.org/legal/",
+      "disciplines": [
+        "mathematics",
+        "computer-science"
+      ],
+      "fields": [
+        "Computational number theory"
+      ],
+      "recordType": "computational-challenge",
+      "researchStatus": "open",
+      "sourceStatus": "ongoing discovery programme",
+      "references": [
+        "https://www.mersenne.org/legal/"
+      ],
+      "leanConversion": {
+        "readiness": "precise-informal",
+        "assessment": "curator-inference",
+        "notes": "Lean can verify a concrete primality certificate. Historical novelty and sponsor priority remain external checks; this is not an unresolved existence theorem.",
+        "compiled": false
+      }
+    }
+  ],
+  "offers": [
+    {
+      "id": "clay-p-vs-np",
+      "title": "P versus NP — Millennium Prize",
+      "sponsor": "Clay Mathematics Institute",
+      "problemIds": [
+        "ComplexityTheory.P_ne_NP"
+      ],
+      "amount": {
+        "value": 1000000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 1,000,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.claymath.org/millennium-problems/rules/",
+          "https://www.claymath.org/millennium-problems/",
+          "https://www.claymath.org/millennium/p-vs-np/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Qualifying publication, a two-year wait, community acceptance and CMI approval are required. Direct submissions are not accepted."
+      ],
+      "rulesUrl": "https://www.claymath.org/millennium-problems/rules/",
+      "evidenceUrls": [
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://www.claymath.org/millennium-problems/",
+        "https://www.claymath.org/millennium/p-vs-np/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The native declaration encodes the separation branch; the official problem also accepts equality. One prize covers the problem, not every formulation."
+      ]
+    },
+    {
+      "id": "clay-hodge",
+      "title": "Hodge conjecture — Millennium Prize",
+      "sponsor": "Clay Mathematics Institute",
+      "problemIds": [
+        "wp-hodge-conjecture"
+      ],
+      "amount": {
+        "value": 1000000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 1,000,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.claymath.org/millennium-problems/rules/",
+          "https://www.claymath.org/millennium-problems/",
+          "https://www.claymath.org/millennium/hodge-conjecture/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Qualifying publication, a two-year wait, community acceptance and CMI approval are required. Direct submissions are not accepted."
+      ],
+      "rulesUrl": "https://www.claymath.org/millennium-problems/rules/",
+      "evidenceUrls": [
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://www.claymath.org/millennium-problems/",
+        "https://www.claymath.org/millennium/hodge-conjecture/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": []
+    },
+    {
+      "id": "clay-bsd",
+      "title": "Birch and Swinnerton-Dyer conjecture — Millennium Prize",
+      "sponsor": "Clay Mathematics Institute",
+      "problemIds": [
+        "wp-birch-and-swinnerton-dyer-conjecture"
+      ],
+      "amount": {
+        "value": 1000000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 1,000,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.claymath.org/millennium-problems/rules/",
+          "https://www.claymath.org/millennium-problems/",
+          "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Qualifying publication, a two-year wait, community acceptance and CMI approval are required. Direct submissions are not accepted."
+      ],
+      "rulesUrl": "https://www.claymath.org/millennium-problems/rules/",
+      "evidenceUrls": [
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://www.claymath.org/millennium-problems/",
+        "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Rational-field weak/strong Lean variants are related formulations; a winning submission must satisfy the complete official scope."
+      ]
+    },
+    {
+      "id": "clay-yang-mills",
+      "title": "Yang–Mills existence and mass gap — Millennium Prize",
+      "sponsor": "Clay Mathematics Institute",
+      "problemIds": [
+        "ext-oqp-QF1"
+      ],
+      "amount": {
+        "value": 1000000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 1,000,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.claymath.org/millennium-problems/rules/",
+          "https://www.claymath.org/millennium-problems/",
+          "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Qualifying publication, a two-year wait, community acceptance and CMI approval are required. Direct submissions are not accepted."
+      ],
+      "rulesUrl": "https://www.claymath.org/millennium-problems/rules/",
+      "evidenceUrls": [
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://www.claymath.org/millennium-problems/",
+        "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Existence and positive mass gap are both required; partial construction results do not complete the target."
+      ]
+    },
+    {
+      "id": "clay-riemann",
+      "title": "Riemann hypothesis — Millennium Prize",
+      "sponsor": "Clay Mathematics Institute",
+      "problemIds": [
+        "wp-riemann-hypothesis"
+      ],
+      "amount": {
+        "value": 1000000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 1,000,000"
+      },
+      "availability": "unconfirmed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.claymath.org/millennium-problems/rules/",
+          "https://www.claymath.org/millennium-problems/",
+          "https://www.claymath.org/millennium/riemann-hypothesis/",
+          "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Qualifying publication, a two-year wait, community acceptance and CMI approval are required. Direct submissions are not accepted."
+      ],
+      "rulesUrl": "https://www.claymath.org/millennium-problems/rules/",
+      "evidenceUrls": [
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://www.claymath.org/millennium-problems/",
+        "https://www.claymath.org/millennium/riemann-hypothesis/",
+        "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The Lean/Mathlib communities report an independently verified proof on 2026-11-21; the scientific problem is reported resolved. Clay still labels its prize process Active. Award eligibility after that resolution is unconfirmed; no Clay award announcement was found."
+      ]
+    },
+    {
+      "id": "clay-navier-stokes",
+      "title": "Navier–Stokes existence and smoothness — Millennium Prize",
+      "sponsor": "Clay Mathematics Institute",
+      "problemIds": [
+        "NavierStokes.navier_stokes_existence_and_smoothness_R3",
+        "NavierStokes.navier_stokes_existence_and_smoothness_periodic"
+      ],
+      "amount": {
+        "value": 1000000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 1,000,000"
+      },
+      "availability": "claimed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.claymath.org/millennium-problems/rules/",
+          "https://www.claymath.org/millennium-problems/",
+          "https://www.claymath.org/millennium/navier-stokes-equation/",
+          "https://www.claymath.org/news/navier-stokes-announcement/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Qualifying publication, a two-year wait, community acceptance and CMI approval are required. Direct submissions are not accepted."
+      ],
+      "rulesUrl": "https://www.claymath.org/millennium-problems/rules/",
+      "evidenceUrls": [
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://www.claymath.org/millennium-problems/",
+        "https://www.claymath.org/millennium/navier-stokes-equation/",
+        "https://www.claymath.org/news/navier-stokes-announcement/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Clay acknowledged an apparently settled result on 2026-09-11. Award evaluation is separate. The two native formulations share one award, not two."
+      ]
+    },
+    {
+      "id": "beal",
+      "title": "Beal conjecture",
+      "sponsor": "D. Andrew Beal; administered by the American Mathematical Society",
+      "problemIds": [
+        "BealConjecture.beal_conjecture"
+      ],
+      "amount": {
+        "value": 1000000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 1,000,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.bealbank.com/who-we-are/our-founder/the-beal-conjecture/",
+          "https://sites.math.unt.edu/~mauldin/beal.html"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "A proof or counterexample must be published in a refereed mathematics journal before committee consideration."
+      ],
+      "rulesUrl": "https://www.ams.org/profession/prizes-awards/ams-supported/beal-prize-rules",
+      "evidenceUrls": [
+        "https://www.bealbank.com/who-we-are/our-founder/the-beal-conjecture/",
+        "https://sites.math.unt.edu/~mauldin/beal.html"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The current sponsor page confirms a standing prize. The AMS rules URL returned 403 during this check; full procedural terms were not re-fetched."
+      ]
+    },
+    {
+      "id": "bakuage-collatz",
+      "title": "Collatz conjecture — Bakuage",
+      "sponsor": "Bakuage Co., Ltd.",
+      "problemIds": [
+        "CollatzConjecture.collatz_conjecture"
+      ],
+      "amount": {
+        "value": 120000000,
+        "currency": "JPY",
+        "scope": "per-problem",
+        "display": "JPY 120,000,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://mathprize.net/posts/collatz-conjecture/",
+          "https://mathprize.net/files/collatz-conjecture-rule-en-20210707.pdf"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Qualifying publication, a two-year wait and mathematical-community acceptance are required; direct submission is not accepted.",
+        "The sponsor can award a portion, decline consideration or withdraw a decision before payment."
+      ],
+      "rulesUrl": "https://mathprize.net/files/collatz-conjecture-rule-en-20210707.pdf",
+      "evidenceUrls": [
+        "https://mathprize.net/posts/collatz-conjecture/",
+        "https://mathprize.net/files/collatz-conjecture-rule-en-20210707.pdf"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": []
+    },
+    {
+      "id": "wolfram-rule30-nonperiodic",
+      "title": "Rule 30 — Non-periodicity",
+      "sponsor": "Wolfram Foundation",
+      "problemIds": [
+        "Rule30.centerColumn_not_eventually_periodic"
+      ],
+      "amount": {
+        "value": 10000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 10,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "global",
+        "summary": "Individuals, groups and organisations may participate; a verified human submitter is required.",
+        "evidenceUrls": [
+          "https://www.rule30prize.org/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "First complete correct submission, judged by the committee. Provide a research paper and reproducible computation; extensive machine-generated proofs may require runnable formal verification."
+      ],
+      "rulesUrl": "https://www.rule30prize.org/",
+      "evidenceUrls": [
+        "https://www.rule30prize.org/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "There are three USD 10,000 awards; each is separate. AI assistance is permitted under the current guidelines."
+      ]
+    },
+    {
+      "id": "wolfram-rule30-frequency",
+      "title": "Rule 30 — Asymptotic equal frequency",
+      "sponsor": "Wolfram Foundation",
+      "problemIds": [
+        "Rule30.centerColumn_frequency_half"
+      ],
+      "amount": {
+        "value": 10000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 10,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "global",
+        "summary": "Individuals, groups and organisations may participate; a verified human submitter is required.",
+        "evidenceUrls": [
+          "https://www.rule30prize.org/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "First complete correct submission, judged by the committee. Provide a research paper and reproducible computation; extensive machine-generated proofs may require runnable formal verification."
+      ],
+      "rulesUrl": "https://www.rule30prize.org/",
+      "evidenceUrls": [
+        "https://www.rule30prize.org/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "There are three USD 10,000 awards; each is separate. AI assistance is permitted under the current guidelines."
+      ]
+    },
+    {
+      "id": "wolfram-rule30-complexity",
+      "title": "Rule 30 — Computational complexity",
+      "sponsor": "Wolfram Foundation",
+      "problemIds": [
+        "ext-prize-rule30-computational-irreducibility"
+      ],
+      "amount": {
+        "value": 10000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 10,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "global",
+        "summary": "Individuals, groups and organisations may participate; a verified human submitter is required.",
+        "evidenceUrls": [
+          "https://www.rule30prize.org/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "First complete correct submission, judged by the committee. Provide a research paper and reproducible computation; extensive machine-generated proofs may require runnable formal verification."
+      ],
+      "rulesUrl": "https://www.rule30prize.org/",
+      "evidenceUrls": [
+        "https://www.rule30prize.org/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "There are three USD 10,000 awards; each is separate. AI assistance is permitted under the current guidelines."
+      ]
+    },
+    {
+      "id": "wolfram-s-combinator",
+      "title": "S combinator universality",
+      "sponsor": "Wolfram Foundation",
+      "problemIds": [
+        "ext-prize-s-combinator-universality"
+      ],
+      "amount": {
+        "value": 20000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 20,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "global",
+        "summary": "The official guidelines extend participation and prize eligibility to everyone.",
+        "evidenceUrls": [
+          "https://www.combinatorprize.org/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "First correct complete proof, submitted as an original named research paper, accepted by the committee."
+      ],
+      "rulesUrl": "https://www.combinatorprize.org/",
+      "evidenceUrls": [
+        "https://www.combinatorprize.org/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": []
+    },
+    {
+      "id": "eff-prime-100000000",
+      "title": "EFF 100,000,000-digit prime award",
+      "sponsor": "Electronic Frontier Foundation",
+      "problemIds": [
+        "ext-prize-prime-100000000-digits"
+      ],
+      "amount": {
+        "value": 150000,
+        "currency": "USD",
+        "scope": "milestone",
+        "display": "USD 150,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "global",
+        "summary": "The programme invites worldwide collaboration by individuals or groups.",
+        "evidenceUrls": [
+          "https://www.eff.org/awards/coop",
+          "https://www.eff.org/awards/coop/rules"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Identify a specific prime; publish a deterministic, reproducible proof with algorithms, code and hardware details in an approved refereed journal.",
+        "Only one award is payable for a given discovery; the highest qualifying tier applies."
+      ],
+      "rulesUrl": "https://www.eff.org/awards/coop/rules",
+      "evidenceUrls": [
+        "https://www.eff.org/awards/coop",
+        "https://www.eff.org/awards/coop/rules"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": []
+    },
+    {
+      "id": "eff-prime-1000000000",
+      "title": "EFF 1,000,000,000-digit prime award",
+      "sponsor": "Electronic Frontier Foundation",
+      "problemIds": [
+        "ext-prize-prime-1000000000-digits"
+      ],
+      "amount": {
+        "value": 250000,
+        "currency": "USD",
+        "scope": "milestone",
+        "display": "USD 250,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "global",
+        "summary": "The programme invites worldwide collaboration by individuals or groups.",
+        "evidenceUrls": [
+          "https://www.eff.org/awards/coop",
+          "https://www.eff.org/awards/coop/rules"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Identify a specific prime; publish a deterministic, reproducible proof with algorithms, code and hardware details in an approved refereed journal.",
+        "Only one award is payable for a given discovery; the highest qualifying tier applies."
+      ],
+      "rulesUrl": "https://www.eff.org/awards/coop/rules",
+      "evidenceUrls": [
+        "https://www.eff.org/awards/coop",
+        "https://www.eff.org/awards/coop/rules"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": []
+    },
+    {
+      "id": "gimps-eff-participant-share",
+      "title": "GIMPS participant allocation of the EFF 100-million-digit award",
+      "sponsor": "Mersenne Research, Inc. (GIMPS)",
+      "problemIds": [
+        "ext-prize-prime-100000000-digits"
+      ],
+      "amount": {
+        "value": 50000,
+        "currency": "USD",
+        "scope": "milestone",
+        "display": "USD 50,000 participant share"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "restricted",
+        "summary": "Qualifying GIMPS participants, subject to the programme rules.",
+        "evidenceUrls": [
+          "https://www.mersenne.org/legal/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "Claims expire one year after qualifying discovery; no fixed programme end date stated.",
+      "conditions": [
+        "Discovery must be independently verified and EFF must pay GIMPS its award."
+      ],
+      "rulesUrl": "https://www.mersenne.org/legal/",
+      "evidenceUrls": [
+        "https://www.mersenne.org/legal/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Allocation of the EFF USD 150,000 award; not an additional stackable USD 50,000."
+      ]
+    },
+    {
+      "id": "proximity-grand-challenges",
+      "title": "Proximity Prize — two grand challenges",
+      "sponsor": "Ethereum Foundation",
+      "problemIds": [
+        "ext-prize-proximity-grand-mca",
+        "ext-prize-proximity-grand-list-decoding"
+      ],
+      "amount": {
+        "value": 1000000,
+        "currency": "USD",
+        "scope": "shared-pool",
+        "display": "USD 1,000,000 shared programme pool"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "global",
+        "summary": "Adults with legal capacity, except judges; applicable law, conflict rules and payment checks apply.",
+        "evidenceUrls": [
+          "https://proximityprize.org/",
+          "https://proximityprize.org/terms/"
+        ]
+      },
+      "deadline": "2027-12-31T23:59:00Z",
+      "deadlineNote": "Official closing time is 11:59 pm UTC on 31 December 2027; terms permit changes.",
+      "conditions": [
+        "Peer-reviewed acceptance and public academic posting are required. AI use must be disclosed and human authors remain responsible.",
+        "Partial progress and split awards are possible; only a written award notice creates a payment entitlement."
+      ],
+      "rulesUrl": "https://proximityprize.org/terms/",
+      "evidenceUrls": [
+        "https://proximityprize.org/",
+        "https://proximityprize.org/terms/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The rendered header shows USD 0 while the explanatory text states USD 1,000,000. Amount records the stated programme pool, not remaining cash or a promised award."
+      ]
+    },
+    {
+      "id": "proximity-lean-companion",
+      "title": "Proximity Lean companion research rewards",
+      "sponsor": "Ethereum Foundation; platform by Yukon and zkSecurity",
+      "problemIds": [
+        "ext-lean-proximity-proximity-prize-reduction-lower",
+        "ext-lean-proximity-proximity-prize-reduction-upper",
+        "ext-lean-proximity-proximity-prize-binary-reduction-lower",
+        "ext-lean-proximity-proximity-prize-binary-reduction-upper"
+      ],
+      "amount": {
+        "value": null,
+        "currency": "USD",
+        "scope": "variable",
+        "display": "Discretionary; no fixed amount verified"
+      },
+      "availability": "unconfirmed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://better.codes/",
+          "https://better.codes/program-terms",
+          "https://proximityprize.org/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Follow the companion programme terms and active verifier registration. Proof acceptance or leaderboard promotion does not establish an award."
+      ],
+      "rulesUrl": "https://better.codes/program-terms",
+      "evidenceUrls": [
+        "https://better.codes/",
+        "https://better.codes/program-terms",
+        "https://proximityprize.org/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "A separate programme from the two grand challenges. Its tracks must not each be counted as a USD 1,000,000 offer."
+      ]
+    },
+    {
+      "id": "nanongkai-omv",
+      "title": "Online matrix–vector multiplication conjecture",
+      "sponsor": "Danupon Nanongkai",
+      "problemIds": [
+        "ext-we-solve-prb_c349fc6d969548cdb8ce2e213c154073"
+      ],
+      "amount": {
+        "value": 500,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 500"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://sites.google.com/site/dannanongkai/open"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "Sponsor says the offer expires in 2028; exact day and time are not specified.",
+      "conditions": [
+        "First solution; either proof or disproof."
+      ],
+      "rulesUrl": "https://sites.google.com/site/dannanongkai/open",
+      "evidenceUrls": [
+        "https://sites.google.com/site/dannanongkai/open"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Expiry year is not converted into an invented exact deadline."
+      ]
+    },
+    {
+      "id": "nanongkai-hinted-mv",
+      "title": "v-hinted matrix–vector conjecture",
+      "sponsor": "Danupon Nanongkai",
+      "problemIds": [
+        "ext-prize-v-hinted-matrix-vector"
+      ],
+      "amount": {
+        "value": 300,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 300"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://sites.google.com/site/dannanongkai/open"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "Sponsor says the offer expires in 2028; exact day and time are not specified.",
+      "conditions": [
+        "First solution; either proof or disproof."
+      ],
+      "rulesUrl": "https://sites.google.com/site/dannanongkai/open",
+      "evidenceUrls": [
+        "https://sites.google.com/site/dannanongkai/open"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Expiry year is not converted into an invented exact deadline."
+      ]
+    },
+    {
+      "id": "nanongkai-cut-query",
+      "title": "Cut-query reachability award",
+      "sponsor": "Danupon Nanongkai",
+      "problemIds": [],
+      "amount": {
+        "value": 110,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 110 (closed)"
+      },
+      "availability": "closed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://sites.google.com/site/dannanongkai/open"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [],
+      "rulesUrl": "https://sites.google.com/site/dannanongkai/open",
+      "evidenceUrls": [
+        "https://sites.google.com/site/dannanongkai/open"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The current sponsor page marks this target solved. Earlier catalogue snapshots still called it open."
+      ]
+    },
+    {
+      "id": "nanongkai-undergraduate",
+      "title": "Undergraduate EUR 5 questions",
+      "sponsor": "Danupon Nanongkai",
+      "problemIds": [],
+      "amount": {
+        "value": 5,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 5 (discontinued)"
+      },
+      "availability": "closed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://sites.google.com/site/dannanongkai/open"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [],
+      "rulesUrl": "https://sites.google.com/site/dannanongkai/open",
+      "evidenceUrls": [
+        "https://sites.google.com/site/dannanongkai/open"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The sponsor explicitly discontinued these offers."
+      ]
+    },
+    {
+      "id": "althofer-stochastic-collatz",
+      "title": "Stochastic 3n±1 convergence",
+      "sponsor": "Ingo Althöfer",
+      "problemIds": [
+        "ext-prize-stochastic-collatz"
+      ],
+      "amount": {
+        "value": 300,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 300"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://althofer.de/collatz-prizes.html"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "Proof before 31 December 2037; exact time and time zone unspecified.",
+      "conditions": [
+        "First proof of almost-sure convergence for every starting value."
+      ],
+      "rulesUrl": "https://althofer.de/collatz-prizes.html",
+      "evidenceUrls": [
+        "https://althofer.de/collatz-prizes.html"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Sponsor page updated 26 November 2026."
+      ]
+    },
+    {
+      "id": "althofer-odd-multiplier-divergence",
+      "title": "Divergence for an odd Collatz multiplier",
+      "sponsor": "Ingo Althöfer",
+      "problemIds": [
+        "ext-prize-odd-multiplier-divergence"
+      ],
+      "amount": {
+        "value": 25,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 25"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://althofer.de/collatz-prizes.html"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "Submit by 31 December 2037; exact time and time zone unspecified.",
+      "conditions": [
+        "First proof or disproof of the stated existence claim."
+      ],
+      "rulesUrl": "https://althofer.de/collatz-prizes.html",
+      "evidenceUrls": [
+        "https://althofer.de/collatz-prizes.html"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Sponsor page updated 26 November 2026."
+      ]
+    },
+    {
+      "id": "althofer-nine-n-plus-one",
+      "title": "Divergence of 9n+1 from one",
+      "sponsor": "Ingo Althöfer",
+      "problemIds": [
+        "ext-prize-nine-n-plus-one"
+      ],
+      "amount": {
+        "value": 50,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 50"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://althofer.de/collatz-prizes.html"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "Submit by 31 December 2037; exact time and time zone unspecified.",
+      "conditions": [
+        "First proof or disproof of the stated divergence claim."
+      ],
+      "rulesUrl": "https://althofer.de/collatz-prizes.html",
+      "evidenceUrls": [
+        "https://althofer.de/collatz-prizes.html"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Sponsor page updated 26 November 2026."
+      ]
+    },
+    {
+      "id": "althofer-collatz-game",
+      "title": "Termination of the 3n±1 game under optimal play",
+      "sponsor": "Ingo Althöfer",
+      "problemIds": [
+        "ext-prize-collatz-game"
+      ],
+      "amount": {
+        "value": 500,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 500"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://althofer.de/collatz-prizes.html"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "Submit by 31 December 2037; exact time and time zone unspecified.",
+      "conditions": [
+        "First proof of termination for every odd starting state under optimal play."
+      ],
+      "rulesUrl": "https://althofer.de/collatz-prizes.html",
+      "evidenceUrls": [
+        "https://althofer.de/collatz-prizes.html"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Sponsor page updated 26 November 2026."
+      ]
+    },
+    {
+      "id": "althofer-collatz",
+      "title": "Original Collatz conjecture — Althöfer",
+      "sponsor": "Ingo Althöfer",
+      "problemIds": [
+        "CollatzConjecture.collatz_conjecture"
+      ],
+      "amount": {
+        "value": 1000,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 1,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://althofer.de/collatz-prizes.html"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "Submit by 31 December 2037; exact time and time zone unspecified.",
+      "conditions": [
+        "First solution only; proof, disproof or undecidability qualifies."
+      ],
+      "rulesUrl": "https://althofer.de/collatz-prizes.html",
+      "evidenceUrls": [
+        "https://althofer.de/collatz-prizes.html"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "A separate offer from Bakuage; the combined amount is not converted across currencies."
+      ]
+    },
+    {
+      "id": "krenn-gu",
+      "title": "Krenn–Gu conjecture",
+      "sponsor": "Mario Krenn and Dominik Leitner",
+      "problemIds": [
+        "ext-oqp-E26"
+      ],
+      "amount": {
+        "value": 3000,
+        "currency": "EUR",
+        "scope": "per-problem",
+        "display": "EUR 3,000"
+      },
+      "availability": "claimed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://mariokrenn.wordpress.com/graph-theory-question/",
+          "https://arxiv.org/abs/2611.26300"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "First proof or counterexample published in a respected peer-reviewed journal."
+      ],
+      "rulesUrl": "https://mariokrenn.wordpress.com/graph-theory-question/",
+      "evidenceUrls": [
+        "https://mariokrenn.wordpress.com/graph-theory-question/",
+        "https://arxiv.org/abs/2611.26300"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Sponsor page still advertises the offer, but the existing quantum catalogue records a September 2026 complete proof claim. Payout and remaining availability are unconfirmed."
+      ]
+    },
+    {
+      "id": "typeii72-existence",
+      "title": "Type II [72,36,16] code — existence",
+      "sponsor": "Steven T. Dougherty",
+      "problemIds": [
+        "ext-we-solve-prb_05fc2a4f89b047c5b18618c92309ab42"
+      ],
+      "amount": {
+        "value": 100,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 100"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://sites.google.com/site/professorstevendougherty/length72"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "First existence proof, published in a reputable refereed mathematics journal; sponsor decides."
+      ],
+      "rulesUrl": "https://sites.google.com/site/professorstevendougherty/length72",
+      "evidenceUrls": [
+        "https://sites.google.com/site/professorstevendougherty/length72"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The two awards are alternative outcomes, not additive rewards for one result."
+      ]
+    },
+    {
+      "id": "typeii72-nonexistence",
+      "title": "Type II [72,36,16] code — non-existence",
+      "sponsor": "Masaaki Harada",
+      "problemIds": [
+        "ext-we-solve-prb_05fc2a4f89b047c5b18618c92309ab42"
+      ],
+      "amount": {
+        "value": 200,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 200"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://sites.google.com/site/professorstevendougherty/length72"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "First non-existence proof, published in a reputable refereed mathematics journal; sponsor decides."
+      ],
+      "rulesUrl": "https://sites.google.com/site/professorstevendougherty/length72",
+      "evidenceUrls": [
+        "https://sites.google.com/site/professorstevendougherty/length72"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The two awards are alternative outcomes, not additive rewards for one result."
+      ]
+    },
+    {
+      "id": "typeii72-sloane",
+      "title": "Historical additional length-72 code offer",
+      "sponsor": "N. J. A. Sloane",
+      "problemIds": [
+        "ext-we-solve-prb_05fc2a4f89b047c5b18618c92309ab42"
+      ],
+      "amount": {
+        "value": 10,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 10 historical offer"
+      },
+      "availability": "unconfirmed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://sites.google.com/site/professorstevendougherty/length72"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [],
+      "rulesUrl": "https://sites.google.com/site/professorstevendougherty/length72",
+      "evidenceUrls": [
+        "https://sites.google.com/site/professorstevendougherty/length72"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Maintained page reports the original offer; current payment arrangements were not verified."
+      ]
+    },
+    {
+      "id": "mimc-full-round",
+      "title": "MiMC full-round collision bounty",
+      "sponsor": "Ethereum Foundation and Protocol Labs",
+      "problemIds": [
+        "ext-prize-mimc-full-round-collision"
+      ],
+      "amount": {
+        "value": 20000,
+        "currency": "USD",
+        "scope": "milestone",
+        "display": "USD 20,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://crypto.ethereum.org/bounties/mimc-hash-challenge"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Non-anonymous submission identifying the collision under the published parameters."
+      ],
+      "rulesUrl": "https://crypto.ethereum.org/bounties/mimc-hash-challenge",
+      "evidenceUrls": [
+        "https://crypto.ethereum.org/bounties/mimc-hash-challenge"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Payment options include USD, ETH or DAI. The duplicated table row is not counted as two distinct awards."
+      ]
+    },
+    {
+      "id": "hutter-enwik9",
+      "title": "Hutter Prize — lossless enwik9 compression",
+      "sponsor": "Hutter Prize programme",
+      "problemIds": [
+        "ext-prize-hutter-enwik9"
+      ],
+      "amount": {
+        "value": null,
+        "currency": "EUR",
+        "scope": "variable",
+        "display": "EUR 500,000 × fractional improvement; EUR 5,000 minimum"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "global",
+        "summary": "Anyone may participate; committee members cannot receive prize money.",
+        "evidenceUrls": [
+          "https://www.hutter1.net/prize/",
+          "https://www.hutter1.net/prize/hrules.htm"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Publish runnable code with an OSI-approved licence, satisfy resource limits and allow at least 30 days of public verification."
+      ],
+      "rulesUrl": "https://www.hutter1.net/prize/hrules.htm",
+      "evidenceUrls": [
+        "https://www.hutter1.net/prize/",
+        "https://www.hutter1.net/prize/hrules.htm"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The nominal EUR 500,000 is the coefficient in a rolling formula, not a fixed award. Baseline on check date: 100,424,672 bytes."
+      ]
+    },
+    {
+      "id": "iut-challenger",
+      "title": "IUT Challenger Prize",
+      "sponsor": "Nobuo Kawakami; ZEN Mathematics Center administers submissions",
+      "problemIds": [
+        "ext-prize-iut-essential-flaw"
+      ],
+      "amount": {
+        "value": 1000000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 1,000,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://zen.ac.jp/en/lp/icp"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "First qualifying paper; journal must be MathSciNet-indexed and have published at least ten arithmetic-geometry papers in the preceding decade.",
+        "Adjudication is the sponsor’s personal discretion."
+      ],
+      "rulesUrl": "https://zen.ac.jp/en/lp/icp",
+      "evidenceUrls": [
+        "https://zen.ac.jp/en/lp/icp"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "This is a challenge to a theory’s claimed proof, not a claim that every IUT statement is false."
+      ]
+    },
+    {
+      "id": "strouhal",
+      "title": "Strouhal Prize",
+      "sponsor": "Ridgway Scott Foundation",
+      "problemIds": [
+        "ext-prize-strouhal-periodic-cylinder-flow"
+      ],
+      "amount": {
+        "value": 1000,
+        "currency": "USD",
+        "scope": "per-problem",
+        "display": "USD 1,000"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://people.cs.uchicago.edu/~ridg/prizes/strouhalprize.pdf",
+          "https://www.people.cs.uchicago.edu/~ridg/prizes/prizes.html"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [
+        "Publish the existence proof or the required non-existence result."
+      ],
+      "rulesUrl": "https://people.cs.uchicago.edu/~ridg/prizes/strouhalprize.pdf",
+      "evidenceUrls": [
+        "https://people.cs.uchicago.edu/~ridg/prizes/strouhalprize.pdf",
+        "https://www.people.cs.uchicago.edu/~ridg/prizes/prizes.html"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Source PDF recovered through primary-source search; direct PDF fetch timed out. Current sponsor hub continues listing this prize."
+      ]
+    },
+    {
+      "id": "scott-zero-gradient-inf-sup",
+      "title": "Zero-gradient and inf-sup prizes",
+      "sponsor": "Ridgway Scott Foundation",
+      "problemIds": [],
+      "amount": {
+        "value": null,
+        "currency": "USD",
+        "scope": "variable",
+        "display": "Closed until further notice"
+      },
+      "availability": "closed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.people.cs.uchicago.edu/~ridg/prizes/prizes.html"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [],
+      "rulesUrl": "https://www.people.cs.uchicago.edu/~ridg/prizes/prizes.html",
+      "evidenceUrls": [
+        "https://www.people.cs.uchicago.edu/~ridg/prizes/prizes.html"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Current sponsor hub explicitly closes both prizes. Old prize PDFs do not establish current availability."
+      ]
+    },
+    {
+      "id": "talagrand-prizes",
+      "title": "Talagrand prize problems",
+      "sponsor": "Michel Talagrand",
+      "problemIds": [],
+      "amount": {
+        "value": null,
+        "currency": "USD",
+        "scope": "variable",
+        "display": "Withdrawn"
+      },
+      "availability": "closed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://michel.talagrand.net/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [],
+      "rulesUrl": "https://michel.talagrand.net/",
+      "evidenceUrls": [
+        "https://michel.talagrand.net/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The sponsor’s current homepage says he no longer offers prizes. Historic prize PDFs remain online."
+      ]
+    },
+    {
+      "id": "poseidon-collision-milestones",
+      "title": "Poseidon1/KoalaBear collision milestones",
+      "sponsor": "Ethereum Foundation",
+      "problemIds": [],
+      "amount": {
+        "value": 512000,
+        "currency": "USD",
+        "scope": "milestone",
+        "display": "Up to USD 512,000; paused"
+      },
+      "availability": "paused",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.poseidon-initiative.info/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [],
+      "rulesUrl": "https://www.poseidon-initiative.info/",
+      "evidenceUrls": [
+        "https://www.poseidon-initiative.info/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Collision programme paused from 1 August 2026. The q=3 milestone had been claimed; q=4–7 listings are not current invitations while paused."
+      ]
+    },
+    {
+      "id": "poseidon-density",
+      "title": "Poseidon density challenge",
+      "sponsor": "Ethereum Foundation",
+      "problemIds": [],
+      "amount": {
+        "value": 40000,
+        "currency": "USD",
+        "scope": "shared-pool",
+        "display": "USD 40,000; paused"
+      },
+      "availability": "paused",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.poseidon-initiative.info/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [],
+      "rulesUrl": "https://www.poseidon-initiative.info/",
+      "evidenceUrls": [
+        "https://www.poseidon-initiative.info/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Current page marks the density programme paused."
+      ]
+    },
+    {
+      "id": "poseidon-cico-zero-test",
+      "title": "Poseidon CICO and zero-test programmes",
+      "sponsor": "Ethereum Foundation",
+      "problemIds": [],
+      "amount": {
+        "value": null,
+        "currency": "USD",
+        "scope": "variable",
+        "display": "Finished"
+      },
+      "availability": "closed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://www.poseidon-initiative.info/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [],
+      "rulesUrl": "https://www.poseidon-initiative.info/",
+      "evidenceUrls": [
+        "https://www.poseidon-initiative.info/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Both programmes are explicitly marked finished by the sponsor."
+      ]
+    },
+    {
+      "id": "kcik-golden-open-problems",
+      "title": "Historic KCIK quantum open-problem awards",
+      "sponsor": "National Quantum Information Centre (Poland)",
+      "problemIds": [],
+      "amount": {
+        "value": null,
+        "currency": "EUR",
+        "scope": "variable",
+        "display": "Renewal unverified"
+      },
+      "availability": "unconfirmed",
+      "eligibility": {
+        "scope": "unspecified",
+        "summary": "No geographical eligibility rule was found in the inspected source; worldwide eligibility is not confirmed.",
+        "evidenceUrls": [
+          "https://kcik.ug.edu.pl/kcik-awards/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "No fixed closing date stated on the inspected page.",
+      "conditions": [],
+      "rulesUrl": "https://kcik.ug.edu.pl/kcik-awards/",
+      "evidenceUrls": [
+        "https://kcik.ug.edu.pl/kcik-awards/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "The current page lists thesis awards and a 2021 problem prize; no current renewal of the earlier annual open-problem offers was verified. Thesis prizes have Poland-specific conditions and are not global open-problem awards."
+      ]
+    },
+    {
+      "id": "gimps-new-mersenne-prime",
+      "title": "GIMPS new Mersenne prime research discovery award",
+      "sponsor": "Mersenne Research, Inc. (GIMPS)",
+      "problemIds": [
+        "ext-prize-gimps-new-mersenne-prime"
+      ],
+      "amount": {
+        "value": 3000,
+        "currency": "USD",
+        "scope": "milestone",
+        "display": "USD 3,000 per qualifying discovery"
+      },
+      "availability": "open",
+      "eligibility": {
+        "scope": "restricted",
+        "summary": "Qualifying GIMPS participants; international participation is allowed, but programme insiders are excluded.",
+        "evidenceUrls": [
+          "https://www.mersenne.org/legal/"
+        ]
+      },
+      "deadline": null,
+      "deadlineNote": "Claims expire one year after qualifying discovery; no fixed programme end date stated.",
+      "conditions": [
+        "Independent verification and available funds after operating expenses are required; first receipt resolves duplicate discoveries.",
+        "Comply with discovery evidence, authorised computer use, temporary nondisclosure and release requirements."
+      ],
+      "rulesUrl": "https://www.mersenne.org/legal/",
+      "evidenceUrls": [
+        "https://www.mersenne.org/legal/"
+      ],
+      "checkedAt": "2026-11-28",
+      "notes": [
+        "Below-100-million-digit discoveries are distinct from the EFF milestone and its GIMPS participant allocation."
+      ]
+    }
+  ],
+  "sourceCatalogues": [
+    {
+      "id": "prize-problem-ledger",
+      "repository": "https://github.com/rishigajjala/math-prize-problems",
+      "url": "https://prizeproblems.org/",
+      "sourceRecords": 177,
+      "sourceCheckedAt": "2026-07-27",
+      "license": "NOASSERTION",
+      "importPolicy": "Discovery metadata only. Do not copy unlicensed source statement prose or adopt July status as current.",
+      "notes": [
+        "Several sponsor pages now supersede its active-status labels."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "schemaVersion": "1.0.0",
+  "checkedAt": "2026-11-28",
+  "account": "596050",
+  "method": "Read-only GitHub repository GET requests through the GitHub connector; verify fork=true and immediate parent identity.",
+  "coverage": {
+    "importManifests": 49,
+    "githubManifestRepositories": 31,
+    "nativeSourceRepositories": 2,
+    "requiredRepositories": 32,
+    "discoveryOnlyRepositories": 1,
+    "requiredStatusCounts": {
+      "verified": 32
+    },
+    "discoveryStatusCounts": {
+      "verified": 1
+    }
+  },
+  "statusDefinitions": {
+    "verified": "Destination metadata confirms a GitHub fork with the exact expected immediate parent.",
+    "unforked": "No fork at the expected account/basename was verified; the destination returned 404. Alternative destination names were not searched.",
+    "ambiguous": "A basename collision or conflicting destination identity prevents safe attribution.",
+    "unverified": "Available API evidence is insufficient to establish the fork relationship."
+  },
+  "repositories": [
+    {
+      "upstream": "https://github.com/BrettKnox/open-problems-lab",
+      "fork": "https://github.com/596050/open-problems-lab",
+      "expectedFork": "https://github.com/596050/open-problems-lab",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "open-problems-lab"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/open-problems-lab",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/open-problems-lab",
+      "observedParent": "https://github.com/BrettKnox/open-problems-lab",
+      "repositoryId": 1476027830,
+      "parentRepositoryId": 1340261492
+    },
+    {
+      "upstream": "https://github.com/MColbrook/AIM",
+      "fork": "https://github.com/596050/AIM",
+      "expectedFork": "https://github.com/596050/AIM",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "aim"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/AIM",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/AIM",
+      "observedParent": "https://github.com/MColbrook/AIM",
+      "repositoryId": 1476028304,
+      "parentRepositoryId": 1358532510
+    },
+    {
+      "upstream": "https://github.com/Naixu-Guo/quantum-open-problems",
+      "fork": "https://github.com/596050/quantum-open-problems",
+      "expectedFork": "https://github.com/596050/quantum-open-problems",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "qiqcop"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/quantum-open-problems",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/quantum-open-problems",
+      "observedParent": "https://github.com/Naixu-Guo/quantum-open-problems",
+      "repositoryId": 1476013130,
+      "parentRepositoryId": 1333236754
+    },
+    {
+      "upstream": "https://github.com/SamuelSchlesinger/open-conjecture-formalizations",
+      "fork": "https://github.com/596050/open-conjecture-formalizations",
+      "expectedFork": "https://github.com/596050/open-conjecture-formalizations",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "open-conjecture-formalizations"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/open-conjecture-formalizations",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/open-conjecture-formalizations",
+      "observedParent": "https://github.com/SamuelSchlesinger/open-conjecture-formalizations",
+      "repositoryId": 1476027552,
+      "parentRepositoryId": 1167029977
+    },
+    {
+      "upstream": "https://github.com/SorryDB/SorryDB",
+      "fork": "https://github.com/596050/SorryDB",
+      "expectedFork": "https://github.com/596050/SorryDB",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "lean-sorrydb"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/SorryDB",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/SorryDB",
+      "observedParent": "https://github.com/SorryDB/SorryDB",
+      "repositoryId": 1476010583,
+      "parentRepositoryId": 918245527
+    },
+    {
+      "upstream": "https://github.com/TheJustinSunPrize/awards",
+      "fork": "https://github.com/596050/awards",
+      "expectedFork": "https://github.com/596050/awards",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "jsp-awards"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/awards",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/awards",
+      "observedParent": "https://github.com/TheJustinSunPrize/awards",
+      "repositoryId": 1476010736,
+      "parentRepositoryId": 1363788649
+    },
+    {
+      "upstream": "https://github.com/We-Solve/research",
+      "fork": "https://github.com/596050/research",
+      "expectedFork": "https://github.com/596050/research",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "we-solve"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/research",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/research",
+      "observedParent": "https://github.com/We-Solve/research",
+      "repositoryId": 1476004493,
+      "parentRepositoryId": 1422247526
+    },
+    {
+      "upstream": "https://github.com/WhenWen/dl-open-problems",
+      "fork": "https://github.com/596050/dl-open-problems",
+      "expectedFork": "https://github.com/596050/dl-open-problems",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "dl-open-problems"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/dl-open-problems",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/dl-open-problems",
+      "observedParent": "https://github.com/WhenWen/dl-open-problems",
+      "repositoryId": 1476015786,
+      "parentRepositoryId": 1400578788
+    },
+    {
+      "upstream": "https://github.com/aieconcs/econcs-bench",
+      "fork": "https://github.com/596050/econcs-bench",
+      "expectedFork": "https://github.com/596050/econcs-bench",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "standard-econcs"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/econcs-bench",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/econcs-bench",
+      "observedParent": "https://github.com/aieconcs/econcs-bench",
+      "repositoryId": 1476011002,
+      "parentRepositoryId": 1271506242
+    },
+    {
+      "upstream": "https://github.com/ajt60gaibb/OpenProblemsInNLA",
+      "fork": "https://github.com/596050/OpenProblemsInNLA",
+      "expectedFork": "https://github.com/596050/OpenProblemsInNLA",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "nla"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/OpenProblemsInNLA",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository.",
+        "An earlier audit request returned 404. A subsequent read now verifies the destination and its exact upstream parent."
+      ],
+      "observedDestination": "https://github.com/596050/OpenProblemsInNLA",
+      "observedParent": "https://github.com/ajt60gaibb/OpenProblemsInNLA",
+      "repositoryId": 1476028896,
+      "parentRepositoryId": 1360959635
+    },
+    {
+      "upstream": "https://github.com/edemaine/topp",
+      "fork": "https://github.com/596050/topp",
+      "expectedFork": "https://github.com/596050/topp",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "topp"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/topp",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/topp",
+      "observedParent": "https://github.com/edemaine/topp",
+      "repositoryId": 1476014948,
+      "parentRepositoryId": 303737752
+    },
+    {
+      "upstream": "https://github.com/epoch-research/LeanOpenProblems",
+      "fork": "https://github.com/596050/LeanOpenProblems",
+      "expectedFork": "https://github.com/596050/LeanOpenProblems",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "lean-open-problems"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/LeanOpenProblems",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/LeanOpenProblems",
+      "observedParent": "https://github.com/epoch-research/LeanOpenProblems",
+      "repositoryId": 1476025947,
+      "parentRepositoryId": 1255935256
+    },
+    {
+      "upstream": "https://github.com/formal-applied-math/formal-mathfin",
+      "fork": "https://github.com/596050/formal-mathfin",
+      "expectedFork": "https://github.com/596050/formal-mathfin",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "formal-mathfin"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/formal-mathfin",
+      "observedDestination": "https://github.com/596050/formal-mathfin",
+      "observedParent": "https://github.com/formal-applied-math/formal-mathfin",
+      "repositoryId": 1476042959,
+      "parentRepositoryId": 1233201140,
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ]
+    },
+    {
+      "upstream": "https://github.com/google-deepmind/formal-conjectures",
+      "fork": "https://github.com/596050/formal-conjectures",
+      "expectedFork": "https://github.com/596050/formal-conjectures",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "formal-conjectures-physics-assets"
+      ],
+      "roles": [
+        "native-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/formal-conjectures",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/formal-conjectures",
+      "observedParent": "https://github.com/google-deepmind/formal-conjectures",
+      "repositoryId": 1476026213,
+      "parentRepositoryId": 982001159
+    },
+    {
+      "upstream": "https://github.com/janosh/matbench-discovery",
+      "fork": "https://github.com/596050/matbench-discovery",
+      "expectedFork": "https://github.com/596050/matbench-discovery",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "matbench-discovery"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/matbench-discovery",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/matbench-discovery",
+      "observedParent": "https://github.com/janosh/matbench-discovery",
+      "repositoryId": 1476016380,
+      "parentRepositoryId": 505555974
+    },
+    {
+      "upstream": "https://github.com/jgmcm/problems",
+      "fork": "https://github.com/596050/problems",
+      "expectedFork": "https://github.com/596050/problems",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "physics-open-problems"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/problems",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/problems",
+      "observedParent": "https://github.com/jgmcm/problems",
+      "repositoryId": 1476014725,
+      "parentRepositoryId": 1319617817
+    },
+    {
+      "upstream": "https://github.com/jpbruneton/open_quantum_problems",
+      "fork": "https://github.com/596050/open_quantum_problems",
+      "expectedFork": "https://github.com/596050/open_quantum_problems",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "oqp"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/open_quantum_problems",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/open_quantum_problems",
+      "observedParent": "https://github.com/jpbruneton/open_quantum_problems",
+      "repositoryId": 1476008101,
+      "parentRepositoryId": 1309980711
+    },
+    {
+      "upstream": "https://github.com/kerrproblems/Kerrproblems",
+      "fork": "https://github.com/596050/Kerrproblems",
+      "expectedFork": "https://github.com/596050/Kerrproblems",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "kerrproblems"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/Kerrproblems",
+      "observedDestination": "https://github.com/596050/Kerrproblems",
+      "observedParent": "https://github.com/kerrproblems/Kerrproblems",
+      "repositoryId": 1476038244,
+      "parentRepositoryId": 1202237048,
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ]
+    },
+    {
+      "upstream": "https://github.com/lean-dojo/LeanMillenniumPrizeProblems",
+      "fork": "https://github.com/596050/LeanMillenniumPrizeProblems",
+      "expectedFork": "https://github.com/596050/LeanMillenniumPrizeProblems",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "lean-millennium"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/LeanMillenniumPrizeProblems",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/LeanMillenniumPrizeProblems",
+      "observedParent": "https://github.com/lean-dojo/LeanMillenniumPrizeProblems",
+      "repositoryId": 1476011267,
+      "parentRepositoryId": 948620695
+    },
+    {
+      "upstream": "https://github.com/leanprover-community/mathlib4",
+      "fork": "https://github.com/596050/mathlib4",
+      "expectedFork": "https://github.com/596050/mathlib4",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "lean-mathlib1000"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/mathlib4",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/mathlib4",
+      "observedParent": "https://github.com/leanprover-community/mathlib4",
+      "repositoryId": 1476011377,
+      "parentRepositoryId": 365697493
+    },
+    {
+      "upstream": "https://github.com/leanprover-community/physlib",
+      "fork": "https://github.com/596050/physlib",
+      "expectedFork": "https://github.com/596050/physlib",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "physlib",
+        "physlib-api-maps"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/physlib",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/physlib",
+      "observedParent": "https://github.com/leanprover-community/physlib",
+      "repositoryId": 1476019133,
+      "parentRepositoryId": 787574978
+    },
+    {
+      "upstream": "https://github.com/leanprover/lean-eval",
+      "fork": "https://github.com/596050/lean-eval",
+      "expectedFork": "https://github.com/596050/lean-eval",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "lean-eval"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/lean-eval",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/lean-eval",
+      "observedParent": "https://github.com/leanprover/lean-eval",
+      "repositoryId": 1476010396,
+      "parentRepositoryId": 1206705574
+    },
+    {
+      "upstream": "https://github.com/lp-bench/lp-bench",
+      "fork": "https://github.com/596050/lp-bench",
+      "expectedFork": "https://github.com/596050/lp-bench",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "lpbench"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/lp-bench",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/lp-bench",
+      "observedParent": "https://github.com/lp-bench/lp-bench",
+      "repositoryId": 1476028485,
+      "parentRepositoryId": 1407934478
+    },
+    {
+      "upstream": "https://github.com/michaelcadilhac/automata-exchange",
+      "fork": "https://github.com/596050/automata-exchange",
+      "expectedFork": "https://github.com/596050/automata-exchange",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "automata-exchange"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/automata-exchange",
+      "observedDestination": "https://github.com/596050/automata-exchange",
+      "observedParent": "https://github.com/michaelcadilhac/automata-exchange",
+      "repositoryId": 1476042784,
+      "parentRepositoryId": 801192653,
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ]
+    },
+    {
+      "upstream": "https://github.com/mlresearch/v291",
+      "fork": "https://github.com/596050/v291",
+      "expectedFork": "https://github.com/596050/v291",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "colt2025"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/v291",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/v291",
+      "observedParent": "https://github.com/mlresearch/v291",
+      "repositoryId": 1476019770,
+      "parentRepositoryId": 987063615
+    },
+    {
+      "upstream": "https://github.com/openai/math",
+      "fork": "https://github.com/596050/math",
+      "expectedFork": "https://github.com/596050/math",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "openai-math",
+        "openai-math-manuscripts"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/math",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/math",
+      "observedParent": "https://github.com/openai/math",
+      "repositoryId": 1408310688,
+      "parentRepositoryId": 1407950271
+    },
+    {
+      "upstream": "https://github.com/openproblems-bio/results",
+      "fork": "https://github.com/596050/results",
+      "expectedFork": "https://github.com/596050/results",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "openproblems-bio"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/results",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/results",
+      "observedParent": "https://github.com/openproblems-bio/results",
+      "repositoryId": 1476019450,
+      "parentRepositoryId": 1281671093
+    },
+    {
+      "upstream": "https://github.com/proximity-prize/proximity-prize",
+      "fork": "https://github.com/596050/proximity-prize",
+      "expectedFork": "https://github.com/596050/proximity-prize",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "lean-proximity"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/proximity-prize",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/proximity-prize",
+      "observedParent": "https://github.com/proximity-prize/proximity-prize",
+      "repositoryId": 1476010863,
+      "parentRepositoryId": 1333424116
+    },
+    {
+      "upstream": "https://github.com/samyama-ai/ai_research",
+      "fork": "https://github.com/596050/ai_research",
+      "expectedFork": "https://github.com/596050/ai_research",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "ai-research"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/ai_research",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/ai_research",
+      "observedParent": "https://github.com/samyama-ai/ai_research",
+      "repositoryId": 1476015217,
+      "parentRepositoryId": 1359644098
+    },
+    {
+      "upstream": "https://github.com/samyama-ai/dbms_research",
+      "fork": "https://github.com/596050/dbms_research",
+      "expectedFork": "https://github.com/596050/dbms_research",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "dbms-research"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/dbms_research",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/dbms_research",
+      "observedParent": "https://github.com/samyama-ai/dbms_research",
+      "repositoryId": 1476015506,
+      "parentRepositoryId": 1260032978
+    },
+    {
+      "upstream": "https://github.com/teorth/equational_theories",
+      "fork": "https://github.com/596050/equational_theories",
+      "expectedFork": "https://github.com/596050/equational_theories",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [
+        "equational-theories"
+      ],
+      "roles": [
+        "imported-source"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/equational_theories",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/equational_theories",
+      "observedParent": "https://github.com/teorth/equational_theories",
+      "repositoryId": 1476028100,
+      "parentRepositoryId": 863611788
+    },
+    {
+      "upstream": "https://github.com/teorth/erdosproblems",
+      "fork": "https://github.com/596050/erdosproblems",
+      "expectedFork": "https://github.com/596050/erdosproblems",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [],
+      "roles": [
+        "native-source",
+        "prize-metadata"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/erdosproblems",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository."
+      ],
+      "observedDestination": "https://github.com/596050/erdosproblems",
+      "observedParent": "https://github.com/teorth/erdosproblems",
+      "repositoryId": 1476026118,
+      "parentRepositoryId": 1047967086
+    }
+  ],
+  "discoveryOnly": [
+    {
+      "upstream": "https://github.com/rishigajjala/math-prize-problems",
+      "fork": "https://github.com/596050/math-prize-problems",
+      "expectedFork": "https://github.com/596050/math-prize-problems",
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "sourceKeys": [],
+      "roles": [
+        "discovery-only"
+      ],
+      "evidenceUrl": "https://api.github.com/repos/596050/math-prize-problems",
+      "notes": [
+        "GitHub reports fork=true and the immediate parent exactly matches the upstream repository.",
+        "Discovery lead only. Its catalogue prose is not imported because an applicable content licence was not established, and source status claims require current sponsor verification."
+      ],
+      "observedDestination": "https://github.com/596050/math-prize-problems",
+      "observedParent": "https://github.com/rishigajjala/math-prize-problems",
+      "repositoryId": 1476011134,
+      "parentRepositoryId": 1314137208
+    }
+  ],
+  "basenameCollisions": [],
+  "nonGitHubSources": [
+    {
+      "sourceKey": "standard-a3nm",
+      "sourceUrl": "https://a3nm.net/work/research/questions/",
+      "notes": [
+        "The manifest identifies a non-GitHub source; no GitHub fork destination is inferred."
+      ]
+    },
+    {
+      "sourceKey": "standard-ari",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/",
+      "notes": [
+        "The manifest identifies a non-GitHub source; no GitHub fork destination is inferred."
+      ]
+    },
+    {
+      "sourceKey": "standard-bbchallenge",
+      "sourceUrl": "https://wiki.bbchallenge.org/",
+      "notes": [
+        "The manifest identifies a non-GitHub source; no GitHub fork destination is inferred."
+      ]
+    },
+    {
+      "sourceKey": "standard-tptp",
+      "sourceUrl": "https://tptp.tptp.org/",
+      "notes": [
+        "The manifest identifies a non-GitHub source; no GitHub fork destination is inferred."
+      ]
+    }
+  ],
+  "withoutCollectionRepository": [
+    {
+      "sourceKey": "dream",
+      "notes": [
+        "No sourceRepository is declared at collection level; see per-record provenance and source references."
+      ]
+    },
+    {
+      "sourceKey": "iahs23",
+      "notes": [
+        "No sourceRepository is declared at collection level; see per-record provenance and source references."
+      ]
+    },
+    {
+      "sourceKey": "iqoqi",
+      "notes": [
+        "No sourceRepository is declared at collection level; see per-record provenance and source references."
+      ]
+    },
+    {
+      "sourceKey": "miplib2017",
+      "notes": [
+        "No sourceRepository is declared at collection level; see per-record provenance and source references."
+      ]
+    },
+    {
+      "sourceKey": "nsucrypto",
+      "notes": [
+        "No sourceRepository is declared at collection level; see per-record provenance and source references."
+      ]
+    },
+    {
+      "sourceKey": "openfrontiers",
+      "notes": [
+        "No sourceRepository is declared at collection level; see per-record provenance and source references."
+      ]
+    },
+    {
+      "sourceKey": "plant100",
+      "notes": [
+        "No sourceRepository is declared at collection level; see per-record provenance and source references."
+      ]
+    },
+    {
+      "sourceKey": "prize-problems",
+      "notes": [
+        "No sourceRepository is declared at collection level; see per-record provenance and source references."
+      ]
+    },
+    {
+      "sourceKey": "shoal",
+      "notes": [
+        "No sourceRepository is declared at collection level; see per-record provenance and source references."
+      ]
+    }
+  ],
+  "notes": [
+    "This audit does not create or change repositories, settings, branches or source datasets.",
+    "Verified fork identity does not assert that its branch head matches an imported pinned revision or that imported material has a particular licence.",
+    "Sources without a collection-level GitHub repository retain their original page or per-record provenance; no GitHub destination is invented for them.",
+    "Every fork record is keyed by full upstream identity. Repeated use of one upstream is retained through sourceKeys and roles rather than creating duplicate repository claims."
+  ]
+}

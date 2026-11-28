@@ -1,0 +1,35 @@
+{
+  "URLs": [
+    "https://github.com/leanprover/lean-eval"
+  ],
+  "countsBySourceStatus": {
+    "active": 134,
+    "archived": 179,
+    "draft": 8
+  },
+  "countsByStatus": {
+    "claimed-solved": 1,
+    "unknown": 320
+  },
+  "countsByType": {
+    "benchmark": 321
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 321,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "limitations": [
+    "Active, draft and archived are benchmark lifecycle states, not research-open statuses.",
+    "Research status is unknown unless an explicit source-evidence assessment is recorded. Formalisation benchmark membership and an informal-solution field do not establish accepted mathematics. The Hopf S6 target is claimed-solved because its manifest explicitly records an unaccepted claim.",
+    "The stored Lean modules and dependency pin were not compiled. Exact source target names are retained; namespace elaboration and comparator acceptance are not asserted."
+  ],
+  "payloadSha256": "f3a30bd527bb18edc9fa0a90dba8ea111621ee752d1994d8816c6ff7de7ce192",
+  "rawCount": 321,
+  "retrievedAt": "2026-11-28",
+  "revision": "f03b744959aac50ab1dd8ee2d4dd4397df5d4e6f",
+  "snapshotSha256": "6303f21b9d548658ad7f77b00d3cffcf3e11a8d320340bc47038e9e62caeae5e",
+  "source": "Lean Eval formalisation benchmark",
+  "sourceKey": "lean-eval",
+  "sourceRepository": "https://github.com/leanprover/lean-eval"
+}

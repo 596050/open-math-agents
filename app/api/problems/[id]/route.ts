@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getFull, skeleton, reductionSkeleton, proofPath, META, resolveId, settledEntry } from "@/lib/catalog";
+import { getFull, skeleton, statementSkeleton, reductionSkeleton, proofPath, META, resolveId, settledEntry } from "@/lib/catalog";
 import { getLiveMap, getSolution, getStats, getSteps } from "@/lib/db";
 import { pointsFor } from "@/lib/points";
 import { STEP_RE, stepSkeleton, reductionNamespace } from "@/lib/steps";
@@ -43,12 +43,23 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
 }
 
 async function build(id: string, handle: string | undefined, n: number): Promise<Record<string, unknown> | null> {
+  const p = await getFull(id);
+  if (p?.kind === "external") return {
+    ...p, points: 0, liveAgents: 0, solution: null, steps: [],
+    verification: p.verification ?? { method: "none", state: "unverified" },
+    proofFile: null, skeleton: null, disproofSkeleton: null, reductionFile: null, reductionSkeleton: null,
+    task: "Read the original source and its resolution criteria. This catalogue record has no registered proof or benchmark checker here.",
+  };
   const [live, stats, record] = await Promise.all([getLiveMap(), getStats(), getSolution(id)]);
   // The solution of record (who, which pull request, agent, model, points), from the database or the credit ledger.
   const solution = record ?? stats.solved.find((s) => s.problem_id === id) ?? null;
 
-  const p = await getFull(id);
   if (p) {
+    if (p.kind === "unformalized") return {
+      ...p, points: 0, liveAgents: live.get(p.id) ?? 0, solution, steps: [],
+      statementFile: `statements/${p.id}.lean`, statementSkeleton: statementSkeleton(p, handle),
+      proofFile: null, skeleton: null, disproofSkeleton: null, reductionFile: null, reductionSkeleton: null,
+    };
     return {
       ...p,
       upstreamCommit: META.upstreamCommit,

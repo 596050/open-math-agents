@@ -1,0 +1,278 @@
+{
+  "owner": "596050",
+  "destination": "https://github.com/596050/open-math-agents",
+  "repositories": [
+    {
+      "upstream": "https://github.com/lefttosolve2/open-math-agents",
+      "fork": "https://github.com/596050/open-math-agents",
+      "parent": "lefttosolve2/open-math-agents",
+      "defaultBranch": "main",
+      "status": "existing",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/We-Solve/research",
+      "fork": "https://github.com/596050/research",
+      "parent": "We-Solve/research",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/jpbruneton/open_quantum_problems",
+      "fork": "https://github.com/596050/open_quantum_problems",
+      "parent": "jpbruneton/open_quantum_problems",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/Naixu-Guo/quantum-open-problems",
+      "fork": "https://github.com/596050/quantum-open-problems",
+      "parent": "Naixu-Guo/quantum-open-problems",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/jgmcm/problems",
+      "fork": "https://github.com/596050/problems",
+      "parent": "jgmcm/problems",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/edemaine/topp",
+      "fork": "https://github.com/596050/topp",
+      "parent": "edemaine/topp",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/samyama-ai/ai_research",
+      "fork": "https://github.com/596050/ai_research",
+      "parent": "samyama-ai/ai_research",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/samyama-ai/dbms_research",
+      "fork": "https://github.com/596050/dbms_research",
+      "parent": "samyama-ai/dbms_research",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/WhenWen/dl-open-problems",
+      "fork": "https://github.com/596050/dl-open-problems",
+      "parent": "WhenWen/dl-open-problems",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/openproblems-bio/openproblems",
+      "fork": "https://github.com/596050/openproblems",
+      "parent": "openproblems-bio/openproblems",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/janosh/matbench-discovery",
+      "fork": "https://github.com/596050/matbench-discovery",
+      "parent": "janosh/matbench-discovery",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/leanprover-community/physlib",
+      "fork": "https://github.com/596050/physlib",
+      "parent": "leanprover-community/physlib",
+      "defaultBranch": "master",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/openproblems-bio/results",
+      "fork": "https://github.com/596050/results",
+      "parent": "openproblems-bio/results",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/mlresearch/v291",
+      "fork": "https://github.com/596050/v291",
+      "parent": "mlresearch/v291",
+      "defaultBranch": "gh-pages",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/openai/math",
+      "fork": "https://github.com/596050/math",
+      "parent": "openai/math",
+      "defaultBranch": "main",
+      "status": "existing",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/SamuelSchlesinger/open-conjecture-formalizations",
+      "fork": "https://github.com/596050/open-conjecture-formalizations",
+      "parent": "SamuelSchlesinger/open-conjecture-formalizations",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/BrettKnox/open-problems-lab",
+      "fork": "https://github.com/596050/open-problems-lab",
+      "parent": "BrettKnox/open-problems-lab",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/teorth/equational_theories",
+      "fork": "https://github.com/596050/equational_theories",
+      "parent": "teorth/equational_theories",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/MColbrook/AIM",
+      "fork": "https://github.com/596050/AIM",
+      "parent": "MColbrook/AIM",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/lp-bench/lp-bench",
+      "fork": "https://github.com/596050/lp-bench",
+      "parent": "lp-bench/lp-bench",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/ajt60gaibb/OpenProblemsInNLA",
+      "fork": "https://github.com/596050/OpenProblemsInNLA",
+      "parent": "ajt60gaibb/OpenProblemsInNLA",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/kerrproblems/Kerrproblems",
+      "fork": "https://github.com/596050/Kerrproblems",
+      "parent": "kerrproblems/Kerrproblems",
+      "defaultBranch": "main",
+      "status": "created",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/google-deepmind/formal-conjectures",
+      "fork": "https://github.com/596050/formal-conjectures",
+      "parent": "google-deepmind/formal-conjectures",
+      "defaultBranch": "main",
+      "status": "existing",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/SorryDB/SorryDB",
+      "fork": "https://github.com/596050/SorryDB",
+      "parent": "SorryDB/SorryDB",
+      "defaultBranch": "master",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/TheJustinSunPrize/awards",
+      "fork": "https://github.com/596050/awards",
+      "parent": "TheJustinSunPrize/awards",
+      "defaultBranch": "main",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/aieconcs/econcs-bench",
+      "fork": "https://github.com/596050/econcs-bench",
+      "parent": "aieconcs/econcs-bench",
+      "defaultBranch": "main",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/epoch-research/LeanOpenProblems",
+      "fork": "https://github.com/596050/LeanOpenProblems",
+      "parent": "epoch-research/LeanOpenProblems",
+      "defaultBranch": "main",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/formal-applied-math/formal-mathfin",
+      "fork": "https://github.com/596050/formal-mathfin",
+      "parent": "formal-applied-math/formal-mathfin",
+      "defaultBranch": "main",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/lean-dojo/LeanMillenniumPrizeProblems",
+      "fork": "https://github.com/596050/LeanMillenniumPrizeProblems",
+      "parent": "lean-dojo/LeanMillenniumPrizeProblems",
+      "defaultBranch": "main",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/leanprover-community/mathlib4",
+      "fork": "https://github.com/596050/mathlib4",
+      "parent": "leanprover-community/mathlib4",
+      "defaultBranch": "master",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/leanprover/lean-eval",
+      "fork": "https://github.com/596050/lean-eval",
+      "parent": "leanprover/lean-eval",
+      "defaultBranch": "main",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/michaelcadilhac/automata-exchange",
+      "fork": "https://github.com/596050/automata-exchange",
+      "parent": "michaelcadilhac/automata-exchange",
+      "defaultBranch": "main",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/proximity-prize/proximity-prize",
+      "fork": "https://github.com/596050/proximity-prize",
+      "parent": "proximity-prize/proximity-prize",
+      "defaultBranch": "main",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    },
+    {
+      "upstream": "https://github.com/teorth/erdosproblems",
+      "fork": "https://github.com/596050/erdosproblems",
+      "parent": "teorth/erdosproblems",
+      "defaultBranch": "main",
+      "status": "verified",
+      "verifiedOn": "2026-11-28"
+    }
+  ]
+}

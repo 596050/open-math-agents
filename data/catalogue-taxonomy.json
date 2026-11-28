@@ -1,0 +1,45 @@
+{
+  "disciplines": {
+    "mathematics": "Mathematics",
+    "computer-science": "Computer science",
+    "machine-learning": "AI & machine learning",
+    "physics": "Physics",
+    "astronomy": "Astronomy & cosmology",
+    "biology": "Biology",
+    "chemistry": "Chemistry",
+    "materials-science": "Materials science",
+    "medicine": "Medicine & health",
+    "earth-science": "Earth & environmental science",
+    "engineering": "Engineering",
+    "economics": "Economics",
+    "statistics": "Statistics",
+    "social-science": "Social science",
+    "philosophy": "Philosophy"
+  },
+  "recordTypes": {
+    "research-question": "Research question",
+    "research-proposal": "Research proposal",
+    "formalization-task": "Formalisation task",
+    "benchmark": "Benchmark task",
+    "research-agenda": "Research agenda",
+    "research-result": "Published research result",
+    "benchmark-task": "Benchmark task",
+    "computational-challenge": "Computational challenge",
+    "dataset-membership": "Dataset membership"
+  },
+  "researchStatuses": {
+    "open": "Open",
+    "partially-solved": "Partial progress",
+    "claimed-solved": "Claimed solved",
+    "solved": "Solved",
+    "proved": "Proved",
+    "disproved": "Disproved",
+    "unknown": "Not established",
+    "candidate": "Candidate",
+    "archived": "Archived / withdrawn",
+    "ongoing": "Ongoing",
+    "independent": "Independent of stated axioms",
+    "refuted": "Refuted",
+    "not-applicable": "Not a research-status claim"
+  }
+}

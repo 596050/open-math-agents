@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "checkedAt": "2026-11-28",
+  "policy": "A dated editorial assessment supersedes the imported research label while the original sourceStatus and pinned record remain unchanged. It does not certify a proof compilation performed by this catalogue.",
+  "entries": [
+    {
+      "id": "ext-we-solve-prb_e51bc48ab12d41d3bfe5bd642fad6534",
+      "status": "solved",
+      "date": "2026-11-21",
+      "summary": "This record states the ordinary Riemann hypothesis. The joint Lean FRO and Mathlib Initiative announcement certifies the statement and proof. The imported source's open label is stale. Prize payment remains a separate sponsor decision.",
+      "sources": ["https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"]
+    },
+    {
+      "id": "ext-we-solve-prb_3c2a960e156b4c998ad8a89be8835b32",
+      "status": "solved",
+      "date": "2026-11-21",
+      "summary": "This record states the ordinary Riemann hypothesis. The joint Lean FRO and Mathlib Initiative announcement certifies the statement and proof. This assessment does not extend to stronger hypotheses or unrelated variants.",
+      "sources": ["https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"]
+    },
+    {
+      "id": "ext-we-solve-prb_8885d78d69d148e5a6aac1a541d0004a",
+      "status": "claimed-solved",
+      "date": "2026-09-11",
+      "summary": "This record presents the Clay Navier–Stokes problem as a whole. Clay acknowledges an apparently settled result and says evaluation will proceed under its rules. The claim and award have not been independently adjudicated by this catalogue.",
+      "sources": ["https://www.claymath.org/news/navier-stokes-announcement/"]
+    },
+    {
+      "id": "ext-we-solve-prb_e4133eead93841f29c9520205c9b55e2",
+      "status": "claimed-solved",
+      "date": "2026-09-11",
+      "summary": "This record presents the Clay Navier–Stokes problem as a whole. Clay acknowledges an apparently settled result and ongoing evaluation. The assessment is not an equivalence proof for every domain-specific or polarity-specific formal variant.",
+      "sources": ["https://www.claymath.org/news/navier-stokes-announcement/"]
+    }
+  ]
+}

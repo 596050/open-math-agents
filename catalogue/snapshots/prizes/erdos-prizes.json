@@ -1,0 +1,2662 @@
+{
+  "checkedAt": "2026-11-28",
+  "license": "Apache-2.0",
+  "records": [
+    {
+      "formal_status": {
+        "last_update": "2026-09-03",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "number": "1",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-09-03",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "additive combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-08-26",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "number": "2",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "covering systems"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-10-16",
+        "note": "Linked as the formal proof of erdos_3 in formal-conjectures (#6898). Not yet digested by a human reader, so the informal status remains open.",
+        "state": "Lean",
+        "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L38"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "3",
+      "prize": "$5000",
+      "status": {
+        "last_update": "2026-10-16",
+        "state": "open (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "additive combinatorics",
+        "arithmetic progressions"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "4",
+      "prize": "$10000",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "tags": [
+        "number theory",
+        "primes"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-23",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-09-18",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "6",
+      "prize": "$100",
+      "status": {
+        "last_update": "2026-08-23",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "primes"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-04-20",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "verifiable"
+      },
+      "number": "7",
+      "prize": "$25",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "verifiable"
+      },
+      "tags": [
+        "number theory",
+        "covering systems"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-23",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-02-02",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "13",
+      "prize": "$100",
+      "status": {
+        "last_update": "2026-08-23",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-03-15",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "18",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "divisors",
+        "factorials"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-27",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "decidable"
+      },
+      "number": "19",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "decidable"
+      },
+      "tags": [
+        "graph theory",
+        "chromatic number"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "20",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-09-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "21",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "combinatorics",
+        "intersecting family"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "number": "27",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "tags": [
+        "number theory",
+        "covering systems"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "28",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "additive basis"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-09-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "29",
+      "prize": "$100",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "additive basis"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "30",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "sidon sets",
+        "additive combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-02-13",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "32",
+      "prize": "$50",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "additive basis"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "39",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "sidon sets",
+        "additive combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "40",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "additive basis"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "41",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "sidon sets",
+        "additive combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-23",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-05-21",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "number": "43",
+      "prize": "$100",
+      "status": {
+        "last_update": "2026-08-23",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "sidon sets",
+        "additive combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2025-11-28",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-07-06",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-11-28",
+        "state": "proved"
+      },
+      "number": "47",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-11-28",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "unit fractions"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-03-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "50",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-04-17",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-05-28",
+        "state": "open"
+      },
+      "number": "52",
+      "prize": "$250",
+      "status": {
+        "last_update": "2026-05-28",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "additive combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "solved"
+      },
+      "number": "54",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "solved"
+      },
+      "tags": [
+        "number theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "solved"
+      },
+      "number": "55",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "solved"
+      },
+      "tags": [
+        "number theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2025-11-26",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-11-26",
+        "state": "disproved"
+      },
+      "number": "56",
+      "prize": "$10",
+      "status": {
+        "last_update": "2025-11-26",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "intersecting family"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "falsifiable"
+      },
+      "number": "64",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "falsifiable"
+      },
+      "tags": [
+        "graph theory",
+        "cycles"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "66",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "additive basis"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-11-04",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "67",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "tags": [
+        "discrepancy"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-20",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "72",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "tags": [
+        "graph theory",
+        "cycles"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-09-03",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-09-25",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "number": "74",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-09-03",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "graph theory",
+        "chromatic number",
+        "cycles"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-09",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "77",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-27",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "78",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-09-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "83",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "86",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-12",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "88",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-10-24",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "89",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "geometry",
+        "distances"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-06-07",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-09-25",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-06-07",
+        "state": "disproved"
+      },
+      "number": "90",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-06-07",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "geometry",
+        "distances"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-09-25",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-05-21",
+        "state": "disproved"
+      },
+      "number": "92",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-05-21",
+        "state": "disproved"
+      },
+      "tags": [
+        "geometry",
+        "distances"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-01-15",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-08-03",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-01-15",
+        "state": "proved"
+      },
+      "number": "94",
+      "prize": "£25",
+      "status": {
+        "last_update": "2026-01-15",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "geometry",
+        "convex",
+        "distances"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-09-20",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "95",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "geometry",
+        "convex",
+        "distances"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-11-11",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-10-16",
+        "state": "disproved"
+      },
+      "number": "97",
+      "prize": "$100",
+      "status": {
+        "last_update": "2026-10-16",
+        "state": "disproved"
+      },
+      "tags": [
+        "geometry",
+        "distances",
+        "convex"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-01-15",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "99",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "geometry",
+        "distances"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-04-16",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "101",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "104",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2025-11-22",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-08-03",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-11-22",
+        "state": "disproved"
+      },
+      "number": "105",
+      "prize": "$50",
+      "status": {
+        "last_update": "2025-11-22",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-09-29",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "falsifiable"
+      },
+      "number": "107",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "falsifiable"
+      },
+      "tags": [
+        "geometry",
+        "convex"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-09-20",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "number": "113",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "graph theory",
+        "turan number"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-09",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-12-28",
+        "state": "falsifiable"
+      },
+      "number": "114",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-12-28",
+        "state": "falsifiable"
+      },
+      "tags": [
+        "polynomials",
+        "analysis"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-23",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-11-27",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "solved"
+      },
+      "number": "119",
+      "prize": "$100",
+      "status": {
+        "last_update": "2026-08-23",
+        "state": "solved (Lean)"
+      },
+      "tags": [
+        "analysis",
+        "polynomials"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-01-23",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "120",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2025-08-31",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-12-17",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "123",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-09-03",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "126",
+      "prize": "$250",
+      "status": {
+        "last_update": "2026-09-03",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-10-31",
+        "state": "falsifiable"
+      },
+      "number": "128",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-10-31",
+        "state": "falsifiable"
+      },
+      "tags": [
+        "graph theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "132",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "distances"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "number": "135",
+      "prize": "$250",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "distances",
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-09-29",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "138",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "additive combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-23",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "139",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2026-08-23",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "additive combinatorics",
+        "arithmetic progressions"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "140",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "additive combinatorics",
+        "arithmetic progressions"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "142",
+      "prize": "$10000",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "additive combinatorics",
+        "arithmetic progressions"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-10-16",
+        "state": "solved"
+      },
+      "number": "143",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-10-16",
+        "state": "solved"
+      },
+      "tags": [
+        "primitive sets"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-09-01",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "144",
+      "prize": "$250",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "divisors"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-02",
+        "note": "counterexample; refutes the degeneracy conjecture",
+        "state": "Lean",
+        "url": "https://github.com/openai/ten-proofs/blob/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6/CompactnessAndDegeneracy.lean#L18543-L18585"
+      },
+      "formalized": {
+        "last_update": "2026-08-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "number": "146",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-08-02",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "graph theory",
+        "turan number"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-09-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "disproved"
+      },
+      "number": "147",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "graph theory",
+        "turan number"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-09",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "159",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "161",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "combinatorics",
+        "ramsey theory",
+        "discrepancy",
+        "hypergraphs"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-22",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "165",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-09",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "166",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "182",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "tags": [
+        "graph theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-01",
+        "state": "Lean",
+        "url": "https://github.com/openai/ten-proofs/blob/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6/MulticolorTriangleRamsey.lean#L2999-L3051"
+      },
+      "formalized": {
+        "last_update": "2026-08-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "solved"
+      },
+      "number": "183",
+      "prize": "$250",
+      "status": {
+        "last_update": "2026-08-01",
+        "state": "solved (Lean)"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "211",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-24",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-09-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "220",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-08-24",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-02-25",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "241",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "additive combinatorics",
+        "sidon sets"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-04-20",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-07-22",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-04-20",
+        "state": "disproved"
+      },
+      "number": "426",
+      "prize": "$25",
+      "status": {
+        "last_update": "2026-04-20",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "graph theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-09-16",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "470",
+      "prize": "$10",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "divisors"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-10-01",
+        "state": "not provable"
+      },
+      "number": "474",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-10-01",
+        "state": "not provable"
+      },
+      "tags": [
+        "set theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "500",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "hypergraphs",
+        "turan number"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-09-03",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-09-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "548",
+      "prize": "$100",
+      "status": {
+        "last_update": "2026-09-03",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "graph theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-09",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "552",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-01-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "564",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory",
+        "hypergraphs"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-02-05",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-08-03",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-02-05",
+        "state": "proved"
+      },
+      "number": "582",
+      "prize": "$100",
+      "status": {
+        "last_update": "2026-02-05",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-17",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "588",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-23",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "590",
+      "prize": "$250",
+      "status": {
+        "last_update": "2026-08-23",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "set theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-01-17",
+        "state": "proved"
+      },
+      "number": "591",
+      "prize": "$250",
+      "status": {
+        "last_update": "2026-01-17",
+        "state": "proved"
+      },
+      "tags": [
+        "set theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "592",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "set theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-05-21",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "593",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "set theory",
+        "graph theory",
+        "hypergraphs",
+        "chromatic number"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-05-11",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-10-26",
+        "state": "not disprovable"
+      },
+      "number": "595",
+      "prize": "$250",
+      "status": {
+        "last_update": "2026-10-26",
+        "state": "not disprovable"
+      },
+      "tags": [
+        "graph theory",
+        "set theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-23",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-10-26",
+        "state": "not provable"
+      },
+      "number": "601",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-10-26",
+        "state": "not provable"
+      },
+      "tags": [
+        "graph theory",
+        "set theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-08",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "604",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "geometry",
+        "distances"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "607",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-11-16",
+        "note": "Erdos625.erdos625: chi - zeta >= ((log 2)^2/4) log(200/153) n/(log n)^3 with high probability for G(n,1/2), along all n",
+        "state": "Lean",
+        "url": "https://github.com/SamPetkov/Erdos/blob/22a2c9fd635c613113dab5c54414b7cd35d8eb58/625/formalization/Erdos625SelfContained.lean"
+      },
+      "formalized": {
+        "last_update": "2026-11-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "solved"
+      },
+      "number": "625",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2026-11-16",
+        "state": "solved (Lean)"
+      },
+      "tags": [
+        "graph theory",
+        "chromatic number"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-04-03",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-04-06",
+        "state": "solved"
+      },
+      "number": "633",
+      "prize": "$25",
+      "status": {
+        "last_update": "2026-04-06",
+        "state": "solved"
+      },
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "634",
+      "prize": "$25",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-10-13",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "verifiable"
+      },
+      "number": "647",
+      "prize": "£25",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "verifiable"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-08",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "661",
+      "prize": "$50",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "geometry",
+        "distances"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "671",
+      "prize": "$250",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "analysis"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-17",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "687",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-09-16",
+        "note": "Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): Frankl–Füredi exact extremal cardinality for each fixed parameter and sufficiently large n; the package also includes the variable-parameter exponential gap. The fixed-parameter exact value extends credited plby definitions, lower bounds and the Frankl–Rödl variable-parameter gap formalization.",
+        "state": "Lean",
+        "url": "https://github.com/CollinYuanjieRen/awards/blob/bb7c6ed15ed8c2cf8b7a2be0e9388871cb16d59c/submissions/jsp-000573-cyr/README.md"
+      },
+      "formalized": {
+        "last_update": "2026-09-20",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "703",
+      "prize": "$250",
+      "status": {
+        "last_update": "2026-09-16",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "combinatorics"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2025-10-21",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-10-21",
+        "state": "disproved"
+      },
+      "number": "707",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2025-10-21",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "additive combinatorics",
+        "sidon sets"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "708",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-20",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "710",
+      "prize": "₹2000",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-13",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "711",
+      "prize": "₹1000",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "712",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "turan number",
+        "hypergraphs"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "number": "713",
+      "prize": "$500",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "turan number"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-21",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "number": "720",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-08-31",
+        "state": "proved"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-23",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2025-08-31",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-01-31",
+        "state": "proved"
+      },
+      "number": "825",
+      "prize": "$25",
+      "status": {
+        "last_update": "2026-08-23",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "number theory",
+        "divisors",
+        "unit fractions"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-09-09",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-09-13",
+        "state": "open"
+      },
+      "number": "1029",
+      "prize": "$100",
+      "status": {
+        "last_update": "2025-09-13",
+        "state": "open"
+      },
+      "tags": [
+        "graph theory",
+        "ramsey theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-10-10",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-09-28",
+        "state": "open"
+      },
+      "number": "1052",
+      "prize": "$10",
+      "status": {
+        "last_update": "2025-09-28",
+        "state": "open"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-02-12",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-01-11",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-02-12",
+        "state": "proved"
+      },
+      "number": "1071",
+      "prize": "$10",
+      "status": {
+        "last_update": "2026-02-12",
+        "state": "proved (Lean)"
+      },
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2025-12-30",
+        "state": "no"
+      },
+      "informal_status": {
+        "last_update": "2026-01-31",
+        "state": "independent"
+      },
+      "number": "1123",
+      "prize": "$100",
+      "status": {
+        "last_update": "2026-01-31",
+        "state": "independent"
+      },
+      "tags": [
+        "algebra"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-08-23",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-06-07",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2025-12-30",
+        "state": "disproved"
+      },
+      "number": "1128",
+      "prize": "$50",
+      "status": {
+        "last_update": "2026-08-23",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "set theory",
+        "ramsey theory",
+        "hypergraphs"
+      ]
+    },
+    {
+      "formal_status": {
+        "last_update": "2026-06-21",
+        "state": "Lean"
+      },
+      "formalized": {
+        "last_update": "2026-09-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-06-21",
+        "state": "disproved"
+      },
+      "number": "1134",
+      "prize": "£10",
+      "status": {
+        "last_update": "2026-06-21",
+        "state": "disproved (Lean)"
+      },
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-01-13",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-01-11",
+        "state": "open"
+      },
+      "number": "1135",
+      "prize": "$500",
+      "status": {
+        "last_update": "2026-01-11",
+        "state": "open"
+      },
+      "tags": [
+        "number theory",
+        "iterated functions"
+      ]
+    },
+    {
+      "formal_status": {
+        "state": "unformalized"
+      },
+      "formalized": {
+        "last_update": "2026-10-19",
+        "state": "yes"
+      },
+      "informal_status": {
+        "last_update": "2026-04-04",
+        "state": "open"
+      },
+      "number": "1191",
+      "prize": "$1000",
+      "status": {
+        "last_update": "2026-04-04",
+        "state": "open"
+      },
+      "tags": [
+        "additive combinatorics",
+        "sidon sets"
+      ]
+    }
+  ],
+  "repository": "https://github.com/teorth/erdosproblems",
+  "revision": "3d9fd1caec27bb400ff4a92a513a29965bd99695",
+  "sourceSha256": "56d5c5a779c4aac2fbc782ffd69284368e8a7b783cb4d74e3d84b0e9afeef9f6"
+}

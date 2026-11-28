@@ -1,0 +1,53 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 2226,
+      "compressedSha256": "728cdf3fc24d92641ffcf5dd1154620d3008af8d293aeaabb73afb42bb2ecaa4",
+      "count": 40,
+      "file": "nsucrypto.part-00001.jsonl.gz",
+      "payloadSha256": "9c55ba93c468176d15beb0e343034b3cdf3a1a17f9e48571c67ab758c60e6438"
+    }
+  ],
+  "complete": true,
+  "countUnit": "historical problem",
+  "dataSha256": "0164da3e8f6a34d24d8c7bdcc8d1505593901f0a7c59b0a3ee156e22e4118f93",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 40,
+    "mathematics": 40
+  },
+  "importedCount": 40,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "The entire unsolved-problem history is indexed, including subsequently solved and partially solved entries.",
+    "Statuses are organizer-reported. Problem statements and solution articles retain their source rights and are linked only."
+  ],
+  "payloadSha256": "9c55ba93c468176d15beb0e343034b3cdf3a1a17f9e48571c67ab758c60e6438",
+  "rawCount": 40,
+  "recordTypes": {
+    "research-question": 40
+  },
+  "researchStatuses": {
+    "open": 25,
+    "partially-solved": 6,
+    "solved": 9
+  },
+  "rightsModes": {
+    "metadata-only": 40
+  },
+  "source": "NSUCRYPTO Unsolved Problems",
+  "sourceKey": "nsucrypto",
+  "sourceRevision": "sha256:39ac5108a1105dd5537146adaf005750ef8003187bc9657f4b2b6b1b65fd2582",
+  "sourceUrl": "https://nsucrypto.nsu.ru/unsolved-problems/",
+  "uncompressedSha256": "9c55ba93c468176d15beb0e343034b3cdf3a1a17f9e48571c67ab758c60e6438",
+  "urls": [
+    "https://nsucrypto.nsu.ru/unsolved-problems/"
+  ]
+}

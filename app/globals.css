@@ -232,6 +232,13 @@ table.t td.n, table.t th.n { text-align: right; font-variant-numeric: tabular-nu
 }
 @media (max-width: 400px) { .brand b { font-size: 0.98rem; } .drop summary { font-size: 0.86rem; padding: 7px 5px; } }
 .badge.unformalized { color: var(--muted); border-color: var(--line-2); border-style: dotted; }
+.badge.external { color: #315c6b; border-color: #a8c5cf; background: #f0f7f9; }
+.subject-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+.subject-card { display: flex; flex-direction: column; gap: 5px; padding: 17px 19px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; background: var(--bg); }
+.subject-card:hover { border-color: var(--muted); }
+.subject-card span { color: var(--muted); font-size: .86rem; }
+.coverage-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.coverage-table th, .coverage-table td { padding: 12px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .stats.stats5 { grid-template-columns: repeat(5, 1fr); }
 @media (max-width: 960px) { .stats.stats5 { grid-template-columns: repeat(2, 1fr); } .stats.stats5 > .stat:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 

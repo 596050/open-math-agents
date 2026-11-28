@@ -1,0 +1,41 @@
+{
+  "URLs": [
+    "https://github.com/formal-applied-math/formal-mathfin"
+  ],
+  "countsBySourceStatus": {
+    "open": 13,
+    "resolution_reported": 3,
+    "solved": 2
+  },
+  "countsByStatus": {
+    "claimed-solved": 3,
+    "open": 13,
+    "solved": 2
+  },
+  "countsByType": {
+    "research-question": 16,
+    "research-result": 2
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 18,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "limitations": [
+    "Counts derive from the pinned maintained JSON: 13 open, 3 resolution_reported, 2 solved. The source README's 14/2/2 summary is stale.",
+    "Three targets are stated in Lean; only MF-OP-016 among these has source mathematical status open. MF-OP-008 and MF-OP-017 have reported resolutions.",
+    "MF-OP-016's two partial-result declarations do not resolve its general research question.",
+    "Source review dates and older openness-evidence dates are retained separately from this retrieval date. Openness was not independently re-established.",
+    "Source referee verdicts, pinned statement hashes, missing definitions and proof claims are preserved but were not independently validated by compiling Lean.",
+    "Some questions ask for criteria or hypotheses rather than one proposition; their source not_a_proposition status remains explicit.",
+    "No cash prize is asserted for this source. These records concern academic mathematics, not personalised financial guidance."
+  ],
+  "payloadSha256": "6e48b025ea94e07323d6a4d96b9e4dee1da75723f90ea426635046f7c65f5e6c",
+  "rawCount": 18,
+  "retrievedAt": "2026-11-28",
+  "revision": "9f1c0ab5814f8f4be3863c43c11e9cbebf645cc4",
+  "snapshotSha256": "cb5a57a6252b6a02a56dc26ef65d65c8a45c5645d1a2de56b881414cbc835c37",
+  "source": "MathFin mathematical-finance research problems",
+  "sourceKey": "formal-mathfin",
+  "sourceRepository": "https://github.com/formal-applied-math/formal-mathfin"
+}

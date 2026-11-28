@@ -1,0 +1,1025 @@
+{
+  "revision": "retrieved-2026-11-28",
+  "checkedAt": "2026-11-28",
+  "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/",
+  "queryUrl": "https://ari-cops.uibk.ac.at/ARI/?q=%21CR%3AYES+%21CR%3ANO&m=problems",
+  "query": "!CR:YES !CR:NO",
+  "selection": "First result page, sorted by source ID; no YES or NO CR catalogue tag. Missing a catalogue tag is not evidence that an abstract research question is open.",
+  "license": "unspecified",
+  "rightsMode": "metadata-only",
+  "records": [
+    {
+      "sourceId": "17",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/17.ari",
+      "title": "Confluence of ARI rewrite system 17",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [
+        "https://doi.org/10.1007/3-540-62950-5_71"
+      ],
+      "sourceStatementSha256": "dbf2f2f200f2ad852513a877d6cc0f3b1f10aa5e6a9e64a60dba48d697e1d512",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "25",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/25.ari",
+      "title": "Confluence of ARI rewrite system 25",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "e2516910f2760b114841e2902c9d393b33117e7086582cbbe3edac55257f354c",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "27",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/27.ari",
+      "title": "Confluence of ARI rewrite system 27",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "3ba0c7f51b36db7e6fc80fdb664ef26824d9461e767d5675ee027bb61fb7dda6",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "28",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/28.ari",
+      "title": "Confluence of ARI rewrite system 28",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "9fa088bf56444cbefd8efbdfa98742f2bdd0d05496cc26df760898aa623bd1f8",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "51",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/51.ari",
+      "title": "Confluence of ARI rewrite system 51",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "c3728b756e3b9a9c564fed59d81841f8b045317630bc57abd706c8dfbda51def",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "53",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/53.ari",
+      "title": "Confluence of ARI rewrite system 53",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "245611675a08e8e2f3dda2eab29e9106d75398fa0b0bffe2005991b6d36d9c0c",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "55",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/55.ari",
+      "title": "Confluence of ARI rewrite system 55",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "396990db612e500d7facf9683c0e1229a6f93f7a211627b0376405009cc9d5f2",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "56",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/56.ari",
+      "title": "Confluence of ARI rewrite system 56",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "09fc292abf9091b1bcdb3738b484026b03741f4bb8c3a68031c4e31a9be3ce86",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "57",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/57.ari",
+      "title": "Confluence of ARI rewrite system 57",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "a42595672bbcb4f22cdbd48d237c25537c2e4f23812d799560407243df634b6c",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "58",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/58.ari",
+      "title": "Confluence of ARI rewrite system 58",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [
+        "https://doi.org/10.1016/0304-3975(96)00071-0"
+      ],
+      "sourceStatementSha256": "931abaa11e6a9bea783bbe4ace56466bea62b528662209f7bb65d96fb99c950a",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "75",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/75.ari",
+      "title": "Confluence of ARI rewrite system 75",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [
+        "https://doi.org/10.1145/322248.322251"
+      ],
+      "sourceStatementSha256": "2d2196a438f0b72c455a938bd734e7f2da5b62ed9661bd6b43fa79e30fe4a5fd",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "76",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/76.ari",
+      "title": "Confluence of ARI rewrite system 76",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [
+        "https://doi.org/10.1145/322248.322251"
+      ],
+      "sourceStatementSha256": "a732d616e2a67bad504d5e963c6ecb6cf54484c502d410fdd907a170655accbd",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "78",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/78.ari",
+      "title": "Confluence of ARI rewrite system 78",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "06b9b3c5b533217160e5fdef44c39b44f696c0055b888fd6dc20b08747b4c265",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "88",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/88.ari",
+      "title": "Confluence of ARI rewrite system 88",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "535615fe915a5bf7cfc9968bf0c2e4b6067d90f4f43382b224cab96035e93351",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    },
+    {
+      "sourceId": "90",
+      "sourceUrl": "https://ari-cops.uibk.ac.at/ARI/90.ari",
+      "title": "Confluence of ARI rewrite system 90",
+      "format": "TRS",
+      "authors": [
+        "Takahito Aoto",
+        "Junichi Yoshida",
+        "Yoshihito Toyama"
+      ],
+      "references": [],
+      "sourceStatementSha256": "7df8478f267869fcc62d5f0440766a494e975aa802cddb5fc7018faa7589c196",
+      "catalogueTags": [
+        [
+          "well-formed",
+          "well-formed"
+        ],
+        [
+          "trs",
+          "trs"
+        ],
+        [
+          "ctrs%3ANO",
+          "ctrs"
+        ],
+        [
+          "cstrs%3ANO",
+          "cstrs"
+        ],
+        [
+          "csctrs%3ANO",
+          "csctrs"
+        ],
+        [
+          "mstrs%3ANO",
+          "mstrs"
+        ],
+        [
+          "lctrs%3ANO",
+          "lctrs"
+        ],
+        [
+          "2trs%3ANO",
+          "2trs"
+        ],
+        [
+          "infeasibility%3ANO",
+          "infeasibility"
+        ],
+        [
+          "ground%3ANO",
+          "ground"
+        ],
+        [
+          "left-linear%3ANO",
+          "left-linear"
+        ],
+        [
+          "right-ground%3ANO",
+          "right-ground"
+        ],
+        [
+          "srs%3ANO",
+          "srs"
+        ]
+      ]
+    }
+  ]
+}

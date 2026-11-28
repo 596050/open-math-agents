@@ -47,7 +47,27 @@ export async function problemDetails(ps: Ref[], buckets: number): Promise<Map<st
   return out;
 }
 
-/** The first characters of each statement, for list rows (only the rows a page shows). */
+/** A list excerpt from the supplied statement, skipping a LaTeX document's presentation wrapper. */
+export function statementExcerpt(statement: string, format?: string): string {
+  if (format !== "latex") return statement.slice(0, 400);
+  const begin = statement.indexOf("\\begin{document}");
+  // An incomplete prefix must not expose a document's font/package setup as its question.
+  if (begin < 0 && /\\documentclass\b/.test(statement)) return "";
+  let body = begin < 0 ? statement : statement.slice(begin + "\\begin{document}".length);
+  body = body.replace(/(?<!\\)%[^\n]*/g, "");
+  const main = /\\(?:sub)*section\*?\{Definitions and mathematical statement\}/i.exec(body);
+  if (main) body = body.slice(main.index + main[0].length);
+  body = body
+    .replace(/\\(?:title|author|date|(?:sub)*section|chapter)\*?(?:\[[^\]]*\])?\{(?:[^{}]|\{[^{}]*\})*\}/g, " ")
+    .replace(/\\(?:maketitle|tableofcontents)\b/g, " ")
+    .replace(/\\(?:label|pagestyle)\{[^}]*\}/g, " ")
+    .replace(/^\s*\\textbf\{Source problem code:\}[^\n]*$/gm, " ")
+    .replace(/\\(?:begin|end)\{document\}/g, " ")
+    .trim();
+  return body.slice(0, 400);
+}
+
+/** Statement excerpts for only the rows on this page; long JSON records are joined in D1 first. */
 export async function excerpts(ps: Ref[], buckets: number): Promise<Map<string, string>> {
   const out = new Map<string, string>();
   if (ps.length === 0) return out;
@@ -57,9 +77,17 @@ export async function excerpts(ps: Ref[], buckets: number): Promise<Map<string, 
     for (let i = 0; i < ids.length; i += 90) {
       const chunk = ids.slice(i, i + 90);
       const r = await db().prepare(
-        `SELECT id, substr(json_extract(data, '$.statement'), 1, 400) AS s FROM problem WHERE part = 0 AND json_valid(data) AND id IN (${chunk.map(() => "?").join(",")})`,
-      ).bind(...chunk).all<{ id: string; s: string | null }>();
-      for (const row of r.results) if (row.s) out.set(row.id, row.s);
+        `SELECT id,
+          substr(json_extract(data, '$.statement'), 1,
+            CASE WHEN json_extract(data, '$.statementFormat') = 'latex' THEN 8000 ELSE 400 END) AS s,
+          json_extract(data, '$.statementFormat') AS format
+         FROM (
+           SELECT id, group_concat(data, '') AS data FROM (
+             SELECT id, data FROM problem WHERE id IN (${chunk.map(() => "?").join(",")}) ORDER BY id, part
+           ) GROUP BY id
+         ) WHERE json_valid(data)`,
+      ).bind(...chunk).all<{ id: string; s: string | null; format: string | null }>();
+      for (const row of r.results) if (row.s) out.set(row.id, statementExcerpt(row.s, row.format ?? undefined));
     }
   } catch (e) {
     console.error("excerpts", e);

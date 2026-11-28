@@ -1,0 +1,35 @@
+{
+  "URLs": [
+    "https://github.com/SorryDB/SorryDB"
+  ],
+  "countsBySourceStatus": {
+    "sorry-in-pinned-snapshot": 5663
+  },
+  "countsByStatus": {
+    "unknown": 5663
+  },
+  "countsByType": {
+    "benchmark": 937,
+    "formalization-task": 4726
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 5663,
+  "licenses": [
+    "Apache-2.0 (catalogue); source project licenses vary"
+  ],
+  "limitations": [
+    "The pinned file contains 5,663 records from 78 repositories, although the upstream README describes this snapshot as 2,601; the actual JSON count is used.",
+    "SorryDB's January 2026 task snapshot is historical. These tasks may have since been completed, changed or withdrawn.",
+    "A sorry is not evidence of an unsolved mathematical question. Research status is unknown for every imported task.",
+    "Goal text and source snippets are omitted because each originating project has its own license. Some tasks belong to teaching or competition repositories and are labelled accordingly.",
+    "Formal-conjectures and other indexed projects overlap with native sources; task provenance is retained rather than claiming distinct new research questions."
+  ],
+  "payloadSha256": "f095d414025310bdc72f40ea5c64d491b40d0743bd5999f8b0fce88f132531ed",
+  "rawCount": 5663,
+  "retrievedAt": "2026-11-28",
+  "revision": "74b3b63f8ba890d675f362924b21ac55db410383",
+  "snapshotSha256": "1291babbe58c14941bef6dd30969aef6592400299e34c390288dc118a4a488c7",
+  "source": "SorryDB pinned proof tasks",
+  "sourceKey": "lean-sorrydb",
+  "sourceRepository": "https://github.com/SorryDB/SorryDB"
+}

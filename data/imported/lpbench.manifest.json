@@ -1,0 +1,67 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 35683,
+      "compressedSha256": "8e5f105126b48dfa996d0e520e8c4ce4adb61a1371c2f1571c267ab6508fad9c",
+      "count": 118,
+      "file": "lpbench.part-00001.jsonl.gz",
+      "payloadSha256": "4aec23192e87ba764b5b509b4402f7bb478831c4100bab8630affe73f8450db4"
+    }
+  ],
+  "categories": {
+    "calibration": 21,
+    "literature": 65,
+    "open": 32
+  },
+  "complete": true,
+  "countUnit": "formalized problem",
+  "dataSha256": "60d6117567d13fe6329ef3fea86790eea62927286af4f44ed9c2a3a36a847c9a",
+  "databasePath": "ProofBench/DATABASE/Database.json",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 4,
+    "mathematics": 118
+  },
+  "importedCount": 118,
+  "leanToolchain": "leanprover/lean4:v4.34.1",
+  "licenseEvidence": "No LICENSE/COPYING file or licence notice found in the repository snapshot.",
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "Every database problem and its statement path is indexed; all open entries have a linked negation statement.",
+    "Open research, literature reproduction, and calibration tasks are distinguished. A sorry placeholder does not make a known theorem an open research problem.",
+    "No source-wide reuse licence was found; the exact Lean and informal statements are linked rather than copied.",
+    "The source keeps reference proofs and theorem-sandwich checks private. This import did not compile Lean, run Comparator, inspect hidden proofs, or independently check reported recent resolutions.",
+    "Some legacy informal summaries describe earlier targets; pinned current Lean statement links and the source's correction notes take priority."
+  ],
+  "negationStatementCount": 32,
+  "payloadSha256": "4aec23192e87ba764b5b509b4402f7bb478831c4100bab8630affe73f8450db4",
+  "rawCount": 118,
+  "recordTypes": {
+    "benchmark": 86,
+    "research-question": 32
+  },
+  "researchStatuses": {
+    "disproved": 3,
+    "open": 32,
+    "proved": 83
+  },
+  "rightsModes": {
+    "metadata-only": 118
+  },
+  "source": "LPBench",
+  "sourceKey": "lpbench",
+  "sourceRepository": "https://github.com/lp-bench/lp-bench",
+  "sourceRevision": "4eb96eb41fa762e44f7015c328e27d5a9df99239",
+  "sourceUrl": "https://lp-bench.github.io/",
+  "uncompressedSha256": "4aec23192e87ba764b5b509b4402f7bb478831c4100bab8630affe73f8450db4",
+  "urls": [
+    "https://lp-bench.github.io/"
+  ]
+}

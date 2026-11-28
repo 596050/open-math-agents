@@ -1,0 +1,70 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 4092,
+      "compressedSha256": "9e5feb43cf91f6c46f23d4dbb1e30458235c81f2cb7357b466c32c1d3cdaeab9",
+      "count": 100,
+      "file": "plant100.part-00001.jsonl.gz",
+      "payloadSha256": "7bf713cb01335264296645b231d866a8005d929302bb5fcb68a2dfdb508e1981"
+    }
+  ],
+  "complete": true,
+  "countUnit": "numbered research-agenda question",
+  "coverageEvidence": "Numbered questions 1–100 in Armstrong et al. (2023), publisher article DOI 10.1111/nph.18771.",
+  "dataSha256": "2690c28715262dfac8683be6e427d2a2c63d2bebb3c77956c68be32ea7fa6da6",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "biology": 100
+  },
+  "importedCount": 100,
+  "licenseEvidence": [
+    {
+      "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            16
+          ]
+        ],
+        "date-time": "2023-03-16T00:00:00Z",
+        "timestamp": 1678924800000
+      }
+    }
+  ],
+  "licenses": [
+    "publisher terms; no open reuse licence identified"
+  ],
+  "limitations": [
+    "Every numbered question in the cited edition is indexed; titles are short editorial topic labels, not the source question text.",
+    "Current solution status has not been re-reviewed since the agenda's publication; entries therefore normalize to unknown.",
+    "Full question text is linked rather than redistributed because its reuse rights are restricted or unspecified."
+  ],
+  "payloadSha256": "7bf713cb01335264296645b231d866a8005d929302bb5fcb68a2dfdb508e1981",
+  "rawCount": 100,
+  "recordTypes": {
+    "research-agenda": 100
+  },
+  "researchStatuses": {
+    "unknown": 100
+  },
+  "rightsModes": {
+    "metadata-only": 100
+  },
+  "source": "100 Questions Facing Plant Science (2023)",
+  "sourceKey": "plant100",
+  "sourceRevision": "sha256:15df35b400b7a77890ce94b911f779fccf16141c30aa81cf5f9ab9324ac10076",
+  "sourceUrl": "https://doi.org/10.1111/nph.18771",
+  "uncompressedSha256": "7bf713cb01335264296645b231d866a8005d929302bb5fcb68a2dfdb508e1981",
+  "urls": [
+    "https://doi.org/10.1111/nph.18771"
+  ]
+}

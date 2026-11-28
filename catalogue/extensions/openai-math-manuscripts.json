@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "sourceKey": "openai-math-manuscripts",
+  "recordTypes": {
+    "research-result": "Published research result"
+  },
+  "integrationCommand": "python3 scripts/catalogue/import_openai_math_manuscripts.py --install-taxonomy",
+  "semantics": "Published result assertions are distinct from research questions and formalization tasks. Source claims remain unverified and do not enter the local proof ledger."
+}

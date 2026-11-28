@@ -1,0 +1,113 @@
+{
+  "adapter": "scripts/catalogue/import_cs.py",
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 384830,
+      "compressedSha256": "f8b982594e380221428f6c2b0e08cf9ed717070c29ba909e3f4304b6b66cea5b",
+      "count": 125,
+      "file": "dbms-research.part-00001.jsonl.gz",
+      "payloadSha256": "3cebd2a4b1519d3ea496bda97291de9c918fef2c0e22fb303260d0f56425475d"
+    },
+    {
+      "compressedBytes": 392519,
+      "compressedSha256": "3ccf14d06726ebb03e7cc26bc0fe3fc93f10e3515a3b94b1fcb18974d9c7a06c",
+      "count": 125,
+      "file": "dbms-research.part-00002.jsonl.gz",
+      "payloadSha256": "9b588d01c132eced80c4debc481a5c81e5cb1e231c126958a16c9f682cc10db4"
+    },
+    {
+      "compressedBytes": 397741,
+      "compressedSha256": "55975617d6368589df449e422164e36dd5a74880eabc10a8707afca2304537cb",
+      "count": 125,
+      "file": "dbms-research.part-00003.jsonl.gz",
+      "payloadSha256": "889db2d93be342aa49328b9adfd0f04486fb17ca8c76f71da564dd9e81ff6f1b"
+    },
+    {
+      "compressedBytes": 391396,
+      "compressedSha256": "fe9e8a06d4f61d7a40593afa467c7d512a5a7bfcd59e7c642efa0baa4c5e6d25",
+      "count": 125,
+      "file": "dbms-research.part-00004.jsonl.gz",
+      "payloadSha256": "9343385e5ad85782f2ab94ecd162bfa04081a031644c9fa2f1663fdac8cbe9c5"
+    },
+    {
+      "compressedBytes": 403383,
+      "compressedSha256": "608f99c4d23d6605d33c957a0e8bc0799cb29a77687e3c9a79827336345bbf25",
+      "count": 125,
+      "file": "dbms-research.part-00005.jsonl.gz",
+      "payloadSha256": "435134a3aadf7f5c404890cecc0a134249f7096d3396cbfa8c6c1369ad067f30"
+    },
+    {
+      "compressedBytes": 412028,
+      "compressedSha256": "682ae3ba344e1651798931905d63268393d5d6fe4e6d1b101f3e5b8c9eb0519a",
+      "count": 125,
+      "file": "dbms-research.part-00006.jsonl.gz",
+      "payloadSha256": "6e5321571612ba791c773a63b0a7ccd3676a41e947e752b3eba45347445bba9a"
+    },
+    {
+      "compressedBytes": 397817,
+      "compressedSha256": "636b0e73b1edfec392cb61ab4e0e5d85d19fd90a248841666ddc548577e0c79e",
+      "count": 125,
+      "file": "dbms-research.part-00007.jsonl.gz",
+      "payloadSha256": "b2e431da9e67f177a4d1d165c543d60406263f7453ed755b74a7f13d40f11b80"
+    },
+    {
+      "compressedBytes": 410111,
+      "compressedSha256": "4993d0b1e0a948d04214de8edc7ff5b120b8e6359a5a8606b3670d05f3c5bee9",
+      "count": 125,
+      "file": "dbms-research.part-00008.jsonl.gz",
+      "payloadSha256": "7035a1f8387ccf0b1aa3cf9e5864b56a2cc38e3b793df6c2f678112407e5ded2"
+    },
+    {
+      "compressedBytes": 169025,
+      "compressedSha256": "13673a2c96519b06b009b8596288c17be38d0e4107a061fb64e475bb6e973b9a",
+      "count": 53,
+      "file": "dbms-research.part-00009.jsonl.gz",
+      "payloadSha256": "215ff62d2056d787fa8b2ebf95d627be24fb3f03936a910420e1073326a4f37d"
+    }
+  ],
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 1053
+  },
+  "importedCount": 1053,
+  "licenseEvidence": {
+    "declaration": "Content released under CC BY 4.0 — share and adapt with attribution.",
+    "url": "https://github.com/samyama-ai/dbms_research/blob/8becdf7590c8d66785b3796a18e16c8255e53aa8/README.md"
+  },
+  "licenses": {
+    "CC-BY-4.0": 1053
+  },
+  "limitations": [
+    "This is a synthesized study aid; its research claims and current status need primary-source review.",
+    "Empirically open and solved-but-impractical qualifiers are retained in sourceStatus."
+  ],
+  "payloadSha256": "f820322a49628d31f051017d22aab27bc52bee46611c923847120694a1f243e1",
+  "rawCount": 1053,
+  "recordTypes": {
+    "research-question": 1053
+  },
+  "researchStatuses": {
+    "open": 677,
+    "partially-solved": 369,
+    "solved": 7
+  },
+  "revision": "8becdf7590c8d66785b3796a18e16c8255e53aa8",
+  "rightsModes": {
+    "full-text": 1053
+  },
+  "schemaVersion": 1,
+  "source": "Samyama DBMS Research",
+  "sourceKey": "dbms-research",
+  "sourceRepository": "https://github.com/samyama-ai/dbms_research",
+  "sourceRevision": "8becdf7590c8d66785b3796a18e16c8255e53aa8",
+  "sourceUrl": "https://github.com/samyama-ai/dbms_research",
+  "sourceUrls": [
+    "https://github.com/samyama-ai/dbms_research",
+    "https://github.com/samyama-ai/dbms_research/blob/8becdf7590c8d66785b3796a18e16c8255e53aa8/README.md"
+  ]
+}

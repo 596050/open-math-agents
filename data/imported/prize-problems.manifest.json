@@ -1,0 +1,78 @@
+{
+  "URLs": [
+    "https://althofer.de/collatz-prizes.html",
+    "https://arxiv.org/abs/2611.26300",
+    "https://better.codes/",
+    "https://better.codes/program-terms",
+    "https://crypto.ethereum.org/bounties/mimc-hash-challenge",
+    "https://github.com/teorth/erdosproblems",
+    "https://github.com/teorth/erdosproblems/blob/3d9fd1caec27bb400ff4a92a513a29965bd99695/data/problems.yaml",
+    "https://kcik.ug.edu.pl/kcik-awards/",
+    "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "https://mariokrenn.wordpress.com/graph-theory-question/",
+    "https://mathprize.net/files/collatz-conjecture-rule-en-20210707.pdf",
+    "https://mathprize.net/posts/collatz-conjecture/",
+    "https://michel.talagrand.net/",
+    "https://people.cs.uchicago.edu/~ridg/prizes/strouhalprize.pdf",
+    "https://proximityprize.org/",
+    "https://proximityprize.org/terms/",
+    "https://sites.google.com/site/dannanongkai/open",
+    "https://sites.google.com/site/professorstevendougherty/length72",
+    "https://sites.math.unt.edu/~mauldin/beal.html",
+    "https://www.bealbank.com/who-we-are/our-founder/the-beal-conjecture/",
+    "https://www.claymath.org/millennium-problems/",
+    "https://www.claymath.org/millennium-problems/rules/",
+    "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+    "https://www.claymath.org/millennium/hodge-conjecture/",
+    "https://www.claymath.org/millennium/navier-stokes-equation/",
+    "https://www.claymath.org/millennium/p-vs-np/",
+    "https://www.claymath.org/millennium/riemann-hypothesis/",
+    "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+    "https://www.claymath.org/news/navier-stokes-announcement/",
+    "https://www.combinatoricsfoundation.org/erd%C5%91s-problems",
+    "https://www.combinatorprize.org/",
+    "https://www.eff.org/awards/coop",
+    "https://www.eff.org/awards/coop/rules",
+    "https://www.hutter1.net/prize/",
+    "https://www.hutter1.net/prize/hrules.htm",
+    "https://www.mersenne.org/legal/",
+    "https://www.people.cs.uchicago.edu/~ridg/prizes/prizes.html",
+    "https://www.poseidon-initiative.info/",
+    "https://www.rule30prize.org/",
+    "https://zen.ac.jp/en/lp/icp"
+  ],
+  "countsByStatus": {
+    "independent": 1,
+    "open": 15,
+    "solved": 27,
+    "unknown": 2
+  },
+  "countsByType": {
+    "benchmark-task": 1,
+    "computational-challenge": 4,
+    "research-question": 40
+  },
+  "deterministicGzipMtime": 0,
+  "existingProblemMappings": {},
+  "idPrefix": "ext-prize-",
+  "importedCount": 45,
+  "licenses": [
+    "Apache-2.0",
+    "NOASSERTION"
+  ],
+  "limitations": [
+    "Short original summaries and primary-source factual metadata; this is not an exhaustive list of global prizes.",
+    "Open, claimed, closed, paused and unconfirmed rewards are separate. Currency amounts are not converted or summed.",
+    "Offer conditions are summaries; canonical sponsor terms control. No mathematical proof or prize claim was submitted."
+  ],
+  "payloadSha256": "ae8ca9bfb6b41e260c49030d18a715e4a29cc1704708ca08d101ae2375be637f",
+  "rawCount": 45,
+  "recordRevisions": [
+    "3d9fd1caec27bb400ff4a92a513a29965bd99695",
+    "primary-pages-2026-11-28"
+  ],
+  "revision": "primary-pages-2026-11-28",
+  "source": "Primary-source prize problems",
+  "sourceKey": "prize-problems",
+  "sourceRepository": ""
+}

@@ -1,0 +1,88 @@
+{
+  "URLs": [
+    "https://github.com/openai/math",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 517216,
+      "compressedSha256": "21d7fb7c42b12d91a2aedf283b3e8a63e6a8851b71ddc76f810a90c2a573c88a",
+      "count": 761,
+      "file": "openai-math-manuscripts.part-00001.jsonl.gz",
+      "payloadSha256": "4ee9c3992bc15e4ed7b46c44e60f55d73a3483f0f754edd11229f48e61867c73"
+    }
+  ],
+  "countsByStatus": {
+    "archived": 31,
+    "claimed-solved": 730
+  },
+  "countsByType": {
+    "research-result": 761
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 761,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "limitations": [
+    "Counts refer to manuscripts and families, not distinct independently solved problems.",
+    "Source claims and linked Lean artifacts remain unverified here; source review status is unchecked.",
+    "Family-level Lean coverage may be partial or weaker than a manuscript; direct formalization-catalogue membership is preserved separately.",
+    "Withdrawn and superseded source artifacts remain identifiable and are excluded from active publication counts."
+  ],
+  "payloadSha256": "4ee9c3992bc15e4ed7b46c44e60f55d73a3483f0f754edd11229f48e61867c73",
+  "publicationCounts": {
+    "activeManuscripts": 730,
+    "activeManuscriptsWithAssociatedLean": 493,
+    "families": 375,
+    "familiesWithLeanDocumentation": 248,
+    "historicalArtifacts": 31,
+    "locallyVerified": 0
+  },
+  "rawCount": 761,
+  "requiredTaxonomy": {
+    "recordTypes": {
+      "research-result": "Published research result"
+    }
+  },
+  "retrievedAt": "2026-11-28",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source": "OpenAI mathematics research results",
+  "sourceKey": "openai-math-manuscripts",
+  "sourceReportedCounts": {
+    "active_families": 375,
+    "active_manuscripts": 730,
+    "active_manuscripts_associated_with_family_coverage": 493,
+    "active_manuscripts_named_in_coverage_notes": 352,
+    "all_manuscript_directories": 761,
+    "comparator_json_files": 426,
+    "earlier_editions": 27,
+    "explicitly_subsumed_editions": 1,
+    "families_with_explicit_scope_qualification_markers": 44,
+    "family_lean_coverage_notes": 248,
+    "formalization_yaml_selected_result_declarations": 225,
+    "formalization_yaml_source_manuscripts": 186,
+    "formalization_yaml_unique_configs": 199,
+    "inactive_manuscript_directories": 31,
+    "independently_checked_proofs": 0,
+    "lean_source_paths": 189309,
+    "preprint_artifact_paths": 10923,
+    "reasoning_summaries": 10,
+    "repository_blob_entries": 200961,
+    "source_disciplines": 17,
+    "source_status_counts": {
+      "published_claim": 730,
+      "superseded": 28,
+      "withdrawn": 3
+    },
+    "withdrawn": 3
+  },
+  "sourceRepository": "https://github.com/openai/math"
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/596050/open-math-agents/raw/main/catalogue/schemas/source.schema.json",
+  "title": "Academic Catalogue 1.0.0 source attribution",
+  "description": "Record-specific provenance. Source status and licence are attributed assertions; unknown provenance is null.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "key",
+    "id",
+    "name",
+    "url",
+    "repository",
+    "revision",
+    "observedAt",
+    "originalStatus",
+    "license",
+    "reuse",
+    "attribution"
+  ],
+  "properties": {
+    "key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repository": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "observedAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "originalStatus": {
+      "description": "Unchanged source label or original native status fields."
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reuse": {
+      "enum": [
+        "full-text",
+        "metadata-only",
+        "original-summary"
+      ],
+      "description": "Original summaries are curator-authored text, not unspecified-license source prose."
+    },
+    "attribution": {
+      "type": "string"
+    }
+  }
+}

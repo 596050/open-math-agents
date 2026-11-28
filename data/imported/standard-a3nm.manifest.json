@@ -1,0 +1,31 @@
+{
+  "URLs": [
+    "https://a3nm.net/work/research/questions/"
+  ],
+  "checkedAt": "2026-11-28",
+  "compressedSha256": "99298cd791c786e8dd32ea58a6a80612b334b444d592d85c9e94801f471202ae",
+  "countsByStatus": {
+    "open": 8
+  },
+  "countsByType": {
+    "research-question": 8
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 8,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "Metadata and links only because content licensing is unspecified; no statement or source prose is included.",
+    "Source status, bibliographic claims, and claimed Lean coverage are not independent verification."
+  ],
+  "payloadSha256": "baae18e03a978a1cc6f9e5da08ec3cc71019f3af1ae84c940357752664a8efbf",
+  "rawCount": 8,
+  "revision": "retrieved-2026-11-28",
+  "snapshotFiles": {
+    "a3nm/metadata.json": "d9af3103bd8de333f0c2658fc3f140263bc02996d7e39e39a5cbe3db6d4e2f45"
+  },
+  "source": "Antoine Amarilli's open questions",
+  "sourceKey": "standard-a3nm",
+  "sourceRepository": "https://a3nm.net/work/research/questions/"
+}

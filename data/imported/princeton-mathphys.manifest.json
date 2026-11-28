@@ -1,0 +1,69 @@
+{
+  "URLs": [
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9801.BEcond.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9802.OptFlux.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9803.SpinGlass.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9804.NavierStokes.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9805.Separatrix.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9806.EntropyProd.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9807.FermiGas.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9808.ImposThms.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9809.ExtStates.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9901.HeisenbergFerr.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9902.ExpsDims.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9903.QHallCond.html",
+    "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9904.O(N)in2D.html"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 3016,
+      "compressedSha256": "2c95baa0368f65827ae4e576a03e6fd7cf39e0f4fc3db6f1d4465a9283e8b962",
+      "count": 13,
+      "file": "princeton-mathphys.part-00001.jsonl.gz",
+      "payloadSha256": "0cb7ec7c4c2099f0cee984e5338af21d1a6f5d0b238e2338069db39549378b71"
+    }
+  ],
+  "complete": false,
+  "completeWithinSelectedSnapshot": true,
+  "countsByStatus": {
+    "partially-solved": 1,
+    "solved": 1,
+    "unknown": 11
+  },
+  "countsByType": {
+    "research-agenda": 13
+  },
+  "countsMean": "Source observations, not unique unsolved scientific problems or accepted proof targets.",
+  "deterministicGzipMtime": 0,
+  "importedCount": 13,
+  "licenses": [
+    "unspecified-content-license"
+  ],
+  "limitations": [
+    "Source status, dates, formalization suitability and publication flags are source observations, not independent verification.",
+    "Metadata-only records contain no full statements. Unknown reuse rights have not been inferred from repository code licences.",
+    "API-map paragraphs and source-file assets are not atomic proof targets. Source-file path links do not establish equivalence across revisions.",
+    "No Lean compilation, proof acceptance, scientific novelty decision or cross-catalogue mathematical-equivalence review was performed."
+  ],
+  "observationSnapshot": "catalogue/snapshots/physics/observations.jsonl.gz",
+  "observedAt": "2026-11-28",
+  "originalRegistrySourceId": "princeton-aizenman-1998-1999",
+  "payloadSha256": "0cb7ec7c4c2099f0cee984e5338af21d1a6f5d0b238e2338069db39549378b71",
+  "rawCount": 13,
+  "retrievedAt": "2026-11-28",
+  "revision": "metadata-snapshot-sha256:2279707db9ebb5bb224085e7019059cbe8739446b12b0b11c6e210229e2d5667",
+  "revisionKind": "local-normalized-metadata-sha256",
+  "rightsModes": {
+    "metadata-only": 13
+  },
+  "source": "Princeton Open Problems in Mathematical Physics: historical topics",
+  "sourceKey": "princeton-mathphys",
+  "sourceRevision": "metadata-snapshot-sha256:2279707db9ebb5bb224085e7019059cbe8739446b12b0b11c6e210229e2d5667",
+  "sourceUrl": "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/"
+}

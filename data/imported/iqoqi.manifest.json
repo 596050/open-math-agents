@@ -1,0 +1,52 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 4626,
+      "compressedSha256": "2d167a104992828fbe4133fd00f922033317ef071883c4358aa4edd501662124",
+      "count": 49,
+      "file": "iqoqi.part-00001.jsonl.gz",
+      "payloadSha256": "99d7009f55ff3ca272937ebe5e695075f25b53d600a57c237ffd93aa744814a0"
+    }
+  ],
+  "complete": true,
+  "countUnit": "numbered problem",
+  "dataSha256": "d4f89428297913a67df77479b82570f61f56c0428e06fed93f270737453574e5",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "physics": 49
+  },
+  "importedCount": 49,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "Both open and solved tables are included with the original numbering and source-reported status.",
+    "No reuse licence was identified for the problem prose; only bibliographic metadata and links are included."
+  ],
+  "payloadSha256": "99d7009f55ff3ca272937ebe5e695075f25b53d600a57c237ffd93aa744814a0",
+  "rawCount": 49,
+  "recordTypes": {
+    "research-question": 49
+  },
+  "researchStatuses": {
+    "open": 29,
+    "solved": 20
+  },
+  "rightsModes": {
+    "metadata-only": 49
+  },
+  "source": "IQOQI Open Quantum Problems",
+  "sourceKey": "iqoqi",
+  "sourceRevision": "sha256:96b2208180cdbc44c5d10d3e4e586eb2a1d2673f4531b0d6fb2f16d1a63f3466",
+  "sourceUrl": "https://oqp.iqoqi.oeaw.ac.at/open-quantum-problems",
+  "uncompressedSha256": "99d7009f55ff3ca272937ebe5e695075f25b53d600a57c237ffd93aa744814a0",
+  "urls": [
+    "https://oqp.iqoqi.oeaw.ac.at/open-quantum-problems",
+    "https://oqp.iqoqi.oeaw.ac.at/solved-problems"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "adapter": "scripts/catalogue/import_cs.py",
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 4177,
+      "compressedSha256": "d4ab7ea97b7c197d43d3ab7854f75992f50f91b105968784b407c2f73765aae4",
+      "count": 3,
+      "file": "dl-open-problems.part-00001.jsonl.gz",
+      "payloadSha256": "0ca3dc329f6166e25349e94659d700ca253b846d862f4ce006cc0b5eca79860a"
+    }
+  ],
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 3,
+    "machine-learning": 3
+  },
+  "importedCount": 3,
+  "licenseNotice": "MIT License\n\nCopyright (c) 2026 WhenWen and contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "licenses": {
+    "MIT": 3
+  },
+  "limitations": [
+    "Candidate proposals are preserved as candidates, not promoted to established open problems.",
+    "The source's evidence qualifications and bibliography reading depths are retained."
+  ],
+  "payloadSha256": "0ca3dc329f6166e25349e94659d700ca253b846d862f4ce006cc0b5eca79860a",
+  "rawCount": 3,
+  "recordTypes": {
+    "research-proposal": 3
+  },
+  "researchStatuses": {
+    "candidate": 3
+  },
+  "revision": "19b2e002453894f3b9111a876fd963db8d0bd641",
+  "rightsModes": {
+    "full-text": 3
+  },
+  "schemaVersion": 1,
+  "source": "Deep Learning Open Problems",
+  "sourceKey": "dl-open-problems",
+  "sourceRepository": "https://github.com/WhenWen/dl-open-problems",
+  "sourceRevision": "19b2e002453894f3b9111a876fd963db8d0bd641",
+  "sourceUrl": "https://github.com/WhenWen/dl-open-problems",
+  "sourceUrls": [
+    "https://github.com/WhenWen/dl-open-problems",
+    "https://github.com/WhenWen/dl-open-problems/blob/19b2e002453894f3b9111a876fd963db8d0bd641/README.md"
+  ]
+}

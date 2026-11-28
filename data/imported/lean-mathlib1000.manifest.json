@@ -1,0 +1,33 @@
+{
+  "URLs": [
+    "https://github.com/leanprover-community/mathlib4"
+  ],
+  "countsBySourceStatus": {
+    "formalization-not-recorded": 949,
+    "statement-only": 1
+  },
+  "countsByStatus": {
+    "solved": 950
+  },
+  "countsByType": {
+    "formalization-task": 950
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 950,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "limitations": [
+    "Only records without decl, decls or external proof url are imported; completed tracker entries are excluded.",
+    "These are known results, not open mathematical conjectures. Missing from this tracker does not establish absence of a formal proof worldwide.",
+    "Most entries supply only a title and Wikidata-style identifier. Exact hypotheses must be sourced and reviewed before conversion to Lean."
+  ],
+  "payloadSha256": "c50b7c72aaaa58b7093bba81c673d8e51b4f8029ac0df9ed04c0d053847d2a22",
+  "rawCount": 1199,
+  "retrievedAt": "2026-11-28",
+  "revision": "02a839bc624a28155c9f37ede1e7945c955633f4",
+  "snapshotSha256": "837ebc85e6f26258d03895cb80877c0772b7eb085f0486c72636a03f7cc57a82",
+  "source": "Mathlib 1000+ formalisation tracker",
+  "sourceKey": "lean-mathlib1000",
+  "sourceRepository": "https://github.com/leanprover-community/mathlib4"
+}

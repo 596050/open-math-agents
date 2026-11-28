@@ -1,0 +1,391 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/596050/open-math-agents/raw/main/catalogue/schemas/problem.schema.json",
+  "title": "Academic Catalogue problem record 1.0.0",
+  "description": "One source record. Research status, formalization, verification and prizes are independent. Titles do not prove equivalence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "classification",
+    "statement",
+    "source",
+    "research",
+    "formalization",
+    "verification",
+    "prizeIds",
+    "relations",
+    "legacy",
+    "extensions"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "classification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "disciplines",
+        "subjects",
+        "kind"
+      ],
+      "properties": {
+        "disciplines": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "mathematics",
+              "computer-science",
+              "machine-learning",
+              "physics",
+              "astronomy",
+              "biology",
+              "chemistry",
+              "materials-science",
+              "medicine",
+              "earth-science",
+              "engineering",
+              "economics",
+              "statistics",
+              "social-science",
+              "philosophy",
+              "interdisciplinary"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "subjects": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "kind": {
+          "enum": [
+            "research-question",
+            "research-proposal",
+            "research-agenda",
+            "formalization-task",
+            "benchmark-task",
+            "computational-challenge",
+            "dataset-membership",
+            "exercise",
+            "research-result"
+          ]
+        }
+      }
+    },
+    "statement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "format",
+        "sourceUrl"
+      ],
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceUrl": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "source": {
+      "$ref": "source.schema.json"
+    },
+    "research": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "basis",
+        "checkedAt",
+        "evidenceUrls",
+        "note"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "open",
+            "partially-solved",
+            "claimed-solved",
+            "solved",
+            "proved",
+            "disproved",
+            "refuted",
+            "settled",
+            "independent",
+            "unknown",
+            "candidate",
+            "archived",
+            "not-applicable"
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "checkedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidenceUrls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "formalization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stage",
+        "inputFormat",
+        "sourceUrl",
+        "toolchain",
+        "declaration",
+        "compiled",
+        "semanticAlignment",
+        "translationEffort",
+        "assumptions",
+        "acceptanceCriteria",
+        "proofDispatchReady"
+      ],
+      "properties": {
+        "stage": {
+          "enum": [
+            "lean-statement",
+            "formal-specification",
+            "informal-statement",
+            "statement-needed",
+            "not-applicable"
+          ]
+        },
+        "inputFormat": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sourceUrl": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "toolchain": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "declaration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "compiled": {
+          "type": "boolean",
+          "description": "False in the static projection. Source markers do not certify compilation here."
+        },
+        "semanticAlignment": {
+          "enum": [
+            "unreviewed",
+            "source-confirmed",
+            "source-flagged"
+          ],
+          "description": "Source-qualified review evidence is retained in extensions."
+        },
+        "translationEffort": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "acceptanceCriteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "proofDispatchReady": {
+          "type": "boolean",
+          "description": "False in this projection; imports are never routed into the legacy proof checker."
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "method",
+        "note"
+      ],
+      "properties": {
+        "state": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "prizeIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "targetId",
+          "basis"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "possible-duplicate",
+              "related-record",
+              "same-source-problem"
+            ]
+          },
+          "targetId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "legacy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "checkerEligible"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "checkerEligible": {
+          "type": "boolean",
+          "description": "Original checker routing, not proof soundness or readiness."
+        }
+      }
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Unmapped metadata, original claims, reviews, native fields and evidence retained."
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "source": {
+            "properties": {
+              "reuse": {
+                "const": "metadata-only"
+              }
+            },
+            "required": [
+              "reuse"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "statement": {
+            "properties": {
+              "text": {
+                "const": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "classification": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "benchmark-task",
+                  "dataset-membership"
+                ]
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "research": {
+            "properties": {
+              "status": {
+                "not": {
+                  "const": "open"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

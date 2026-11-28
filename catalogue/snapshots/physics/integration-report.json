@@ -1,0 +1,38 @@
+{
+  "asOf": "2026-11-28",
+  "countSemantics": "The original 815 observations resolve to 543 existing import identities and 272 additional source observations. The latter include 5 source-file assets, 92 gap paragraphs and 13 historical topic pages. These are not a count of distinct open problems.",
+  "exactSourceAliases": 543,
+  "existingImportMutations": 0,
+  "independentlyVerifiedProofs": 0,
+  "localRevisionNote": "metadata-snapshot-sha256 values hash sorted normalized observations; they do not claim to be an upstream HTML/PDF revision or a source-content hash.",
+  "nativeCatalogueUpstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "nativeDeclarationReferences": 52,
+  "newSourceObservations": 272,
+  "newSourcesWithoutUpstreamRevision": [
+    "clay-millennium-physics",
+    "princeton-aizenman-1998-1999"
+  ],
+  "observationRevisionRule": "Pinned source revision is matched separately; a different revision requires review rather than silent replacement.",
+  "originalObservations": 815,
+  "preservedSourceRelationships": 1352,
+  "proofDispatchReady": 0,
+  "schemaVersion": "physics-supplement/1",
+  "scientificallyDistinctProblemCount": null,
+  "sourceIdentityRule": [
+    "authority namespace",
+    "upstream record identifier"
+  ],
+  "sourceRegistryEntries": 24,
+  "sourceRelationshipsResolvedToImportedIds": 1319,
+  "statusObservationDifferences": {
+    "oqp": 10,
+    "physics-open-problems": 84
+  },
+  "supplementCounts": {
+    "clay-physics": 2,
+    "formal-conjectures-physics-assets": 5,
+    "kerrproblems": 160,
+    "physlib-api-maps": 92,
+    "princeton-mathphys": 13
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "catalogFileSha256": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+  "declarations": [
+    {
+      "decl": "NavierStokes.navier_stokes_existence_and_smoothness_R3",
+      "file": "FormalConjectures/Millennium/NavierStokes.lean",
+      "id": "NavierStokes.navier_stokes_existence_and_smoothness_R3",
+      "kind": "open",
+      "module": "FormalConjectures.Millennium.NavierStokes"
+    },
+    {
+      "decl": "NavierStokes.navier_stokes_existence_and_smoothness_periodic",
+      "file": "FormalConjectures/Millennium/NavierStokes.lean",
+      "id": "NavierStokes.navier_stokes_existence_and_smoothness_periodic",
+      "kind": "open",
+      "module": "FormalConjectures.Millennium.NavierStokes"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem6_no_solution_ge3",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem6_no_solution_ge3",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem6_no_solution_ge3_real",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem6_no_solution_ge3_real",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "OpenQuantumProblem13.mutuallyUnbiasedBases",
+      "file": "FormalConjectures/OpenQuantumProblems/13.lean",
+      "id": "OpenQuantumProblem13.mutuallyUnbiasedBases",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«13»"
+    },
+    {
+      "decl": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim10",
+      "file": "FormalConjectures/OpenQuantumProblems/13.lean",
+      "id": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim10",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«13»"
+    },
+    {
+      "decl": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim12",
+      "file": "FormalConjectures/OpenQuantumProblems/13.lean",
+      "id": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim12",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«13»"
+    },
+    {
+      "decl": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim14",
+      "file": "FormalConjectures/OpenQuantumProblems/13.lean",
+      "id": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim14",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«13»"
+    },
+    {
+      "decl": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim15",
+      "file": "FormalConjectures/OpenQuantumProblems/13.lean",
+      "id": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim15",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«13»"
+    },
+    {
+      "decl": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim6",
+      "file": "FormalConjectures/OpenQuantumProblems/13.lean",
+      "id": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim6",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«13»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.oqp_35",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.oqp_35",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem10_no_solution_d3",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem10_no_solution_d3",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem10_no_solution_d3_real",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem10_no_solution_d3_real",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem10_no_solution_d4",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem10_no_solution_d4",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem10_no_solution_d5",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem10_no_solution_d5",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem10_no_solution_d6",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem10_no_solution_d6",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem10_no_solution_d7",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem10_no_solution_d7",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem12_no_solution_d3",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem12_no_solution_d3",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem14_no_solution_d3",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem14_no_solution_d3",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem16_no_solution_d3",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem16_no_solution_d3",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem6_no_solution_d3_real",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem6_no_solution_d3_real",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem8_no_solution_d3",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem8_no_solution_d3",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem8_no_solution_d3_real",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem8_no_solution_d3_real",
+      "kind": "open",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_56",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_56",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_58",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_58",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_59",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_59",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_60",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_60",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_64",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_64",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_68",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_68",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_69",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_69",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_70",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_70",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_71",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_71",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_72",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_72",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_75",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_75",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.sicPOVMs",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.sicPOVMs",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.ame_10_10_open",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.ame_10_10_open",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.ame_10_6_open",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.ame_10_6_open",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.ame_11_3_open",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.ame_11_3_open",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.ame_11_6_open",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.ame_11_6_open",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.ame_12_10_open",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.ame_12_10_open",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.ame_12_6_open",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.ame_12_6_open",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.ame_8_10_open",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.ame_8_10_open",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.ame_8_4_open",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.ame_8_4_open",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "OpenQuantumProblem35.ame_8_6_open",
+      "file": "FormalConjectures/OpenQuantumProblems/35.lean",
+      "id": "OpenQuantumProblem35.ame_8_6_open",
+      "kind": "open",
+      "module": "FormalConjectures.OpenQuantumProblems.«35»"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem4_no_solution_nnreal_ge4",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem4_no_solution_nnreal_ge4",
+      "kind": "known",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "MonochromaticQuantumGraph.eqSystem_no_solution_nnreal_even_ge6_ge3",
+      "file": "FormalConjectures/Paper/MonochromaticQuantumGraph.lean",
+      "id": "MonochromaticQuantumGraph.eqSystem_no_solution_nnreal_even_ge6_ge3",
+      "kind": "known",
+      "module": "FormalConjectures.Paper.MonochromaticQuantumGraph"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_three",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_three",
+      "kind": "warmup",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hasSICPOVM_two",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hasSICPOVM_two",
+      "kind": "warmup",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.hesseFamily_pairwise",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.hesseFamily_pairwise",
+      "kind": "warmup",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    },
+    {
+      "decl": "OpenQuantumProblem23.qubitSICFamily_pairwise",
+      "file": "FormalConjectures/OpenQuantumProblems/23.lean",
+      "id": "OpenQuantumProblem23.qubitSICFamily_pairwise",
+      "kind": "warmup",
+      "module": "FormalConjectures.OpenQuantumProblems.«23»"
+    }
+  ],
+  "equivalenceAsserted": false,
+  "proofVerificationPerformed": false,
+  "relation": "same_source_file_path_at_different_revision",
+  "upstream": "https://github.com/google-deepmind/formal-conjectures",
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+}
