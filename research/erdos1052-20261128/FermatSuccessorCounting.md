@@ -5,9 +5,9 @@
 [FermatSuccessorCounting.lean](FermatSuccessorCounting.lean) contains conditional helpers in namespace `OMA.FermatSuccessorCounting`. For a finite set `S` satisfying the explicit membership and admissibility assumptions below, the new conclusions are
 
 $$
-\operatorname{card}(S)\le119,
+|S|\le119,
 \qquad
-v_r(m)+6\le\operatorname{card}(S),
+v_r(m)+6\le|S|,
 \qquad
 v_r(m)\le113.
 $$
@@ -41,7 +41,7 @@ All factors have positive denominators and are at least 1. If `s ≥ 120`, the p
 $$
 \prod_{z\in\{65537,4365089,58689313\}}\frac{z+1}{z-122}
 =\frac{33918779824629624}{33854097023593049}
->\frac{2101}{2097}.
+{}>\frac{2101}{2097}.
 $$
 
 The exact positive difference is
@@ -93,7 +93,7 @@ The other three members of `P` are all 1 modulo 3. Consequently no member of `P`
 The existing @Rexarrior argument in [PR 43523][layers] constructs a new residue-two seed divisor at every successive `r`-power layer. Its generic conclusion is
 
 $$
-v_r(m)<\operatorname{card}(T)
+v_r(m)<|T|
 $$
 
 whenever `T` contains every prime `q ≡ 2 (mod 3)` dividing `2^m+1`, under the displayed conditions on `m` and `r`.
@@ -121,13 +121,13 @@ $$
 The preceding exclusions preserve the forcing condition after removing `P`. Since `P` has exactly five elements,
 
 $$
-\operatorname{card}(T)+5=\operatorname{card}(S).
+|T|+5=|S|.
 $$
 
 The strict layer bound then gives
 
 $$
-v_r(m)+6\le\operatorname{card}(S).
+v_r(m)+6\le|S|.
 $$
 
 Finally, `seed_multiplicity_le_113` combines this inequality with `card_le_119`. Besides the layer hypotheses, it assumes `65537 ∈ S` and the admissibility size and product inequalities. The two other memberships needed by the cardinality argument follow from `P ⊆ S`.
@@ -199,7 +199,7 @@ so
 
 $$
 \frac{C}{1-D_6}
->\frac{39999/20000}{1-43/10^6}
+{}>\frac{39999/20000}{1-43/10^6}
 =\frac{666650}{333319}
 =2+\frac{12}{333319}>2.
 $$
