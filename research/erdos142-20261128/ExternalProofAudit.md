@@ -135,3 +135,13 @@ The formalization catalogue has `review.status: unchecked`; this is catalogue re
 ## Status for the Left to Solve work
 
 The evidence now supports a considerably stronger statement than a documentation-gap note: an exact, semantically relevant, source-complete candidate proof exists, with no detected holes or nonstandard proof construction in its dependency closure. It remains uncompiled and independently unaudited **by this session**. The appropriate status remains conditional unless a trusted check of these pinned declarations is obtained. This audit neither establishes H2 as solved elsewhere nor refutes it.
+
+## Storage feasibility of the independent build
+
+A subsequent read-only assessment found about 1.02 GiB free on the workspace filesystem and 1.90 GiB free on a separate temporary filesystem. The existing Lean 4.33.1 toolchain occupies about 2.9 GiB; its pinned Mathlib build has about 6.1 GiB of logical compiled outputs. Those outputs cannot certify the different Lean/Mathlib pins required here. Reproducible compressed downloads could reclaim about 429 MiB of allocated storage, which is insufficient to host the second environment alongside the working one.
+
+The [official Lean 4.34.1 release metadata](https://api.github.com/repos/leanprover/lean4/releases/tags/v4.34.1) lists the x86-64 Linux `.tar.zst` at 580,432,872 bytes compressed. The endpoint closure imports the full `Mathlib` module from 64 files and `Mathlib.Tactic` from 137 files, so selecting only the quantitative endpoint still requires the broad Mathlib dependency graph. No 4.34.1 release asset was downloaded, no toolchain was installed, and no external proof build was attempted in this assessment.
+
+A larger executor can use an isolated Lake package with `autoImplicit := false`, the exact required Mathlib commit, and the unchanged OAI source closure. The targeted build is `OAI.Combinatorics.Progressions.Results.Conclusions:olean`; afterward check an explicit restatement of the quantitative theorem and print axioms for the joint theorem and both projections. This avoids executing the original project’s unrelated dependency-patching configuration. It is an alternative pinned harness, not a claim to have run the original whole-project build.
+
+An initial planning budget of 12–15 GiB of additional free disk would accommodate a comparable compiler/Mathlib environment plus some output headroom; the OAI build’s actual output size, runtime, and peak memory remain unmeasured. The storage limitation is independent of the mathematical validity of the theorem.
