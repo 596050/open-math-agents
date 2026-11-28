@@ -1,0 +1,6 @@
+'Erdos1052SeedGrowthAddendum.seed_support_grows_of_three_not_dvd_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos1052SeedGrowthAddendum.seed_support_grows_of_mod_three_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

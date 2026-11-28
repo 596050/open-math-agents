@@ -98,3 +98,9 @@ The defining parent reduction was read at blob `fe0de0cb57a2a2576148ae82538d1e7c
 - After the checked handoff, the lease was released with reason `missing_lemma`; release received HTTP 200.
 - The checked sources, audit log, and exact desk handoff are published together in this research folder. No upstream target-proof PR or canonical proof-path modification was made for this helper.
 
+
+## Complementary case without the valuation equality
+
+[Addendum.lean](Addendum.lean) and [ADDENDUM.md](ADDENDUM.md) supply two further checked support-growth lemmas. They retain the factorization equation and no-square premise, and use either `¬3 ∣ q` or `x % 3 = 1` in place of a valuation equality. Their exact scope and audit log are documented separately.
+
+The addendum's full proofs were posted as DONE **#220726**. [APPLICABILITY.md](APPLICABILITY.md) identifies the existing unitary-balance lemmas that supply the no-square premise and records the uncompiled integration steps.
