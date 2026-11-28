@@ -51,3 +51,16 @@ Only a licence that applies to the copied material permits full-text import.
 Otherwise the catalogue may carry metadata, authorship, status attribution,
 and pinned source links. No import process by itself certifies correctness,
 human peer review, novelty, or current open status.
+
+## Additional subject catalogues — discovery register (28 November 2026)
+
+The [additional-subject discovery register](catalogue/ADDITIONAL_SUBJECT_CATALOGUES_20261128.md)
+documents **15 further candidate sources** spanning chemistry, materials, engineering,
+Earth and ocean sciences, astronomy, planetary science, linguistics, neuroscience
+and social choice. Its [machine-readable register](../catalogue/discovery/additional-subjects-20261128.json)
+preserves source counts, versions, rights, status qualifications and prepared
+metadata. These are **not admitted to the canonical catalogue** and add no records
+to its published coverage counts. A separate social-choice watchlist item has no
+asserted count. Priorities include programmable matter, matching markets, fair
+division and 25 partial CRNT formalization targets; most CRNT targets concern
+known mathematics rather than open research.
