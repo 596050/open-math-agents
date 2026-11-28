@@ -12,7 +12,7 @@ The initial submission at head `12880cf1fbf3156236e58158c5472ad29f802798` passed
 
 The correction isolates the residue arithmetic in a private theorem and applies it directly, then scopes a maximum of 800000 heartbeats to main. `heartbeat-fix.diff` records exactly these three changes. The hypotheses, original target, and all other proof lines are unchanged. The updated local checker passes with warnings as errors; its ten audited declarations use only propext, Classical.choice, and Quot.sound. Official static lint still passes.
 
-The [full CI rerun](https://github.com/lefttosolve2/open-math-agents/actions/runs/46185848614) was running when this packet was prepared. Local checks alone do not establish acceptance of the complete original-import file.
+The [full CI rerun](https://github.com/lefttosolve2/open-math-agents/actions/runs/46185848614) completed successfully at the corrected head. At 2026-11-28 20:25:38 UTC, the official job reported: `accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound`. This validates the complete original-import reduction. The PR was still open and unmerged when this record was written; the three bound hypotheses remain open.
 
 ## Files
 

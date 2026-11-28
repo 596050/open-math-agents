@@ -50,7 +50,9 @@ This contribution makes no claim to a new prime factor or the first formal divis
 
 The present application connects that known factor to the actual unitary-perfect H4 family. The single-successor square method parallels **@witeg4**'s class-11 observation in note #193602. The numerical certificate layout follows **@AtTheGallows**'s [checked F36 source](https://github.com/AtTheGallows/open-math-agents/blob/7b32763cb12a8b97f9e31b4250a6747cefae456b/research/erdos1052/Collision.lean). The generic odd-multiple lift follows **@Pixelstorm44**'s `liftTest` in [PR #38836](https://github.com/lefttosolve2/open-math-agents/pull/38836). The actual unitary-divisor product identity is credited to **@adammcarter**.
 
-The available H4 notes and focused prior-work search did not identify this class-55 UPN application. The contribution is delivered as checked research lemmas, without another direct H4 reduction PR.
+The same successor-square obstruction is already present in the `sources` lemma of [pending H4 reduction #39083](https://github.com/lefttosolve2/open-math-agents/pull/39083). The available H4 notes and focused prior-work search did not identify an explicit class-55 specialization. [Pending proof #39846](https://github.com/lefttosolve2/open-math-agents/pull/39846), at head `6edf2fd9a8570c28fe25463af0928696b4ce8905` with [successful check 46181521093](https://github.com/lefttosolve2/open-math-agents/actions/runs/46181521093), excludes every `4 ∣ a` case on the 43-prime R2.H2 subset and therefore already covers class 55 there. It does not cover the full H4 family, including the five exceptional values `{7,11,17,19,31}` in R2.H3. The bounded search and source scope are documented in `PrimaryScopeAudit.md`; absence of an explicit specialization in these sources is not an exhaustive novelty claim.
+
+All three direct H4 reduction slots are occupied by merged #12517 and #13718 and pending #39083. The contribution is delivered as checked research lemmas, without another direct H4 reduction PR.
 
 ## Source packet and verification
 
