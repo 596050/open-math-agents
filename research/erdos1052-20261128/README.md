@@ -22,15 +22,15 @@ It asks for a uniform bound on `a` under its displayed hypotheses. Eliminating t
 
 Fix an admissibility predicate and rational weights `f` and `g`. Suppose every finite admissible set `T` satisfies
 
-\[
+$$
 \sum_{u\in T} f(u)\le B,
-\]
+$$
 
 and `0 ≤ g(u) ≤ f(u)` on admissible elements. If a particular `q` is admissible, then every finite admissible `U` satisfies
 
-\[
+$$
 \sum_{u\in U}g(u)\le B-f(q)+g(q).
-\]
+$$
 
 The proof applies the original budget to `insert q U`, compares the sums after erasing `q`, and uses nonnegativity to dominate the original `g`-sum. It works whether `q` was already present or absent. The budget must hold for every finite admissible set with the **same** predicate, functions, and constant.
 
@@ -40,41 +40,41 @@ For the intended application, keep the prime set **`N = S` fixed** and insert `6
 
 The master inequality uses
 
-\[
+$$
 g(u)=
 \begin{cases}
 \dfrac4{3u-4},&u\equiv1\pmod3,\\[3pt]
 \dfrac2{3u-2},&\text{otherwise}.
 \end{cases}
-\]
+$$
 
 For `u ≥ 25000`, the file proves
 
-\[
+$$
 0\le g(u)\le\frac A u,
 \qquad A=\frac43\frac{75000}{74996}=\frac{25000}{18749}.
-\]
+$$
 
 Given a universal finite reciprocal budget of `1/24999`, the uncorrected bound is `D₀ = A/24999`. Since `65537 ≡ 2 (mod 3)`, its actual weight is smaller than that envelope. Inserting it gives the checked bound
 
-\[
+$$
 \begin{aligned}
 D_{65537}
 &=\frac A{24999}-\frac A{65537}+\frac2{3\cdot65537-2}\\
 &=\frac{260688594193574}{6039356927427470283}
 \approx0.00004316495900576241315.
 \end{aligned}
-\]
+$$
 
 The Lean file proves `0 ≤ D65537 < 1`. It also checks the complete master expression
 
-\[
+$$
 M(D)=\frac{2^{48}+1}{2^{48}}
 (\beta_3\beta_7\beta_{31}\beta_{127})
 \left(\beta_{8191}\beta_{131071}\beta_{524287}
 \frac{536870912}{536870911}\right)
 \left(1+\frac1{125000\cdot5000}\right)\frac1{1-D}
-\]
+$$
 
 using these existing root weights:
 
@@ -90,12 +90,12 @@ using these existing root weights:
 
 The exact result is
 
-\[
+$$
 M(D_{65537})=
 \frac{22357830991451295401060877104093884075674841078667751251934969856}
 {11178920088424114754398442227993823150663820522417336405029296875}
 <2.
-\]
+$$
 
 Its decimal value is approximately `1.99999917832877760533`, with a margin below 2 of approximately `8.2167122e-7`. For comparison, the old generic envelope gives approximately `2.00001952611064715`, above 2. These decimals were independently reproduced with exact Python rational arithmetic; the Lean certificate itself proves the strict inequality over rationals.
 
