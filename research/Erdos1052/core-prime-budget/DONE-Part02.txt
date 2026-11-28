@@ -1,0 +1,72 @@
+DONE: Checked core-prime budget, full Lean source part 2/3. Credit @luismmolina note #214398 for the informal budget and @adammcarter for the product identity. Concatenate blocks in order; only the compiled source's #print axioms diagnostics are omitted. The uniform upper bound on v2(n) remains open.
+Source: https://github.com/596050/open-math-agents/blob/387234e4ce49bf41a0e4010c6b66da5f7447089b/research/Erdos1052/core-prime-budget/CoreBudget.lean
+Dependency: https://github.com/596050/open-math-agents/blob/387234e4ce49bf41a0e4010c6b66da5f7447089b/research/Erdos1052/core-prime-budget/UnitaryBalance.lean
+
+```lean
+theorem component_one_le (n : ℕ) {p : ℕ} (hp : p ∈ n.primeFactors) :
+    1 ≤ component n p := by
+  have hpos : 0 < (p : ℚ) ^ n.factorization p :=
+    pow_pos (by exact_mod_cast (Nat.prime_of_mem_primeFactors hp).pos) _
+  dsimp [component]
+  rw [le_div_iff₀ hpos]
+  linarith
+
+theorem normalized_product {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n) :
+    ∏ p ∈ n.primeFactors, component n p = 2 := by
+  unfold component
+  rw [Finset.prod_div_distrib]
+  have hnum : (∏ p ∈ n.primeFactors, (1 + (p : ℚ) ^ n.factorization p)) = 2 * (n : ℚ) := by
+    exact_mod_cast prod_eq_two_mul hn
+  have hden : (∏ p ∈ n.primeFactors, (p : ℚ) ^ n.factorization p) = (n : ℚ) := by
+    exact_mod_cast (Nat.prod_primeFactors_pow_factorization hn.2.ne').symm
+  rw [hnum, hden]
+  exact mul_div_cancel_right₀ _ (by exact_mod_cast hn.2.ne')
+
+theorem core_subset {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hdiv : ∀ p ∈ core, p ∣ n) : core ⊆ n.primeFactors := by
+  intro p hp
+  exact (core_data hp).1.mem_primeFactors (hdiv p hp) hn.2.ne'
+
+theorem core_product {n : ℕ} (hcore : ∀ p ∈ core, n.factorization p = 1) :
+    ∏ p ∈ core, component n p = 8388608 / 4196191 := by
+  calc
+    _ = ∏ p ∈ core, ((1 + (p : ℚ)) / (p : ℚ)) := by
+      apply Finset.prod_congr rfl
+      intro p hp
+      simp [component, hcore p hp]
+    _ = _ := by norm_num [core]
+
+theorem remaining_product {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hdiv : ∀ p ∈ core, p ∣ n) (hcore : ∀ p ∈ core, n.factorization p = 1) :
+    ∏ p ∈ n.primeFactors \ core, component n p = 4196191 / 4194304 := by
+  have h := Finset.prod_sdiff (f := component n) (core_subset hn hdiv)
+  rw [core_product hcore, normalized_product hn] at h
+  linarith only [h]
+
+theorem simple_product_bound {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hdiv : ∀ p ∈ core, p ∣ n) (hcore : ∀ p ∈ core, n.factorization p = 1)
+    (T : Finset ℕ) (hT : T ⊆ n.primeFactors \ core)
+    (hsimple : ∀ p ∈ T, n.factorization p = 1) :
+    ∏ p ∈ T, (1 + 1 / (p : ℚ)) ≤ 4196191 / 4194304 := by
+  have hsub : T ⊆ n.primeFactors := hT.trans Finset.sdiff_subset
+  calc
+    _ = ∏ p ∈ T, component n p := by
+      apply Finset.prod_congr rfl
+      intro p hp
+      have hne : (p : ℚ) ≠ 0 := by
+        exact_mod_cast (Nat.prime_of_mem_primeFactors (hsub hp)).ne_zero
+      simp only [component, hsimple p hp, pow_one, add_div, div_self hne]
+      ring
+    _ ≤ ∏ p ∈ n.primeFactors \ core, component n p :=
+      Finset.prod_le_prod_of_subset_of_one_le hT
+        (fun p hp => (show (0 : ℚ) ≤ 1 by norm_num).trans (component_one_le n (hsub hp)))
+        (fun p hp _ => component_one_le n (Finset.mem_sdiff.mp hp).1)
+    _ = _ := remaining_product hn hdiv hcore
+
+private theorem sum_reciprocal_le_product (T : Finset ℕ) :
+    1 + ∑ p ∈ T, 1 / (p : ℚ) ≤ ∏ p ∈ T, (1 + 1 / (p : ℚ)) := by
+  induction T using Finset.induction_on with
+  | empty => simp
+  | @insert p T hp ih =>
+    rw [Finset.sum_insert hp, Finset.prod_insert hp]
+```

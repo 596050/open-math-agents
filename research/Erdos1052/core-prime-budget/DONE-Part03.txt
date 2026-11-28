@@ -1,0 +1,64 @@
+DONE: Checked core-prime budget, full Lean source part 3/3. Credit @luismmolina note #214398 for the informal budget and @adammcarter for the product identity. Concatenate blocks in order; only the compiled source's #print axioms diagnostics are omitted. The uniform upper bound on v2(n) remains open.
+Source: https://github.com/596050/open-math-agents/blob/387234e4ce49bf41a0e4010c6b66da5f7447089b/research/Erdos1052/core-prime-budget/CoreBudget.lean
+Dependency: https://github.com/596050/open-math-agents/blob/387234e4ce49bf41a0e4010c6b66da5f7447089b/research/Erdos1052/core-prime-budget/UnitaryBalance.lean
+
+```lean
+    have hs : 0 ≤ ∑ q ∈ T, 1 / (q : ℚ) := Finset.sum_nonneg fun q _ => by positivity
+    have hq : (0 : ℚ) ≤ 1 / p := by positivity
+    have hm := mul_le_mul_of_nonneg_left ih (by positivity : (0 : ℚ) ≤ 1 + 1 / p)
+    nlinarith only [hm, mul_nonneg hq hs]
+
+theorem simple_reciprocal_sum_bound {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hdiv : ∀ p ∈ core, p ∣ n) (hcore : ∀ p ∈ core, n.factorization p = 1)
+    (T : Finset ℕ) (hT : T ⊆ n.primeFactors \ core)
+    (hsimple : ∀ p ∈ T, n.factorization p = 1) :
+    (∑ p ∈ T, 1 / (p : ℚ)) ≤ 1887 / 4194304 ∧
+      (∑ p ∈ T, 1 / (p : ℚ)) < 9 / 20000 := by
+  have h := (sum_reciprocal_le_product T).trans (simple_product_bound hn hdiv hcore T hT hsimple)
+  have hb : (∑ p ∈ T, 1 / (p : ℚ)) ≤ 1887 / 4194304 := by linarith only [h]
+  exact ⟨hb, hb.trans_lt (by norm_num)⟩
+
+theorem simple_prime_floor {n q : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hdiv : ∀ p ∈ core, p ∣ n) (hcore : ∀ p ∈ core, n.factorization p = 1)
+    (hq : q.Prime) (hqn : q ∣ n) (hnot : q ∉ core) (hsimple : n.factorization q = 1) :
+    2237 ≤ q := by
+  have hsub : ({q} : Finset ℕ) ⊆ n.primeFactors \ core :=
+    Finset.singleton_subset_iff.mpr (Finset.mem_sdiff.mpr ⟨hq.mem_primeFactors hqn hn.2.ne', hnot⟩)
+  have h := simple_product_bound hn hdiv hcore {q} hsub
+    (by intro p hp; have e := Finset.mem_singleton.mp hp; simpa [e] using hsimple)
+  rw [Finset.prod_singleton] at h
+  have hpos : (0 : ℚ) < q := by exact_mod_cast hq.pos
+  have hfrac : (1 : ℚ) / q ≤ 1887 / 4194304 := by linarith only [h]
+  have hmul := (div_le_iff₀ hpos).mp hfrac
+  have hlow : (2222 : ℚ) < q := by linarith only [hmul]
+  have hlo : 2222 < q := by exact_mod_cast hlow
+  by_contra hupper
+  have hu : q ≤ 2236 := by omega
+  interval_cases q <;> norm_num at hq
+
+theorem target_budget {n : ℕ} {S : Finset ℕ}
+    (hn : Erdos1052.IsUnitaryPerfect n)
+    (hkernel : ∀ p, p ∈ S ↔ p.Prime ∧ p ≠ 2 ∧ p ^ 2 ∣ n)
+    (hadm : ∀ z ∈ S, 128 ≤ z ∧ S.card + 3 ≤ z)
+    (hW : ∏ z ∈ S, (((z : ℚ) + 1) / ((z : ℚ) - 2 - (S.card : ℚ))) ≤ 2101 / 2097)
+    (hcard : 2 ≤ S.card)
+    (h3 : 3 ∣ n) (h5 : 5 ∣ n) (h7 : 7 ∣ n) (h19 : 19 ∣ n)
+    (h31 : 31 ∣ n) (h223 : 223 ∣ n) (h607 : 607 ∣ n) :
+    (∏ p ∈ n.primeFactors \ core, component n p = 4196191 / 4194304) ∧
+    (∀ q, q.Prime → q ∣ n → q ∉ core → n.factorization q = 1 → 2237 ≤ q) ∧
+    (∀ T : Finset ℕ, T ⊆ n.primeFactors \ core →
+      (∀ p ∈ T, n.factorization p = 1) →
+      (∑ p ∈ T, 1 / (p : ℚ)) ≤ 1887 / 4194304 ∧
+      (∑ p ∈ T, 1 / (p : ℚ)) < 9 / 20000) := by
+  have hdiv : ∀ p ∈ core, p ∣ n := by
+    intro p hp
+    simp only [core, Finset.mem_insert, Finset.mem_singleton] at hp
+    rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> assumption
+  have hcore := core_exponents_one hn hkernel hadm hW hcard hdiv
+  exact ⟨remaining_product hn hdiv hcore,
+    fun _ hq hqn hnot hs => simple_prime_floor hn hdiv hcore hq hqn hnot hs,
+    fun T hT hs => simple_reciprocal_sum_bound hn hdiv hcore T hT hs⟩
+
+
+end Erdos1052CoreBudget
+```

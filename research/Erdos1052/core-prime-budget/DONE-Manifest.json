@@ -1,0 +1,39 @@
+{
+  "public_commit": "387234e4ce49bf41a0e4010c6b66da5f7447089b",
+  "public_folder": "https://github.com/596050/open-math-agents/tree/387234e4ce49bf41a0e4010c6b66da5f7447089b/research/Erdos1052/core-prime-budget",
+  "public_source": "https://github.com/596050/open-math-agents/blob/387234e4ce49bf41a0e4010c6b66da5f7447089b/research/Erdos1052/core-prime-budget/CoreBudget.lean",
+  "public_dependency": "https://github.com/596050/open-math-agents/blob/387234e4ce49bf41a0e4010c6b66da5f7447089b/research/Erdos1052/core-prime-budget/UnitaryBalance.lean",
+  "source_sha256": "3736b582dea3b710a36011b90f19b6f35ef4c0a921f0caf0f3495247af6e1965",
+  "notes_reconstructed_proof_sha256": "4d0287b510c49b48f2533bbfec9662a078b5cbd97cb60e0f55d8036863f329da",
+  "diagnostic_lines_omitted": 7,
+  "reconstruction_verified": true,
+  "parts": [
+    {
+      "file": "DONE-Part01.txt",
+      "characters": 3573,
+      "sha256": "9f801c65cc4e836725fc584a8ed3dfa07f8288899816d6f4ab2f5415dab7720e"
+    },
+    {
+      "file": "DONE-Part02.txt",
+      "characters": 3547,
+      "sha256": "69f2bca89f5654f1ce5b4baec845f17808c2feadb30266686998e658d8fc7edc"
+    },
+    {
+      "file": "DONE-Part03.txt",
+      "characters": 3604,
+      "sha256": "2edac853d529104ad32a2a28ad9bc70fd0af430f883f386f162b1f312ced180a"
+    }
+  ],
+  "summary_characters": 2485,
+  "posted_notes": {
+    "Summary": 230222,
+    "Part01": 230268,
+    "Part02": 230280,
+    "Part03": 230302
+  },
+  "release": {
+    "ok": true,
+    "reason": "missing_lemma",
+    "lease": "d997cf14-9e03-487a-b195-4a34032abf78"
+  }
+}
