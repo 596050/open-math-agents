@@ -1,0 +1,50 @@
+{
+  "URLs": [
+    "https://github.com/leanprover-community/physlib",
+    "https://github.com/leanprover-community/physlib/blob/044fec03c76fa14d51aa542517618eeb2151d4e4/LICENSE"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 41108,
+      "compressedSha256": "d819e81c2545f3bc588fb12d06e28159453d04a217a1399e2b942a6e4fe3f202",
+      "count": 216,
+      "file": "physlib.part-00001.jsonl.gz",
+      "payloadSha256": "9a1ef55b6b18a44939e066f4ae47fee733816c878b11df552d64bc2e6c65090c"
+    }
+  ],
+  "complete": true,
+  "countsByStatus": {
+    "unknown": 216
+  },
+  "countsByType": {
+    "formalization-task": 216
+  },
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "physics": 216
+  },
+  "importedCount": 216,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "limitations": [
+    "Formalization/library tasks are not classified as novel open scientific questions; researchStatus is unknown.",
+    "Static scan of explicit TODO, informal, semiformal, and sorry/admit declaration markers; no Lean compiler or upstream generator was executed.",
+    "The scan does not infer missing proofs through transitive dependencies and may include library maintenance tasks. Source links are pinned to the imported commit."
+  ],
+  "payloadSha256": "9a1ef55b6b18a44939e066f4ae47fee733816c878b11df552d64bc2e6c65090c",
+  "rawCount": 216,
+  "revision": "044fec03c76fa14d51aa542517618eeb2151d4e4",
+  "rightsModes": {
+    "full-text": 216
+  },
+  "source": "Physlib formalization tasks",
+  "sourceKey": "physlib",
+  "sourceRepository": "https://github.com/leanprover-community/physlib",
+  "sourceRevision": "044fec03c76fa14d51aa542517618eeb2151d4e4"
+}

@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/596050/open-math-agents/raw/main/catalogue/schemas/prize.schema.json",
+  "title": "Academic Catalogue prize offers 1.0.0",
+  "description": "One conditional offer may cover many formulations. Shared pools, allocations, milestones and variable rewards are not additive payouts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "checkedAt",
+    "offers"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "checkedAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "offers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/offer"
+      }
+    }
+  },
+  "$defs": {
+    "offer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "sponsor",
+        "problemIds",
+        "amount",
+        "availability",
+        "eligibility",
+        "deadline",
+        "deadlineNote",
+        "conditions",
+        "rulesUrl",
+        "evidenceUrls",
+        "checkedAt",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sponsor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "problemIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "amount": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "currency",
+            "scope",
+            "display"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "currency": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^[A-Z]{3}$"
+            },
+            "scope": {
+              "enum": [
+                "per-problem",
+                "shared-pool",
+                "milestone",
+                "variable"
+              ]
+            },
+            "display": {
+              "type": "string"
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "type": "number"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "currency": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "availability": {
+          "enum": [
+            "open",
+            "claimed",
+            "awarded",
+            "closed",
+            "paused",
+            "unconfirmed"
+          ],
+          "description": "claimed records a relevant solution claim or award-review caveat; it does not assert a filed sponsor claim. closed does not mean paid."
+        },
+        "eligibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "scope",
+            "summary",
+            "evidenceUrls"
+          ],
+          "properties": {
+            "scope": {
+              "enum": [
+                "global",
+                "restricted",
+                "unspecified"
+              ]
+            },
+            "summary": {
+              "type": "string"
+            },
+            "evidenceUrls": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "scope": {
+                    "const": "global"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "evidenceUrls": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "deadline": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time",
+          "description": "Exact known closing instant; vague deadlines remain null with deadlineNote."
+        },
+        "deadlineNote": {
+          "type": "string"
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rulesUrl": {
+          "type": "string"
+        },
+        "evidenceUrls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "checkedAt": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sourceMetadata": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

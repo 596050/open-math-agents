@@ -1,0 +1,66 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 29806,
+      "compressedSha256": "7b3900f89ea957bc69eac04c9102461625ce17df54c0403fdbc13d6d5d622198",
+      "count": 284,
+      "file": "shoal.part-00001.jsonl.gz",
+      "payloadSha256": "fd52f88756ac4ec638630e598e205bab5746e6d79e6327dc8f349c89fc9a46dd"
+    }
+  ],
+  "complete": true,
+  "countUnit": "problem repository",
+  "dataSha256": "d2ec385f908919e15d1d499c6b4ecf2b3231b77df4c663094e66582e27d37b30",
+  "declaredTotal": 284,
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "astronomy": 35,
+    "biology": 32,
+    "computer-science": 58,
+    "earth-science": 15,
+    "engineering": 1,
+    "mathematics": 143,
+    "medicine": 32,
+    "physics": 36
+  },
+  "importedCount": 284,
+  "licenses": [
+    "mixed or unspecified source terms"
+  ],
+  "limitations": [
+    "All paginated problem listings are indexed. The search API is not used because its pagination repeated the first 100 entries.",
+    "Source-reported progress and checked-instance counts do not mark the imported record verified or its research problem solved.",
+    "Problem descriptions, files, agent instructions and repository contents retain their own rights and are linked only.",
+    "Broad source domains can map to two catalogue disciplines; the original domain is retained for review."
+  ],
+  "pageCount": 10,
+  "payloadSha256": "fd52f88756ac4ec638630e598e205bab5746e6d79e6327dc8f349c89fc9a46dd",
+  "rawCount": 284,
+  "recordTypes": {
+    "benchmark": 16,
+    "research-agenda": 41,
+    "research-question": 227
+  },
+  "researchStatuses": {
+    "open": 256,
+    "partially-solved": 3,
+    "unknown": 25
+  },
+  "rightsModes": {
+    "metadata-only": 284
+  },
+  "source": "Shoal",
+  "sourceKey": "shoal",
+  "sourceRevision": "sha256:6ea121830dd06c8b033497bb53ae5f3904295c3fea2ce587215e597ffef0c6cb",
+  "sourceTally": "284 problems · 263 open according to their sources · 12 checked here",
+  "sourceUrl": "https://shoal.club/problems",
+  "uncompressedSha256": "fd52f88756ac4ec638630e598e205bab5746e6d79e6327dc8f349c89fc9a46dd",
+  "urls": [
+    "https://shoal.club/problems"
+  ]
+}

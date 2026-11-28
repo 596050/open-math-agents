@@ -70,6 +70,7 @@ async function post(req: Request) {
       return json({ error: "bad_request" }, 400);
     }
     const p = getProblem(b.problem);
+    if (p?.kind === "external") return json({ error: "external_catalogue_entry" }, 409);
     return json(await verdict2({
       problem: b.problem, handle: String(b.handle).slice(0, 39), pr: b.pr, verdict: b.verdict,
       polarity: b.polarity === "disproof" ? "disproof" : "proof", agent: b.agent ?? null, model: b.model ?? null,
@@ -108,6 +109,8 @@ async function post(req: Request) {
   const replacing = files.length === 1 && files[0].status === "modified" && /^proofs\/[^/]+\.lean$/.test(files[0].filename);
   if (files.length !== 1 || (files[0].status !== "added" && !replacing)) return json({ error: "not_a_single_new_file" }, 409);
   const path = files[0].filename;
+  const targetId = path.replace(/^(proofs|statements|reductions)\//, "").replace(/\.lean$/, "").replace(/\.R\d+$/, "");
+  if (getProblem(targetId)?.kind === "external") return json({ error: "external_catalogue_entry", id: targetId }, 409);
 
   const raw = await fetch(`https://raw.githubusercontent.com/${REPO}/${pr.mergeSha}/${path}`, { cache: "no-store" });
   // GitHub busy (429, 5xx): retry later, never read as an empty file (that refused a merged reduction as bad_reduction)

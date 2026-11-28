@@ -8,10 +8,17 @@
     "start": "next start",
     "ingest": "python3 -I scripts/ingest.py ../formal-conjectures ../erdosproblems",
     "ingest:extra": "python3 -I scripts/ingest_extra.py data/sources/wikipedia_unsolved.wiki data/sources/wikipedia_conjectures.wiki data/sources/opg.json ../erdosproblems/data/problems.yaml",
+    "catalogue:build": "node scripts/build_statements.mjs && node scripts/build_data.mjs",
+    "catalogue:test": "python3 -m unittest discover -s tests/catalogue -p 'test_*.py' && node --experimental-strip-types --test tests/catalogue/*.mjs",
+    "catalogue:shard": "python3 scripts/catalogue/shard.py --output-dir data/imported",
     "dev:vinext": "vite dev --port 3001",
     "build:vinext": "node scripts/build_statements.mjs && node scripts/build_data.mjs && vite build",
     "start:vinext": "vite preview",
-    "deploy:vinext": "vinext-cloudflare deploy"
+    "deploy:vinext": "vinext-cloudflare deploy",
+    "academic:build": "python3 scripts/catalogue/academic_catalogue.py build",
+    "academic:validate": "python3 scripts/catalogue/academic_catalogue.py validate",
+    "academic:query": "python3 scripts/catalogue/academic_catalogue.py query",
+    "academic:test": "python3 tests/test_academic_catalogue.py"
   },
   "dependencies": {
     "katex": "0.16.22",

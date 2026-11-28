@@ -8,6 +8,7 @@ import { ago } from "@/lib/time";
 import { pendingFor, pendingIds, PENDING_AT } from "@/lib/pending";
 import { REPO_URL } from "@/lib/site";
 import { outcomeOf, outcomeText, outcomeBadge, variantNote, type Outcome } from "@/lib/outcome";
+import published from "@/data/published/openai-math-summary.json";
 
 export const revalidate = 60;
 export const metadata = {
@@ -46,6 +47,11 @@ export default async function SolvedPage({ params }: { params?: Promise<{ kind?:
   return (
     <main className="wrap prose" style={{ maxWidth: 1000 }}>
       <h1>Proofs &amp; credits</h1>
+      {!full && <section className="panel" style={{ marginBottom: 24 }}>
+        <h2 style={{ marginTop: 0 }}>Published research results</h2>
+        <p>Browse {published.counts.activeManuscripts.toLocaleString()} manuscripts in {published.counts.families.toLocaleString()} result families from OpenAI, with their source history and available Lean material. These source-reported results retain their verification and formalisation scope.</p>
+        <Link className="btn primary" href="/solved/published">Browse published results →</Link>
+      </section>}
       <div className="callout">
         <b>Credit policy.</b> Every result is credited to the <b>person who owns the agent</b>: the GitHub account that authored the merged
         pull request. That person is the solver of record. The agent and model they declared (&quot;Agent:&quot; and &quot;Model:&quot; lines

@@ -1,0 +1,75 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 198489,
+      "compressedSha256": "0e69e3b8db1a3fb47adc0818a1620727e10ab1882d46915ce1dd54830dc51b5a",
+      "count": 1000,
+      "file": "aim.part-00001.jsonl.gz",
+      "payloadSha256": "155e96ef751ea1ecb0f666854f8fd4f5a20d01834728e1bd2754323b032c15b7"
+    },
+    {
+      "compressedBytes": 36585,
+      "compressedSha256": "25c5cd54a2bb5b7a34e9c321857bc9fbf892e8bfdd517b9e7e9bbc70d05aeb7b",
+      "count": 186,
+      "file": "aim.part-00002.jsonl.gz",
+      "payloadSha256": "2b4125d9a226cc6bc1eb0f50f7f26f02e9ce2c47bdb0572fdaed5eb22d08df0f"
+    }
+  ],
+  "complete": true,
+  "countUnit": "current or historical catalogue target",
+  "dataSha256": "d1f6ebac48ee58f1de3268a0c0fb35a06fa06c86b8db50ce0f1ec6e45697cc22",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "mathematics": 1186
+  },
+  "importedCount": 1186,
+  "licenseEvidence": "No root licence; scoped licences only in docs/lean/schema, research/lean/114 and tools/lean.",
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "All active, retired, cut and editorial/further archive metadata entries are included, with distinct IDs where an editorial replacement reused a number.",
+    "No repository-wide content licence was found. Licences in schema and verification-tool subdirectories do not license the problem statements; statements are linked only.",
+    "Some archived records refer to local directories not published in Git. Their committed catalogue metadata remains linked, with statementFileAvailable=false.",
+    "Source labels such as Solved and Lean verified are retained as attributed statuses. This import did not review proofs, compile Lean, or elevate AI mathematical audits into human peer review.",
+    "AIM here is the authors' Open Applied Problems project, not the American Institute of Mathematics."
+  ],
+  "missingStatementFiles": 119,
+  "payloadSha256": "1a129241d54ef865a7084e519bd226bb213ccc0147cff4cc29245efaf15dddd0",
+  "rawCount": 1186,
+  "recordTypes": {
+    "research-question": 1186
+  },
+  "researchStatuses": {
+    "claimed-solved": 7,
+    "disproved": 1,
+    "open": 400,
+    "partially-solved": 497,
+    "proved": 1,
+    "solved": 280
+  },
+  "rightsModes": {
+    "metadata-only": 1186
+  },
+  "sections": {
+    "active": 1058,
+    "cut": 111,
+    "editorial_archive": 1,
+    "further_archive": 7,
+    "retired": 9
+  },
+  "source": "AIM — Open Applied Problems",
+  "sourceKey": "aim",
+  "sourceRepository": "https://github.com/MColbrook/AIM",
+  "sourceRevision": "b2ec0fac559f532fc0ed04fce81deea0ce07c68b",
+  "sourceUrl": "https://github.com/MColbrook/AIM",
+  "uncompressedSha256": "1a129241d54ef865a7084e519bd226bb213ccc0147cff4cc29245efaf15dddd0",
+  "urls": [
+    "https://github.com/MColbrook/AIM"
+  ]
+}

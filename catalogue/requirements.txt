@@ -1,0 +1,5 @@
+# Only academic_catalogue.py validate needs this; build/query/export use stdlib.
+jsonschema==4.26.0
+
+# Source import adapters and their regression tests.
+PyYAML==6.0.3

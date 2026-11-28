@@ -1,0 +1,32 @@
+{
+  "URLs": [
+    "https://ari-cops.uibk.ac.at/ARI/"
+  ],
+  "checkedAt": "2026-11-28",
+  "compressedSha256": "f72d92816ed608688e976b1874543cf170d541df5697fbf2ba1cbc407b2ae2f7",
+  "countsByStatus": {
+    "not-applicable": 15
+  },
+  "countsByType": {
+    "benchmark-task": 15
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 15,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "Metadata and links only because content licensing is unspecified; no statement or source prose is included.",
+    "Source status, bibliographic claims, and claimed Lean coverage are not independent verification.",
+    "First result page, sorted by source ID; no YES or NO CR catalogue tag. Missing a catalogue tag is not evidence that an abstract research question is open."
+  ],
+  "payloadSha256": "d9f682c944c0c590cc2bbcdd48f90c979d8987c3226d5da8dfbf5ef64dbc9cb3",
+  "rawCount": 15,
+  "revision": "retrieved-2026-11-28",
+  "snapshotFiles": {
+    "ari/metadata.json": "e0ce18d8545e5d6eb6c51e8beee18724223bb94d1aa20b6cad2519ae9655f5a3"
+  },
+  "source": "ARI confluence problems",
+  "sourceKey": "standard-ari",
+  "sourceRepository": "https://ari-cops.uibk.ac.at/ARI/"
+}

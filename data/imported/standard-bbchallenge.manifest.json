@@ -1,0 +1,35 @@
+{
+  "URLs": [
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://wiki.bbchallenge.org/"
+  ],
+  "checkedAt": "2026-11-28",
+  "compressedSha256": "a0186362e236a706ae2a9e65ca91eca6b52ae2ae912e0f262b5ceacbe3786e32",
+  "countsByStatus": {
+    "open": 4,
+    "unknown": 605
+  },
+  "countsByType": {
+    "research-question": 609
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 609,
+  "licenses": [
+    "CC-BY-4.0"
+  ],
+  "limitations": [
+    "The 608-machine snapshot is historical. The live summary reports 578 and does not certify this whole snapshot remains undecided.",
+    "Only machines with a separately checked live page explicitly marked unsolved receive researchStatus=open; other snapshot members remain unknown.",
+    "All machine transition strings refer to a blank all-zero tape, initial state A, and an undefined transition halting convention."
+  ],
+  "payloadSha256": "4ec8703da70ef42a10dbc66e2b85d9ce445a1bceef30afd260a9f7b3b27bef47",
+  "rawCount": 609,
+  "revision": "sha256:a5229ff6abd03dd30c59784c0d4e1465754991d197878c139951860ddcab556a",
+  "snapshotFiles": {
+    "bbchallenge/BB6_holdouts_608.txt": "a5229ff6abd03dd30c59784c0d4e1465754991d197878c139951860ddcab556a",
+    "bbchallenge/snapshot.json": "35087e9148a969a14253b62d5395c1fa3253242f2ec606533f73a147aade4d6a"
+  },
+  "source": "Busy Beaver Challenge",
+  "sourceKey": "standard-bbchallenge",
+  "sourceRepository": "https://wiki.bbchallenge.org/"
+}

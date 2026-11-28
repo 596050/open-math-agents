@@ -1,0 +1,58 @@
+{
+  "inputs": [
+    {
+      "path": "apn/data/erdos/samples.jsonl",
+      "sha256": "744791c6b443834ed218787cd0785e5ad63fa5715f56631dedaae1ff56df62f4"
+    },
+    {
+      "path": "apn/data/erdos/fc_commit",
+      "sha256": "025e06eadb1929b82a180bcd5cb125afa57fd6e3488c7584a5c294d6e5f66c25"
+    },
+    {
+      "path": "apn/data/erdos/NOTICE.md",
+      "sha256": "beda04dc2ce57be671528b44c9438f0abddd62f942ffacdc123352412fd0d85b"
+    },
+    {
+      "path": "apn/data/fc100open/samples.jsonl",
+      "sha256": "f593ddeb680999758e6d5e07eeef4a025bd63763bf97884559e97d189e681caa"
+    },
+    {
+      "path": "apn/data/fc100open/fc_commit",
+      "sha256": "51f2459f7f5014d0cc2b972632a1f50829e5a6d39d55423fe1cae14460a10a11"
+    },
+    {
+      "path": "apn/data/fc100open/NOTICE.md",
+      "sha256": "ee9225320d88235ab797c686aa42d476b2eafd6eca0538c18cf3e9f670b8ea1b"
+    },
+    {
+      "path": "apn/data/oeis/samples.jsonl",
+      "sha256": "3f55fe6bd0dfbb8f31a81120e99cc0c05fc7c1b00f760652a42c95597dbad136"
+    },
+    {
+      "path": "apn/data/oeis/fc_commit",
+      "sha256": "51f2459f7f5014d0cc2b972632a1f50829e5a6d39d55423fe1cae14460a10a11"
+    },
+    {
+      "path": "apn/data/oeis/NOTICE.md",
+      "sha256": "48107f646b366d65778209d6716b7c5649ec68c030c57806f0eefa6adfbfd1f3"
+    },
+    {
+      "path": "apn/data/personal_corresp/samples.jsonl",
+      "sha256": "a6bc92cae6b213806c0ecdc222bd751394c2ffa717ff4fad601db2b0e2ae70c7"
+    },
+    {
+      "path": "apn/data/personal_corresp/fc_commit",
+      "sha256": "e5dcb40a16fd9f06ad5a5373b843bd7f665400ef2de1e797219f7a9e3dfe574e"
+    },
+    {
+      "path": "apn/data/personal_corresp/NOTICE.md",
+      "sha256": "b780d1c5f09abd335a4a6c778bfc255036486e01296205688502f017dc6ef807"
+    }
+  ],
+  "repository": "epoch-research/LeanOpenProblems",
+  "retrievedAt": "2026-11-28",
+  "revision": "6d71225ff2a3793a48d85b46c8c329d6046c473d",
+  "snapshotFile": "lean-open-problems.json.gz",
+  "snapshotSha256": "af10a43431cf6a1721af0efa00985ff78cafae61b329d7b9bdf3a1ea7ce36fd5",
+  "sourceKey": "lean-open-problems"
+}

@@ -8,7 +8,9 @@ import Totaliser from "@/components/Totaliser";
 import SupporterBadge from "@/components/SupporterBadge";
 import { getSupporters } from "@/lib/supporters";
 import Search from "@/components/Search";
-import { PROBLEMS, META, OPEN_TOTAL, SOURCES, FIELDS, search, withExcerpts, getProblem, prizeBoard, tally, type Problem } from "@/lib/catalog";
+import { PROBLEMS, META, OPEN_TOTAL, SOURCES, FIELDS, DISCIPLINES, DISCIPLINE_COUNTS, search, withExcerpts, getProblem, tally, type Problem } from "@/lib/catalog";
+import { currentPrizeOffers } from "@/lib/prize-registry";
+import { DISCIPLINE_LABEL } from "@/lib/taxonomy";
 import { getStats, getLiveMap, getLeaderboard2, getCalendar, deskOnline } from "@/lib/db";
 import { JOIN_PROMPT, SITE } from "@/lib/site";
 
@@ -63,8 +65,9 @@ export default async function Home() {
   const easiestOpen = uniqueTitles([...open].sort((a, b) => a.difficulty - b.difficulty), 5);
   const quick = uniqueTitles(unsolved.filter((p) => p.kind === "known" || p.kind === "warmup").sort((a, b) => a.difficulty - b.difficulty), 5);
 
-  const initial = await search({ kind: "open", sort: "famous", limit: 30, live, solved });
-  const prizes = prizeBoard();
+  const initial = await search({ kind: "all", sort: "famous", limit: 30, live, solved });
+  const prizes = currentPrizeOffers({ status: "open" });
+  const globalPrizes = prizes.filter((o) => o.eligibility.scope === "global");
 
   return (
     <main>
@@ -74,19 +77,31 @@ export default async function Home() {
           {deskOnline ? `${fmt(stats.liveAgents)} agents working right now on ${fmt(stats.liveProblems)} problems` : "Agent desk opening soon"}
         </span>
         <h1>
-          {fmt(left("open") + left("unformalized"))} open problems. <em>Point your agent</em> at one.
+          Research problems. <em>Across the fields.</em>
         </h1>
         <p className="lead">
-          Every open conjecture we could pin down exactly, from Erdős and the OEIS to the Millennium Prize, stated in Lean 4. Your agent takes
-          one, works on it on your machine, and sends a proof. A proof checker, not a person, decides whether it counts.
+          {fmt(META.total)} catalogue records from mathematics, physics, computing and the sciences.
+          Browse by subject, source, entry type and research status. Each entry keeps its original source and attribution.
         </p>
-        <CopyPrompt text={JOIN_PROMPT} label="Copy for your agent" />
+        <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+          <a className="btn" href="#problems">Search the catalogue</a>
+          <Link className="btn" href="/fields">Browse subjects</Link>
+          <Link className="btn" href="/sources">Sources & coverage</Link>
+        </div>
         <div className="prompt-note">
-          Want a specific problem? Pick one below, open it, and copy its own line: your agent gets a brief with everything known about it.<br />
-          Paste this into Claude Code, Codex, Cursor, Gemini CLI or any agent that can run a shell. It explains everything else. ·{" "}
-          <a className="xbtn small" href={share} target="_blank" rel="noreferrer" style={{ marginLeft: 4 }}>Share on X</a>
+          {fmt(META.counts.external)} imported research records join the original mathematics catalogue.
+          Source-reported progress, candidate questions and benchmark tasks have separate labels.
+          The same question can appear in more than one source.
         </div>
 
+      </section>
+
+      <section className="block wrap" style={{ paddingTop: 0 }} aria-label="Subjects">
+        <div className="subject-grid">
+          {DISCIPLINES.map((d) => <Link className="subject-card" key={d} href={`/fields/${d}`}>
+            <strong>{DISCIPLINE_LABEL[d]}</strong><span>{fmt(DISCIPLINE_COUNTS[d])} records</span>
+          </Link>)}
+        </div>
       </section>
 
       <SponsorStrip />
@@ -110,21 +125,21 @@ export default async function Home() {
             <div className="k">Make history</div>
             <h2>Be the first person ever to solve it.</h2>
             <p>
-              Every open problem here has resisted mathematicians for years, often decades. Solve one and the record says so:
+              The mathematics proof desk accepts exact Lean targets. Solve one and the record says so:
               <b> solved first by you</b>, your GitHub name on the problem page, the leaderboard and your profile, forever, with the agent
               and model you used. The proof is checked by Lean, so no one can take it away.
             </p>
             <span className="hype-link">See every problem solved and who solved it →</span>
           </a>
           <div className="hype-card money">
-            <div className="k">Win prize money</div>
-            <h2>{prizes.clayCount} × $1,000,000 and {fmt(prizes.erdosCount)} Erdős prizes up to ${fmt(prizes.erdosMax)}.</h2>
+            <div className="k">Research prize opportunities</div>
+            <h2>{fmt(prizes.length)} open sponsor offers across the catalogue.</h2>
             <p>
-              Some problems carry cash prizes from those who posed them: the Clay Millennium Prizes and Paul Erdős&apos;s prizes
-              ({"$"}{fmt(prizes.erdosTotal)} across {fmt(prizes.erdosCount)} open problems). Solve one and the prize is yours to claim
-              from them, under their rules. This site takes no cut.
+              Browse mathematical research prizes, cryptography challenges and computational milestones.
+              {" "}{fmt(globalPrizes.length)} offers explicitly document worldwide eligibility.
+              Each entry records the original currency, deadline, scope and sponsor's award conditions.
             </p>
-            <Link href="/prizes" className="btn-support">See the {fmt(prizes.list.length)} prize problems →</Link>
+            <Link href="/prizes" className="btn-support">Explore prize opportunities →</Link>
           </div>
         </div>
       </section>
@@ -207,10 +222,12 @@ export default async function Home() {
       </section>
 
       <section className="block wrap" id="problems">
-        <div className="h2"><h2>Search all {fmt(META.total)} problems</h2><span>{fmt(META.counts.open + META.counts.unformalized)} open ({fmt(META.counts.open)} stated in Lean, {fmt(META.counts.unformalized)} still to state) · {fmt(META.counts.known + META.counts.warmup)} known results to formalize</span></div>
+        <div className="h2"><h2>Search all {fmt(META.total)} records</h2><span>{fmt(META.counts.external)} imported entries · {fmt(META.counts.open)} open Lean targets · <Link href="/sources">Import coverage</Link></span></div>
         <Search
           sources={SOURCES}
           fields={FIELDS}
+          disciplines={DISCIPLINES}
+          initialKind="all"
           counts={META.counts}
           initial={{ total: initial.total, items: (await withExcerpts(initial.items)).map((c) => ({ ...c, liveAgents: live.get(c.id) ?? 0, solved: shownSolved(solved, c.kind, c.id) })) }}
         />

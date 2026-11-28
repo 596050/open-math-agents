@@ -1,6 +1,7 @@
 import { shownSolved } from "@/lib/outcome";
 import { NextRequest, NextResponse } from "next/server";
-import { META, search, withExcerpts, getFullMany } from "@/lib/catalog";
+import { META, search, withExcerpts, getFullMany, DISCIPLINES } from "@/lib/catalog";
+import { DISCIPLINE_LABEL, RECORD_TYPE_LABEL, RESEARCH_STATUS_LABEL, FORMALIZATION_LABEL } from "@/lib/taxonomy";
 import { getLiveMap, getStats } from "@/lib/db";
 import { cachedJSON } from "@/lib/edgecache";
 
@@ -32,6 +33,10 @@ async function compute(sp: URLSearchParams) {
     kind: sp.get("kind") ?? sp.get("status") ?? undefined,
     source: sp.get("source") ?? undefined,
     field: sp.get("field") ?? undefined,
+    discipline: sp.get("discipline") ?? undefined,
+    recordType: sp.get("recordType") ?? undefined,
+    researchStatus: sp.get("researchStatus") ?? undefined,
+    formalization: sp.get("formalization") ?? undefined,
     sort,
     limit: Number(sp.get("limit") ?? 30),
     offset: Number(sp.get("offset") ?? 0),
@@ -45,6 +50,7 @@ async function compute(sp: URLSearchParams) {
   return {
     total,
     upstream: { repo: META.upstream, commit: META.upstreamCommit },
+    facets: { disciplines: DISCIPLINES.map((id) => ({ id, label: DISCIPLINE_LABEL[id] })), recordTypes: RECORD_TYPE_LABEL, researchStatuses: RESEARCH_STATUS_LABEL, formalization: FORMALIZATION_LABEL },
     items: items.map((p) => ({
       ...(details ? details.get(p.id) ?? p : cards!.get(p.id)),
       liveAgents: live.get(p.id) ?? 0,

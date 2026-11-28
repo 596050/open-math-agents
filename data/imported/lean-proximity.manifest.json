@@ -1,0 +1,32 @@
+{
+  "URLs": [
+    "https://github.com/proximity-prize/proximity-prize"
+  ],
+  "countsBySourceStatus": {
+    "repository-defined-verifier-registration-needs-confirmation": 4
+  },
+  "countsByStatus": {
+    "unknown": 4
+  },
+  "countsByType": {
+    "benchmark": 4
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 4,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "limitations": [
+    "Four parameterised Lean benchmark targets, not four solved theorems or four guaranteed cash prizes.",
+    "The benchmark source's independent-verifier registration and migration caveats are retained; current submission availability must be confirmed.",
+    "The scores concern a certified threshold in the specified Toy IOP and are not full-protocol security claims."
+  ],
+  "payloadSha256": "b7e409c79066e1598c876795ebd502c681c7c1f3dc72e4665555438f26c2569e",
+  "rawCount": 4,
+  "retrievedAt": "2026-11-28",
+  "revision": "f01a44df3cf1e54bb84e554db9d77a2ce921150e",
+  "snapshotSha256": "6b455b2eab51ff654e042fd7a7ac96639823dc1ee46753219892608e81cbabe1",
+  "source": "Proximity Prize Lean benchmark targets",
+  "sourceKey": "lean-proximity",
+  "sourceRepository": "https://github.com/proximity-prize/proximity-prize"
+}

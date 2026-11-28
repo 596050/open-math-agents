@@ -1,0 +1,48 @@
+{
+  "URLs": [
+    "https://github.com/jgmcm/problems"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 11742,
+      "compressedSha256": "97975201eb460906b8a36462f433804dd4683f9bdeae07954d90e9d5389fd207",
+      "count": 84,
+      "file": "physics-open-problems.part-00001.jsonl.gz",
+      "payloadSha256": "02b3a9fd6645c7dda301554cbaf0dd61d506af37ec132b4221ff26f3d07787fb"
+    }
+  ],
+  "complete": true,
+  "countsByStatus": {
+    "open": 84
+  },
+  "countsByType": {
+    "research-question": 84
+  },
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "physics": 84
+  },
+  "importedCount": 84,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "Metadata and links only because no content redistribution license was found.",
+    "The upstream open-status assessment is explicitly provisional and dated 20–21 July 2026."
+  ],
+  "payloadSha256": "02b3a9fd6645c7dda301554cbaf0dd61d506af37ec132b4221ff26f3d07787fb",
+  "rawCount": 84,
+  "revision": "6eea3514ab25dc2c3f19bc7bebbd80aef7066ce4",
+  "rightsModes": {
+    "metadata-only": 84
+  },
+  "source": "Physics Open Problems",
+  "sourceKey": "physics-open-problems",
+  "sourceRepository": "https://github.com/jgmcm/problems",
+  "sourceRevision": "6eea3514ab25dc2c3f19bc7bebbd80aef7066ce4"
+}

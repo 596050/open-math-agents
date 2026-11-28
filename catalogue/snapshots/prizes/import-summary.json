@@ -1,0 +1,19 @@
+{
+  "erdosOriginalOffers": 114,
+  "jspCountsByStatus": {
+    "open": 671,
+    "solved": 396
+  },
+  "jspImportedRecords": 1067,
+  "jspMappedExisting": 5,
+  "jspSourceRecords": 1072,
+  "newPrizeTargets": 45,
+  "offerAvailability": {
+    "claimed": 3,
+    "closed": 61,
+    "open": 82,
+    "paused": 2,
+    "unconfirmed": 9
+  },
+  "offers": 157
+}

@@ -1,0 +1,42 @@
+{
+  "URLs": [
+    "https://faculty.evansville.edu/ck6/integer/unsolved.html"
+  ],
+  "adapter": "scripts/catalogue/import_additional_sources.py",
+  "checkedAt": "2026-11-28",
+  "completeWithinSelectedSnapshot": true,
+  "compressedSha256": "7f976ea43e47f9ee876f3e0468f3eeeec9b910e35c5ff2119b8232d3b093c219",
+  "countUnit": "numbered source section (some sections contain multiple subquestions)",
+  "countsByStatus": {
+    "open": 10,
+    "solved": 14
+  },
+  "countsByType": {
+    "research-question": 24
+  },
+  "dataFile": "kimberling.jsonl.gz",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "mathematics": 24
+  },
+  "importedCount": 24,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "No source-wide content reuse licence identified. Only numbered titles, factual status and reward metadata, references and original catalogue qualifications are retained; source statements, formulas and proofs remain linked.",
+    "The current author page separates solved/paid cases from remaining unresolved entries. These are source-reported statuses, not an independent literature audit. Reward policy is donations after 2025-01-01, not solver cash.",
+    "Counts are source sections or posts, not independently verified distinct unsolved questions; bundled parts and alternate formulations remain grouped.",
+    "No declaration has been compiled or admitted to automated proof dispatch.",
+    "No solver-cash prize link is assigned: the January 2025 policy makes new rewards donations to OEIS in the solver's name. Historical dollar amounts are retained only as source metadata."
+  ],
+  "payloadSha256": "6343db9569ca137262e0a7630b02414ee0e510496450472909acf73b398d3711",
+  "rawCount": 24,
+  "revision": "sha256:ae5894b8aba0ea004fd97f687e192de8b14015d337381cbfedf833beaffc0cb9",
+  "snapshotFiles": {
+    "kimberling/metadata.json": "7067ccdcbfa46ad0ce8e2964a5c10b3d1d197a7fdf7972941a886d822fc1be53"
+  },
+  "source": "Clark Kimberling: Unsolved Problems and Rewards",
+  "sourceKey": "kimberling",
+  "sourceRepository": "https://faculty.evansville.edu/ck6/integer/unsolved.html"
+}

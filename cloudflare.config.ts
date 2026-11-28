@@ -2,13 +2,11 @@ import { bindings, defineConfig, defineWorker } from "cf/config";
 
 export default defineConfig({
   worker: defineWorker({
-    name: "open-math-agents",
+    name: "research-problem-catalogue",
     entrypoint: "./worker/entry.ts",
     compatibilityDate: "2026-11-10",
-    // Custom domains (zones on this account). Kept here so a forced deploy never drops them. shipfastwith.me is the old
-    // address: a redirect rule on its zone sends every request to lefttosolve.com before it reaches the Worker.
-    domains: ["lefttosolve.com", "www.lefttosolve.com", "shipfastwith.me", "www.shipfastwith.me"],
-    // Keep open-math-agents.openmathagents.workers.dev too (turned off by default once domains are set).
+    // Configure a domain for this fork when deploying it to its own account.
+    domains: [],
     workersDev: true,
     assets: {
       htmlHandling: "none",
@@ -19,10 +17,11 @@ export default defineConfig({
     env: {
       ASSETS: bindings.assets(),
       // Public settings (also read at build time: NEXT_PUBLIC_* are inlined into the pages).
-      NEXT_PUBLIC_SITE_URL: bindings.text("https://lefttosolve.com"),
-      NEXT_PUBLIC_SUPPORT_URL: bindings.text("https://ko-fi.com/guillaumebaud"),
-      NEXT_PUBLIC_SPONSOR_URL: bindings.text("https://ko-fi.com/guillaumebaud"),
-      SUPABASE_URL: bindings.text("https://fcuptmutkcstnaxmqsmg.supabase.co"),
+      NEXT_PUBLIC_SITE_URL: bindings.text(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3001"),
+      NEXT_PUBLIC_REPOSITORY: bindings.text(process.env.NEXT_PUBLIC_REPOSITORY ?? "596050/open-math-agents"),
+      NEXT_PUBLIC_SUPPORT_URL: bindings.text(process.env.NEXT_PUBLIC_SUPPORT_URL ?? ""),
+      NEXT_PUBLIC_SPONSOR_URL: bindings.text(process.env.NEXT_PUBLIC_SPONSOR_URL ?? ""),
+      SUPABASE_URL: bindings.text(process.env.SUPABASE_URL ?? ""),
       // Set with the secrets API, never in this file.
       SUPABASE_PUBLISHABLE_KEY: bindings.secret(),
       OMA_DB_SECRET: bindings.secret(),
@@ -31,9 +30,9 @@ export default defineConfig({
       // Ed25519 private key (PKCS#8, base64) that signs contribution certificates; public key: public/certificate-key.json
       CERT_SIGNING_KEY: bindings.secret(),
       // Full statements, Lean sources, the full-text index and the pinned upstream Lean files (data/gen/catalog.sql).
-      CATALOG: bindings.d1({ id: "740a3c15-d8dd-460c-bcdd-938e38df77b7", name: "oma-catalog" }),
+      CATALOG: bindings.d1({ name: "research-catalogue" }),
       // Global copy of the desk's shared reads (lib/db.ts): Supabase answers each about once per TTL worldwide.
-      DESK_KV: bindings.kv({ id: "90a53a15263c48389984466206d94e6c" }),
+      DESK_KV: bindings.kv({}),
     },
   }),
 });

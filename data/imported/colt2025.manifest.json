@@ -1,0 +1,55 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 1178,
+      "compressedSha256": "a5c7ddd646f03b0c74fbc71e3058c0ee7209598ef660609ecce53944e1adad31",
+      "count": 5,
+      "file": "colt2025.part-00001.jsonl.gz",
+      "payloadSha256": "74876e5cfbac6ca05f16eef996b95bb1dfe878d602fff24cbe0bd633d184454b"
+    }
+  ],
+  "complete": true,
+  "countUnit": "open-problem paper",
+  "dataSha256": "213d0a38af81c52a46cd3917c10ca952532ff5bea5e0e8d79a173e3d976245cc",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 5,
+    "machine-learning": 5,
+    "statistics": 5
+  },
+  "importedCount": 5,
+  "inspectedProceedingsPapers": 182,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "All papers labelled Open Problem by title or section are included, including the paper missing its section tag.",
+    "Each record is one proceedings problem paper; internal subquestions are retained at the linked full paper, not artificially counted as separate records.",
+    "Only bibliographic metadata is redistributed; no statement-prose reuse licence was confirmed in this source snapshot."
+  ],
+  "payloadSha256": "74876e5cfbac6ca05f16eef996b95bb1dfe878d602fff24cbe0bd633d184454b",
+  "rawCount": 5,
+  "recordTypes": {
+    "research-question": 5
+  },
+  "researchStatuses": {
+    "open": 5
+  },
+  "rightsModes": {
+    "metadata-only": 5
+  },
+  "source": "COLT 2025 Open Problems",
+  "sourceKey": "colt2025",
+  "sourceRepository": "https://github.com/mlresearch/v291",
+  "sourceRevision": "7dfb40dc80d0c19a472a60f71072eba7d61154a1",
+  "sourceUrl": "https://proceedings.mlr.press/v291/",
+  "uncompressedSha256": "74876e5cfbac6ca05f16eef996b95bb1dfe878d602fff24cbe0bd633d184454b",
+  "urls": [
+    "https://proceedings.mlr.press/v291/"
+  ]
+}

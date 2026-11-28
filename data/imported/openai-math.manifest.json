@@ -1,0 +1,161 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 151539,
+      "compressedSha256": "533586717299a68c433415607e6fc95b07c569250b20108b1372c99eab28899c",
+      "count": 93,
+      "file": "openai-math.part-00001.jsonl.gz",
+      "payloadSha256": "90ecf39bfb76aa5bbae38cdb22840b1bd1ee4c913dfdfed8738a578e7afca088"
+    },
+    {
+      "compressedBytes": 459004,
+      "compressedSha256": "2efd69f942bf6570d691f066223d551d4a9fc612d16cd37eb52c4373937f57f4",
+      "count": 94,
+      "file": "openai-math.part-00002.jsonl.gz",
+      "payloadSha256": "5fe05c4b0e35cc76798f13cb31d57a7856dde646ba74e0fed7131e25e95c69d8"
+    },
+    {
+      "compressedBytes": 332139,
+      "compressedSha256": "c5a07b9c1d2df5ab3663921515b9a8313620903333adf3bb21cda6726866cf48",
+      "count": 94,
+      "file": "openai-math.part-00003.jsonl.gz",
+      "payloadSha256": "4007ead5cc39a8c9bd492e930a36c0d8a7cb88fda66da313096edfa991e186a8"
+    },
+    {
+      "compressedBytes": 357979,
+      "compressedSha256": "6a25963926fede2b712e929cacb13cefda3284d4d1c9c011b50688b2fc8f8a72",
+      "count": 94,
+      "file": "openai-math.part-00004.jsonl.gz",
+      "payloadSha256": "bcefce254a53181859c0ed90b702bf5b1c592db34304937e9ea43b4ecdda8fbd"
+    }
+  ],
+  "comparatorConfigurationCount": 425,
+  "complete": true,
+  "corpusPath": "corpus/solved/openai-math",
+  "countUnit": "documented result family",
+  "declaredMainResultTargets": 225,
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 43,
+    "mathematics": 375,
+    "physics": 54,
+    "statistics": 29
+  },
+  "familiesWithMainResultManuscripts": 140,
+  "formalizationAvailability": {
+    "none": 127,
+    "proof": 248
+  },
+  "formalizationCatalogueManuscripts": 186,
+  "formalizationManuscriptsOutsideCurrentMap": [
+    {
+      "authors": [
+        "OpenAI"
+      ],
+      "id": "../preprints/Taming-implies-compatibility-on-four-manifolds-September-23-2026/paper.pdf",
+      "path": "preprints/Taming-implies-compatibility-on-four-manifolds-September-23-2026/paper.pdf",
+      "title": "Taming implies compatibility on four-manifolds",
+      "type": "article",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Taming-implies-compatibility-on-four-manifolds-September-23-2026/paper.pdf"
+    },
+    {
+      "authors": [
+        "OpenAI"
+      ],
+      "id": "../preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf",
+      "path": "preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf",
+      "title": "VP and VNP are different",
+      "type": "article",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf"
+    }
+  ],
+  "importedCount": 375,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "limitations": [
+    "Solved is the source-presented result category; upstream review is unchecked, and this import independently verifies no mathematical claim or proof.",
+    "One catalogue record represents a documented result family. Every manuscript is retained inside its family; helper lemmas are not counted as independent research problems.",
+    "A family scope document or a listed formalized manuscript does not establish that the entire family or every manuscript is formalized.",
+    "The formalization YAML still cites two historical manuscripts absent from the current manuscript map; their exact references remain in the manifest and full source rather than being conflated with revised manuscripts.",
+    "One historical main-result target is not linked by the current family scope documents. Its complete configuration, statement and source module are retained separately without implying that it proves a current family headline.",
+    "Comparator challenge modules can contain deliberate sorry placeholders. Separate source solution modules, permitted-axiom configurations and exact scope descriptions are preserved.",
+    "The complete Lean library and its module context are pinned by a Git submodule; the local corpus copies selected documented source files without executing builds or upstream hooks."
+  ],
+  "mainResultTargetsLinkedByScope": 224,
+  "manuscriptCount": 730,
+  "payloadSha256": "e404e3ed7c01356d1146afbd82bd4db970ac1e4a283336375553c7c06f33d5f6",
+  "rawCount": 375,
+  "rawCountUnit": "documented result family",
+  "recordTypes": {
+    "research-question": 375
+  },
+  "researchStatuses": {
+    "solved": 375
+  },
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "rightsModes": {
+    "full-text": 375
+  },
+  "schemaVersion": 1,
+  "scopeDocumentCount": 248,
+  "source": "OpenAI Mathematics Results",
+  "sourceKey": "openai-math",
+  "sourceRepository": "https://github.com/openai/math",
+  "sourceRevision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "sourceUrl": "https://github.com/openai/math",
+  "unassignedMainResults": [
+    {
+      "association": "Not linked by any current family scope document; no family-level claim inferred.",
+      "comparatorConfiguration": {
+        "challenge_module": "ComparatorChallenges.MatrixFields",
+        "definition_names": [],
+        "enable_nanoda": false,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "solution_module": "OAI.LinearAlgebra.MatrixFields.Main",
+        "theorem_names": [
+          "OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant"
+        ]
+      },
+      "declaration": "OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant",
+      "files": [
+        {
+          "path": "corpus/solved/openai-math/source/lean/ComparatorChallenges/MatrixFields.json",
+          "role": "metadata",
+          "sha256": "7982a57ecaab76e22ab14d62e1145f30e98672ae690101ff96f78bb2a311a72d",
+          "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/MatrixFields.json"
+        },
+        {
+          "path": "corpus/solved/openai-math/source/lean/ComparatorChallenges/MatrixFields.lean",
+          "role": "statement",
+          "sha256": "fe4f7ef409f69f7ef9542c6672e091c9cb6505e0d17c41cda01a2924c2729bc6",
+          "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/MatrixFields.lean"
+        },
+        {
+          "path": "corpus/solved/openai-math/source/lean/OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean",
+          "role": "solution",
+          "sha256": "a500381b4027670a79654ccd982212c5948462b1ca9af6cf3e464cb08a2215eb",
+          "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean"
+        }
+      ]
+    }
+  ],
+  "upstreamReview": {
+    "status": "unchecked"
+  },
+  "urls": [
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "countUnit": "source records, not deduplicated unique academic problems",
+  "disciplines": {
+    "mathematics": "Mathematics",
+    "computer-science": "Computer Science",
+    "machine-learning": "Machine Learning",
+    "physics": "Physics",
+    "astronomy": "Astronomy",
+    "biology": "Biology",
+    "chemistry": "Chemistry",
+    "materials-science": "Materials Science",
+    "medicine": "Medicine",
+    "earth-science": "Earth Science",
+    "engineering": "Engineering",
+    "economics": "Economics",
+    "statistics": "Statistics",
+    "social-science": "Social Science",
+    "philosophy": "Philosophy",
+    "interdisciplinary": "Interdisciplinary"
+  },
+  "subjects": "Free source-preserving subject labels; no MSC or ACM CCS code is asserted without an explicit mapping.",
+  "kinds": {
+    "research-question": "A stated question reported as a research problem; normalized status is separate.",
+    "research-proposal": "A candidate question whose novelty or target may need review.",
+    "research-agenda": "A broad objective requiring a more precise statement.",
+    "formalization-task": "A statement or proof development task; may concern known or open mathematics.",
+    "benchmark-task": "An evaluation or optimization task; availability is not research-open status.",
+    "computational-challenge": "A concrete witness, computation or certificate target.",
+    "dataset-membership": "A catalogue or benchmark subset retained as a provenance record.",
+    "exercise": "An instructional, API or practice task.",
+    "research-result": "A source-published research result; its claims and formalization evidence are distinct from verification here."
+  },
+  "researchStatuses": {
+    "open": "Source or cited review reports the target unresolved.",
+    "partially-solved": "Partial progress; exact remaining scope must be read.",
+    "claimed-solved": "A solution is claimed; acceptance and verification are separate.",
+    "solved": "Source or review reports the question solved.",
+    "proved": "Source reports the assertion proved.",
+    "disproved": "Source reports the assertion disproved.",
+    "refuted": "Source or cited correction reports a counterexample or incompatible bound.",
+    "settled": "Catalogue review treats the target as already settled without a more precise normalized outcome.",
+    "independent": "Source reports independence from stated axioms; retain the axioms and formulation.",
+    "unknown": "Current research status has not been established by this record.",
+    "candidate": "A proposed target needing review.",
+    "archived": "Source has archived or withdrawn the research record; no truth claim follows.",
+    "not-applicable": "This record or operational label is not an unresolved-research assertion."
+  },
+  "formalizationStages": {
+    "lean-statement": "An explicit Lean statement is present or linked; compilation and semantic alignment remain separate.",
+    "formal-specification": "A symbolic language, machine table or constraint specification exists; a semantics-preserving Lean encoding is still required.",
+    "informal-statement": "A prose or mathematical statement exists; definitions and hypotheses need formalization.",
+    "statement-needed": "A precise target has not been established in this record.",
+    "not-applicable": "No single proof target applies to this membership or non-target record."
+  },
+  "relationTypes": {
+    "possible-duplicate": "Candidate for manual comparison; title matches do not assert equivalence.",
+    "related-record": "Source supplies a relationship without an equivalence claim.",
+    "same-source-problem": "Same original source problem number; records may describe different parts or variants."
+  },
+  "prizePolicy": {
+    "oneOfferManyRecords": "An offer is stored once and all linked source formulations reference the same offer ID.",
+    "globalFilter": "Requires explicitly global eligibility, availability open, and no expired stated deadline.",
+    "amountAggregation": "No aggregate payout total: currencies, shared pools, milestones, variable rewards and allocations remain separate."
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "adapter": "scripts/catalogue/import_lean.py",
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 6365,
+      "compressedSha256": "d43c62cfd7121192b5303195e2fd35eb675cd6bb707cdb61c8232c6ebb53c2e8",
+      "count": 27,
+      "file": "equational-theories.part-00001.jsonl.gz",
+      "payloadSha256": "d62c4eb6d1daf17024b99fdfe16aebd3a1d680a42a3e8aed737ca52f03ad76bd"
+    }
+  ],
+  "complete": true,
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "mathematics": 27
+  },
+  "formalizationAvailability": {
+    "none": 0,
+    "proof": 0,
+    "statement": 27
+  },
+  "importedCount": 27,
+  "licenseNotice": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright 2025 Contributors of the Equational Theories Project\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n",
+  "licenses": {
+    "Apache-2.0": 27
+  },
+  "limitations": [
+    "Imports every proven:false declaration from the pinned structured data/full_entries.json; no Cartesian product of equation pairs is generated.",
+    "Older frontend unknown-pair snapshots are not treated as current unresolved research questions.",
+    "Not proved in this Lean project does not imply globally open; these are formalization tasks with unknown research status.",
+    "All required in-repository Lean imports are copied unchanged; external dependencies remain pinned by lake-manifest.json."
+  ],
+  "nativeFiles": [
+    {
+      "bytes": 11377,
+      "path": "LICENSE",
+      "sha256": "c6be243aa954228fc83b68a08e769bf3c561a64fb515cbbd470046d006c18bbf"
+    },
+    {
+      "bytes": 12555,
+      "path": "README.md",
+      "sha256": "2b89710eda2e50ac592c319049c5c1f2a80aeaba864cbdb62842facfc064753e"
+    },
+    {
+      "bytes": 2357,
+      "path": "data/README.md",
+      "sha256": "29e66a7217266421edfadc588c2f1d9ba33dedafe15187d72961af081e160dd7"
+    },
+    {
+      "bytes": 3419,
+      "path": "equational_theories/EquationLawConversion.lean",
+      "sha256": "cf4e3aeee7e0866b777121b8ab9d2d6025c01a6a1394e98485f877900cd1739b"
+    },
+    {
+      "bytes": 8090,
+      "path": "equational_theories/EquationalResult.lean",
+      "sha256": "8727f45e690665c2a56620bf6711fd8efe8d30e0fa256147470b003e61ba802a"
+    },
+    {
+      "bytes": 1084,
+      "path": "equational_theories/Equations/All.lean",
+      "sha256": "7ecd53a4533982ad0b77faaa5a884a54e2e3fefb0f33049c51b2857e6fcd444d"
+    },
+    {
+      "bytes": 9139,
+      "path": "equational_theories/Equations/Basic.lean",
+      "sha256": "0c79d38ffa95e3ce7941621f36af224fe52a9a982b6a2c07c54dca1a007b43fa"
+    },
+    {
+      "bytes": 5723,
+      "path": "equational_theories/Equations/Command.lean",
+      "sha256": "f7adc717ad3cf5e670dbf9ee92cc9008c472c3bc38dc9d446c0b66cbe4d54e60"
+    },
+    {
+      "bytes": 53145,
+      "path": "equational_theories/Equations/Eqns1000_1999.lean",
+      "sha256": "cf63ea60187dff80185125a57db4392982d472730dc5dbe34ee296069e1ddcfd"
+    },
+    {
+      "bytes": 48099,
+      "path": "equational_theories/Equations/Eqns1_999.lean",
+      "sha256": "0aa736a39ed4fa01c157020aee9a5eed70549d23a3c5712267d4f67b5649edb5"
+    },
+    {
+      "bytes": 53127,
+      "path": "equational_theories/Equations/Eqns2000_2999.lean",
+      "sha256": "9f5b0bd08f453277b28e4541d7e17c0048e44c2363ccce660109b727432e0e14"
+    },
+    {
+      "bytes": 51642,
+      "path": "equational_theories/Equations/Eqns3000_3999.lean",
+      "sha256": "ad9116ffda90cf38cd718c6b674920ff4c03ac99bf047b0feb20aad297e5c620"
+    },
+    {
+      "bytes": 35596,
+      "path": "equational_theories/Equations/Eqns4000_4694.lean",
+      "sha256": "ca2837e0cb514cb459509603cedf4b60ca4b2bae1646ea1833c527c9848e34b1"
+    },
+    {
+      "bytes": 2501,
+      "path": "equational_theories/FactsSyntax.lean",
+      "sha256": "b429405f4867a1cacff38f9143e7123823c2d80a3905f925d3d10d25cee4e553"
+    },
+    {
+      "bytes": 10073,
+      "path": "equational_theories/FreeMagma.lean",
+      "sha256": "216cb059fe3efe8088f72b8670ff5253d2b18ada5408d07d4991a02f1cfc11f9"
+    },
+    {
+      "bytes": 12126,
+      "path": "equational_theories/FreshGenerator.lean",
+      "sha256": "2b758929071e5751fd8358e5aa7e44dcd6981773e36e13cf923da45231f4350f"
+    },
+    {
+      "bytes": 2886,
+      "path": "equational_theories/Generated/Confluence/ManuallySampled.lean",
+      "sha256": "82ca869bdc9004faa2a99e7466d8bd45474e99c0d99f2038e0ddb957d1ddb362"
+    },
+    {
+      "bytes": 265833,
+      "path": "equational_theories/Generated/VampireProven/Sheffer.lean",
+      "sha256": "77c6ac2007989d76c81b3abafa21d93eea6bd558e6a474a041c93490f4a3c015"
+    },
+    {
+      "bytes": 11972,
+      "path": "equational_theories/Homomorphisms.lean",
+      "sha256": "07f690be397b08c054b9ed7ed0a39641791ab36985167029972304b3b8e07008"
+    },
+    {
+      "bytes": 1436,
+      "path": "equational_theories/Magma.lean",
+      "sha256": "d25a2e9b42b3164a9b8068582ba99e7ad63d68daf977eede6b3f853c5a49a2d4"
+    },
+    {
+      "bytes": 14231,
+      "path": "equational_theories/MagmaLaw.lean",
+      "sha256": "40786a1934a5d268f04d96758f1cac06c4a9ecef2b8bcf36b97c422e65b513d7"
+    },
+    {
+      "bytes": 82972,
+      "path": "equational_theories/ManuallyProved/Equation1516.lean",
+      "sha256": "b86220e6ebd757e137b146fef0393f3863a5b6a1d8fdd3aa7f8953ceecd56e74"
+    },
+    {
+      "bytes": 2426,
+      "path": "equational_theories/Mathlib/Order/Greedy.lean",
+      "sha256": "d4e9a569396ff028a14a43b76dc44a5244faf5710cbd828c35a476409862d645"
+    },
+    {
+      "bytes": 10320,
+      "path": "equational_theories/ParseImplications.lean",
+      "sha256": "502b0dae0dcccd290fbe55d912842be5feaaf716fb08587c7ed5cb60343942aa"
+    },
+    {
+      "bytes": 4122,
+      "path": "equational_theories/Preorder.lean",
+      "sha256": "ac6ac016284cede61308b31d0f697c8de69588f98dcaf912ce3543b4ba5f1e84"
+    },
+    {
+      "bytes": 10695,
+      "path": "equational_theories/Sheffer.lean",
+      "sha256": "f3649c0bca5777d256f4eb1c14a5eb280fff09f41d1fca34de55e23499391333"
+    },
+    {
+      "bytes": 15424,
+      "path": "equational_theories/ShefferAlgebra.lean",
+      "sha256": "79b97d5811151d7b99e407553422e3d98594fb0d50557fee6f500f702527fb55"
+    },
+    {
+      "bytes": 8001,
+      "path": "equational_theories/Superposition.lean",
+      "sha256": "dca91bfc4a534d4ed5de8d9e0363ff1cd27854da98b886ac1cc0fad11f0865ca"
+    },
+    {
+      "bytes": 3440,
+      "path": "lake-manifest.json",
+      "sha256": "626e94a17eaad383390a8a1f05718dce2c655f611c160c3bd0939fa0ca3b4d76"
+    },
+    {
+      "bytes": 798,
+      "path": "lakefile.toml",
+      "sha256": "9617309fceb1d337d60e55457de1583afe5a4fde3b22eaa1796de616f0b93c16"
+    },
+    {
+      "bytes": 25,
+      "path": "lean-toolchain",
+      "sha256": "7dc000621e0046d1aada809e2b7177e64454645cf4c741e9daaf79c99ec2e7a2"
+    }
+  ],
+  "nativeFilesRoot": "corpus/lean/equational-theories/files",
+  "payloadSha256": "d62c4eb6d1daf17024b99fdfe16aebd3a1d680a42a3e8aed737ca52f03ad76bd",
+  "rawCount": 27,
+  "recordTypes": {
+    "formalization-task": 27
+  },
+  "researchStatuses": {
+    "unknown": 27
+  },
+  "revision": "02b063b67143a897f070803482691c820770501d",
+  "rightsModes": {
+    "full-text": 27
+  },
+  "schemaVersion": 1,
+  "source": "Equational Theories: unproved declarations",
+  "sourceKey": "equational-theories",
+  "sourceRepository": "https://github.com/teorth/equational_theories",
+  "sourceRevision": "02b063b67143a897f070803482691c820770501d",
+  "sourceUrl": "https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/README.md",
+  "sourceUrls": [
+    "https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/README.md",
+    "https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/LICENSE"
+  ]
+}

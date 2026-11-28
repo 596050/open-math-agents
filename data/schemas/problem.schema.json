@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/596050/open-math-agents/blob/main/data/schemas/problem.schema.json",
+  "title": "Research problem catalogue record v1",
+  "description": "Canonical full API/export record. Research status, source formalization and local verification are independent axes. Missing semantics are explicit and must not be invented.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "source",
+    "kind",
+    "disciplines",
+    "fields",
+    "recordType",
+    "researchStatus",
+    "problemSpec",
+    "formalization"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._'-]{1,300}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceId": {
+      "type": "string"
+    },
+    "sourceUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "sourceRepository": {
+      "type": "string",
+      "format": "uri"
+    },
+    "sourceRevision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceStatus": {
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "open",
+        "known",
+        "warmup",
+        "unformalized",
+        "external"
+      ]
+    },
+    "disciplines": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "recordType": {
+      "enum": [
+        "research-question",
+        "research-proposal",
+        "formalization-task",
+        "benchmark",
+        "research-agenda",
+        "research-result",
+        "benchmark-task",
+        "computational-challenge",
+        "dataset-membership"
+      ]
+    },
+    "researchStatus": {
+      "enum": [
+        "open",
+        "partially-solved",
+        "claimed-solved",
+        "solved",
+        "proved",
+        "disproved",
+        "unknown",
+        "candidate",
+        "archived",
+        "ongoing",
+        "independent",
+        "refuted",
+        "not-applicable"
+      ]
+    },
+    "rights": {
+      "type": "object",
+      "required": [
+        "license",
+        "mode",
+        "attribution"
+      ],
+      "properties": {
+        "license": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "full-text",
+            "metadata-only",
+            "summary"
+          ]
+        },
+        "attribution": {
+          "type": "string"
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "method",
+        "state"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "lean",
+            "benchmark",
+            "external-review",
+            "none"
+          ]
+        },
+        "state": {
+          "const": "unverified"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "formalization": {
+      "type": "object",
+      "required": [
+        "language",
+        "availability",
+        "files",
+        "targets",
+        "scope",
+        "review"
+      ],
+      "properties": {
+        "language": {
+          "enum": [
+            "Lean 4",
+            "Lean 3",
+            null
+          ]
+        },
+        "availability": {
+          "enum": [
+            "statement",
+            "proof",
+            "none"
+          ]
+        },
+        "scope": {
+          "enum": [
+            "full-source-question",
+            "selected-statements",
+            "not-assessed"
+          ]
+        },
+        "review": {
+          "const": "unreviewed"
+        },
+        "toolchain": {
+          "type": "string"
+        },
+        "libraryRevision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "url",
+              "role"
+            ],
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "role": {
+                "enum": [
+                  "statement",
+                  "solution",
+                  "definitions",
+                  "context",
+                  "metadata"
+                ]
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "declaration": {
+                "type": "string"
+              },
+              "statement": {
+                "type": "string"
+              },
+              "role": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "problemSpec": {
+      "type": "object",
+      "required": [
+        "statement",
+        "assumptions",
+        "definitions",
+        "quantifiers",
+        "parameters",
+        "goal",
+        "resolution",
+        "dependencies",
+        "review"
+      ],
+      "properties": {
+        "statement": {
+          "type": "object",
+          "required": [
+            "text",
+            "format",
+            "sourceUrl",
+            "extraction"
+          ],
+          "properties": {
+            "text": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "format": {
+              "enum": [
+                "markdown",
+                "latex",
+                "text",
+                "lean",
+                "tptp",
+                "turing-machine",
+                "smtlib",
+                "ari"
+              ]
+            },
+            "sourceUrl": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "extraction": {
+              "enum": [
+                "source-preserved",
+                "link-only"
+              ]
+            }
+          }
+        },
+        "assumptions": {
+          "$ref": "#/$defs/component"
+        },
+        "definitions": {
+          "$ref": "#/$defs/component"
+        },
+        "quantifiers": {
+          "$ref": "#/$defs/component"
+        },
+        "parameters": {
+          "$ref": "#/$defs/component"
+        },
+        "goal": {
+          "type": "object"
+        },
+        "resolution": {
+          "type": "object"
+        },
+        "dependencies": {
+          "type": "array"
+        },
+        "review": {
+          "type": "object",
+          "required": [
+            "state",
+            "required"
+          ],
+          "properties": {
+            "state": {
+              "const": "needs-semantic-review"
+            },
+            "required": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "external"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "sourceId",
+          "sourceUrl",
+          "sourceRevision",
+          "sourceStatus",
+          "rights",
+          "verification"
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "component": {
+      "type": "object",
+      "required": [
+        "state",
+        "items"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "not-extracted",
+            "embedded-in-formal-statement",
+            "source-explicit",
+            "reviewed"
+          ]
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "adapter": "scripts/catalogue/import_lean.py",
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 17707,
+      "compressedSha256": "f06746b98e7a8f8f5d0ed82e4a5c7fc0750a52514827e7392ddb53cd746a7bc8",
+      "count": 209,
+      "file": "open-conjecture-formalizations.part-00001.jsonl.gz",
+      "payloadSha256": "3d89a4d5e52d8f33efec65d4cc0cf8ee28423390cd0d24656228cded9a064d66"
+    }
+  ],
+  "complete": true,
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "mathematics": 209
+  },
+  "formalizationAvailability": {
+    "none": 200,
+    "proof": 0,
+    "statement": 9
+  },
+  "importedCount": 209,
+  "licenseNotice": "MIT License\n\nCopyright (c) 2025 Samuel Schlesinger\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "licenses": {
+    "MIT": 9,
+    "MIT repository; Wikipedia-derived index metadata": 200
+  },
+  "limitations": [
+    "All entries in the seven subject indexes and the proved/disproved lists are retained; historical background essays are not counted as research problems.",
+    "The index describes itself as transcribed from Wikipedia. Only names, links and factual index metadata are copied unless a native MIT Lean target is present.",
+    "Twelve linked submodule projects retain exact gitlink revisions; their code is linked, not copied or independently checked.",
+    "Native conjectures with sorry are statements, not verified proofs; source-reported open and settled statuses can be outdated."
+  ],
+  "nativeFiles": [
+    {
+      "bytes": 1717,
+      "path": ".gitmodules",
+      "sha256": "5b935a782e3b527acac7fe3bce22e776a964c443987f2ee423c646fc3e1d85a8"
+    },
+    {
+      "bytes": 1075,
+      "path": "LICENSE",
+      "sha256": "569c68f46f4f056213728ef367de35e57a4b8f3c17469fee7e60bf85df867d2d"
+    },
+    {
+      "bytes": 554,
+      "path": "combinatorics/dittert/Dittert/Conjecture.lean",
+      "sha256": "7a8bc26f9f5ee3dace847c1e19bcb6a289c0d0883e44db376b8ba7569612ed16"
+    },
+    {
+      "bytes": 1804,
+      "path": "combinatorics/dittert/Dittert/Defs.lean",
+      "sha256": "31d322b4005adbb606115cf6c43a3454c26699603e4794f943556ad816dfd44d"
+    },
+    {
+      "bytes": 3118,
+      "path": "combinatorics/dittert/lake-manifest.json",
+      "sha256": "db6014b2f321b26e26f58253686057d00cc3a3e7c15e89dbbe1cd408bfa94c02"
+    },
+    {
+      "bytes": 250,
+      "path": "combinatorics/dittert/lakefile.toml",
+      "sha256": "12a5722b7cbeeb9e23b7f3b7423fdf86407d62371ba0236b54b032d1820a7b44"
+    },
+    {
+      "bytes": 25,
+      "path": "combinatorics/dittert/lean-toolchain",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+    },
+    {
+      "bytes": 484,
+      "path": "combinatorics/frankl/Frankl/Conjecture.lean",
+      "sha256": "4efea1c1123d0c512e33adaea00129a1af0c5a013f1e9eb130ff7399e9e59d59"
+    },
+    {
+      "bytes": 1975,
+      "path": "combinatorics/frankl/Frankl/Defs.lean",
+      "sha256": "b7dd9d68109f0cf25935b04c304d2c9b3eac159062385cf1f421670228e04911"
+    },
+    {
+      "bytes": 3117,
+      "path": "combinatorics/frankl/lake-manifest.json",
+      "sha256": "b939ec00537b93f9676dae268369badd77ff9b2c14ab285e0634e1dcef67389d"
+    },
+    {
+      "bytes": 247,
+      "path": "combinatorics/frankl/lakefile.toml",
+      "sha256": "27d812e4322bb761634157c47691d753943df8777bcf529085702a9959640f7d"
+    },
+    {
+      "bytes": 25,
+      "path": "combinatorics/frankl/lean-toolchain",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+    },
+    {
+      "bytes": 556,
+      "path": "combinatorics/gold-partition/GoldPartition/Conjecture.lean",
+      "sha256": "bc910982cfbe7bd6e13754540742fb5eecdc964a8838b0b2fb59903af263fa04"
+    },
+    {
+      "bytes": 3372,
+      "path": "combinatorics/gold-partition/GoldPartition/Defs.lean",
+      "sha256": "e56ab58418829728b847f65a688ffb0f6331dc084140cef44dffec60427b90ac"
+    },
+    {
+      "bytes": 3124,
+      "path": "combinatorics/gold-partition/lake-manifest.json",
+      "sha256": "630f00dbd240b0bffde1f56c26b37a27e2b84f96a188d676ede81b6cdfccf237"
+    },
+    {
+      "bytes": 268,
+      "path": "combinatorics/gold-partition/lakefile.toml",
+      "sha256": "76787dc817cdc7c8ce85dfcc02f89e82dc225e4564b336b7d26ddd04569ef0ab"
+    },
+    {
+      "bytes": 25,
+      "path": "combinatorics/gold-partition/lean-toolchain",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+    },
+    {
+      "bytes": 1213,
+      "path": "combinatorics/singmaster/Singmaster/Conjecture.lean",
+      "sha256": "cbf4210bb8cbfd4fb8f9afa0255f1cbcd222ccbabe76a1f84f4f1b0eb9d668d2"
+    },
+    {
+      "bytes": 3247,
+      "path": "combinatorics/singmaster/Singmaster/Defs.lean",
+      "sha256": "518551b58a660b764634a024a533d3a3279db3e99d025075284e085c49edad7f"
+    },
+    {
+      "bytes": 3121,
+      "path": "combinatorics/singmaster/lake-manifest.json",
+      "sha256": "51b7af9b79c56c73b0a8937eb9b3e622ce7c7a30c917205c69b1e44fd71a9a1c"
+    },
+    {
+      "bytes": 259,
+      "path": "combinatorics/singmaster/lakefile.toml",
+      "sha256": "5ca0ccb50a1db1f84c9f0b379d17978b3d6fb4cf2e1e06969c079ddc5253b5cf"
+    },
+    {
+      "bytes": 25,
+      "path": "combinatorics/singmaster/lean-toolchain",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+    },
+    {
+      "bytes": 1295,
+      "path": "graph-theory/tuza/Tuza/Conjecture.lean",
+      "sha256": "1d318820f02d010ea90198eacd3fa3b756831969d72e749d639b8e9f9995550a"
+    },
+    {
+      "bytes": 2687,
+      "path": "graph-theory/tuza/Tuza/Defs.lean",
+      "sha256": "d833505543c9ce9cbfdba995bd02b0a1c1b24f1f58b2feb5b8c60136d6198ad2"
+    },
+    {
+      "bytes": 3115,
+      "path": "graph-theory/tuza/lake-manifest.json",
+      "sha256": "af0c58eec8d6723ffd784e9af5e51e396f24eb377af7729331b3f067e05e651e"
+    },
+    {
+      "bytes": 241,
+      "path": "graph-theory/tuza/lakefile.toml",
+      "sha256": "86ccc621b9d88824c32118198db5b2b2ca6b5c742c905c53e324156f7583e519"
+    },
+    {
+      "bytes": 25,
+      "path": "graph-theory/tuza/lean-toolchain",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+    },
+    {
+      "bytes": 576,
+      "path": "number-theory/catalan-mersenne/CatalanMersenne/Conjecture.lean",
+      "sha256": "481c6b3999c6968b96ca43e78750bc2c6e2396df6fb48ede77186715b1a018d0"
+    },
+    {
+      "bytes": 918,
+      "path": "number-theory/catalan-mersenne/CatalanMersenne/Defs.lean",
+      "sha256": "be70ddf67ec9b13e4ed5e4d10bbdc8df5fdeb04a7dbf5632cf4f53c552d428ea"
+    },
+    {
+      "bytes": 3126,
+      "path": "number-theory/catalan-mersenne/lake-manifest.json",
+      "sha256": "e8664dcea9753fb17f8b1f03892dd82158d5b33bda0897cda70adee43d80467b"
+    },
+    {
+      "bytes": 274,
+      "path": "number-theory/catalan-mersenne/lakefile.toml",
+      "sha256": "d5b8b83ff4873ae337f9e6832eecb6db9f5bb2c96b295a4e6cc0c4e857210ce3"
+    },
+    {
+      "bytes": 25,
+      "path": "number-theory/catalan-mersenne/lean-toolchain",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+    },
+    {
+      "bytes": 4373,
+      "path": "number-theory/fortune/Fortune/Basic.lean",
+      "sha256": "0c8baee10d77b03ca1981782cbce643d6081e625262a77ffa5e04607e01962c0"
+    },
+    {
+      "bytes": 6284,
+      "path": "number-theory/fortune/Fortune/Bridge.lean",
+      "sha256": "5c062e1c239a9d638795eb36006c140fa09a0f3663deb9b36fece722de20c68d"
+    },
+    {
+      "bytes": 5416,
+      "path": "number-theory/fortune/Fortune/CertifiedRange.lean",
+      "sha256": "f29eb6081337cb5591b9f943147976a24f15d282371144b8b8f49f2361e08bdd"
+    },
+    {
+      "bytes": 1505,
+      "path": "number-theory/fortune/Fortune/Conjecture.lean",
+      "sha256": "c12acd76a8d4b4a898e931b12827e29269683618e2d407562670579b0f4160b8"
+    },
+    {
+      "bytes": 1481,
+      "path": "number-theory/fortune/Fortune/Defs.lean",
+      "sha256": "a460811ae8907387ab9b60c6eb32e8d0438b1f927ba731f31847bf9c1f76c7ce"
+    },
+    {
+      "bytes": 2031,
+      "path": "number-theory/fortune/Fortune/Existence.lean",
+      "sha256": "9f144de3b989a6ea5b001bd26bcd4cf7cdaf7c1e75758b33a481d39fc90e5332"
+    },
+    {
+      "bytes": 8277,
+      "path": "number-theory/fortune/Fortune/IntervalExistence.lean",
+      "sha256": "e93ad0569f32b20b2d495d175540eb206a93a66e1def2e2af5b8fb5077383408"
+    },
+    {
+      "bytes": 32012,
+      "path": "number-theory/fortune/Fortune/IntervalExistenceSmall.lean",
+      "sha256": "0e56ac9d6099bb074118d6e8954376d9182c136cd054159dfb86e0e8c999bd08"
+    },
+    {
+      "bytes": 6681,
+      "path": "number-theory/fortune/Fortune/Literature.lean",
+      "sha256": "cb2b91f98ae8685d6f6e5a37b447e7bdfb7e70b91e4e3244f54fd5f39dd12355"
+    },
+    {
+      "bytes": 3123,
+      "path": "number-theory/fortune/Fortune/ReductionBound.lean",
+      "sha256": "fb2510565b4cec08ba5c56d26bcf3b0ccc5f2a24008a7ab5ec4d7130cea5d473"
+    },
+    {
+      "bytes": 451,
+      "path": "number-theory/fortune/Fortune/SmallCases.lean",
+      "sha256": "c2cef26ffbb8287c7a05fc8fa7f3f903826010e363f93ef735b0564f013d45d6"
+    },
+    {
+      "bytes": 4203,
+      "path": "number-theory/fortune/Fortune/Structure.lean",
+      "sha256": "286fbdc735c7d84c01dafbd748298b272ab91969b56f61f85a13d0bc5d9f9caf"
+    },
+    {
+      "bytes": 3118,
+      "path": "number-theory/fortune/lake-manifest.json",
+      "sha256": "ceb5f5b8794faaedaf9a06097f79603ed7ac7686cc96c62eafff51e78c04bc27"
+    },
+    {
+      "bytes": 250,
+      "path": "number-theory/fortune/lakefile.toml",
+      "sha256": "e5fb06ad435824c3ee21b6b5bdd95910215605c9add8f4432166b1ee511469bb"
+    },
+    {
+      "bytes": 25,
+      "path": "number-theory/fortune/lean-toolchain",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+    },
+    {
+      "bytes": 639,
+      "path": "number-theory/new-mersenne/NewMersenne/Conjecture.lean",
+      "sha256": "9a3490ba18b0eec261d7a142cb60ce9e79f5343b2d2119e1f6c74495d86f2d3a"
+    },
+    {
+      "bytes": 2003,
+      "path": "number-theory/new-mersenne/NewMersenne/Defs.lean",
+      "sha256": "10de6cb117645a581e1b727f44be4828a0032433dfa934da623aae29d8a67a5e"
+    },
+    {
+      "bytes": 3122,
+      "path": "number-theory/new-mersenne/lake-manifest.json",
+      "sha256": "d0e5dc9d16194d7767a8a59a081d47a82900b1e069ebed898d9d2581598b2cf4"
+    },
+    {
+      "bytes": 262,
+      "path": "number-theory/new-mersenne/lakefile.toml",
+      "sha256": "58924d52160b944fa6932c6d8cd183d12ba633d6514eb03de03a7c0495426f99"
+    },
+    {
+      "bytes": 25,
+      "path": "number-theory/new-mersenne/lean-toolchain",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+    },
+    {
+      "bytes": 1373,
+      "path": "order-theory/one-third-two-thirds/OneThirdTwoThirds/Conjecture.lean",
+      "sha256": "a30b755ec9d9ea52bc822cb7315e9b74c66c4c51c1f08dcd5b37625aaf68a100"
+    },
+    {
+      "bytes": 4783,
+      "path": "order-theory/one-third-two-thirds/OneThirdTwoThirds/Defs.lean",
+      "sha256": "03210d63dfa4f472aa845922f6acce6f1083fcd323bed6aa7c4cb014e02e7c61"
+    },
+    {
+      "bytes": 3128,
+      "path": "order-theory/one-third-two-thirds/lake-manifest.json",
+      "sha256": "5941b3e55150ed63a5ede144a6c7d40edd3e6700385d564fa0478e7e7b2b95ce"
+    },
+    {
+      "bytes": 280,
+      "path": "order-theory/one-third-two-thirds/lakefile.toml",
+      "sha256": "45f9b6245330bcbbd7e6115156bd1a5d6def9a705342781134ee4237006b3bb0"
+    },
+    {
+      "bytes": 25,
+      "path": "order-theory/one-third-two-thirds/lean-toolchain",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+    }
+  ],
+  "nativeFilesRoot": "corpus/lean/open-conjecture-formalizations/files",
+  "payloadSha256": "3d89a4d5e52d8f33efec65d4cc0cf8ee28423390cd0d24656228cded9a064d66",
+  "rawCount": 209,
+  "recordTypes": {
+    "research-question": 209
+  },
+  "researchStatuses": {
+    "disproved": 23,
+    "open": 128,
+    "proved": 58
+  },
+  "revision": "e280a898a462a73f740b6bf0b70050c944bc7ca1",
+  "rightsModes": {
+    "full-text": 9,
+    "metadata-only": 200
+  },
+  "schemaVersion": 1,
+  "source": "Open Conjecture Formalizations",
+  "sourceKey": "open-conjecture-formalizations",
+  "sourceRepository": "https://github.com/SamuelSchlesinger/open-conjecture-formalizations",
+  "sourceRevision": "e280a898a462a73f740b6bf0b70050c944bc7ca1",
+  "sourceUrl": "https://github.com/SamuelSchlesinger/open-conjecture-formalizations/blob/e280a898a462a73f740b6bf0b70050c944bc7ca1/README.md",
+  "sourceUrls": [
+    "https://github.com/SamuelSchlesinger/open-conjecture-formalizations/blob/e280a898a462a73f740b6bf0b70050c944bc7ca1/README.md",
+    "https://github.com/SamuelSchlesinger/open-conjecture-formalizations/blob/e280a898a462a73f740b6bf0b70050c944bc7ca1/LICENSE"
+  ]
+}

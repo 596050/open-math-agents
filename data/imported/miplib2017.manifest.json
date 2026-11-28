@@ -1,0 +1,62 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 65040,
+      "compressedSha256": "1984b7ed1dfa3f7621f4bb467386caa4407aa586f1891247fd81f4febe99831c",
+      "count": 1000,
+      "file": "miplib2017.part-00001.jsonl.gz",
+      "payloadSha256": "98e2889b3bf7127d064b191536b33ff5cbe6e60bd144c34d6df49b0ab82a4821"
+    },
+    {
+      "compressedBytes": 5208,
+      "compressedSha256": "afecb93c40dbe2f3f5c304b0334b4bfde753db53df6fb8affe1beb1158a280c1",
+      "count": 65,
+      "file": "miplib2017.part-00002.jsonl.gz",
+      "payloadSha256": "2583f73c47cf3cc44336ac58b3d4358960ba20b67e70bb682d35d8d1ad4bc255"
+    }
+  ],
+  "complete": true,
+  "countUnit": "optimization instance",
+  "dataSha256": "306d1d88c87de3a60954a9a238303b50cfe683fe27850b238e9f613e963ac00b",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 1065,
+    "mathematics": 1065
+  },
+  "importedCount": 1065,
+  "licenses": [
+    "per-instance terms"
+  ],
+  "limitations": [
+    "All collection instances are indexed, including easy and hard instances; this is not an open-conjecture list.",
+    "Only the source's 'open' difficulty category maps to open; easy/hard do not independently establish a research solution status.",
+    "Instance licences vary. Only instance identifiers, numerical metadata, submitters and links are redistributed.",
+    "Large instance files and best-known solutions are available from the upstream download page, not bundled here."
+  ],
+  "payloadSha256": "9557ab2a58031c65163227facaea0a676e0880ef2e75b0c12a4ae138d30a17dd",
+  "rawCount": 1065,
+  "recordTypes": {
+    "benchmark": 1065
+  },
+  "researchStatuses": {
+    "open": 295,
+    "unknown": 770
+  },
+  "rightsModes": {
+    "metadata-only": 1065
+  },
+  "source": "MIPLIB 2017",
+  "sourceKey": "miplib2017",
+  "sourceRevision": "sha256:adec540937a7f6292a15eb3c4bdb637e859eebb3506bc0aac42a257f9b34d18e",
+  "sourceUrl": "https://miplib.zib.de/set_collection.html",
+  "uncompressedSha256": "9557ab2a58031c65163227facaea0a676e0880ef2e75b0c12a4ae138d30a17dd",
+  "urls": [
+    "https://miplib.zib.de/set_collection.html",
+    "https://miplib.zib.de/download.html"
+  ]
+}

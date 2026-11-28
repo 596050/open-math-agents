@@ -1,0 +1,2215 @@
+{
+  "checkedAt": "2026-11-28",
+  "countUnit": "dated source problem post (some posts contain multiple subquestions)",
+  "expectedCount": 102,
+  "license": "unspecified",
+  "licenseDecision": "No licence file or source-wide content grant was present in the pinned repository tree. Only bibliographic metadata, subject tags, hashes and links are retained. Emails, statement bodies, formulas, images and explanatory prose are omitted.",
+  "records": [
+    {
+      "authors": [
+        "Michaël Cadilhac"
+      ],
+      "displayId": "19.1",
+      "recordType": "research-question",
+      "references": [
+        "https://arxiv.org/abs/1804.06336",
+        "https://automata.exchange/img/wa.svg"
+      ],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "9495da39bda7298a62f05180c939169ac10d0698",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "7f723b657c75f224a190e4bb265ce92fc723c9b44bea5c1aecdc57df742f5686",
+      "sourceId": "19.01",
+      "sourcePath": "19.01-ccra.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.01-ccra.org",
+      "tags": [
+        "cost register automata",
+        "counter machines",
+        "weighted automata"
+      ],
+      "title": "Deciding upperboundedness of \\(\\bbZ\\)-CCRA"
+    },
+    {
+      "authors": [
+        "Karoliina Lehtinen"
+      ],
+      "displayId": "19.2",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "9b7f680e604a4e0b2c5a0d359a28866522214bfa",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "f447636feb2d06e57d5fd8cd10acd2c4e27c69a6bb6676dd79a46fd8c362acc3",
+      "sourceId": "19.02",
+      "sourcePath": "19.02-safeltl.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.02-safeltl.org",
+      "tags": [
+        "logic",
+        "temporal logic",
+        "infinite words"
+      ],
+      "title": "SafeLTL"
+    },
+    {
+      "authors": [
+        "Wojciech Czerwiński"
+      ],
+      "displayId": "19.3",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "a7f72dbddb6a709ae1163eaed79cf5b31e6777ea",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "fcfece046a5a771d010fe9227725dc7cb08c30fa3653cb582cb7e375e4151b82",
+      "sourceId": "19.03",
+      "sourcePath": "19.03-universality-for-unambiguous-automata.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.03-universality-for-unambiguous-automata.org",
+      "tags": [
+        "automata",
+        "complexity"
+      ],
+      "title": "Universality for unambiguous automata"
+    },
+    {
+      "authors": [
+        "Wojciech Czerwiński"
+      ],
+      "displayId": "19.4",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "9ed49c570b71b1f76ec9d214eead36f9dd7f591c",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "be1bd3ace65035e8f65fc748000ca8ae9d87f00251f169937a1e112065793bf3",
+      "sourceId": "19.04",
+      "sourcePath": "19.04-separating-words-problem.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.04-separating-words-problem.org",
+      "tags": [
+        "automata",
+        "descriptional complexity",
+        "separation"
+      ],
+      "title": "Separating words problem"
+    },
+    {
+      "authors": [
+        "Lorenzo Clemente"
+      ],
+      "displayId": "19.5",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "b09f67f0f94e19ab2cf37818f4a9399a35058299",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "e2e377ae13692bc23403dd1038351455941071c6c01439a7353d7c12b1b75d2e",
+      "sourceId": "19.05",
+      "sourcePath": "19.05-on-unambiguous-grammars.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.05-on-unambiguous-grammars.org",
+      "tags": [
+        "context-free grammars",
+        "pushdown automata",
+        "complexity"
+      ],
+      "title": "On unambiguous grammars"
+    },
+    {
+      "authors": [
+        "Corto Mascle"
+      ],
+      "displayId": "19.6",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "b53ccb749fea7ed233fc1c7ff5db695684a6843f",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "a8a3592582be211b22cc8e9cd833f2ab87f053b9c6998b6a884c9ec2afa48fdf",
+      "sourceId": "19.06",
+      "sourcePath": "19.06-hyperltl-satisfiability.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.06-hyperltl-satisfiability.org",
+      "tags": [
+        "logic",
+        "temporal logic"
+      ],
+      "title": "HyperLTL satisfiability"
+    },
+    {
+      "authors": [
+        "Charles Paperman"
+      ],
+      "displayId": "19.7",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "2d7963011b4e8b232ef67e74e6e387802d3d3552",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "91d462d4ef842df647a3d6fa6c520c35636087f97c86d32f6ce176f1db91af28",
+      "sourceId": "19.07",
+      "sourcePath": "19.07-membership-in-logical-classes-for-(succinct)-finite-automata.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.07-membership-in-logical-classes-for-%28succinct%29-finite-automata.org",
+      "tags": [
+        "automata",
+        "logic",
+        "descriptional complexity"
+      ],
+      "title": "Membership in logical classes for (succinct) finite automata"
+    },
+    {
+      "authors": [
+        "Marie Fortin"
+      ],
+      "displayId": "19.8",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "b7b62501e20aae26e825c87bc588650216601e18",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "1500f3ee0d3ce3fb64fa6cb05abe70c83e029663b0d7a226aff45a8afe5b6dda",
+      "sourceId": "19.08",
+      "sourcePath": "19.08-logic-and-automata-for-multiply-nested-words.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.08-logic-and-automata-for-multiply-nested-words.org",
+      "tags": [
+        "logic",
+        "automata",
+        "pushdown automata"
+      ],
+      "title": "Logic and automata for multiply nested-words"
+    },
+    {
+      "authors": [
+        "Patrick Totzke"
+      ],
+      "displayId": "19.10",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "e19070ee48c86a3d51f0d30b72f84b9778f201ce",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "c206c428d5f060a721bc165fd841917062dfc366b07fcbfa6936e6d615e17960",
+      "sourceId": "19.10",
+      "sourcePath": "19.10-variants-of-one-counter-systems-universality.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.10-variants-of-one-counter-systems-universality.org",
+      "tags": [
+        "counter machines",
+        "VASS",
+        "pushdown automata"
+      ],
+      "title": "Variants of one-counter systems universality"
+    },
+    {
+      "authors": [
+        "Wojciech Czerwiński"
+      ],
+      "displayId": "19.11",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "f4e0e492b3dd53d4beb1eee883512de5f8658fe0",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "32cc778035b2b914a5cb7a11ae7b526e3a15803b4f5700fa9b56f19b1f371baa",
+      "sourceId": "19.11",
+      "sourcePath": "19.11-shortest-runs-in-3-d-vass.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.11-shortest-runs-in-3-d-vass.org",
+      "tags": [
+        "counter machines",
+        "VASS",
+        "reachability"
+      ],
+      "title": "Shortest runs in 3-D VASS"
+    },
+    {
+      "authors": [
+        "Filip Mazowiecki"
+      ],
+      "displayId": "19.12",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "721540587cabb38f9410571c8f6deacecf34773d",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "532ba5c8d5bf69696d3eb26b59d19ab7af41c32facfaa8bd6f411d09c375c8ec",
+      "sourceId": "19.12",
+      "sourcePath": "19.12-reachability-for-bounded-branching-vass.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.12-reachability-for-bounded-branching-vass.org",
+      "tags": [
+        "counter machines",
+        "VASS",
+        "complexity",
+        "reachability"
+      ],
+      "title": "Reachability for bounded branching VASS"
+    },
+    {
+      "authors": [
+        "Nathan Lhote"
+      ],
+      "displayId": "19.13",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "96979b0339747eba73baa895a2f31dd427d89f6d",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "a4c464f47e0dd6b870617a349ca629908fbda980fb092b210dbb016eae2c4a70",
+      "sourceId": "19.13",
+      "sourcePath": "19.13-does-a-min-plus-wa-preserve-reg-by-inverse-image.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.13-does-a-min-plus-wa-preserve-reg-by-inverse-image.org",
+      "tags": [
+        "weighted automata",
+        "continuity"
+      ],
+      "title": "Does a $(\\textsf{min,+})$-WA preserve REG by inverse image?"
+    },
+    {
+      "authors": [
+        "Piotrek Hofman"
+      ],
+      "displayId": "19.14",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "108b8ce21b476ecc3e674dbb6944090299b60bf4",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "67b0d852854da8638bc9799d92798a3330acf6a2ee4e276ace42ad1403186589",
+      "sourceId": "19.14",
+      "sourcePath": "19.14-continuous-reachability-in-ordered-data-vas.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.14-continuous-reachability-in-ordered-data-vas.org",
+      "tags": [
+        "VASS",
+        "reachability"
+      ],
+      "title": "Continuous reachability in ordered data VAS"
+    },
+    {
+      "authors": [
+        "Javier Esparza"
+      ],
+      "displayId": "19.15",
+      "recordType": "research-question",
+      "references": [
+        "https://arxiv.org/abs/1801.00742"
+      ],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "9d47caa4e013d7fcef9abdb15d7d6f6c77583277",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "9dec476e47225ac071650ebffbcdb3dc19cbf4e0fe418b33cc4a5f172bf1b0d5",
+      "sourceId": "19.15",
+      "sourcePath": "19.15-the-busy-beaver-problem-for-population-protocols.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.15-the-busy-beaver-problem-for-population-protocols.org",
+      "tags": [
+        "population protocols"
+      ],
+      "title": "The busy beaver problem for population protocols"
+    },
+    {
+      "authors": [
+        "Charles Paperman"
+      ],
+      "displayId": "19.16",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "5889edc387048ba216b2d8aed1dcf9288bfb7ce5",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "5082828bde16562fc9be72bc7edd99a41cf6921c649b44486c88c1f04532b2e4",
+      "sourceId": "19.16",
+      "sourcePath": "19.16-weak-validation-of-tree-languages-by-extended-automata.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.16-weak-validation-of-tree-languages-by-extended-automata.org",
+      "tags": [
+        "XML",
+        "automata",
+        "trees"
+      ],
+      "title": "Weak validation of tree-languages by extended automata"
+    },
+    {
+      "authors": [
+        "Ismaël Jecker"
+      ],
+      "displayId": "19.17",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "1005eed4581baf1d71784c935d8516548802d36a",
+      "sourceDate": "2019-07-01",
+      "sourceFileSha256": "2835a2fc9bbbe386632fbf906388f81672f9ccdda2fd2d7ded7c4b634b62c0cd",
+      "sourceId": "19.17",
+      "sourcePath": "19.17-existence-of-a-universal-amplifier-of-selection.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/19.17-existence-of-a-universal-amplifier-of-selection.org",
+      "tags": [
+        "stochastic processes"
+      ],
+      "title": "Existence of a universal amplifier of selection"
+    },
+    {
+      "authors": [
+        "Moses Ganardi"
+      ],
+      "displayId": "20.1",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "ad2f09404336e01e3f79cc7f6271a0388e51df65",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "2667e1aa283b822c2c48af6d10ce69ad563f9f061617442d906d0e1065685e08",
+      "sourceId": "20.01",
+      "sourcePath": "20.01-universality-of-letter-bounded-cfls.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.01-universality-of-letter-bounded-cfls.org",
+      "tags": [
+        "context-free grammars",
+        "pushdown automata",
+        "complexity"
+      ],
+      "title": "Universality of letter-bounded CFLs"
+    },
+    {
+      "authors": [
+        "Lorenzo Clemente"
+      ],
+      "displayId": "20.2",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "bc035cc406d3a71cb4e9ac1aa715ba75f9d3c5b0",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "7634654f35f8c7d03e75e717dd21e60c686f52a6cda95706e5de92602304fc9d",
+      "sourceId": "20.02",
+      "sourcePath": "20.02-deterministic-separability-of-nondeterministic-timed-languages.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.02-deterministic-separability-of-nondeterministic-timed-languages.org",
+      "tags": [
+        "separation",
+        "timed automata"
+      ],
+      "title": "Deterministic separability of nondeterministic timed languages"
+    },
+    {
+      "authors": [
+        "Patrick Totzke"
+      ],
+      "displayId": "20.3",
+      "recordType": "research-question",
+      "references": [
+        "https://en.wikipedia.org/wiki/Deterministic_finite_automaton",
+        "https://en.wikipedia.org/wiki/Deterministic_pushdown_automaton",
+        "https://www.cs.cmu.edu/~jmosheif/publications/PrimeLanguages.pdf"
+      ],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "7a87c3365384a2f83ba92aea81dcb0f8e6e4ce33",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "16a92481ca9c44cd525a9c53cb06b9b27f90ea796d65017a2b9bf4507940ae01",
+      "sourceId": "20.03",
+      "sourcePath": "20.03-prime-docas.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.03-prime-docas.org",
+      "tags": [
+        "pushdown automata",
+        "counter machines"
+      ],
+      "title": "Prime DOCAs"
+    },
+    {
+      "authors": [
+        "Nathanaël Fijalkow"
+      ],
+      "displayId": "20.4",
+      "recordType": "research-question",
+      "references": [
+        "http://drops.dagstuhl.de/opus/volltexte/2016/5735/",
+        "https://arxiv.org/abs/1504.04136",
+        "https://arxiv.org/abs/1909.06420",
+        "https://arxiv.org/abs/1911.01195",
+        "https://games-automata-play.github.io/blog/boundedness/",
+        "https://games-automata-play.github.io/images/mdp1.png",
+        "https://games-automata-play.github.io/images/mdp3.png",
+        "https://lmcs.episciences.org/5647"
+      ],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "7676159b760f47dc48b2ed17664c1dc979abe437",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "31f8b70d8c0ad89c62e3b427f98bbd36405cb7d0f151b81d7bc4f5716bdc4ea6",
+      "sourceId": "20.04",
+      "sourcePath": "20.04-populations-mdp.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.04-populations-mdp.org",
+      "tags": [
+        "games",
+        "markov decision processes"
+      ],
+      "title": "Populations of Markov decision processes, what we know and an open question"
+    },
+    {
+      "authors": [
+        "Vincent Penelle"
+      ],
+      "displayId": "20.5",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "6774daf55008438df10e2db2af722521b3c5e1b5",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "946042ea0d6c1cc2bda0682a00dd1beb9071d5dd01127ef7a6a68ebb2406306d",
+      "sourceId": "20.05",
+      "sourcePath": "20.05-antichain.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.05-antichain.org",
+      "tags": [
+        "automata"
+      ],
+      "title": "Regular antichain subset of the iteration of a regular language"
+    },
+    {
+      "authors": [
+        "Chana Weil-Kennedy"
+      ],
+      "displayId": "20.6",
+      "recordType": "research-agenda",
+      "references": [
+        "https://arxiv.org/abs/2001.09966"
+      ],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "afb583ecefd20cfac57554106712e1a92dda557b",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "9c2568117f55a87764ffedd278244668326d4763d6341783a5c33f3b73b3490b",
+      "sourceId": "20.06",
+      "sourcePath": "20.06-bio.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.06-bio.org",
+      "tags": [
+        "petri nets"
+      ],
+      "title": "Branching Immediate Observation nets"
+    },
+    {
+      "authors": [
+        "Michaël Cadilhac"
+      ],
+      "displayId": "20.7",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "08146f35dda8a499fe9b054d320dcbc9a5b50a3d",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "c7a6cf4f82fc49e5d84f109dea1936904688cedf90bce93ec549c33838685b7c",
+      "sourceId": "20.07",
+      "sourcePath": "20.07-equivalence-of-cra.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.07-equivalence-of-cra.org",
+      "tags": [
+        "cost register automata"
+      ],
+      "title": "Equivalence of Cost Register Automata: the quest for decidability"
+    },
+    {
+      "authors": [
+        "Karoliina Lehtinen"
+      ],
+      "displayId": "20.8",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "3479dce7f8ea3536ff5b27e29a2c043dcd4691d8",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "de3f3d1e94a90700cbe951c4bfdfe3e6fc4fe094a4553e2964843a83036b36f2",
+      "sourceId": "20.08",
+      "sourcePath": "20.08-good-games.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.08-good-games.org",
+      "tags": [
+        "games",
+        "infinite words",
+        "automata"
+      ],
+      "title": "Good games for good-for-games automata"
+    },
+    {
+      "authors": [
+        "Antonio Casares"
+      ],
+      "displayId": "20.9",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "ec9bd2065946e976738512798b59949f7342de5f",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "878e607a9f327caa32f43aaa15f34f6cac252ad7e26340bfb89017d1807b57e9",
+      "sourceId": "20.09",
+      "sourcePath": "20.09-memory-generalized-reachability.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.09-memory-generalized-reachability.org",
+      "tags": [
+        "games",
+        "infinite words",
+        "automata"
+      ],
+      "title": "Memory requirements for generalized reachability games"
+    },
+    {
+      "authors": [
+        "Guy Avni"
+      ],
+      "displayId": "20.10",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "aeaa6e006b33f8ae6ec75f00f5bf7f635f237323",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "8d35e469937560193259d2cd6b77aaa8205d78174c7aa4c5b018ac36b89dbcdb",
+      "sourceId": "20.10",
+      "sourcePath": "20.10-random-turn-games.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.10-random-turn-games.org",
+      "tags": [
+        "games",
+        "complexity"
+      ],
+      "title": "Tighten the complexity of solving random-turn games"
+    },
+    {
+      "authors": [
+        "Pierre Ohlmann"
+      ],
+      "displayId": "20.11",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "771b976d96e09ca53387ca6bf19e43e5c033000b",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "07ca201cca49f07342033bb1f486f14d724da83710fe84ca70a3412987b84d58",
+      "sourceId": "20.11",
+      "sourcePath": "20.11-sequential-flow-problem.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.11-sequential-flow-problem.org",
+      "tags": [
+        "population protocols",
+        "complexity"
+      ],
+      "title": "The sequential flow problem"
+    },
+    {
+      "authors": [
+        "Martin Zimmermann"
+      ],
+      "displayId": "20.12",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "7da703c91240c388928c527f39f8da7833cf4880",
+      "sourceDate": "2020-07-01",
+      "sourceFileSha256": "3cb78fbf84b3a618a0e44b5a4144a1aa4b8aa9b94d79c3d9fb7487c6a50477c1",
+      "sourceId": "20.12",
+      "sourcePath": "20.12-GFG.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/20.12-GFG.org",
+      "tags": [
+        "pushdown automata",
+        "CFL",
+        "games"
+      ],
+      "title": "Succinctness of GFG pushdown automata"
+    },
+    {
+      "authors": [
+        "Ismaël Jecker"
+      ],
+      "displayId": "22.1",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "a511beefa772fbd65d89b3fe8cedb3d91af7eb25",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "45b6f0bc67fcadacc08bb5168bc786402d50595f4a5f2d696f9651cb2932d30b",
+      "sourceId": "22.01",
+      "sourcePath": "22.01-complexity-fixed-vas-reachability.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.01-complexity-fixed-vas-reachability.org",
+      "tags": [
+        "VASS"
+      ],
+      "title": "Complexity of fixed VAS reachability"
+    },
+    {
+      "authors": [
+        "Andrei Draghici"
+      ],
+      "displayId": "22.2",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "5222f77e3f924807d1bc140cac53b669906970b9",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "e885cf9c033ab28412f81be3ed778122394d3ec054a266861f3528bbf7f90cd6",
+      "sourceId": "22.02",
+      "sourcePath": "22.02-paired-counter-automata.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.02-paired-counter-automata.org",
+      "tags": [
+        "automata",
+        "counter machines"
+      ],
+      "title": "Paired Counter Automata"
+    },
+    {
+      "authors": [
+        "David Purser"
+      ],
+      "displayId": "22.3",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "a34a6c6b8b6e529172c77176d0eebe2bfa596d1e",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "1efcbbd0ba5abc1782e3af8f8492afc78ad1ac842abfa8870a5723b09a8e8b77",
+      "sourceId": "22.03",
+      "sourcePath": "22.03-universal-coverability-for-orthant-vas.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.03-universal-coverability-for-orthant-vas.org",
+      "tags": [
+        "VASS",
+        "reachability"
+      ],
+      "title": "Universal coverability for Orthant VAS"
+    },
+    {
+      "authors": [
+        "Chana Weil-Kennedy"
+      ],
+      "displayId": "22.4",
+      "recordType": "research-question",
+      "references": [
+        "https://arxiv.org/abs/2201.10432"
+      ],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "64b468363e657209f4481372a500ae7f6e7f5ed2",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "557c13f7b88c3cacbece8c87328ee6183e79b0e9e71c6f89886b7cb49b9bbadd",
+      "sourceId": "22.04",
+      "sourcePath": "22.04-reconfigurable-broadcast-networks.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.04-reconfigurable-broadcast-networks.org",
+      "tags": [
+        "networks"
+      ],
+      "title": "Reconfigurable broadcast networks (RBN)"
+    },
+    {
+      "authors": [
+        "Shaull Almagor"
+      ],
+      "displayId": "22.5",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "ccde28f8a08e3945cacc6dd1045415367a368027",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "09e09e7acfc44c30689b856422f8cd45f46a283d62622cecbbe01cc86cfba75c",
+      "sourceId": "22.05",
+      "sourcePath": "22.05-decidability-of-min-plus-weighted-automata-determinization.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.05-decidability-of-min-plus-weighted-automata-determinization.org",
+      "tags": [
+        "weighted automata"
+      ],
+      "title": "Decidability of $(\\min,+)$-weighted automata determinization"
+    },
+    {
+      "authors": [
+        "Petra Wolf"
+      ],
+      "displayId": "22.6",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "9168e4789f4e5378d16be9bf0bd12769605b51e8",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "e3e91d50c152fba7ea098a827f46f16ab73857c5d59cd1ccc473d8cd80d001ca",
+      "sourceId": "22.06",
+      "sourcePath": "22.06-completing-partial-dfas-to-synchronizing-dfas.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.06-completing-partial-dfas-to-synchronizing-dfas.org",
+      "tags": [
+        "automata"
+      ],
+      "title": "Completing Partial DFAs to Synchronizing DFAs"
+    },
+    {
+      "authors": [
+        "Sougata Bose"
+      ],
+      "displayId": "22.7",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "95d639f45d7d0ec0e0c5865407ed6f54f6318dd7",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "cfee318e5c2eb212d192e224501423c2fe5472b1c130bbe42f70221af5c925d6",
+      "sourceId": "22.07",
+      "sourcePath": "22.07-equivalent-k-hd-ta-for-a-given-1-nta.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.07-equivalent-k-hd-ta-for-a-given-1-nta.org",
+      "tags": [
+        "timed automata"
+      ],
+      "title": "Equivalent k-HD-TA for a given 1-NTA"
+    },
+    {
+      "authors": [
+        "Nguyễn Lê Thành Dũng"
+      ],
+      "displayId": "22.8",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "dfca700fc37952275811b9837e7ed93a564847f1",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "59477c642e0ca8a09b3dc454b2037310266ce08babdb787c692f6cd1ea3d10c2",
+      "sourceId": "22.08",
+      "sourcePath": "22.08-from-two-way-to-one-way-transducers.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.08-from-two-way-to-one-way-transducers.org",
+      "tags": [
+        "transducers"
+      ],
+      "title": "From two-way to one-way transducers, revisited"
+    },
+    {
+      "authors": [
+        "Vincent Michielini"
+      ],
+      "displayId": "22.9",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "0a8c7466fd7cb48dd2cf0b894a1886b65373f733",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "b980842339d24116579122ebe66c74c4b3e5c1456b42f6318f63fb372d4c031b",
+      "sourceId": "22.09",
+      "sourcePath": "22.09-constructive-zermelo-s-problem.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.09-constructive-zermelo-s-problem.org",
+      "tags": [
+        "logic"
+      ],
+      "title": "Constructive Zermelo's Problem"
+    },
+    {
+      "authors": [
+        "Corentin Barloy"
+      ],
+      "displayId": "22.10",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "08d4d84dad03e8a84db296a69ac279836a2acae5",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "4f4ee8372a195e38eb8669687d3abe7e16ba6231c657e64ed86b2d77b015912a",
+      "sourceId": "22.10",
+      "sourcePath": "22.10-the-parity-language.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.10-the-parity-language.org",
+      "tags": [
+        "logic",
+        "circuits"
+      ],
+      "title": "The Parity Language"
+    },
+    {
+      "authors": [
+        "Irene Heinrich"
+      ],
+      "displayId": "22.12",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "c5c3d29053b3574010c3e2f28dd5bc562e3201cb",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "c768d7539cf16d26a192fd44cacc4f448e64014531e2338e5736153a1883b2ac",
+      "sourceId": "22.12",
+      "sourcePath": "22.12-3-decomposition-conjecture.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.12-3-decomposition-conjecture.org",
+      "tags": [
+        "graphs"
+      ],
+      "title": "3-decomposition Conjecture"
+    },
+    {
+      "authors": [
+        "León Bohn"
+      ],
+      "displayId": "22.13",
+      "recordType": "research-agenda",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "60f6dc62cc17e53c8688339e1e062226c05434ff",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "0abf51475569afb0c16e389018c4594955bf01b655c6cb068bc24245d497c442",
+      "sourceId": "22.13",
+      "sourcePath": "22.13-buchi-automata-using-graph-neural-networks.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.13-buchi-automata-using-graph-neural-networks.org",
+      "tags": [
+        "neural networks",
+        "automata"
+      ],
+      "title": "Büchi automata using graph neural networks"
+    },
+    {
+      "authors": [
+        "Ismaël Jecker"
+      ],
+      "displayId": "22.14",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "0e5acd7f63b96a1ec3f0734c251105ee85f555dd",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "9c677e3380251f57922d9a41e8d70716b481e8b605d9b5a6b25596d954ab6a18",
+      "sourceId": "22.14",
+      "sourcePath": "22.14-transformation-monoid-minimisation.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.14-transformation-monoid-minimisation.org",
+      "tags": [
+        "automata",
+        "algebra"
+      ],
+      "title": "Transformation monoid minimisation"
+    },
+    {
+      "authors": [
+        "Edon Kelmendi"
+      ],
+      "displayId": "22.15",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "a7a28c35254fce7a07158283e083d748cf12d696",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "0a1c65861688a04a4d9928cba4826d77d3ae2c472e0997aa39a3708e84400dd0",
+      "sourceId": "22.15",
+      "sourcePath": "22.15-universal-positivity-set.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.15-universal-positivity-set.org",
+      "tags": [
+        "Skolem problem"
+      ],
+      "title": "Universal Positivity Set"
+    },
+    {
+      "authors": [
+        "S. Akshay"
+      ],
+      "displayId": "22.16",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "c0aff346b001ed87655c217fb0e8a3b20f27f819",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "02b7f50b9290536448cda05c3349fca28e43783f8afd2b98350434d3b1d93eb3",
+      "sourceId": "22.16",
+      "sourcePath": "22.16-is-markov-reachability-problem-skolem-hard-for-ergodic-markov-chains.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.16-is-markov-reachability-problem-skolem-hard-for-ergodic-markov-chains.org",
+      "tags": [
+        "Skolem problem",
+        "Markov chains"
+      ],
+      "title": "Is Markov reachability problem Skolem-Hard for Ergodic Markov chains?"
+    },
+    {
+      "authors": [
+        "S. Akshay"
+      ],
+      "displayId": "22.17",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "46d16248b4e49cef54055c1819672d250d5d5b8e",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "b134855a5dfb43af4cbf350fd271477b49772391d7477f730127f2b1302fc335",
+      "sourceId": "22.17",
+      "sourcePath": "22.17-eventual-non-negativity-of-matrices.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.17-eventual-non-negativity-of-matrices.org",
+      "tags": [
+        "algebra"
+      ],
+      "title": "Eventual non-negativity of Matrices"
+    },
+    {
+      "authors": [
+        "Benjamin Kaminski"
+      ],
+      "displayId": "22.18",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "983149f1f5eea0c46ba648a4916199336c8376c2",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "1a1cb3d33b2ec61fbe04dbe6024b2456acf1a49ad1bf3be6df1553ac1548d297",
+      "sourceId": "22.18",
+      "sourcePath": "22.18-learning-sequences.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.18-learning-sequences.org",
+      "tags": [
+        "algebra"
+      ],
+      "title": "Learning sequences"
+    },
+    {
+      "authors": [
+        "Michaël Cadilhac"
+      ],
+      "displayId": "22.19",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "90575f59f3ea46cb0d0845f5b68e566e571e34ca",
+      "sourceDate": "2022-07-01",
+      "sourceFileSha256": "bf751a797e6ea4028444194b41f144711564089a30debe5c4a8d896d22e1adca",
+      "sourceId": "22.19",
+      "sourcePath": "22.19-membership-in-L.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/22.19-membership-in-L.org",
+      "tags": [
+        "algebra",
+        "automata"
+      ],
+      "title": "Membership in Reversed Partially-Ordered Automata"
+    },
+    {
+      "authors": [
+        "Nicolas Waldburger"
+      ],
+      "displayId": "23.1",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "da27aaca0fecbb942a19bd4984c43c0b73d1119c",
+      "sourceDate": "2023-07-01",
+      "sourceFileSha256": "dff8d405edc57f42498eff13c506d7e2aad29f67623d046e2105cb8696042dce",
+      "sourceId": "23.01",
+      "sourcePath": "23.01-target-in-asynchronous-shared-memory-systems.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/23.01-target-in-asynchronous-shared-memory-systems.org",
+      "tags": [
+        "verification",
+        "automata",
+        "parameterized verification"
+      ],
+      "title": "TARGET in asynchronous shared-memory systems"
+    },
+    {
+      "authors": [
+        "Henry Sinclair-Banks"
+      ],
+      "displayId": "23.2",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "de6d02da5d25775ca28967faca936d93725866dc",
+      "sourceDate": "2023-07-01",
+      "sourceFileSha256": "6631545c2ab5a02c0a4540e43204dc24544d72e301a7ad7baa09eabe8a4cb02c",
+      "sourceId": "23.02",
+      "sourcePath": "23.02-n-square-time-algorithm-for-coverability-in-1-vass.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/23.02-n-square-time-algorithm-for-coverability-in-1-vass.org",
+      "tags": [
+        "coverability",
+        "vass"
+      ],
+      "title": "$o(n^2)$-time algorithm for coverability in 1-VASS"
+    },
+    {
+      "authors": [
+        "Wojciech Czerwiński"
+      ],
+      "displayId": "23.3",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "2480acb98f41e3ed3cdcb7a13e11873c776e0327",
+      "sourceDate": "2023-07-01",
+      "sourceFileSha256": "03937696e74d1f34399ea83c2269db7f297d0e78ea3d3ffb70f1f31488a508db",
+      "sourceId": "23.03",
+      "sourcePath": "23.03-reachability-problem-for-thin-1-gvass.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/23.03-reachability-problem-for-thin-1-gvass.org",
+      "tags": [
+        "reachability",
+        "vass",
+        "pushdown"
+      ],
+      "title": "Reachability problem for thin 1-GVASS"
+    },
+    {
+      "authors": [
+        "Wojciech Czerwiński"
+      ],
+      "displayId": "23.4",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "6e4409138dc8e91410c77bec006279b9d02d9d98",
+      "sourceDate": "2023-07-01",
+      "sourceFileSha256": "74ae5ab2467af083c962b38ed621f4837fb9bae487186e2099fe859eebb674c5",
+      "sourceId": "23.04",
+      "sourcePath": "23.04-bounds-length-coverability-vass.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/23.04-bounds-length-coverability-vass.org",
+      "tags": [
+        "reachability",
+        "vass",
+        "pushdown"
+      ],
+      "title": "Bounds on the length of a coverability path in VASS"
+    },
+    {
+      "authors": [
+        "Anton Varonka"
+      ],
+      "displayId": "23.5",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "ed8c1eac376c33d532cd3a9ca9724f4fa5f36b66",
+      "sourceDate": "2023-07-01",
+      "sourceFileSha256": "7e473c270206e0bce4e2ccd74ae1c37eb9d70f37bf1898e18a201eb194806b86",
+      "sourceId": "23.05",
+      "sourcePath": "23.05-linear-loop-synthesis.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/23.05-linear-loop-synthesis.org",
+      "tags": [
+        "linear dynamical systems",
+        "invariants",
+        "algebra"
+      ],
+      "title": "Linear loop synthesis: When d variables are not enough."
+    },
+    {
+      "authors": [
+        "Corto Mascle"
+      ],
+      "displayId": "23.6",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "24d1cec3aa983f310e73ff51f9804764829444f4",
+      "sourceDate": "2023-07-01",
+      "sourceFileSha256": "c860f388d91c519ff4f61dc5a8ca47f6f1687d2d4f49a03a17bcde076a967798",
+      "sourceId": "23.06",
+      "sourcePath": "23.06-target-for-pushdown-rbn.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/23.06-target-for-pushdown-rbn.org",
+      "tags": [
+        "parameterized verification"
+      ],
+      "title": "Target for pushdown RBN"
+    },
+    {
+      "authors": [
+        "Henry Sinclair-Banks"
+      ],
+      "displayId": "23.7",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "9e7d46e295a7c3b898efbe75f05e62c68751f666",
+      "sourceDate": "2023-07-01",
+      "sourceFileSha256": "b9cfe7c5e1d206043c67519ea12359f7da4ac44ea403f1f3b7a31faf62c17384",
+      "sourceId": "23.07",
+      "sourcePath": "23.07-time-complexity-coverability-unary-1-vass.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/23.07-time-complexity-coverability-unary-1-vass.org",
+      "tags": [
+        "VASS",
+        "automata",
+        "graphs",
+        "algorithms",
+        "coverability",
+        "reachability"
+      ],
+      "title": "The time-complexity of coverability in unary 1-VASS"
+    },
+    {
+      "authors": [
+        "Anton Varonka"
+      ],
+      "displayId": "23.8",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "7a683f30a53a14ff6126936a8c0c9ce4814e3f4c",
+      "sourceDate": "2023-07-01",
+      "sourceFileSha256": "cb03f1caa81d6083160e9efc7871fe175e605389f9d2d40256a7bcb58956a28f",
+      "sourceId": "23.08",
+      "sourcePath": "23.08-linear-loop-synthesis.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/23.08-linear-loop-synthesis.org",
+      "tags": [
+        "linear dynamical systems",
+        "invariants",
+        "algebra"
+      ],
+      "title": "Linear loop synthesis: When d variables are not enough."
+    },
+    {
+      "authors": [
+        "Benjamin Lucien Kaminski"
+      ],
+      "displayId": "24.1",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "a192951b0c2cd8bc932fcb97be4498c740e2342c",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "5fcb77227099c579fb0df263721fc66b24f686fb9f31a1b7633ccb6fa823b1fe",
+      "sourceId": "24.01",
+      "sourcePath": "24.01-how-is-a-star-1-over-1-minus-a.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.01-how-is-a-star-1-over-1-minus-a.org",
+      "tags": [
+        "Kleene algebra"
+      ],
+      "title": "How is $a^* = 1/(1-a)?$"
+    },
+    {
+      "authors": [
+        "Antonio Casares"
+      ],
+      "displayId": "24.2",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "342cfa1771a3d9523a9d741b653083f35385baf2",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "21c692aba410481304a4013aae2c7a5d5eab7b8f6ae00d356f89947ef783687c",
+      "sourceId": "24.02",
+      "sourcePath": "24.02-positional-nash-equilibria.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.02-positional-nash-equilibria.org",
+      "tags": [
+        "positionality",
+        "parity games",
+        "Nash equilibria"
+      ],
+      "title": "Positional Nash Equilibria"
+    },
+    {
+      "authors": [
+        "Łukasz Kamiński"
+      ],
+      "displayId": "24.3",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "2c23f61a097d6e692da98b4caaddad77a818c187",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "6e6b6cf38a01dcc428468dc029fecd3c83b5c5047b8a995a6fbb4941fb09129d",
+      "sourceId": "24.03",
+      "sourcePath": "24.03-bi-reachability-in-petry-nets-with-ordered-data.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.03-bi-reachability-in-petry-nets-with-ordered-data.org",
+      "tags": [
+        "Petri nets",
+        "Petri nets with data",
+        "bi-reachablility"
+      ],
+      "title": "Bi-reachability in Petri nets with ordered data"
+    },
+    {
+      "authors": [
+        "Aditya Prakash"
+      ],
+      "displayId": "24.4",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "8e7f2d01c8549ffbf3f84b9fa55a5d0b333193b9",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "44de3e0c378bf092a43064086b11e609df11ceb0021ca2ca2f0231e8101eb143",
+      "sourceId": "24.04",
+      "sourcePath": "24.04-language-equivalence-between-nondeterministic-and-deterministic-one-counter-machines.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.04-language-equivalence-between-nondeterministic-and-deterministic-one-counter-machines.org",
+      "tags": [
+        "counter machines"
+      ],
+      "title": "Language Equivalence between Nondeterministic and Deterministic One-Counter Machines"
+    },
+    {
+      "authors": [
+        "Julie Parreaux"
+      ],
+      "displayId": "24.5",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "3a2b16c468dde4b2643c1607c82983f770812db7",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "e1b607c98695a2a4d786b0fda11469378321996e945e6b37e3587d46ff602cbb",
+      "sourceId": "24.05",
+      "sourcePath": "24.05-properties-of-the-value-function-in-weighted-timed-games.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.05-properties-of-the-value-function-in-weighted-timed-games.org",
+      "tags": [
+        "timed automata",
+        "game",
+        "continuity",
+        "fixpoint"
+      ],
+      "title": "Properties of the value function in weighted timed games"
+    },
+    {
+      "authors": [
+        "R. Govind"
+      ],
+      "displayId": "24.6",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "ae5446e60c26222694a9645863798f004d37777f",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "fd2fe8846c5f3a1551f3a81aa2352bcc1938eeb489679288626c6cd1df66a638",
+      "sourceId": "24.06",
+      "sourcePath": "24.06-emptiness-checking-for-3-clock-timed-automata-with-additive-constraints.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.06-emptiness-checking-for-3-clock-timed-automata-with-additive-constraints.org",
+      "tags": [
+        "timed automata",
+        "emptiness checking"
+      ],
+      "title": "Emptiness-checking for 3-clock Timed Automata with additive constraints"
+    },
+    {
+      "authors": [
+        "B Srivathsan"
+      ],
+      "displayId": "24.7",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "e30001edc36c05929c71ed92fdea1389f87d42a7",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "ffb5b21c4742bc83d1f1d6601c22a361e8b90c1f61fa6ddebf8d86a06aa73b4b",
+      "sourceId": "24.07",
+      "sourcePath": "24.07-minimality-for-deterministic-suffix-reading-automata.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.07-minimality-for-deterministic-suffix-reading-automata.org",
+      "tags": [
+        "automata",
+        "verification"
+      ],
+      "title": "Minimality for Deterministic Suffix-reading Automata"
+    },
+    {
+      "authors": [
+        "Lucie Guillou"
+      ],
+      "displayId": "24.8",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "96d5d5f7126c27257bf714d0563b7c73152c463d",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "06e2cbd4d8d8c10d42bac95fade520e3fca2515a55eed0bffbd2ef16ac57f6f6",
+      "sourceId": "24.08",
+      "sourcePath": "24.08-coverability-in-wait-only-networks-with-non-blocking-bounded-sendings.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.08-coverability-in-wait-only-networks-with-non-blocking-bounded-sendings.org",
+      "tags": [
+        "distributed networks",
+        "coverability"
+      ],
+      "title": "Coverability in Wait-Only Networks with non-blocking bounded sendings"
+    },
+    {
+      "authors": [
+        "Lia Schütze"
+      ],
+      "displayId": "24.9",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "e45b943ecd0319c832ef9d06e0c0ba9c81cc3e57",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "d1b6b8dd1b7159d7bd2e5a55027a164d6d932e0529670f9b1ec9598628476fd3",
+      "sourceId": "24.09",
+      "sourcePath": "24.09-is-the-hierarchy-of-valence-systems-with-open-reachability-proper.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.09-is-the-hierarchy-of-valence-systems-with-open-reachability-proper.org",
+      "tags": [
+        "automata",
+        "languages",
+        "valence systems",
+        "vass",
+        "pvass",
+        "pushdown"
+      ],
+      "title": "Is the Hierarchy of Valence Systems with Open Reachability Proper?"
+    },
+    {
+      "authors": [
+        "Roland Guttenberg"
+      ],
+      "displayId": "24.10",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "3b2eea0e7aae73acaf396079ffee5c2ac85107ef",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "6d818d4b063b84d12d5dc81381baf2477ee0660864eeb138e8187f37c3db16f6",
+      "sourceId": "24.10",
+      "sourcePath": "24.10-functions-weakly-computable-by-vector-addition-systems.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.10-functions-weakly-computable-by-vector-addition-systems.org",
+      "tags": [
+        "vass"
+      ],
+      "title": "Functions Weakly-Computable by Vector Addition Systems"
+    },
+    {
+      "authors": [
+        "Vincent Michielini"
+      ],
+      "displayId": "24.11",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "2eafb2ddbbd3f8e0c837d30b9c2798e89cf73257",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "0520cc2ed36cd632645334ad6720fc387bf2f7da699fd78e4f4586baa969a6c3",
+      "sourceId": "24.11",
+      "sourcePath": "24.11-membership-of-a-coverability-vass-in-fo2.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.11-membership-of-a-coverability-vass-in-fo2.org",
+      "tags": [
+        "VASS",
+        "first-order logic",
+        "two variables",
+        "peacewise-testable languages"
+      ],
+      "title": "Membership of a coverability VASS in FO2"
+    },
+    {
+      "authors": [
+        "A. R. Balasubramanian"
+      ],
+      "displayId": "24.12",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "1aae732b302a7d02f7196f382a28a74b29451696",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "a09d83400d78848e42cf3f442c63a00ec9f686a9bf3fcd5659bb942921671e5d",
+      "sourceId": "24.12",
+      "sourcePath": "24.12-fine-grained-complexity-of-reachability-in-one-counter-automata.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.12-fine-grained-complexity-of-reachability-in-one-counter-automata.org",
+      "tags": [
+        "automata",
+        "complexity",
+        "reachability"
+      ],
+      "title": "Fine-grained complexity of reachability in one-counter automata"
+    },
+    {
+      "authors": [
+        "C. Aiswarya"
+      ],
+      "displayId": "24.13",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "dced8ee52fdd2853b70b9ed3e1b886c7248dbfbe",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "73f7d18b4e13eea69270fae2cb481b00c1be5e2903f710ec3a18ba9cfe6cc10d",
+      "sourceId": "24.13",
+      "sourcePath": "24.13-satisfiability-of-string-constraints-with-subsequence-relation.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.13-satisfiability-of-string-constraints-with-subsequence-relation.org",
+      "tags": [
+        "string constraints"
+      ],
+      "title": "Satisfiability of String Constraints with Subsequence relation"
+    },
+    {
+      "authors": [
+        "Amrita Suresh"
+      ],
+      "displayId": "24.14",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "49b6cb3b3f8a352d8da7b727aaca83390ac9a1f8",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "c6b024d5aae810c81dc8a75cd2bb34a0ff496eb3f4d52b87174379589ceb31ee",
+      "sourceId": "24.14",
+      "sourcePath": "24.14-extending-asynchronous-subtyping-for-binary-session-types.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.14-extending-asynchronous-subtyping-for-binary-session-types.org",
+      "tags": [
+        "communicating automata",
+        "channels",
+        "subtyping",
+        "session types"
+      ],
+      "title": "Extending asynchronous subtyping for binary session types"
+    },
+    {
+      "authors": [
+        "Ashwani Anand"
+      ],
+      "displayId": "24.15",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "630aeb3463e83bcb15705beecef7ad32f3afa164",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "2e1ca4888290c32292bbaabf3240921ae509d1872c2df278d1f6aa03f92720dd",
+      "sourceId": "24.15",
+      "sourcePath": "24.15-games-under-delays-and-loss.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.15-games-under-delays-and-loss.org",
+      "tags": [
+        "Games on graphs"
+      ],
+      "title": "Games under delays and loss"
+    },
+    {
+      "authors": [
+        "Corto Mascle"
+      ],
+      "displayId": "24.16",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "a42859d06fefea4927165be382285b7242a6f1f3",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "397d469d1d2789798d594594ecb2dd57b1999377761b0846db1c6edecbfa62f9",
+      "sourceId": "24.16",
+      "sourcePath": "24.16-speed-of-victory-in-adversarial-population-games.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.16-speed-of-victory-in-adversarial-population-games.org",
+      "tags": [
+        "automata",
+        "parameterized games"
+      ],
+      "title": "Speed of victory in adversarial population games"
+    },
+    {
+      "authors": [
+        "Nathan Lhote"
+      ],
+      "displayId": "24.17",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "a56cccc27d01d3511c61b7afd1347c72c957e5cb",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "d0fca27455800a8369d4e4c283aa84e835f4ba1697bed53b8218028b01b850bd",
+      "sourceId": "24.17",
+      "sourcePath": "24.17-monotone-regular-functions.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.17-monotone-regular-functions.org",
+      "tags": [
+        "transducers"
+      ],
+      "title": "Monotone regular functions"
+    },
+    {
+      "authors": [
+        "Nathan Lhote"
+      ],
+      "displayId": "24.18",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "5f35cd1550d16f70a8c16b1d7e0e88260c7f8825",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "3a4c088ec61ab9c048b41a2533b488cf9616c2d5a541b80d965c8db22999b399",
+      "sourceId": "24.18",
+      "sourcePath": "24.18-lower-bounds-for-determinizability-of-weighted-automata-over-Q.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.18-lower-bounds-for-determinizability-of-weighted-automata-over-Q.org",
+      "tags": [
+        "weighted automata"
+      ],
+      "title": "Lower bounds for determinizability of weighted automata over \\(\\mathbb Q\\)"
+    },
+    {
+      "authors": [
+        "Arka Ghosh"
+      ],
+      "displayId": "24.19",
+      "recordType": "research-question",
+      "references": [
+        "https://arxiv.org/abs/2402.17604"
+      ],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "659eed3a802398f1d3de4130a7ac11bd934e1149",
+      "sourceDate": "2024-07-01",
+      "sourceFileSha256": "b3bde3baecc8928849d7d6d05195aa747ce392f7c7c5bc9bbab2cf9f7abcb5d4",
+      "sourceId": "24.19",
+      "sourcePath": "24.19-reachability-in-reversible-data-vass.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/24.19-reachability-in-reversible-data-vass.org",
+      "tags": [
+        "algebra",
+        "automata",
+        "VASS"
+      ],
+      "title": "Reachability in Reversible Data VASS"
+    },
+    {
+      "authors": [
+        "Sarah Winter"
+      ],
+      "displayId": "25.1",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "d62b39b5f5afed5e18141e6f8748d5734b889b80",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "07e77bbe8c7c4c5939f8fb7eec0d4d80c29b8f4ad2be24fa0529eec13240a8b1",
+      "sourceId": "25.1",
+      "sourcePath": "25.1-complexity-of-generalised-reachability-games-with-target-sets-of-size-2.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.1-complexity-of-generalised-reachability-games-with-target-sets-of-size-2.org",
+      "tags": [
+        "games on graphs"
+      ],
+      "title": "Complexity of generalised reachability games with target sets of size 2"
+    },
+    {
+      "authors": [
+        "Lia Schütze"
+      ],
+      "displayId": "25.10",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "fadf0f653a9d8e9c516d447267c92c4aeb00f301",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "316f00c0f05ce7ed52f81a9666af5b27efd234723d1fd21c23aad11ca67aefef",
+      "sourceId": "25.10",
+      "sourcePath": "25.10-fine-grained-complexity-for-vas-boundedness.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.10-fine-grained-complexity-for-vas-boundedness.org",
+      "tags": [
+        "vector addition systems",
+        "vas",
+        "boundedness",
+        "fine-grained complexity"
+      ],
+      "title": "Fine Grained Complexity for VAS Boundedness"
+    },
+    {
+      "authors": [
+        "Mrudula Balachander"
+      ],
+      "displayId": "25.11",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "64e2d052a3188d63888cee7ea60606cfc6471c61",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "5574e26f608e8c4bdd651aa53a6dc8372f47c7fa04af2a04d7d1974a38245fbd",
+      "sourceId": "25.11",
+      "sourcePath": "25.11-logical-characterisation-of-deterministic-buchi-register-automata.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.11-logical-characterisation-of-deterministic-buchi-register-automata.org",
+      "tags": [
+        "automata",
+        "logic",
+        "synthesis",
+        "infinite alphabets"
+      ],
+      "title": "Logical Characterisation of Deterministic Büchi Register Automata"
+    },
+    {
+      "authors": [
+        "A. R. Balasubramanian"
+      ],
+      "displayId": "25.12",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "44a1b89c73628717874a0d73064834b0a62db026",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "faf3512ad06bc847628eee1c2834a13c00d3904faedf7fc9866753cd88db9995",
+      "sourceId": "25.12",
+      "sourcePath": "25.12-complexity-of-reachability-in-fixed-dimensional-continuous-vass.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.12-complexity-of-reachability-in-fixed-dimensional-continuous-vass.org",
+      "tags": [
+        "VASS",
+        "complexity",
+        "reachability"
+      ],
+      "title": "Complexity of Reachability in Fixed-Dimensional Continuous VASS"
+    },
+    {
+      "authors": [
+        "Kyveli Doveri"
+      ],
+      "displayId": "25.13",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "2cc03830cca1b6409ef2836b64306156828a6f69",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "7b2ccd5501372a6adea807c96af4dc292e51e9151e9ae15c7197ed810c59131c",
+      "sourceId": "25.13",
+      "sourcePath": "25.13-learning-1-dta.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.13-learning-1-dta.org",
+      "tags": [
+        "automata"
+      ],
+      "title": "Learning 1-DTA"
+    },
+    {
+      "authors": [
+        "Sougata Bose"
+      ],
+      "displayId": "25.14",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "d077dd35d98ec0086b703e11498cbc2e1a6f58f5",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "4228b3f704e9ec1b1fec77afc8dda4ca05394a7f7f779fca5ebe70f82caef244",
+      "sourceId": "25.14",
+      "sourcePath": "25.14-complexity-of-explorability-games-on-temporal-graphs.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.14-complexity-of-explorability-games-on-temporal-graphs.org",
+      "tags": [
+        "games on graphs",
+        "temporal graphs"
+      ],
+      "title": "Complexity of Explorability games on temporal graphs"
+    },
+    {
+      "authors": [
+        "Sougata Bose"
+      ],
+      "displayId": "25.15",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "747768fe5e8dd596ab49e00565b2eaefc3d16cdb",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "850612aa627edf26d6d22b9d89211fbcabbc82b72af0809efd03d95c5ac60209",
+      "sourceId": "25.15",
+      "sourcePath": "25.15-complexity-of-maximising-reachability-for-target-sets-of-size-1.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.15-complexity-of-maximising-reachability-for-target-sets-of-size-1.org",
+      "tags": [
+        "games on graphs",
+        "reachability"
+      ],
+      "title": "Complexity of Maximising reachability for target sets of size 1"
+    },
+    {
+      "authors": [
+        "Leon Pernak"
+      ],
+      "displayId": "25.16",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "b963e7acbb05d514f4746407fe4acfbb0d8c9a55",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "b63631ae6433e954f0acd04a037665829d12e7ace960a938d3517f80694a9173",
+      "sourceId": "25.16",
+      "sourcePath": "25.16-normal-closure-equivalence-of-raag--and-counter-automata.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.16-normal-closure-equivalence-of-raag--and-counter-automata.org",
+      "tags": [
+        "graph groups",
+        "raags",
+        "counter",
+        "normal closure",
+        "groups",
+        "Z-VASS"
+      ],
+      "title": "Normal-closure-equivalence of RAAG- and counter-automata"
+    },
+    {
+      "authors": [
+        "Leon Pernak"
+      ],
+      "displayId": "25.17",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "ac5e1092320ce83cb1fc0627b5bcf2b6985d04f2",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "5b0f5c7b6d85343b062c3bbe252d671b86d40cff39acf01658c4461d888874c0",
+      "sourceId": "25.17",
+      "sourcePath": "25.17-tree-automata-with-constraints-on-infinite-trees.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.17-tree-automata-with-constraints-on-infinite-trees.org",
+      "tags": [
+        "tree automata",
+        "infinite tree",
+        "relation",
+        "constraint"
+      ],
+      "title": "Tree automata with constraints on infinite trees"
+    },
+    {
+      "authors": [
+        "Olivier Idir"
+      ],
+      "displayId": "25.18",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "b3109faba4d1cd4b7c4f7a09507043095aba1aae",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "05821dd0b08da35e7237e0ebe75a6f3a542e55e4ba67f7b997199c019ced836a",
+      "sourceId": "25.18",
+      "sourcePath": "25.18-lower-bound-for-the-decision-of-guidability.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.18-lower-bound-for-the-decision-of-guidability.org",
+      "tags": [
+        "tree automata",
+        "complexity",
+        "simulation"
+      ],
+      "title": "Lower-bound for the decision of guidability"
+    },
+    {
+      "authors": [
+        "V.R. Sathiyanarayana"
+      ],
+      "displayId": "25.19",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "3991e7c1a052e5825f5ad1d4bbe0c587a466304c",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "5e5e780b30605361c39944d3f52f9b85af5d3330dd604712048cdb7ea5b21fce",
+      "sourceId": "25.19",
+      "sourcePath": "25.19-complete-techniques-for-deducing-fair-almost-sure-termination.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.19-complete-techniques-for-deducing-fair-almost-sure-termination.org",
+      "tags": [
+        "probabilistic programs",
+        "proof rules",
+        "termination"
+      ],
+      "title": "Complete techniques for deducing Fair Almost-Sure Termination"
+    },
+    {
+      "authors": [
+        "B. Srivathsan"
+      ],
+      "displayId": "25.2",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "0bb6a96c87455f24057684315178038051599809",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "87c639418d0cfc18abb75681e87adac898e692c9b9441c3f8edb9bfa73698cc8",
+      "sourceId": "25.2",
+      "sourcePath": "25.2-permissive-strategies-for-reachability-games.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.2-permissive-strategies-for-reachability-games.org",
+      "tags": [
+        "games on graphs"
+      ],
+      "title": "Permissive strategies for reachability games"
+    },
+    {
+      "authors": [
+        "Aditya Prakash"
+      ],
+      "displayId": "25.20",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "5a7d9fe1758b637ea91cf0a5f72309b3ad35540a",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "97ecbdf573fb41515148c2fb4e085d7cb2d7333be86c90eb9b593ff9e9c845d7",
+      "sourceId": "25.20",
+      "sourcePath": "25.20-on-an-equivalence-between-finitely-many-tokens-and-one-invisible-token.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.20-on-an-equivalence-between-finitely-many-tokens-and-one-invisible-token.org",
+      "tags": [
+        "automata over infinite words",
+        "games"
+      ],
+      "title": "On an equivalence between finitely many tokens and one invisible token"
+    },
+    {
+      "authors": [
+        "Isa Vialard"
+      ],
+      "displayId": "25.21",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "bf2382c23937d90ac79748162cae9eec027ec454",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "b4e4a68a2d11679ab961fee59869d49b4165eb9dc23e60cb233ef66e2efbe92d",
+      "sourceId": "25.21",
+      "sourcePath": "25.21-simulation-decidability-in-gap-order-constraint-systems.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.21-simulation-decidability-in-gap-order-constraint-systems.org",
+      "tags": [
+        "simulation",
+        "infinite-state systems",
+        "well-quasi-order"
+      ],
+      "title": "Simulation decidability in Gap-order Constraint Systems"
+    },
+    {
+      "authors": [
+        "Antonio Casares"
+      ],
+      "displayId": "25.22",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "52090bf028143f04c1f7933daf7008b28d7c0ca3",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "6762dad40d1f39082f56636ea5635503753950f22b69b2d10dea9d15fbe508d8",
+      "sourceId": "25.22",
+      "sourcePath": "25.22-fine-grained-complexity-of-omega-automata-inclusion.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.22-fine-grained-complexity-of-omega-automata-inclusion.org",
+      "tags": [
+        "polynomial-time",
+        "parity automata",
+        "ETH"
+      ],
+      "title": "Fine-grained complexity of omega-automata inclusion"
+    },
+    {
+      "authors": [
+        "Ismaël Jecker"
+      ],
+      "displayId": "25.23",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "a256f239d3e6fe1ef7f69554b71b48acef5be1dc",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "4b327af1b7041fe1444fc6236ecdfa4dd5dfc9cecd02fed83d15f6f4e607547d",
+      "sourceId": "25.23",
+      "sourcePath": "25.23-complexity-of-deciding-conjugacy-of-rational-relations.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.23-complexity-of-deciding-conjugacy-of-rational-relations.org",
+      "tags": [
+        "automata",
+        "transducers",
+        "word combinatorics"
+      ],
+      "title": "Complexity of deciding conjugacy of rational relations"
+    },
+    {
+      "authors": [
+        "Corto Mascle"
+      ],
+      "displayId": "25.24",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "f94ac0b68bee719349f16a8c6c3379fa3185ebb5",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "3ee00821c1a49663063be57174ad8a16797d7cfc1788b6ca2b2c6b29392a5838",
+      "sourceId": "25.24",
+      "sourcePath": "25.24-classes-of-languages-with-objective-independent-memory.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.24-classes-of-languages-with-objective-independent-memory.org",
+      "tags": [
+        "games",
+        "formal languages"
+      ],
+      "title": "Classes of languages with objective-independent memory"
+    },
+    {
+      "authors": [
+        "K. S. Thejaswini"
+      ],
+      "displayId": "25.25",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "038ec492d1737a7f94918c5cb98cafb6c5ab7ae1",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "d1234594cbc29c5354d1d2e5de2638371e2bd35779a094b626d6aa47513ef20e",
+      "sourceId": "25.25",
+      "sourcePath": "25.25-do-probabilities-matter-for-resolving-nondeterminism-.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.25-do-probabilities-matter-for-resolving-nondeterminism-.org",
+      "tags": [
+        "automata",
+        "probabilities"
+      ],
+      "title": "Do probabilities matter for resolving nondeterminism?"
+    },
+    {
+      "authors": [
+        "James C. A. Main"
+      ],
+      "displayId": "25.26",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "672ebf1c0a5f3ed657c9ccac567d3afc5b18fdd5",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "6dd12e458696ef528b43688edd739fbe5506ae0baf85d16d2a00c7a12ab1a22c",
+      "sourceId": "25.26",
+      "sourcePath": "25.26-memory-requirements-of-subgame-perfect-equilibria-in-reachability-games.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.26-memory-requirements-of-subgame-perfect-equilibria-in-reachability-games.org",
+      "tags": [
+        "games"
+      ],
+      "title": "Memory requirements of subgame perfect equilibria in reachability games"
+    },
+    {
+      "authors": [
+        "Michal Ajdarow"
+      ],
+      "displayId": "25.27",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "b6040a22175539a1b2d31214293f2d91f9127775",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "6fa12e82ecf33a38d2a612697091cd3995bdbc337b41515a87fab3463833ef96",
+      "sourceId": "25.27",
+      "sourcePath": "25.27-increasing-unbounded-simple-components.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.27-increasing-unbounded-simple-components.org",
+      "tags": [
+        "MDP",
+        "VASS"
+      ],
+      "title": "Increasing-unbounded Simple Components"
+    },
+    {
+      "authors": [
+        "S. Krishna"
+      ],
+      "displayId": "25.28",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "034e7069fc42267e20eb30557982a81a4f3dd36c",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "a25c0699a769811d64a142b00af1a4fd4193d3d1858ab252f9cec7100c393c76",
+      "sourceId": "25.28",
+      "sourcePath": "25.28-a-streaming-machine-model-for-polyregular-functions.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.28-a-streaming-machine-model-for-polyregular-functions.org",
+      "tags": [
+        "automata",
+        "transducers"
+      ],
+      "title": "A Streaming Machine Model for Polyregular Functions"
+    },
+    {
+      "authors": [
+        "Ekaterina Zhuchko"
+      ],
+      "displayId": "25.29",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "e0f18f495fa05d7ed04fe2f3d20d92fde8fb99e3",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "676b3aa544253f8025103020eef8bdfd18c96268e0124648cf01b9e8c71dd557",
+      "sourceId": "25.29",
+      "sourcePath": "25.29-left-quotient-operator-on-regular-expressions.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.29-left-quotient-operator-on-regular-expressions.org",
+      "tags": [
+        "automata",
+        "left quotients"
+      ],
+      "title": "Left quotient operator on regular expressions"
+    },
+    {
+      "authors": [
+        "Lorenzo Clemente"
+      ],
+      "displayId": "25.3",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "52758f4a4ac9c023839807ea6d3aa1089ab212ba",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "e58f5d6a728eb4b65f202ab47ebeecc010cead56d6eb76dc17ec77f0b67df594",
+      "sourceId": "25.3",
+      "sourcePath": "25.3-relative-degree-for-rational-series.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.3-relative-degree-for-rational-series.org",
+      "tags": [
+        "algebra",
+        "automata",
+        "control theory"
+      ],
+      "title": "Relative degree for rational series"
+    },
+    {
+      "authors": [
+        "Lorenzo Clemente"
+      ],
+      "displayId": "25.4",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "476487d2cd5c4beb5ef569f6bcf7189d77f45e90",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "6da51ea9ecfd2713481425acff863698f7f6bf5519644d6be6eb8b26f6d39cfe",
+      "sourceId": "25.4",
+      "sourcePath": "25.4-efficient-lrs-evaluation.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.4-efficient-lrs-evaluation.org",
+      "tags": [
+        "algebra",
+        "automata",
+        "formal series"
+      ],
+      "title": "Efficient LRS evaluation"
+    },
+    {
+      "authors": [
+        "Lorenzo Clemente"
+      ],
+      "displayId": "25.5",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "bd3cea7aa1a82d7fdfed4b959e1a8967c103b2d1",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "7196832d1957652f9d6727d2b450464586d9ca96c6856c97932573c31d4b7bed",
+      "sourceId": "25.5",
+      "sourcePath": "25.5-commutative-polynomial-automata-series.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.5-commutative-polynomial-automata-series.org",
+      "tags": [
+        "algebra",
+        "automata",
+        "formal series"
+      ],
+      "title": "Commutative polynomial automata series"
+    },
+    {
+      "authors": [
+        "Neha Rino"
+      ],
+      "displayId": "25.6",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "93893c5942811c6bf0433fa7bc9e5e9e07ccb566",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "879b15e486cde132b87202ac121256338f75b2af2a0b2dc6a316732746490d3c",
+      "sourceId": "25.6",
+      "sourcePath": "25.6-fine-grained-complexity-of-language-emptiness-for-deterministic-pda.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.6-fine-grained-complexity-of-language-emptiness-for-deterministic-pda.org",
+      "tags": [
+        "automata",
+        "pushdown automata",
+        "fine-grained complexity"
+      ],
+      "title": "Fine-grained complexity of language emptiness for deterministic PDA"
+    },
+    {
+      "authors": [
+        "Satya Prakash Nayak"
+      ],
+      "displayId": "25.7",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "5b917822cd5adcc680a3aa6dfaf457e62bdd80c3",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "c1e868e0cdc3ce64d29891d273f13f38cf4db359620ede150bf8b5e49a020abe",
+      "sourceId": "25.7",
+      "sourcePath": "25.7-strong-subgame-perfect-equilibria.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.7-strong-subgame-perfect-equilibria.org",
+      "tags": [
+        "games",
+        "equilibria"
+      ],
+      "title": "Strong subgame perfect equilibria"
+    },
+    {
+      "authors": [
+        "Biziere Clotilde"
+      ],
+      "displayId": "25.8",
+      "recordType": "research-question",
+      "references": [
+        "https://arxiv.org/pdf/2506.22561",
+        "https://link.springer.com/chapter/10.1007/978-3-540-28644-8_26)\\(\\\\\\"
+      ],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "1f4a4f68613fbc3dfb0fb6bf49d842e684741bf9",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "2be879b96d10d3b112eb8cc63306397f5bdbe504d8ec199adcf1192a486c3a46",
+      "sourceId": "25.8",
+      "sourcePath": "25.8-semilinearity-of-2-bvass-backward-reachability-set.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.8-semilinearity-of-2-bvass-backward-reachability-set.org",
+      "tags": [
+        "VASS",
+        "semilinear sets"
+      ],
+      "title": "Semilinearity of 2-BVASS backward reachability set"
+    },
+    {
+      "authors": [
+        "Łukasz Orlikowski"
+      ],
+      "displayId": "25.9",
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "unknown",
+      "sourceBlobSha1": "1bf7487e3a5d4518a106b7e67bd2299acdb9589a",
+      "sourceDate": "2025-07-01",
+      "sourceFileSha256": "f60ee13e3a3c4b8be4758d9d3ed9bce5a71b0b43921bd8567100f2943adf237e",
+      "sourceId": "25.9",
+      "sourcePath": "25.9-reachability-in-low-dimensional-vass.org",
+      "sourceStatus": "listed-in-open-problems-catalogue",
+      "sourceUrl": "https://github.com/michaelcadilhac/automata-exchange/blob/ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f/25.9-reachability-in-low-dimensional-vass.org",
+      "tags": [
+        "VASS",
+        "reachability",
+        "complexity"
+      ],
+      "title": "Reachability in Low-Dimensional VASS"
+    }
+  ],
+  "revision": "ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f",
+  "source": "Automata Exchange (Autobóz community)",
+  "sourceKey": "automata-exchange",
+  "sourceRepository": "https://github.com/michaelcadilhac/automata-exchange",
+  "sourceWebsite": "https://automata.exchange/",
+  "statusPolicy": "All current research statuses remain unknown: inclusion in a dated 2019–2025 open-problems collection is not independent confirmation of openness in November 2026. Original catalogue membership is preserved."
+}

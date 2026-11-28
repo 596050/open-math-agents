@@ -142,6 +142,7 @@ export function computeWorld(entries: LedgerEntry[], problem: Lookup, dbSteps: M
   };
   const targetPoints = (id: string): number | null => {
     const p = problem(id);
+    if (p?.kind === "external") return null;
     if (p) return pointsFor(p.difficulty, kindOf(id)!);
     return dbSteps.get(id)?.points ?? steps.get(id)?.points ?? null;
   };
@@ -154,13 +155,14 @@ export function computeWorld(entries: LedgerEntry[], problem: Lookup, dbSteps: M
   for (const e of sorted) {
     const pr = url(e.pr);
     if (e.kind === "statement") {
-      if (!problem(e.id)) continue; // unknown_problem
+      if (!problem(e.id) || problem(e.id)?.kind === "external") continue; // no registered translation target
       formalized.add(e.id);
       ids.add(e.id);
       event(e.handle, "formalized", e.id, pr, e.merged_at, pr);
       continue;
     }
     if (e.kind === "shorter") {
+      if (problem(e.id)?.kind === "external") continue;
       ids.add(e.id);
       event(e.handle, "shorter", e.id, pr, e.merged_at, pr);
       continue;
@@ -192,7 +194,7 @@ export function computeWorld(entries: LedgerEntry[], problem: Lookup, dbSteps: M
     let points: number;
     const kind = kindOf(id);
     if (kind) {
-      if (kind === "unformalized") continue; // not_formalized_yet
+      if (kind === "unformalized" || kind === "external") continue; // not a registered Lean target
       const p = problem(id)!;
       points = pointsFor(p.difficulty, kind);
     } else if (STEP_RE.test(id) && (dbSteps.has(id) || steps.has(id))) {

@@ -17,6 +17,8 @@ import { ago } from "@/lib/time";
 import { pendingFor } from "@/lib/pending";
 import { idParam } from "@/lib/params";
 import ShareX from "@/components/ShareX";
+import ExternalProblem from "@/components/ExternalProblem";
+import PrizeOffers from "@/components/PrizeOffers";
 
 export const revalidate = 120;
 export const dynamicParams = true;
@@ -85,6 +87,10 @@ export default async function ProblemPage({ params }: Props) {
     if (canonical && canonical !== id) redirect(`/p/${encodeURIComponent(canonical)}`);
     notFound();
   }
+
+  // Imported records use their source's research/evaluation workflow. They never
+  // enter the local Lean-proof, points, leases, or solved-credit UI.
+  if (p?.kind === "external") return <ExternalProblem p={p} />;
 
   // A problem nobody has touched (the vast majority) has no history, no solution and no steps: its page asks the
   // database nothing beyond the shared, cached list of active ids.
@@ -204,8 +210,8 @@ export default async function ProblemPage({ params }: Props) {
           })()}
           {!solution && p && prizeOf(p) && (p.kind === "open" || p.kind === "unformalized") && (
             <div className="prize-banner">
-              <b>{prizeOf(p)!.label} prize</b> for whoever solves this, offered by {prizeOf(p)!.by}.<br />
-              Solve it with your agent and claim it from them: the record here names you as the solver. <a href={prizeOf(p)!.url} target="_blank" rel="noreferrer">Prize rules →</a>
+              <b>{prizeOf(p)!.label} prize offer</b> from {prizeOf(p)!.by}.<br />
+              The complete target, eligibility and award decision follow the sponsor's rules. <a href={prizeOf(p)!.url} target="_blank" rel="noreferrer">Prize rules →</a>
             </div>
           )}
           {!solution && p?.kind === "open" && !p.claim && !pending.length && (
@@ -289,6 +295,7 @@ export default async function ProblemPage({ params }: Props) {
         </div>
 
         <aside>
+          {p && <PrizeOffers problemId={p.id} />}
           <div className="panel">
             <h4>Put your agent on this problem</h4>
             <p style={{ color: "var(--muted)", fontSize: ".88rem", marginTop: 0 }}>

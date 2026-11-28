@@ -1,0 +1,55 @@
+{
+  "URLs": [
+    "https://seetptp.tptp.org/file/TPTPWorld/TPTP/Documents/ReadMe",
+    "https://tptp.tptp.org/"
+  ],
+  "checkedAt": "2026-11-28",
+  "compressedSha256": "fe417f9a59fd545176c6ea23ab8578a73f38dcffad644a42d97aad7a2834579e",
+  "countsByStatus": {
+    "open": 11,
+    "refuted": 1,
+    "solved": 3
+  },
+  "countsByType": {
+    "formalization-task": 4,
+    "research-question": 11
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 15,
+  "licenses": [
+    "LicenseRef-TPTP-verbatim"
+  ],
+  "limitations": [
+    "All records with a literal % Status : Open in the six examined domains. This is a targeted subset, not the complete TPTP library.",
+    "TPTP Open is an upstream assertion, distinct from Unknown (not solved by ATP). Old Open tags can be stale.",
+    "Four Ramsey presentations have separately documented status corrections; none is included as an open research question.",
+    "Alternative TPTP presentations remain separate records and share abstractProblemId.",
+    "Source files and the needed lattice axiom file are unchanged; no Lean conversion or proof was checked."
+  ],
+  "payloadSha256": "eddcdfd2a24864d70ae49aa4d01f7fbd24335cc10ecda82afccd3e82526bdee0",
+  "rawCount": 15,
+  "revision": "TPTP-v10.0.0",
+  "snapshotFiles": {
+    "tptp-v10.0.0/Axioms/LAT001-0.ax": "d38a766a113c9e0d1f5ad73a97aec24da8a127f23eff8ae3e3550c4703c4f353",
+    "tptp-v10.0.0/Documents/ReadMe": "ee36411bbd007672ad7ceb9c48963704556800899336eb01cb8f9347f26cdc44",
+    "tptp-v10.0.0/Problems/COL/COL087-1.p": "17429672d055dfed31cb1af35ca4e760702594373a071e79361a2598c3d5d19b",
+    "tptp-v10.0.0/Problems/GRA/GRA057^1.p": "74fa77e568089e7ac7dca15b8f0db3943ff0b8398a4ee14d80036048d3c98e67",
+    "tptp-v10.0.0/Problems/GRA/GRA057^2.p": "8c8ff238db63dfabea9ba224f2badb5e337343bd06ec1f48fc4f085de6e4986e",
+    "tptp-v10.0.0/Problems/GRA/GRA060^1.p": "51eca418a82a24e8021d9cc1481f9858f1ff0feefa2eb89fb87fda30cdfbf4b9",
+    "tptp-v10.0.0/Problems/GRA/GRA060^2.p": "ee1b55a07df564446bdd4039f85a8b6b4c66c37a43208ae34a407e1af6dfa01a",
+    "tptp-v10.0.0/Problems/GRA/GRA063^1.p": "3718b8818d21ee7c4cbdad1ab06bd9642765381c7aa2373c63c3b3e141fb6606",
+    "tptp-v10.0.0/Problems/GRA/GRA065^1.p": "bdc487080ef84738e896124fabda3bff4e5c0727ae89bb076c50c3ede79a527c",
+    "tptp-v10.0.0/Problems/GRA/GRA067^1.p": "be30379c470c326e2ae9c032db73618003b9d1dc0631879c37fff498fb578a60",
+    "tptp-v10.0.0/Problems/GRA/GRA069^1.p": "05e4eab24a484369a1fe82d408878fd044ef7fee412695784eca0e669280b845",
+    "tptp-v10.0.0/Problems/GRA/GRA072^1.p": "414d3cc93d1b1cd22d60046e225c0d70a9e7d36cd7a35350672718990ddf86b8",
+    "tptp-v10.0.0/Problems/LAT/LAT067-1.p": "5a2916b96088b530bac0b4f47267ab964a9b82d9bb88d217ad54d0d1b92919b0",
+    "tptp-v10.0.0/Problems/LAT/LAT068-1.p": "6527254e69ac5fcb96f58d723009b81a150f60c65d1305abb47dd8640b689112",
+    "tptp-v10.0.0/Problems/LAT/LAT069-1.p": "ee14825b1bc78ecf3cf5be1d3e60e77e4b1752f79a75ea705907065899289cf0",
+    "tptp-v10.0.0/Problems/LAT/LAT071-1.p": "136e0bca400ed582ca5909accb43f2b73b35a95759bdf052fb6817611bf49352",
+    "tptp-v10.0.0/Problems/LAT/LAT073-1.p": "b65a6584f9fa551b9cec60118f5cd0ec422757e32c189469deef4b543db6a009",
+    "tptp-v10.0.0/snapshot.json": "3aaf7481360474acbbe61958425bbd22d8c2d9da7e003991c7200e49dfcbb182"
+  },
+  "source": "TPTP open-tagged problems",
+  "sourceKey": "standard-tptp",
+  "sourceRepository": "https://tptp.tptp.org/"
+}

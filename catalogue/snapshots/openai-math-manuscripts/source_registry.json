@@ -1,0 +1,14 @@
+{
+  "id": "openai_math",
+  "repository_url": "https://github.com/openai/math",
+  "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "commit_date": "2026-11-25T00:18:47Z",
+  "retrieved_at": "2026-11-28",
+  "catalogue_date": "2026-11-24",
+  "licence": "Apache-2.0",
+  "licence_url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE",
+  "review_status": "unchecked",
+  "scope": "Partial progress.",
+  "verification_caveat": "The publisher describes this as raw research data at different verification stages. Every result here is a source-published claim; no Lean build, Comparator run, mathematical proof or computational certificate was independently checked in this harvest.",
+  "attribution": "OpenAI; individual manuscript citation blocks retained."
+}

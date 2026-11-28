@@ -1,0 +1,51 @@
+{
+  "URLs": [
+    "https://github.com/Naixu-Guo/quantum-open-problems",
+    "https://github.com/Naixu-Guo/quantum-open-problems/blob/6da6b3bed1dfef797f26b6899ba483a3e0a06a05/LICENSING.md"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 44947,
+      "compressedSha256": "57409ab96413bd65de757ae4cf9fbf7d380fb71943afc93f4d835461dcac85da",
+      "count": 217,
+      "file": "qiqcop.part-00001.jsonl.gz",
+      "payloadSha256": "ba5aa1b3730f67a6936775d6bc86b6037ae135652290e15673c2e85fec8a49f0"
+    }
+  ],
+  "complete": true,
+  "countsByStatus": {
+    "open": 179,
+    "solved": 38
+  },
+  "countsByType": {
+    "research-question": 217
+  },
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 93,
+    "physics": 217
+  },
+  "importedCount": 217,
+  "licenses": [
+    "mixed; earlier content permissions unconfirmed"
+  ],
+  "limitations": [
+    "Metadata and links only: the upstream grant explicitly excludes earlier contributed research text unless permission is confirmed for the exact revision.",
+    "Solved/Unsolved is a maintainer catalogue designation; upstream does not certify proofs and this import does not verify results."
+  ],
+  "payloadSha256": "ba5aa1b3730f67a6936775d6bc86b6037ae135652290e15673c2e85fec8a49f0",
+  "rawCount": 217,
+  "revision": "6da6b3bed1dfef797f26b6899ba483a3e0a06a05",
+  "rightsModes": {
+    "metadata-only": 217
+  },
+  "source": "QIQCOP Zoo",
+  "sourceKey": "qiqcop",
+  "sourceRepository": "https://github.com/Naixu-Guo/quantum-open-problems",
+  "sourceRevision": "6da6b3bed1dfef797f26b6899ba483a3e0a06a05"
+}

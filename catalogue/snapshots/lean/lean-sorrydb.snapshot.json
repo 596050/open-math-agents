@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    {
+      "path": "data/SorryDB_2601/SorryDB_2601.json",
+      "sha256": "b1f03d569e58d3093ac365f3c69108eb877a03c8ec0842c9362369dac3989844"
+    }
+  ],
+  "repository": "SorryDB/SorryDB",
+  "retrievedAt": "2026-11-28",
+  "revision": "74b3b63f8ba890d675f362924b21ac55db410383",
+  "snapshotFile": "lean-sorrydb.json.gz",
+  "snapshotSha256": "1291babbe58c14941bef6dd30969aef6592400299e34c390288dc118a4a488c7",
+  "sourceKey": "lean-sorrydb"
+}

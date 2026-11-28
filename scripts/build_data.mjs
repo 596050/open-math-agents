@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { formalizationAvailabilityOf } from "./catalogue/standardize.mjs";
 // Build the catalogue for Cloudflare Workers, where a Worker has 128 MB of memory and D1 (free plan) takes 100,000 row
 // writes a day:
 //   data/gen/cards.json     what lists, filters and sorts need, kept in memory (no statement text)
@@ -10,6 +11,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
+import { loadImportsAsync } from "./catalogue/load_imports.mjs";
 
 const ROOT = path.join(path.dirname(new URL(import.meta.url).pathname), "..");
 const D = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8"));
@@ -19,6 +21,16 @@ const e2 = D("extra2.json");
 const statements = D("statements.json");
 const overrides = D("status_overrides.json").entries;
 const e3 = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(ROOT, "data", "extra3.json.gz"))).toString("utf8"));
+// Retain only compact filter cards. Large source statements are streamed again directly into SQL below.
+const importedCards = [];
+const imported = await loadImportsAsync(ROOT, { collect: false, onRecord: (p) => importedCards.push({
+  id: p.id, title: p.title, source: p.source, sourceKey: p.sourceKey, kind: p.kind,
+  disciplines: p.disciplines, fields: p.fields, recordType: p.recordType, researchStatus: p.researchStatus,
+  formalization: { availability: p.formalization?.availability ?? "none" },
+  difficulty: 0, fame: 0, prize: null, forumPosts: 0, erdos: null, decl: "",
+}) });
+imported.rows = importedCards;
+const taxonomy = D("catalogue-taxonomy.json");
 
 const lg = (x) => Math.log10(1 + x);
 const prizeUsd = (p) => { const m = (p ?? "").replace(/,/g, "").match(/[$£](\d+)/); return m ? Number(m[1]) : 0; };
@@ -71,6 +83,7 @@ const core = [
     area, decl: "", lean: "", module: "", file: "", line: 0, prize: null, erdos: null, erdosState: null, forumPosts: posts, license: e2.licenses[e2.sources[si]],
   })),
 ];
+core.push(...imported.rows);
 
 // MathOverflow long tail (data/extra3.json.gz), minus questions already listed.
 const seen = new Set(core.map((p) => p.id));
@@ -167,18 +180,42 @@ function texPlain(s) {
 
 // ---- cards.json ----------------------------------------------------------------------------------------
 const sources = Array.from(new Set(all.map((p) => p.source))).sort();
-const KINDS = ["open", "known", "warmup", "unformalized"];
+const KINDS = ["open", "known", "warmup", "unformalized", "external"];
+const disciplines = Object.keys(taxonomy.disciplines), recordTypes = Object.keys(taxonomy.recordTypes), researchStatuses = Object.keys(taxonomy.researchStatuses);
+// Original catalogue entries are mathematical tasks; imported records keep explicit, possibly multiple subjects.
+const subjectOf = (p) => p.disciplines ?? ["mathematics"];
+const typeOf = (p) => p.recordType ?? (["known", "warmup"].includes(p.kind) ? "formalization-task" : "research-question");
+const statusOf = (p) => p.researchStatus ?? (["known", "warmup"].includes(p.kind) ? "solved" : "open");
+const availabilityOf = (p) => formalizationAvailabilityOf(p);
 const MO_BUCKETS = Math.max(1, Math.ceil(mo.length / 20));
 // id, title, source index, kind index, fields, tags, difficulty, fame, prize, forumPosts, erdos, decl, shard (0 core, 1 MathOverflow)
 // Statement excerpts are not kept in memory: list pages read them from D1 for the rows they show.
 const rows = all.map((p) => [
   p.id, p.title, sources.indexOf(p.source), KINDS.indexOf(p.kind), p.fields ?? [], [], p.difficulty, p.fame, // tags: searched in D1, not kept in memory
   p.prize ?? null, p.forumPosts ?? 0, p.erdos ?? null, p.decl ?? "", p.qid ? 1 : 0,
+  subjectOf(p).map((s) => disciplines.indexOf(s)), recordTypes.indexOf(typeOf(p)), researchStatuses.indexOf(statusOf(p)),
+  ["none", "statement", "proof"].indexOf(availabilityOf(p)),
 ]);
 fs.mkdirSync(path.join(ROOT, "data", "gen"), { recursive: true });
+// TypeScript must not infer a type for tens of thousands of JSON tuples. Runtime loading stays ordinary JSON.
+fs.writeFileSync(path.join(ROOT, "data", "gen", "cards.d.json.ts"), "/** Generated data is validated at build time and decoded in lib/catalog.ts. */\ndeclare const cards: unknown;\nexport default cards;\n");
 fs.writeFileSync(path.join(ROOT, "data", "gen", "cards.json"), JSON.stringify({
-  meta: { ...catalog.meta, extra: extra.meta, extra2: e2.meta, extra3: e3.meta, moBuckets: MO_BUCKETS }, sources, kinds: KINDS, rows,
+  meta: { ...catalog.meta, extra: extra.meta, extra2: e2.meta, extra3: e3.meta, moBuckets: MO_BUCKETS }, sources, kinds: KINDS, disciplines, recordTypes, researchStatuses, rows,
 }));
+const tally = (key) => Object.fromEntries([...new Set(imported.rows.map((p) => p[key]))].sort().map((v) => [v, imported.rows.filter((p) => p[key] === v).length]));
+const visibleRecords = all.filter((p) => !OVERRIDE_SOLVED.has(p.id));
+const coverage = {
+  schemaVersion: 1, snapshotDigest: imported.digest,
+  totalRecords: visibleRecords.length, originalRecords: visibleRecords.length - imported.rows.length, importedRecords: imported.rows.length,
+  builtRecords: all.length, settledOriginalRecordsHidden: all.length - visibleRecords.length,
+  // Counts are catalogue records, not a claim that overlapping sources contain distinct scientific questions.
+  countsMeaning: "Source records retained separately; cross-listed subject totals can overlap. No fuzzy deduplication or independent solution verification.",
+  byDiscipline: Object.fromEntries(disciplines.map((d) => [d, visibleRecords.filter((p) => subjectOf(p).includes(d)).length]).filter(([, n]) => n)),
+  byRecordType: tally("recordType"), byResearchStatus: tally("researchStatus"), sources: imported.manifests,
+  byFormalization: Object.fromEntries(["none", "statement", "proof"].map((v) => [v, visibleRecords.filter((p) => availabilityOf(p) === v).length])),
+};
+fs.writeFileSync(path.join(ROOT, "data", "gen", "catalogue-coverage.json"), JSON.stringify(coverage, null, 2) + "\n");
+fs.writeFileSync(path.join(ROOT, "public", "catalogue-coverage.json"), JSON.stringify(coverage, null, 2) + "\n");
 
 // ---- public/map-data.json (static: the map's layout never depends on live data) -----------------------
 const solvedNow = new Set(overrides.filter((o) => o.status === "solved").map((o) => o.id));
@@ -190,35 +227,64 @@ fs.writeFileSync(path.join(ROOT, "public", "map-data.json"), JSON.stringify({ so
 const q = (s) => "'" + String(s).replace(/'/g, "''") + "'";
 const PART = 12000;
 const parts = (s) => { const out = []; for (let i = 0; i < s.length || i === 0; i += PART) out.push(s.slice(i, i + PART)); return out; };
-const out = [
+// Keep only a small output buffer: the complete SQL is several hundred MB once catalogues are combined.
+function sqlWriter(name) {
+  const destination = path.join(ROOT, "data", "gen", name);
+  const temporary = `${destination}.tmp-${process.pid}`;
+  const fd = fs.openSync(temporary, "w");
+  let pending = [], characters = 0, count = 0;
+  const flush = () => {
+    if (pending.length) fs.writeSync(fd, pending.join(""));
+    pending = []; characters = 0;
+  };
+  return {
+    get length() { return count; },
+    push(...statements) {
+      for (const statement of statements) {
+        pending.push(statement + "\n");
+        characters += statement.length + 1;
+        count++;
+        if (characters >= 256 * 1024) flush();
+      }
+    },
+    finish() { flush(); fs.closeSync(fd); fs.renameSync(temporary, destination); },
+  };
+}
+const out = sqlWriter("catalog.sql");
+out.push(
   "DROP TABLE IF EXISTS problem;", "DROP TABLE IF EXISTS fts;", "DROP TABLE IF EXISTS upstream_file;",
   "CREATE TABLE problem (id TEXT NOT NULL, part INTEGER NOT NULL, data TEXT NOT NULL, PRIMARY KEY (id, part));",
   "CREATE VIRTUAL TABLE fts USING fts5(id UNINDEXED, title, statement, decl, extra, tokenize = 'unicode61 remove_diacritics 2', prefix = '2 3 4');",
   "CREATE TABLE upstream_file (path TEXT NOT NULL, part INTEGER NOT NULL, content TEXT NOT NULL, PRIMARY KEY (path, part));",
   // meta is shared with the MathOverflow part (version_mo): never dropped, or a core import would force a MathOverflow one.
   "CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL);",
-];
-const DETAIL = ["statement", "lean", "module", "file", "line", "category", "ref", "erdosState", "license", "authors", "area", "alsoIn", "formalizedHere"];
-for (const p of core) {
+);
+const DETAIL = ["statement", "lean", "module", "file", "line", "category", "ref", "erdosState", "license", "authors", "area", "alsoIn", "formalizedHere",
+  "sourceKey", "sourceId", "sourceUrl", "sourceRepository", "sourceRevision", "sourceStatus", "statementFormat", "references", "rights", "verification", "sourceMetadata", "sourceStatusUrl", "formalization"];
+function writeCoreDetail(p) {
   const d = {};
   for (const k of DETAIL) if (p[k] !== undefined && p[k] !== null && p[k] !== "") d[k] = p[k];
   parts(JSON.stringify(d)).forEach((s, i) => out.push(`INSERT INTO problem VALUES (${q(p.id)}, ${i}, ${q(s)});`));
-  const extraText = [p.source, ...(p.fields ?? []), ...(p.tags ?? []), p.erdos ? `erdos ${p.erdos} erdős ${p.erdos}` : ""].join(" ");
+  const extraText = [p.source, ...subjectOf(p), typeOf(p), statusOf(p), ...(p.fields ?? []), ...(p.tags ?? []), p.erdos ? `erdos ${p.erdos} erdős ${p.erdos}` : ""].join(" ");
   out.push(`INSERT INTO fts (id, title, statement, decl, extra) VALUES (${q(p.id)}, ${q(p.title)}, ${q((p.statement ?? "").replace(/[\\${}_^]/g, " ").slice(0, 12000))}, ${q((p.decl ?? "").replace(/[._]/g, " "))}, ${q(extraText)});`);
 }
+for (const p of core) if (p.kind !== "external") writeCoreDetail(p);
+const writtenImports = await loadImportsAsync(ROOT, { collect: false, onRecord: writeCoreDetail });
+if (writtenImports.digest !== imported.digest) throw new Error("Source archives changed during the build; regenerate from one consistent snapshot");
 const files = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(ROOT, "data", "fc_files.json.gz"))).toString("utf8"));
 for (const [p, content] of Object.entries(files)) parts(content).forEach((s, i) => out.push(`INSERT INTO upstream_file VALUES (${q(p)}, ${i}, ${q(s)});`));
-const version = `${catalog.meta.upstreamCommit.slice(0, 12)}-${core.length}-${Object.keys(statements).length}`;
+const version = `${catalog.meta.upstreamCommit.slice(0, 12)}-${core.length}-${Object.keys(statements).length}-${imported.digest.slice(0, 16)}`;
 out.push(`INSERT OR REPLACE INTO meta VALUES ('version', ${q(version)});`);
-fs.writeFileSync(path.join(ROOT, "data", "gen", "catalog.sql"), out.join("\n") + "\n");
+out.finish();
 fs.writeFileSync(path.join(ROOT, "data", "gen", "version.txt"), version + "\n");
 // ---- catalog-mo.sql -----------------------------------------------------------------------------------
-const moOut = [
+const moOut = sqlWriter("catalog-mo.sql");
+moOut.push(
   "DROP TABLE IF EXISTS mo_detail;", "DROP TABLE IF EXISTS mo_fts;", "CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL);",
   "CREATE TABLE mo_detail (b INTEGER PRIMARY KEY, data TEXT NOT NULL);",
   // contentless (no copy of the text) and no column sizes: only the index segments are written; rowid = question id
   "CREATE VIRTUAL TABLE mo_fts USING fts5(title, statement, extra, content = '', columnsize = 0, tokenize = 'unicode61 remove_diacritics 2', prefix = '2 3 4');",
-];
+);
 const buckets = new Map();
 for (const p of mo) {
   const b = p.qid % MO_BUCKETS;
@@ -237,7 +303,7 @@ for (const p of mo) {
 }
 const moVersion = `mo-${e3.meta.total}-${mo.length}-${MO_BUCKETS}`;
 moOut.push(`INSERT OR REPLACE INTO meta VALUES ('version_mo', ${q(moVersion)});`);
-fs.writeFileSync(path.join(ROOT, "data", "gen", "catalog-mo.sql"), moOut.join("\n") + "\n");
+moOut.finish();
 fs.writeFileSync(path.join(ROOT, "data", "gen", "version-mo.txt"), moVersion + "\n");
 
 const mb = (f) => (fs.statSync(path.join(ROOT, "data", "gen", f)).size / 1e6).toFixed(1);

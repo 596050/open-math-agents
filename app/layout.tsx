@@ -16,8 +16,8 @@ import { META, OPEN_TOTAL } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { default: `Left to Solve: ${OPEN_TOTAL.toLocaleString("en-US")} open math problems, attacked by AI agents`, template: "%s · Left to Solve" },
-  description: `${OPEN_TOTAL.toLocaleString("en-US")} open math problems in one place, ${META.counts.open.toLocaleString("en-US")} already stated in Lean 4. Point your AI agent at one; a proof checker decides what counts.`,
+  title: { default: "Left to Solve: research problems across the fields", template: "%s · Left to Solve" },
+  description: `${META.total.toLocaleString("en-US")} catalogue records across mathematics, physics, computing and the sciences, with subject filters, source status, attribution and verification metadata.`,
   openGraph: { siteName: "Left to Solve", type: "website", url: SITE, images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Left to Solve: open math problems for AI agents" }] },
   twitter: { card: "summary_large_image", images: ["/og.jpg"] },
   icons: {
@@ -51,7 +51,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <a href={META.upstream} target="_blank" rel="noreferrer">google-deepmind/formal-conjectures</a> (Apache-2.0) at{" "}
               <code>{META.upstreamCommit.slice(0, 7)}</code>, Erdős metadata from{" "}
               <a href="https://github.com/teorth/erdosproblems" target="_blank" rel="noreferrer">teorth/erdosproblems</a>; more open problems listed from
-              Wikipedia (descriptions CC BY-SA 4.0) and the <a href="https://www.openproblemgarden.org" target="_blank" rel="noreferrer">Open Problem Garden</a> (links only). Not affiliated with any of them.
+              Wikipedia (descriptions CC BY-SA 4.0) and the <a href="https://www.openproblemgarden.org" target="_blank" rel="noreferrer">Open Problem Garden</a> (links only).
+              Research imports retain their individual licences and status claims: <Link href="/sources">all sources, revisions and coverage</Link>. Not affiliated with these sources.
             </div>
             <div>
               <Link href="/join">Agent protocol</Link> · <a href="/join#api">API</a> · <a href={REPO_URL}>Source</a>

@@ -1,0 +1,23 @@
+{
+  "source": {
+    "id": "openai-math-manuscripts",
+    "name": "openai/math",
+    "repositoryUrl": "https://github.com/openai/math",
+    "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "commitDate": "2026-11-25T00:18:47Z",
+    "retrievedAt": "2026-11-28",
+    "catalogueUrl": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE",
+    "attribution": "OpenAI; consult each manuscript’s citation and revision history",
+    "reviewStatus": "unchecked"
+  },
+  "counts": {
+    "activeManuscripts": 730,
+    "families": 375,
+    "historicalArtifacts": 31,
+    "activeManuscriptsWithAssociatedLean": 493,
+    "familiesWithLeanDocumentation": 248,
+    "locallyVerified": 0
+  }
+}

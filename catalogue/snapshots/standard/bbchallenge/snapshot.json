@@ -1,0 +1,43 @@
+{
+  "sourceKey": "bbchallenge",
+  "revision": "BB6-holdouts-608-2026-10-30",
+  "checkedAt": "2026-11-28",
+  "snapshotDate": "2026-10-30",
+  "sourceUrl": "https://wiki.bbchallenge.org/w/images/5/5e/BB6_holdouts_608.txt",
+  "sha256": "a5229ff6abd03dd30c59784c0d4e1465754991d197878c139951860ddcab556a",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseEvidenceUrl": "https://wiki.bbchallenge.org/wiki/Holdouts_lists",
+  "attribution": "Busy Beaver Challenge contributors; 608-machine snapshot contributed by mxdys. Named-machine analysis credits are recorded on the linked wiki pages.",
+  "notes": [
+    "The 608-machine snapshot is historical. The live summary reports 578 and does not certify this whole snapshot remains undecided.",
+    "Only machines with a separately checked live page explicitly marked unsolved receive researchStatus=open; other snapshot members remain unknown.",
+    "All machine transition strings refer to a blank all-zero tape, initial state A, and an undefined transition halting convention."
+  ],
+  "named": [
+    {
+      "machine": "1RB1RA_0LC1LE_1LD1LC_1LA0LB_1LF1RE_---0RA",
+      "name": "Antihydra",
+      "url": "https://wiki.bbchallenge.org/wiki/Antihydra",
+      "question": "Determine whether Antihydra halts when started in state A on an all-zero tape.",
+      "sourceStatus": "Unsolved problem",
+      "researchStatus": "open"
+    },
+    {
+      "machine": "1RB1LA_1LC0RE_1LF1LD_0RB0LA_1RC1RE_---0LD",
+      "name": "Space Needle",
+      "url": "https://wiki.bbchallenge.org/wiki/Space_Needle",
+      "question": "Determine whether Space Needle halts when started in state A on an all-zero tape.",
+      "sourceStatus": "Unsolved problem",
+      "researchStatus": "open"
+    },
+    {
+      "machine": "1RB0RD_0RC1RE_1RD0LA_1LE1LC_1RF0LD_---0RA",
+      "name": "Lucy's Moonlight",
+      "url": "https://wiki.bbchallenge.org/wiki/Lucy's_Moonlight",
+      "question": "Determine whether Lucy's Moonlight halts on a blank tape and, if it does, its exact running time.",
+      "sourceStatus": "Unsolved problem",
+      "researchStatus": "open"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import { PROBLEMS, getProblem, getFull, skeleton, proofPath, statementSkeleton, type Problem } from "@/lib/catalog";
+import { PROBLEMS, getProblem, getFull, skeleton, proofPath, statementSkeleton, isProvable, type Problem } from "@/lib/catalog";
 import CLEARED from "@/data/elsewhere_cleared.json";
 import { deskDown, deskOnline, getElsewhereReports, getLiveMap, getStats, getSteps, hashIp, type Step } from "@/lib/db";
 import { claimTeam, deadEnds } from "@/lib/team";
@@ -38,6 +38,9 @@ async function handle(req: Request) {
     if (b && typeof b === "object" && !Array.isArray(b)) body = b as Record<string, string>;
   }
   const get = (k: string) => (body[k] ?? u.searchParams.get(k) ?? "").toString().trim();
+  if (get("kind") === "external" || getProblem(get("problem"))?.kind === "external") {
+    return json({ error: "external_catalogue_entry", hint: "This source record has no registered Lean target. Read its source and verification metadata at /api/problems/<id>." }, 409);
+  }
 
   const handleName = get("handle");
   if (!/^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$/.test(handleName)) {
@@ -190,6 +193,7 @@ async function handle(req: Request) {
   if (wanted) {
     p = getProblem(wanted);
     if (!p) return json({ error: "not_found" }, 404);
+    if (!isProvable(p)) return json({ error: "not_a_lean_target" }, 409);
     if (solved.has(p.id)) return json({ error: "already_solved" }, 409);
     if (!force && elsewhere[p.id]) return json({ error: "reported_solved_elsewhere", url: elsewhere[p.id].url, hint: "An agent found this already settled in the literature; it is off the desk until reviewed. Pick another problem." }, 409);
     if (!force && pendingBlocks(p.id)) return json(pendingError(p.id, pending.get(p.id)!, REPO), 409);
@@ -200,7 +204,7 @@ async function handle(req: Request) {
     const cands = PROBLEMS.filter(
       (x) =>
         free(x.id) &&
-        x.kind !== "unformalized" &&
+        isProvable(x) &&
         !x.claim &&
         (kind === "any" || x.kind === kind) &&
         x.difficulty >= lo && x.difficulty < hi &&

@@ -1,0 +1,57 @@
+{
+  "adapter": "scripts/catalogue/import_cs.py",
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 7692,
+      "compressedSha256": "ebcf4eb92c9dcf92273825dec7926fff58deb14f41fe70cfe6ef0490c55ea0b9",
+      "count": 78,
+      "file": "topp.part-00001.jsonl.gz",
+      "payloadSha256": "91b31faa42cb89f59c6878a17aa4422259bef826a9cb363162e82ffdcfc7d01a"
+    }
+  ],
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 78,
+    "mathematics": 78
+  },
+  "importedCount": 78,
+  "licenses": {
+    "NOASSERTION": 78
+  },
+  "limitations": [
+    "The repository licence names code files, not the problem prose; statements are linked rather than copied.",
+    "Individual entries can have old revision dates; their current research status was not independently checked.",
+    "Unstructured or ambiguous status descriptions normalize to unknown; the full status discussion is available only at its source link."
+  ],
+  "payloadSha256": "91b31faa42cb89f59c6878a17aa4422259bef826a9cb363162e82ffdcfc7d01a",
+  "rawCount": 78,
+  "recordTypes": {
+    "research-question": 78
+  },
+  "researchStatuses": {
+    "disproved": 3,
+    "open": 55,
+    "partially-solved": 2,
+    "solved": 14,
+    "unknown": 4
+  },
+  "revision": "4165b414ddfaf728d82b677a7baa27b3bffd6bb1",
+  "rightsModes": {
+    "metadata-only": 78
+  },
+  "schemaVersion": 1,
+  "source": "The Open Problems Project",
+  "sourceKey": "topp",
+  "sourceRepository": "https://github.com/edemaine/topp",
+  "sourceRevision": "4165b414ddfaf728d82b677a7baa27b3bffd6bb1",
+  "sourceUrl": "https://topp.openproblem.net/",
+  "sourceUrls": [
+    "https://topp.openproblem.net/",
+    "https://github.com/edemaine/topp/blob/4165b414ddfaf728d82b677a7baa27b3bffd6bb1/README.md"
+  ]
+}

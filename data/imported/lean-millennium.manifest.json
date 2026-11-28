@@ -1,0 +1,37 @@
+{
+  "URLs": [
+    "https://github.com/lean-dojo/LeanMillenniumPrizeProblems"
+  ],
+  "countsBySourceStatus": {
+    "open_problem": 4,
+    "solved_problem": 1,
+    "statement_incomplete": 2
+  },
+  "countsByStatus": {
+    "claimed-solved": 1,
+    "open": 4,
+    "solved": 2
+  },
+  "countsByType": {
+    "formalization-task": 7
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 7,
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "limitations": [
+    "These are formulation variants, not seven newly discovered research problems, and are never made automatic solver targets by this import.",
+    "Hodge and Yang-Mills have explicitly incomplete or invalid source statements; they require repair before proof work.",
+    "Riemann's mathematical solved status follows the 21 November 2026 Lean FRO/Mathlib announcement; Navier-Stokes is claimed-solved under Clay's evaluation. Upstream's stale open labels remain in sourceStatus.",
+    "No prize eligibility, award outcome, compilation or equivalence of the alternate formulations was independently established."
+  ],
+  "payloadSha256": "ab8f08ea7449872587fa4f3af1dfdad33d77aa43aa8c895aa760267254db6741",
+  "rawCount": 7,
+  "retrievedAt": "2026-11-28",
+  "revision": "603053dc267cf3efe422f438eb78098c0ececd6f",
+  "snapshotSha256": "c1d9c46c1ab0bf3a19eaf4c2db5c02e03849a73cc9576a05ddcf928d8486308f",
+  "source": "Millennium Lean formulation variants",
+  "sourceKey": "lean-millennium",
+  "sourceRepository": "https://github.com/lean-dojo/LeanMillenniumPrizeProblems"
+}

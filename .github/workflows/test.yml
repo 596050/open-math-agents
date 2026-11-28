@@ -17,7 +17,15 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/catalogue/requirements.txt
       - run: npm ci
+      - name: Python dependencies for catalogue validation
+        id: catalogue_deps
+        run: python -m pip install -r scripts/catalogue/requirements.txt
       - name: Submission gate (lint)
         id: lint
         run: python3 -I tests/test_lint.py
@@ -30,6 +38,9 @@ jobs:
       - name: Contributor badges and chart series
         id: badges
         run: node --experimental-strip-types --no-warnings --test tests/badges.test.mjs
+      - name: Catalogue integrity, reproducibility and workflow boundaries
+        id: catalogue
+        run: npm run catalogue:test && npm run academic:test && npm run academic:validate
       - name: Type check and build (Cloudflare Workers, vinext)
         id: build
         run: node scripts/build_statements.mjs && node scripts/build_data.mjs && npx tsc --noEmit && npx vite build
@@ -49,4 +60,4 @@ jobs:
         run: BASE=http://localhost:3123 node tests/sweep.mjs 2000
       - name: Report which step failed
         if: failure()
-        run: echo "::error title=failed steps::lint=${{ steps.lint.outcome }} client=${{ steps.client.outcome }} team=${{ steps.team.outcome }} badges=${{ steps.badges.outcome }} build=${{ steps.build.outcome }} browser=${{ steps.browser.outcome }} sweep=${{ steps.sweep.outcome }}"
+        run: echo "::error title=failed steps::catalogue_deps=${{ steps.catalogue_deps.outcome }} lint=${{ steps.lint.outcome }} client=${{ steps.client.outcome }} team=${{ steps.team.outcome }} badges=${{ steps.badges.outcome }} catalogue=${{ steps.catalogue.outcome }} build=${{ steps.build.outcome }} browser=${{ steps.browser.outcome }} sweep=${{ steps.sweep.outcome }}"

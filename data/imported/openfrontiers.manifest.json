@@ -1,0 +1,154 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 55068,
+      "compressedSha256": "bca8a2d10262e23339bb00cf79c85fc8d0bca10c62655c4bf6ec0bfd74b43cb1",
+      "count": 1000,
+      "file": "openfrontiers.part-00001.jsonl.gz",
+      "payloadSha256": "a1b375318840f8c4fc54baf488490409e4b6e21c9ceccb1811b2fdda85a63676"
+    },
+    {
+      "compressedBytes": 51505,
+      "compressedSha256": "b8f34868da887f90f49f3db24423391e4e8f251416711789d687059b937d30b8",
+      "count": 1000,
+      "file": "openfrontiers.part-00002.jsonl.gz",
+      "payloadSha256": "4fe921293c9d88e69152be4b379738606a48d53751804e0e4791c19c24d11c6f"
+    },
+    {
+      "compressedBytes": 51003,
+      "compressedSha256": "961a6f69d1f7e92364ca323be3a455c299b98f330eed90ece890c290cd9b1a2f",
+      "count": 1000,
+      "file": "openfrontiers.part-00003.jsonl.gz",
+      "payloadSha256": "1a0baa08f969bf0b7f7c6f66cd726fdc4b6149399a22b4db975548cd32026294"
+    },
+    {
+      "compressedBytes": 64152,
+      "compressedSha256": "4d52996f6c9258391023943e03fc7462f3a9a88416ce3c18239d49ad88773677",
+      "count": 1000,
+      "file": "openfrontiers.part-00004.jsonl.gz",
+      "payloadSha256": "1a7c7fac75fc7632bc9e0be84c8f4bf1d54d897eeb5c1f8a0272537fcf83c4d2"
+    },
+    {
+      "compressedBytes": 47949,
+      "compressedSha256": "2a4c305ef5a46b1cf54c6e7600a28c59b28d63b736fa798721d8fb343c3e8afb",
+      "count": 1000,
+      "file": "openfrontiers.part-00005.jsonl.gz",
+      "payloadSha256": "935d765632f43b09426348c430fbfa4cb4311515f3cc50b65bbae2b71cb67b83"
+    },
+    {
+      "compressedBytes": 49038,
+      "compressedSha256": "414178aee6855fdf97179783c2ce066fef9c959019a8c5d56102a7515da1c245",
+      "count": 1000,
+      "file": "openfrontiers.part-00006.jsonl.gz",
+      "payloadSha256": "97f424cc2e3e7b3f58b5923e784e6ca13a4d370ce06cc26ccb44ec98038c158e"
+    },
+    {
+      "compressedBytes": 45146,
+      "compressedSha256": "abfb1d293c8543c38ea386a03368bf09c2e69e5cdc1c4f4b389a288fb04afa21",
+      "count": 1000,
+      "file": "openfrontiers.part-00007.jsonl.gz",
+      "payloadSha256": "f0d4f5db721f248e5dc79682fe16349105d9afd3b8e9ac1adf043cd577599bda"
+    },
+    {
+      "compressedBytes": 43692,
+      "compressedSha256": "9e968f60e21f075496dc50991f232317b6be991d894926912e21bc06aacd9764",
+      "count": 1000,
+      "file": "openfrontiers.part-00008.jsonl.gz",
+      "payloadSha256": "9c0272f8292a805208ff3ac8e0f5d25f03c300ab7a8f8dc5d2b6acf08706d0e6"
+    },
+    {
+      "compressedBytes": 52598,
+      "compressedSha256": "582e3a6d351a8409710e59e5959699c99d19933118207b2fb8c10f51f57b4720",
+      "count": 1000,
+      "file": "openfrontiers.part-00009.jsonl.gz",
+      "payloadSha256": "0eff490ef7ae4745a3e143321e5cb481bae2e19f9fcc896d40608101e91014b5"
+    },
+    {
+      "compressedBytes": 51042,
+      "compressedSha256": "1394288d7bcff710ac2226830a5c0e1f94e1ecfc4251c6294477b87695e6e8fb",
+      "count": 1000,
+      "file": "openfrontiers.part-00010.jsonl.gz",
+      "payloadSha256": "4b1045a778cde20c439428133626ed90b2e29415e7e52ae544587375d7776de2"
+    },
+    {
+      "compressedBytes": 44477,
+      "compressedSha256": "494a69f9dbba4bb7dc39c7631fee546f2a9ccb61d1107c0ab8eef5f5e431c4b8",
+      "count": 1000,
+      "file": "openfrontiers.part-00011.jsonl.gz",
+      "payloadSha256": "75063c11f0a46aee9086c7505d00f15f5db319678e29cee119451ee8ac14c188"
+    },
+    {
+      "compressedBytes": 43539,
+      "compressedSha256": "8459d668e9f2a0562c26dd8b940f130e04191a7bf74ef63bba54fe941a1aa75e",
+      "count": 1000,
+      "file": "openfrontiers.part-00012.jsonl.gz",
+      "payloadSha256": "d3689a73b972f21dd932daa07aeb5105c96d57e4aa0406ab48e9a06611213f01"
+    },
+    {
+      "compressedBytes": 9347,
+      "compressedSha256": "620d82906818ef292f8c4e69f34ac5b7ef5186d908a4d43bf92c5bb9916977c7",
+      "count": 151,
+      "file": "openfrontiers.part-00013.jsonl.gz",
+      "payloadSha256": "4ad22b45879d5457311e9f919c25b617b5e952d653f4cafd7726f51203a93976"
+    }
+  ],
+  "complete": true,
+  "countUnit": "catalogue entry",
+  "dataSha256": "2b6f78f1dfeeba632bf6cddca138b97a57eeda9a76965b41d99407e19a49c070",
+  "declaredTotal": 12151,
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "astronomy": 5,
+    "biology": 36,
+    "chemistry": 3,
+    "computer-science": 285,
+    "earth-science": 4,
+    "economics": 26,
+    "machine-learning": 70,
+    "mathematics": 11349,
+    "physics": 339,
+    "statistics": 34
+  },
+  "importedCount": 12151,
+  "licenses": [
+    "mixed-source terms"
+  ],
+  "limitations": [
+    "All API catalogue pages are imported, including solved, withdrawn and unassessed entries.",
+    "Source rights are mixed. Statements, teasers, submissions and discussion text are not redistributed.",
+    "The same mathematical question can occur in other imported catalogues; each provenance is retained rather than fuzzy-merged.",
+    "OpenFrontiers source statuses and prize metadata are imported claims, not independent verification."
+  ],
+  "pageCount": 122,
+  "payloadSha256": "b01f83a36c316c0f50ce8c8afb7a1132851227f5497d20b524c2fa323d6ebb3c",
+  "rawCount": 12151,
+  "recordTypes": {
+    "research-question": 12151
+  },
+  "researchStatuses": {
+    "archived": 1,
+    "open": 6162,
+    "partially-solved": 354,
+    "solved": 41,
+    "unknown": 5593
+  },
+  "rightsModes": {
+    "metadata-only": 12151
+  },
+  "source": "OpenFrontiers",
+  "sourceKey": "openfrontiers",
+  "sourceRevision": "sha256:70db89fc1a02b72595a577f6f9d6a34f4e85f4527a8d0d14cef47af52e768c91",
+  "sourceUrl": "https://openfrontiers.vercel.app/",
+  "unclassifiedDisciplines": {},
+  "uncompressedSha256": "b01f83a36c316c0f50ce8c8afb7a1132851227f5497d20b524c2fa323d6ebb3c",
+  "urls": [
+    "https://openfrontiers.vercel.app/",
+    "https://openfrontiers.vercel.app/api/v1/problems",
+    "https://openfrontiers.vercel.app/api/v1/fields"
+  ]
+}

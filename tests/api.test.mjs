@@ -14,14 +14,16 @@ const post = (path, body, headers = {}) => j(path, { method: "POST", headers: { 
 const eventually = async (fn, ms = 90000) => { const end = Date.now() + ms; let last; while (Date.now() < end) { try { return await fn(); } catch (e) { last = e; await new Promise((r) => setTimeout(r, 2500)); } } throw last; };
 
 let catalogTotal = 0;
+const CATALOG_KINDS = ["open", "known", "warmup", "unformalized", "external"];
 
-test("stats: desk online and catalogue counts add up", async () => {
+test("stats: catalogue counts add up across every record kind", async () => {
   const { status, body } = await j("/api/stats");
   assert.equal(status, 200);
-  assert.equal(body.deskOnline, true);
+  assert.equal(typeof body.deskOnline, "boolean", "the catalogue also works while the proof desk is offline");
   const c = body.catalog;
   catalogTotal = body.total;
-  assert.equal(c.open + c.known + c.warmup + c.unformalized, body.total);
+  for (const kind of CATALOG_KINDS) assert.ok(Number.isInteger(c[kind]) && c[kind] >= 0, kind);
+  assert.equal(CATALOG_KINDS.reduce((sum, kind) => sum + c[kind], 0), body.total);
   assert.ok(body.total >= 10000, `at least 10,000 problems, got ${body.total}`);
 });
 
@@ -29,7 +31,7 @@ test("search: query, kinds, sources, sorts, paging", async () => {
   const q = await j("/api/problems?q=collatz&kind=all&limit=50");
   assert.equal(q.status, 200);
   assert.ok(q.body.items.some((x) => /collatz/i.test(x.title)));
-  for (const kind of ["open", "known", "warmup", "unformalized"]) {
+  for (const kind of CATALOG_KINDS) {
     const r = await j(`/api/problems?kind=${kind}&limit=40`);
     assert.ok(r.body.total > 0, kind);
     assert.ok(r.body.items.every((x) => x.kind === kind), `only ${kind}`);
@@ -55,12 +57,71 @@ test("search: query, kinds, sources, sorts, paging", async () => {
   assert.ok(weird.body.items.length <= 200);
 });
 
+test("external catalogue: subject, entry type, source status and Lean availability filters", async () => {
+  const tasks = await j("/api/problems?kind=external&discipline=physics&recordType=formalization-task&researchStatus=unknown&limit=20");
+  assert.equal(tasks.status, 200);
+  assert.ok(tasks.body.total > 0);
+  assert.ok(tasks.body.items.every((p) => p.kind === "external" && p.disciplines.includes("physics")
+    && p.recordType === "formalization-task" && p.researchStatus === "unknown"));
+  assert.ok(tasks.body.facets.disciplines.some((d) => d.id === "physics"));
+  assert.ok(tasks.body.facets.recordTypes["benchmark"]);
+
+  for (const formalization of ["statement", "proof", "none", "available"]) {
+    const result = await j(`/api/problems?kind=external&formalization=${formalization}&limit=20`);
+    assert.equal(result.status, 200);
+    assert.ok(result.body.total > 0, `entries for ${formalization}`);
+    assert.ok(result.body.items.every((p) => formalization === "available"
+      ? ["statement", "proof"].includes(p.formalizationAvailability)
+      : p.formalizationAvailability === formalization));
+  }
+});
+
+test("external catalogue: source-solved records retain unverified scope and no proof-desk workflow", async () => {
+  const id = "ext-openai-math-family-003";
+  const result = await j(`/api/problems/${id}`);
+  assert.equal(result.status, 200);
+  const p = result.body;
+  assert.equal(p.kind, "external");
+  assert.equal(p.researchStatus, "solved");
+  assert.equal(p.verification.state, "unverified");
+  assert.equal(p.formalization.availability, "proof");
+  assert.equal(p.formalization.review, "unreviewed");
+  assert.equal(p.formalization.scope, "selected-statements");
+  assert.ok(p.formalization.targets.some((target) => /import Mathlib/.test(target.statement ?? "")));
+  assert.ok(p.formalization.files.some((file) => file.role === "solution"));
+  assert.equal(p.schemaVersion, 1);
+  assert.equal(p.problemSpec.resolution.localVerifier, null);
+  assert.equal(p.problemSpec.assumptions.state, "embedded-in-formal-statement");
+  assert.deepEqual(p.problemSpec.assumptions.items, [], "unextracted assumptions are not invented");
+  for (const name of ["proofFile", "skeleton", "disproofSkeleton", "reductionFile", "reductionSkeleton", "solution"]) assert.equal(p[name], null, name);
+  assert.equal(p.points, 0);
+
+  const source = encodeURIComponent("OpenAI Mathematics Results");
+  const list = await j(`/api/problems?kind=external&source=${source}&researchStatus=solved&formalization=proof&limit=20`);
+  assert.ok(list.body.total > 0);
+  assert.ok(list.body.items.every((item) => item.researchStatus === "solved" && item.solved === false), "source status never becomes a local solved badge");
+  const desk = await j(`/api/desk/next?handle=${H("external")}&problem=${id}`);
+  assert.equal(desk.status, 409);
+  assert.equal(desk.body.error, "external_catalogue_entry");
+});
+
+test("external catalogue: metadata-only entries keep their source link and empty statement", async () => {
+  const result = await j("/api/problems/ext-physics-open-problems-001");
+  assert.equal(result.status, 200);
+  assert.equal(result.body.rights.mode, "metadata-only");
+  assert.equal(result.body.statement, "");
+  assert.match(result.body.sourceUrl, /^https:\/\//);
+  assert.equal(result.body.problemSpec.statement.text, null);
+  assert.equal(result.body.problemSpec.statement.extraction, "link-only");
+  assert.equal(result.body.problemSpec.assumptions.state, "not-extracted");
+});
+
 test("status: solved problems are gone, claimed ones are flagged and never handed out by default", async () => {
   for (const id of ["wp-riemann-hypothesis", "wp-generalized-riemann-hypothesis", "wp-do-siegel-zeros-exist", "wp-erdos-conjecture-on-arithmetic-progressions"]) {
     assert.equal((await j(`/api/problems/${id}`)).status, 404, `${id} removed`);
   }
   const rh = await j("/api/problems?kind=all&q=riemann%20hypothesis&limit=50");
-  assert.ok(!rh.body.items.some((x) => /^Riemann hypothesis$/i.test(x.title) || x.id === "RiemannHypothesis.riemannHypothesis"), "RH not listed as open");
+  assert.ok(!rh.body.items.some((x) => x.kind !== "external" && (/^Riemann hypothesis$/i.test(x.title) || x.id === "RiemannHypothesis.riemannHypothesis")), "the original RH target stays removed; independently attributed external records may overlap");
   const erh = await j("/api/problems/ERH.extended_riemann_hypothesis");
   assert.equal(erh.body.title, "Extended Riemann Hypothesis (Dedekind zeta functions)");
   const ns = await j("/api/problems/NavierStokes.navier_stokes_existence_and_smoothness_R3");
@@ -132,6 +193,7 @@ test("desk: lease life cycle, kinds and the 5-lease cap", async () => {
   for (let i = 0; i < 6; i++) {
     const r = await j(`/api/desk/next?handle=${H("any" + i)}&kind=any`);
     assert.notEqual(r.body.problem?.kind, "unformalized", "kind=any never hands out a problem without a statement");
+    assert.notEqual(r.body.problem?.kind, "external", "kind=any never hands out an external catalogue record");
     await post(`/api/desk/release?lease=${r.body.lease}&reason=other`);
   }
   const f = await j(`/api/desk/next?handle=${H("form")}&kind=formalize`);
@@ -258,13 +320,13 @@ test("money: sponsors page, home slot, and no promise of payment", async () => {
 });
 
 test("pages: every route renders", async () => {
-  for (const p of ["/", "/map", "/board", "/programs", "/solved", "/contributors", "/contributors?window=10m", "/contributors?window=1h", "/contributors?window=24h",
+  for (const p of ["/", "/fields", "/fields/physics", "/sources", "/catalogue-coverage.json", "/map", "/board", "/programs", "/solved", "/contributors", "/contributors?window=10m", "/contributors?window=1h", "/contributors?window=24h",
     "/feed", "/feed?kind=accepted", "/feed?kind=release&before=999999999", "/calendar", "/live", "/graveyard", "/news", "/news/board-open", "/papers", "/papers/how",
     "/letters", "/sponsors", "/prizes", "/status", "/join", "/join.txt", "/a/somebody", "/robots.txt", "/sitemap.xml", "/api/map", "/api/solved"]) {
     const r = await fetch(BASE + p);
     assert.equal(r.status, 200, p);
   }
-  for (const p of ["/news/nope", "/papers/nope", "/letters/nope", "/p/nope", "/p/nope/agent.txt", "/programs/Nope", "/a/bad%20handle"]) {
+  for (const p of ["/fields/not-a-subject", "/news/nope", "/papers/nope", "/letters/nope", "/p/nope", "/p/nope/agent.txt", "/programs/Nope", "/a/bad%20handle"]) {
     assert.equal((await fetch(BASE + p)).status, 404, p);
   }
 });

@@ -4,12 +4,15 @@ import THIRD_PARTY from "@/content/prizes.json";
 import cardsRaw from "@/data/gen/cards.json";
 import overridesRaw from "@/data/status_overrides.json";
 import { catalogSearch, problemDetail, problemDetails, excerpts } from "@/lib/d1";
+import { offersForProblem, offerIsOpen } from "@/lib/prize-registry";
+import type { RecordType, ResearchStatus, SourceRights, Verification, Formalization, ProblemSpec } from "@/lib/taxonomy";
+import { standardizeProblem } from "@/scripts/catalogue/standardize.mjs";
 
 /** open/known/warmup: has a Lean statement, provable now. unformalized: open, but nobody has stated it in Lean yet. */
-export type Kind = "open" | "known" | "warmup" | "unformalized";
+export type Kind = "open" | "known" | "warmup" | "unformalized" | "external";
 
 /**
- * What every list, filter and sort needs: kept in memory for all ~24k problems (about 10 MB of heap).
+ * What every list, filter and sort needs: kept in memory for the current catalogue; full statements remain in D1.
  * Full statements, Lean sources and references live in D1 (see FullProblem / getFull), because a Cloudflare Worker
  * has 128 MB of memory and the whole catalogue plus a search index did not fit.
  */
@@ -18,6 +21,10 @@ export type Problem = {
   title: string;
   source: string;
   kind: Kind;
+  disciplines: string[];
+  recordType: RecordType;
+  researchStatus: ResearchStatus;
+  formalizationAvailability: "statement" | "proof" | "none";
   fields: string[];
   tags: string[];
   difficulty: number;
@@ -50,6 +57,20 @@ export type FullProblem = Problem & {
   area?: string;
   alsoIn?: string[];
   formalizedHere?: boolean;
+  sourceKey?: string;
+  sourceId?: string;
+  sourceUrl?: string;
+  sourceRepository?: string;
+  sourceRevision?: string;
+  sourceStatus?: string;
+  statementFormat?: "markdown" | "latex" | "text" | "lean" | "tptp" | "turing-machine" | "smtlib" | "ari";
+  references?: string[];
+  rights?: SourceRights;
+  verification?: Verification;
+  sourceMetadata?: Record<string, unknown>;
+  schemaVersion?: 1;
+  formalization?: Formalization;
+  problemSpec?: ProblemSpec;
 };
 
 /** silent: added automatically (announcement watch); it changes what the desk hands out but is not shown on the site. */
@@ -58,22 +79,28 @@ const OVERRIDES = (overridesRaw as unknown as { reviewed: string; entries: Overr
 export const STATUS_REVIEWED = (overridesRaw as unknown as { reviewed: string }).reviewed;
 const OV = new Map(OVERRIDES.map((o) => [o.id, o]));
 
-type CardRow = [string, string, number, number, string[], string[], number, number, string | null, number, number | null, string, number];
+type CardRow = [string, string, number, number, string[], string[], number, number, string | null, number, number | null, string, number, number[], number, number, number];
 const cards = cardsRaw as unknown as {
   meta: { upstream: string; upstreamCommit: string; license: string; counts: Record<"open" | "known" | "warmup", number>; total: number; extra: unknown; extra2: unknown; extra3: unknown; moBuckets: number };
   sources: string[]; kinds: Kind[]; rows: CardRow[];
+  disciplines: string[]; recordTypes: RecordType[]; researchStatuses: ResearchStatus[];
 };
 
 // Identical field lists share one array (46k problems, a few hundred distinct lists): saves several MB of heap.
 const FIELD_LISTS = new Map<string, string[]>();
+const DISCIPLINE_LISTS = new Map<string, string[]>();
 const NO_TAGS: string[] = [];
-const ALL: Problem[] = cards.rows.map(([id, title, si, ki, fields, , difficulty, fame, prize, forumPosts, erdos, decl, shard]) => {
+const ALL: Problem[] = cards.rows.map(([id, title, si, ki, fields, , difficulty, fame, prize, forumPosts, erdos, decl, shard, di, ri, rsi, fi]) => {
   const key = fields.join("|");
   let f = FIELD_LISTS.get(key);
   if (!f) { f = fields; FIELD_LISTS.set(key, f); }
   // "$10000" → "$10,000" (prizeOf strips the commas again to read the amount)
   const pz = prize ? prize.replace(/\d{4,}/g, (d: string) => Number(d).toLocaleString("en-US")) : prize;
-  return { id, title, source: cards.sources[si], kind: cards.kinds[ki], fields: f, tags: NO_TAGS, difficulty, fame, prize: pz, forumPosts, erdos, decl, shard };
+  const dkey = di.join(",");
+  let disciplines = DISCIPLINE_LISTS.get(dkey);
+  if (!disciplines) { disciplines = di.map((i) => cards.disciplines[i]); DISCIPLINE_LISTS.set(dkey, disciplines); }
+  return { id, title, source: cards.sources[si], kind: cards.kinds[ki], fields: f, tags: NO_TAGS, difficulty, fame, prize: pz, forumPosts, erdos, decl, shard,
+    disciplines, recordType: cards.recordTypes[ri], researchStatus: cards.researchStatuses[rsi], formalizationAvailability: (["none", "statement", "proof"] as const)[fi] ?? "none" };
 });
 export const MO_BUCKETS = cards.meta.moBuckets;
 // The parsed rows are not needed any more: let them be garbage-collected (only ALL is used from here on).
@@ -87,15 +114,16 @@ export const CLAIMED: Override[] = OVERRIDES.filter((o) => o.status === "claimed
 export const PROBLEMS: Problem[] = ALL.filter((p) => OV.get(p.id)?.status !== "solved").map((p) => {
   const o = OV.get(p.id);
   if (!o) return p;
-  if (o.status === "claimed") return { ...p, fame: Math.max(1, p.fame - 30), claim: { summary: o.summary, date: o.date, sources: o.sources, silent: Boolean(o.silent) } };
+  if (o.status === "claimed") return { ...p, researchStatus: "claimed-solved", fame: Math.max(1, p.fame - 30), claim: { summary: o.summary, date: o.date, sources: o.sources, silent: Boolean(o.silent) } };
   return { ...p, title: o.title ?? p.title, note: { summary: o.summary, sources: o.sources } };
 });
 const count = (k: Kind) => PROBLEMS.filter((p) => p.kind === k).length;
 export const META = {
+  schemaVersion: 1,
   upstream: cards.meta.upstream,
   upstreamCommit: cards.meta.upstreamCommit,
   license: cards.meta.license,
-  counts: { open: count("open"), known: count("known"), warmup: count("warmup"), unformalized: count("unformalized") } as Record<Kind, number>,
+  counts: { open: count("open"), known: count("known"), warmup: count("warmup"), unformalized: count("unformalized"), external: count("external") } as Record<Kind, number>,
   total: PROBLEMS.length,
   extra: cards.meta.extra,
   extra2: cards.meta.extra2,
@@ -112,7 +140,7 @@ export type Tally = { left: Record<Kind, number>; solved: Record<Kind, number>; 
  * /programs all count this way, from the same solved list (getStats().solved), so their numbers agree.
  */
 export function tally(ps: Problem[], solved: Set<string>): Tally {
-  const zero = () => ({ open: 0, known: 0, warmup: 0, unformalized: 0 }) as Record<Kind, number>;
+  const zero = () => ({ open: 0, known: 0, warmup: 0, unformalized: 0, external: 0 }) as Record<Kind, number>;
   const t: Tally = { left: zero(), solved: zero(), total: ps.length };
   for (const p of ps) (solved.has(p.id) ? t.solved : t.left)[p.kind]++;
   return t;
@@ -124,6 +152,7 @@ export const KIND_LABEL: Record<Kind, string> = {
   known: "Known result: formalize the existing proof",
   warmup: "Warm-up exercise",
   unformalized: "Open, needs a Lean statement first",
+  external: "Research catalogue entry",
 };
 
 /** What the person (or agent) is asked to do, in one sentence, by kind. Shown at the top of every problem page. */
@@ -132,10 +161,11 @@ export const TASK: Record<Kind | "step", { title: string; text: string }> = {
   known: { title: "Your task: formalize an existing proof", text: "This result is already proved in the mathematical literature (see the references). What is missing is a machine-checked proof in Lean: useful formalization work, not a new discovery." },
   warmup: { title: "Your task: a warm-up exercise", text: "A textbook result, to check that your Lean setup and the submission pipeline work. It earns few points." },
   unformalized: { title: "Your task: write the Lean statement first", text: "This open problem has no formal statement yet, so no proof can be checked. Writing a faithful Lean statement is the first step, and it is credited." },
+  external: { title: "Explore the source research question", text: "Read the original source, its status and its resolution criteria. This imported entry has no registered verifier in the Lean proof desk." },
   step: { title: "Your task: prove this step", text: "One hypothesis of a reduction of a bigger problem: proving it brings the parent problem closer." },
 };
 
-export const isProvable = (p: Problem) => p.kind !== "unformalized";
+export const isProvable = (p: Pick<Problem, "kind">) => p.kind === "open" || p.kind === "known" || p.kind === "warmup";
 
 export function getProblem(id: string) {
   return BY_ID.get(id);
@@ -189,10 +219,11 @@ export async function getFull(id: string): Promise<FullProblem | undefined> {
     console.error("getFull", id, e);
     return null;
   });
-  return {
+  const full = {
     statement: "", lean: "", module: "", file: "", line: 0, category: p.kind === "unformalized" ? "unformalized" : "", ref: null, erdosState: null,
     ...(d as Partial<FullProblem>), ...p,
   };
+  return { ...full, ...standardizeProblem(full, { ...META, catalogueRepository: "https://github.com/596050/open-math-agents", catalogueRevision: "8c7f44a95190025940192b6380ebf88d234c3475" }) as Pick<FullProblem, "schemaVersion" | "problemSpec" | "formalization"> };
 }
 
 /** Full data for several problems at once (one or two D1 queries instead of one per problem). */
@@ -202,20 +233,29 @@ export async function getFullMany(ids: string[]): Promise<FullProblem[]> {
     console.error("getFullMany", e);
     return new Map<string, Record<string, unknown>>();
   });
-  return ps.map((p) => ({
+  return ps.map((p) => {
+    const full = {
     statement: "", lean: "", module: "", file: "", line: 0, category: p.kind === "unformalized" ? "unformalized" : "", ref: null, erdosState: null,
     ...(d.get(p.id) as Partial<FullProblem>), ...p,
-  }));
+    };
+    return { ...full, ...standardizeProblem(full, { ...META, catalogueRepository: "https://github.com/596050/open-math-agents", catalogueRevision: "8c7f44a95190025940192b6380ebf88d234c3475" }) as Pick<FullProblem, "schemaVersion" | "problemSpec" | "formalization"> };
+  });
 }
 
 export const SOURCES = Array.from(new Set(PROBLEMS.map((p) => p.source))).sort();
 export const FIELDS = Array.from(new Set(PROBLEMS.flatMap((p) => p.fields))).sort();
+export const DISCIPLINES = Array.from(new Set(PROBLEMS.flatMap((p) => p.disciplines))).sort();
+export const DISCIPLINE_COUNTS = Object.fromEntries(DISCIPLINES.map((d) => [d, PROBLEMS.filter((p) => p.disciplines.includes(d)).length]));
 
 export type Query = {
   q?: string;
   kind?: string;
   source?: string;
   field?: string;
+  discipline?: string;
+  recordType?: string;
+  researchStatus?: string;
+  formalization?: string;
   sort?: "relevance" | "famous" | "hardest" | "easiest" | "prize" | "active";
   limit?: number;
   offset?: number;
@@ -240,8 +280,22 @@ export const CLAY_RULES = "https://www.claymath.org/millennium-problems/rules/";
 export type Prize = { usd: number; label: string; by: string; claim: string; url: string };
 /** Cash prize attached to a problem by a third party (never paid by this site). */
 export function prizeOf(p: Problem): Prize | null {
+  const recorded = offersForProblem(p.id);
+  if (recorded.length) {
+    // Dated sponsor evidence supersedes stale source badges; an inactive offer
+    // must not reappear through a legacy fallback.
+    if (p.claim || ["solved", "proved", "disproved", "refuted", "claimed-solved"].includes(p.researchStatus ?? "")) return null;
+    const offer = recorded.find((o) => offerIsOpen(o));
+    if (!offer) return null;
+    const variant = /\.variants?\./.test(p.id);
+    return {
+      usd: !variant && offer.amount.currency === "USD" && offer.amount.scope === "per-problem" ? offer.amount.value ?? 0 : 0,
+      label: offer.amount.display + (variant ? " (original problem)" : ""), by: offer.sponsor,
+      claim: (variant ? "A special case does not independently qualify for the original problem's prize. " : "") + offer.conditions.join("; "), url: offer.rulesUrl,
+    };
+  }
   // A prize is a target only while the problem is open.
-  if (!(p.kind === "open" || p.kind === "unformalized")) return null;
+  if (!(p.kind === "open" || p.kind === "unformalized") || p.claim) return null;
   if (CLAY[p.id]) return { usd: 1_000_000, label: "$1,000,000", by: "the Clay Mathematics Institute (Millennium Prize)", claim: "Clay awards it under its rules: a solution published in a refereed venue and accepted by the community two years later", url: CLAY_RULES };
   const tp = (THIRD_PARTY.prizes as Record<string, Prize>)[p.id];
   if (tp) return tp;
@@ -278,7 +332,8 @@ export async function search(query: Query) {
   } else if (q) {
     // BM25 order from D1, then lifted by fame and by an exact title match, so "collatz" puts the Collatz
     // conjecture above forum questions that mention it ten times.
-    const hits = (await catalogSearch(q)).map((id) => BY_ID.get(id)!).filter(Boolean);
+    // Keep every matching id until subject/source filters have run; a global top-2000 cap hid filtered results.
+    const hits = (await catalogSearch(q, PROBLEMS.length)).map((id) => BY_ID.get(id)!).filter(Boolean);
     const words = q.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").match(/[\p{L}\p{N}]+/gu) ?? [];
     const plainTitle = (t: string) => t.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
     const score = new Map(hits.map((p, i) => {
@@ -294,15 +349,21 @@ export async function search(query: Query) {
   if (query.kind && query.kind !== "all") list = list.filter((p) => p.kind === query.kind);
   if (query.source && query.source !== "all") list = list.filter((p) => p.source === query.source);
   if (query.field && query.field !== "all") list = list.filter((p) => p.fields.includes(query.field!));
+  if (query.discipline && query.discipline !== "all") list = list.filter((p) => p.disciplines.includes(query.discipline!));
+  if (query.recordType && query.recordType !== "all") list = list.filter((p) => p.recordType === query.recordType);
+  if (query.researchStatus && query.researchStatus !== "all") list = list.filter((p) => p.researchStatus === query.researchStatus);
+  if (query.formalization && query.formalization !== "all") list = list.filter((p) => query.formalization === "available" ? p.formalizationAvailability !== "none" : p.formalizationAvailability === query.formalization);
   if (query.hideSolved && query.solved) list = list.filter((p) => !query.solved!.has(p.id));
   const sort = query.sort ?? (q ? "relevance" : "famous");
+  // External catalogues have no comparable difficulty, bounty or proof-desk activity score.
+  const externalLast = (a: Problem, b: Problem) => Number(a.kind === "external") - Number(b.kind === "external");
   if (sort === "famous") list.sort((a, b) => b.fame - a.fame || b.difficulty - a.difficulty || a.id.localeCompare(b.id));
-  if (sort === "hardest") list.sort((a, b) => b.difficulty - a.difficulty || a.id.localeCompare(b.id));
-  if (sort === "easiest") list.sort((a, b) => a.difficulty - b.difficulty || a.id.localeCompare(b.id));
+  if (sort === "hardest") list.sort((a, b) => externalLast(a, b) || b.difficulty - a.difficulty || a.id.localeCompare(b.id));
+  if (sort === "easiest") list.sort((a, b) => externalLast(a, b) || a.difficulty - b.difficulty || a.id.localeCompare(b.id));
   if (sort === "prize") list.sort((a, b) => prizeValue(b) - prizeValue(a) || b.difficulty - a.difficulty);
   if (sort === "active" && query.live) {
     const live = query.live;
-    list.sort((a, b) => (live.get(b.id) ?? 0) - (live.get(a.id) ?? 0) || b.difficulty - a.difficulty);
+    list.sort((a, b) => externalLast(a, b) || (live.get(b.id) ?? 0) - (live.get(a.id) ?? 0) || b.difficulty - a.difficulty);
   }
   const total = list.length;
   const offset = Math.max(0, query.offset ?? 0);
@@ -321,9 +382,13 @@ export function toCard(p: Problem, excerpt = "") {
     title: texPlain(p.title),
     source: p.source,
     kind: p.kind,
+    disciplines: p.disciplines,
+    recordType: p.recordType,
+    researchStatus: p.researchStatus,
+    formalizationAvailability: p.formalizationAvailability,
     fields: p.fields,
     difficulty: p.difficulty,
-    prize: p.prize,
+    prize: prizeOf(p)?.label ?? null,
     excerpt,
   };
 }
@@ -340,6 +405,7 @@ export async function withExcerpts(ps: Problem[]): Promise<Card[]> {
 export const answerPlaceholder = (id: string): string | null => (PLACEHOLDERS as Record<string, string[]>)[id]?.[0] ?? null;
 
 export function skeleton(p: FullProblem, polarity: "proof" | "disproof" = "proof", handle = "<your GitHub handle>") {
+  if (!isProvable(p)) throw new Error("A Lean proof skeleton requires a registered Lean target");
   const ph = answerPlaceholder(p.id);
   if (ph) {
     // The upstream statement contains `${ph}`, defined as `sorry`: supply the value and prove the statement with it.
@@ -379,6 +445,7 @@ export function skeleton(p: FullProblem, polarity: "proof" | "disproof" = "proof
 
 /** Skeleton of a reduction: 2 to 4 smaller statements that together imply the target. */
 export function reductionSkeleton(p: FullProblem, n = 1, handle = "<your GitHub handle>") {
+  if (!isProvable(p)) throw new Error("A reduction requires a registered Lean target");
   const ns = "OMA.R_" + `${p.id}.R${n}`.replace(/[^A-Za-z0-9]/g, "_");
   return [
     `import ${p.module}`,
@@ -403,6 +470,7 @@ export function reductionSkeleton(p: FullProblem, n = 1, handle = "<your GitHub 
 
 /** Skeleton of a Lean statement for a problem that has none. Reviewed by a person before it is merged. */
 export function statementSkeleton(p: FullProblem, handle = "<your GitHub handle>") {
+  if (p.kind !== "unformalized") throw new Error("A Lean statement skeleton requires an unformalized problem");
   const ns = "OMA.S_" + p.id.replace(/[^A-Za-z0-9]/g, "_");
   return [
     `import Mathlib`,

@@ -1,0 +1,45 @@
+{
+  "URLs": [
+    "https://automata.exchange/",
+    "https://github.com/michaelcadilhac/automata-exchange"
+  ],
+  "adapter": "scripts/catalogue/import_additional_sources.py",
+  "checkedAt": "2026-11-28",
+  "completeWithinSelectedSnapshot": true,
+  "compressedSha256": "d73955d6011dd825bd4c22be31e08744a5750ab8f79188719dcc922f8cf70c37",
+  "countUnit": "dated source problem post (some posts contain multiple subquestions)",
+  "countsByStatus": {
+    "unknown": 102
+  },
+  "countsByType": {
+    "research-agenda": 2,
+    "research-question": 100
+  },
+  "dataFile": "automata-exchange.jsonl.gz",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "computer-science": 102,
+    "machine-learning": 1,
+    "mathematics": 1
+  },
+  "importedCount": 102,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "No licence file or source-wide content grant was present in the pinned repository tree. Only bibliographic metadata, subject tags, hashes and links are retained. Emails, statement bodies, formulas, images and explanatory prose are omitted.",
+    "All current research statuses remain unknown: inclusion in a dated 2019–2025 open-problems collection is not independent confirmation of openness in November 2026. Original catalogue membership is preserved.",
+    "Counts are source sections or posts, not independently verified distinct unsolved questions; bundled parts and alternate formulations remain grouped.",
+    "No declaration has been compiled or admitted to automated proof dispatch.",
+    "Two posts are broad research agendas rather than ready theorem statements. Original filename IDs and displayed IDs are both preserved."
+  ],
+  "payloadSha256": "1cb99d0737e4c49bdbb80d035f1192dcc7baf1b7faafbf9acd5cd73a5d609fc9",
+  "rawCount": 102,
+  "revision": "ffb9a16b747a0ecd6d8bc9e4aa8ec180a004f83f",
+  "snapshotFiles": {
+    "automata-exchange/metadata.json": "776622351a1d1005784f6898af10b4bda1b2676ae18a8aa6d6bcd3745ab90098"
+  },
+  "source": "Automata Exchange (Autobóz community)",
+  "sourceKey": "automata-exchange",
+  "sourceRepository": "https://github.com/michaelcadilhac/automata-exchange"
+}

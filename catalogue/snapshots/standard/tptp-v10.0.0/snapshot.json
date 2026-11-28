@@ -1,0 +1,48 @@
+{
+  "sourceKey": "tptp",
+  "revision": "TPTP-v10.0.0",
+  "checkedAt": "2026-11-28",
+  "domainsExamined": [
+    "COL",
+    "GRA",
+    "GRP",
+    "LAT",
+    "COM",
+    "SCT"
+  ],
+  "selection": "All records with a literal % Status : Open in the six examined domains. This is a targeted subset, not the complete TPTP library.",
+  "selectedCount": 15,
+  "sourceUrls": [
+    "https://tptp.tptp.org/",
+    "https://tptp-manual.tptp.org/",
+    "https://seetptp.tptp.org/file/TPTPWorld/TPTP/Documents/ReadMe"
+  ],
+  "corrections": {
+    "GRA057^1": {
+      "researchStatus": "solved",
+      "recordType": "formalization-task",
+      "evidenceUrl": "https://github.com/milostatarevic/ramsey-numbers",
+      "note": "The original construction author reports R(6,11) >= 262, which settles the abstract inequality R(6,11) > 256. TPTP still labels this Open; the published construction and its translation to this formulation were not rechecked here."
+    },
+    "GRA057^2": {
+      "researchStatus": "solved",
+      "recordType": "formalization-task",
+      "evidenceUrl": "https://github.com/milostatarevic/ramsey-numbers",
+      "note": "The original construction author reports R(6,11) >= 262, which settles the abstract inequality R(6,11) > 256. TPTP still labels this Open; the published construction and its translation to this formulation were not rechecked here."
+    },
+    "GRA063^1": {
+      "researchStatus": "refuted",
+      "recordType": "formalization-task",
+      "evidenceUrl": "https://www.cs.rit.edu/~spr/ElJC/sur.pdf",
+      "evidenceLocation": "Revision 18 (2026-04-24), Table Ib, page 7",
+      "note": "The maintained survey reports R(4,13) <= 256, refuting the abstract claim R(4,13) > 256. This is an attributed literature result; the upper-bound proof and equivalence to this TPTP formulation were not rechecked."
+    },
+    "GRA069^1": {
+      "researchStatus": "solved",
+      "recordType": "formalization-task",
+      "evidenceUrl": "https://www.cs.rit.edu/~spr/ElJC/sur.pdf",
+      "evidenceLocation": "Revision 18 (2026-04-24), Table Ia, page 6",
+      "note": "The maintained survey reports R(5,14) >= 267, settling R(5,14) > 256. This is an attributed literature result; the construction and equivalence to this TPTP formulation were not rechecked."
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "revision": "retrieved-2026-11-28",
+  "checkedAt": "2026-11-28",
+  "sourceUrl": "https://a3nm.net/work/research/questions/",
+  "license": "unspecified",
+  "rightsMode": "metadata-only",
+  "selection": "Eight precise questions in the active section, excluding solved/potentially-solved and retired sections.",
+  "records": [
+    {
+      "sourceId": "boolean-dimension-of-planar-posets",
+      "title": "Boolean dimension of planar posets",
+      "field": "Order theory",
+      "category": "Posets",
+      "sourceUrl": "https://a3nm.net/work/research/questions/#boolean-dimension-of-planar-posets",
+      "sourceStatus": "listed in active questions section",
+      "references": [],
+      "sourceSectionSha256": "e114392bca525f87b7ab2b065eddf54503315ac2affed1e55619e047f79bfb91"
+    },
+    {
+      "sourceId": "3-coloring-graphs-of-diameter-2",
+      "title": "3-coloring graphs of diameter 2",
+      "field": "Graph algorithms",
+      "category": "Graphs",
+      "sourceUrl": "https://a3nm.net/work/research/questions/#3-coloring-graphs-of-diameter-2",
+      "sourceStatus": "listed in active questions section",
+      "references": [],
+      "sourceSectionSha256": "687b2b7f3dd762b2dd312a0ede87696ddd31ecbb42d4c7d2586d6a015c1eef07"
+    },
+    {
+      "sourceId": "complexity-of-the-exact-bipartite-matching-problem",
+      "title": "Complexity of the exact bipartite matching problem",
+      "field": "Graph algorithms",
+      "category": "Graphs",
+      "sourceUrl": "https://a3nm.net/work/research/questions/#complexity-of-the-exact-bipartite-matching-problem",
+      "sourceStatus": "listed in active questions section",
+      "references": [],
+      "sourceSectionSha256": "8aac297e6962d7ba2f8ddfd0bc68d09d9eb763fb7cbb21015120fad93766e6d1"
+    },
+    {
+      "sourceId": "decidability-of-conjunctive-query-containment-under-bag-semantics",
+      "title": "Decidability of conjunctive query containment under bag semantics",
+      "field": "Database theory",
+      "category": "Databases and logic",
+      "sourceUrl": "https://a3nm.net/work/research/questions/#decidability-of-conjunctive-query-containment-under-bag-semantics",
+      "sourceStatus": "listed in active questions section",
+      "references": [
+        "https://ceur-ws.org/Vol-1087/keynote2slides.pdf"
+      ],
+      "sourceSectionSha256": "71cf87f51c255887ca84bbacab7739455a1258482e7aea4f00589628672e0e8b"
+    },
+    {
+      "sourceId": "monotone-dualization",
+      "title": "Monotone dualization",
+      "field": "Boolean functions and circuits",
+      "category": "Boolean functions and circuits",
+      "sourceUrl": "https://a3nm.net/work/research/questions/#monotone-dualization",
+      "sourceStatus": "listed in active questions section",
+      "references": [],
+      "sourceSectionSha256": "251f3f2695e339259d60b09896f87dcc6ccce8513fff2bc19927c97ea5f05508"
+    },
+    {
+      "sourceId": "context-freeness-of-primitive-words",
+      "title": "Context-freeness of primitive words",
+      "field": "Automata and formal languages",
+      "category": "Formal languages",
+      "sourceUrl": "https://a3nm.net/work/research/questions/#context-freeness-of-primitive-words",
+      "sourceStatus": "listed in active questions section",
+      "references": [
+        "https://cs.stackexchange.com/q/170034"
+      ],
+      "sourceSectionSha256": "c7fc5d4a2f70dd42889c46cfa6c0c647228dcc5c8a05edfa42746848f63d6f3e"
+    },
+    {
+      "sourceId": "equivalence-of-unambiguous-context-free-grammars",
+      "title": "Equivalence of unambiguous context-free grammars",
+      "field": "Automata and formal languages",
+      "category": "Formal languages",
+      "sourceUrl": "https://a3nm.net/work/research/questions/#equivalence-of-unambiguous-context-free-grammars",
+      "sourceStatus": "listed in active questions section",
+      "references": [
+        "https://cstheory.stackexchange.com/questions/38598/is-equivalence-of-unambiguous-context-free-languages-decidable"
+      ],
+      "sourceSectionSha256": "83e2efff8d5dec6561935706744cbe85014bde139d62ecd250257967ff7d31a7"
+    },
+    {
+      "sourceId": "complexity-of-word-equation-satisfiability",
+      "title": "Complexity of word equation satisfiability",
+      "field": "Automata and formal languages",
+      "category": "Formal languages",
+      "sourceUrl": "https://a3nm.net/work/research/questions/#complexity-of-word-equation-satisfiability",
+      "sourceStatus": "listed in active questions section",
+      "references": [],
+      "sourceSectionSha256": "109a04dccbeff9eca928c1cca8fb05bfdfffeb6d10258cdc70bce94b20440e70"
+    }
+  ]
+}

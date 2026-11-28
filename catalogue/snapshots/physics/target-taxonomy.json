@@ -1,0 +1,39 @@
+{
+  "disciplines": {
+    "astronomy": "Astronomy & cosmology",
+    "biology": "Biology",
+    "chemistry": "Chemistry",
+    "computer-science": "Computer science",
+    "earth-science": "Earth & environmental science",
+    "economics": "Economics",
+    "engineering": "Engineering",
+    "machine-learning": "AI & machine learning",
+    "materials-science": "Materials science",
+    "mathematics": "Mathematics",
+    "medicine": "Medicine & health",
+    "philosophy": "Philosophy",
+    "physics": "Physics",
+    "social-science": "Social science",
+    "statistics": "Statistics"
+  },
+  "recordTypes": {
+    "benchmark": "Benchmark task",
+    "formalization-task": "Formalisation task",
+    "research-agenda": "Research agenda",
+    "research-proposal": "Research proposal",
+    "research-question": "Research question"
+  },
+  "researchStatuses": {
+    "archived": "Archived / withdrawn",
+    "candidate": "Candidate",
+    "claimed-solved": "Claimed solved",
+    "disproved": "Disproved",
+    "independent": "Independent of stated axioms",
+    "ongoing": "Ongoing",
+    "open": "Open",
+    "partially-solved": "Partial progress",
+    "proved": "Proved",
+    "solved": "Solved",
+    "unknown": "Not established"
+  }
+}

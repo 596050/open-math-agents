@@ -1,0 +1,76 @@
+{
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 6776,
+      "compressedSha256": "bd9125c489a716a78f4df612d7062e676aaf8ea02bc38def843fc7013213f1e4",
+      "count": 88,
+      "file": "dream.part-00001.jsonl.gz",
+      "payloadSha256": "76d5836abe8c0657d221c1eb889980bf6ceee5c7b737e0b25270b5089398daf7"
+    }
+  ],
+  "blockedUrls": [
+    "https://dreamchallenges.org/closed-challenges/page/2/"
+  ],
+  "complete": false,
+  "countUnit": "challenge catalogue entry",
+  "coverage": "partial",
+  "dataSha256": "da34cc946867c94a0f786c6b5bb71b82483dbfa181c833354a19ec7e59500e15",
+  "deterministicGzipMtime": 0,
+  "disciplines": {
+    "biology": 88,
+    "machine-learning": 88,
+    "medicine": 88
+  },
+  "importedCount": 88,
+  "licenses": [
+    "unspecified"
+  ],
+  "limitations": [
+    "DREAM challenges are benchmark competitions, not a catalogue of proven-unsolved conjectures.",
+    "Past challenge status means the competition is archived; it does not mean the scientific problem was solved.",
+    "Challenge-specific data access and reuse terms remain with the organizer; no data, statements or submissions are bundled.",
+    "The complete DREAM-tagged Sage registry is included when available. The separate DREAM website archive remains partial: its next archive page and WordPress API returned HTTP 403.",
+    "Registry rows and DREAM website appearances retain separate provenance and can describe the same challenge; this count is catalogue entries, not unique challenges. Upstream statuses can differ and are preserved."
+  ],
+  "payloadSha256": "76d5836abe8c0657d221c1eb889980bf6ceee5c7b737e0b25270b5089398daf7",
+  "rawCount": 88,
+  "recordTypes": {
+    "benchmark": 88
+  },
+  "researchStatuses": {
+    "archived": 78,
+    "candidate": 3,
+    "ongoing": 7
+  },
+  "rightsModes": {
+    "metadata-only": 88
+  },
+  "source": "DREAM Challenges",
+  "sourceKey": "dream",
+  "sourceRevision": "sha256:959a2e6cbdd1787a6111ac31babd8b28310a5172da69c1eabdf8920a5be665ac",
+  "sourceUrl": "https://dreamchallenges.org/",
+  "subcatalogues": [
+    {
+      "complete": true,
+      "importedCount": 75,
+      "source": "Sage OpenChallenges DREAM-tagged registry"
+    },
+    {
+      "complete": false,
+      "importedCount": 13,
+      "source": "DREAM website"
+    }
+  ],
+  "uncompressedSha256": "76d5836abe8c0657d221c1eb889980bf6ceee5c7b737e0b25270b5089398daf7",
+  "urls": [
+    "https://dreamchallenges.org/open-challenges/",
+    "https://dreamchallenges.org/closed-challenges/",
+    "https://challenges.synapse.org/OpenChallenges",
+    "https://www.synapse.org/Synapse:syn75465136"
+  ]
+}

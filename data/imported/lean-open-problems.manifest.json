@@ -1,0 +1,33 @@
+{
+  "URLs": [
+    "https://github.com/epoch-research/LeanOpenProblems"
+  ],
+  "countsBySourceStatus": {
+    "pinned-benchmark-membership": 4
+  },
+  "countsByStatus": {
+    "unknown": 4
+  },
+  "countsByType": {
+    "benchmark": 4
+  },
+  "deterministicGzipMtime": 0,
+  "importedCount": 4,
+  "licenses": [
+    "MIT AND Apache-2.0"
+  ],
+  "limitations": [
+    "Four dataset membership records describe 762 sample memberships. These are not counted as 762 new independent open problems.",
+    "Exact declaration-name matches establish related catalogue records, not semantic equivalence across different source pins or isolated-statement rewrites.",
+    "Historical category_at_pin labels, exclusions and IDs are retained. They do not override current primary research status.",
+    "The three personal-correspondence samples are not declared to originate in formal-conjectures; that dataset's FC pin is a proving-library dependency only."
+  ],
+  "payloadSha256": "5cedef8d380be59acf3fcda5185101645928f8507086652965d9429ef593ee7d",
+  "rawCount": 4,
+  "retrievedAt": "2026-11-28",
+  "revision": "6d71225ff2a3793a48d85b46c8c329d6046c473d",
+  "snapshotSha256": "af10a43431cf6a1721af0efa00985ff78cafae61b329d7b9bdf3a1ea7ce36fd5",
+  "source": "LeanOpenProblems benchmark memberships",
+  "sourceKey": "lean-open-problems",
+  "sourceRepository": "https://github.com/epoch-research/LeanOpenProblems"
+}

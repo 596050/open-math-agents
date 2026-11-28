@@ -1,0 +1,692 @@
+{
+  "checkedAt": "2026-11-28",
+  "countUnit": "numbered source section (some sections contain multiple subquestions)",
+  "expectedCount": 24,
+  "license": "unspecified",
+  "licenseDecision": "No source-wide content reuse licence identified. Only numbered titles, factual status and reward metadata, references and original catalogue qualifications are retained; source statements, formulas and proofs remain linked.",
+  "records": [
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://faculty.evansville.edu/ck6/integer/index.html",
+        "http://mathworld.wolfram.com/KolakoskiSequence.html\r\n",
+        "https://oeis.org/A000002"
+      ],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          200
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "1. The Oldenburger-Kolakoski Sequence: 122112122122112112212112122...",
+      "sourceId": "1",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "subproblemCount": 5,
+      "title": "The Oldenburger-Kolakoski Sequence"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://mathworld.wolfram.com/KimberlingSequence.html\r\n",
+        "http://members.chello.nl/k.ijntema/kimber.html\r\n"
+      ],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          300
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "2. A Sequence",
+      "sourceId": "2",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "A Sequence"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          100
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "3. Repetition-resistant Sequence",
+      "sourceId": "3",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Repetition-resistant Sequence"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          100
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "4. A Hard Count",
+      "sourceId": "4",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "A Hard Count"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          100
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "5. The MD Problem (M=Multiply, D=Divide)",
+      "sourceId": "5",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "The MD Problem (M=Multiply, D=Divide)"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://www.cantab.net/users/michael.behrend/problems/all_even/pages/solution.html"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "6. Are They All Even?",
+      "sourceId": "6",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Are They All Even?"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://oeis.org/A186158",
+        "http://the-goober.net/misc/MysteriousBSequence.pdf "
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          75
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "7. The Mysterious B Sequence",
+      "sourceId": "7",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "The Mysterious B Sequence"
+    },
+    {
+      "fields": [
+        "Geometry"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://oeis.org/A152149"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "8. Is This Number Irrational?",
+      "sourceId": "8",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Is This Number Irrational?"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://www.research.att.com/~njas/sequences/A000201",
+        "http://www.research.att.com/~njas/sequences/A001950",
+        "http://www.research.att.com/~njas/sequences/A004976",
+        "http://www.research.att.com/~njas/sequences/A141104"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          25
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "9. A Swappage Problem",
+      "sourceId": "9",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "A Swappage Problem"
+    },
+    {
+      "fields": [
+        "Geometry"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://faculty.evansville.edu/ck6/Gallery/Introduction.html",
+        "http://faculty.evansville.edu/ck6/GalleryTwo/Introduction2.html"
+      ],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50,
+          100
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "10. Curve Closest to Sphere",
+      "sourceId": "10",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Curve Closest to Sphere"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          75
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "11. Run-length Sequences",
+      "sourceId": "11",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Run-length Sequences"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://oeis.org/A129258",
+        "http://oeis.org/A129259"
+      ],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          25
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceClarificationRequired": "The linked recurrence contains an apparent malformed exclusion term in T(n+1,1); resolve the intended rule before encoding it.",
+      "sourceHeading": "12. Prime Separator Array",
+      "sourceId": "12",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Prime Separator Array"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://oeis.org/A131388",
+        "http://oeis.org/A131389"
+      ],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          100,
+          25,
+          20
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "13. All the Positive Integers and Also All the Integers?",
+      "sourceId": "13",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "subproblemCount": 4,
+      "title": "All the Positive Integers and Also All the Integers?"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://www.cantab.net/users/michael.behrend/problems/never3/solution.html"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          20
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "14. Never 3?",
+      "sourceId": "14",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Never 3?"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://oeis.org/A000027",
+        "http://oeis.org/A185787"
+      ],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "15. Infinitely Many Primes in Every Row?",
+      "sourceId": "15",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Infinitely Many Primes in Every Row?"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://oeis.org/A184774"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          0
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "16. Primes in Beatty Sequences",
+      "sourceId": "16",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Primes in Beatty Sequences"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://www.cantab.net/users/michael.behrend/problems/special_M/pages/solution.html"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "17. Special M",
+      "sourceId": "17",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "statusScope": "The paid central golden-ratio case is reported solved; no claim is made that every suggested generalization is settled.",
+      "title": "Special M"
+    },
+    {
+      "fields": [
+        "Combinatorics"
+      ],
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "18. Triangles with Interlacing Rows",
+      "sourceId": "18",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Triangles with Interlacing Rows"
+    },
+    {
+      "fields": [
+        "Geometry"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://faculty.evansville.edu/ck6/encyclopedia/ETCPart3.html "
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "19. Congruent Incircles Point",
+      "sourceId": "19",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Congruent Incircles Point"
+    },
+    {
+      "fields": [
+        "Geometry"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://faculty.evansville.edu/ck6/encyclopedia/ETCPart3.html\r\n",
+        "http://faculty.evansville.edu/ck6/integer/X(5390)Picture1.jpg",
+        "http://faculty.evansville.edu/ck6/integer/X(5390)Picture2.jpg"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "20. Euler-Morley-Zhao Point",
+      "sourceId": "20",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Euler-Morley-Zhao Point"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "https://oeis.org/A219085"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "21. Jump Sequences",
+      "sourceId": "21",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Jump Sequences"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://www.cantab.net/users/michael.behrend/problems/lucas_zeck/pages/solution.html\r\n"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          30
+        ],
+        "sourcePaymentReported": true
+      },
+      "sourceHeading": "22. Lucas and Zeckendorf Representations",
+      "sourceId": "22",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Lucas and Zeckendorf Representations"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [],
+      "researchStatus": "open",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          50
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceClarificationRequired": "Specify the domain of r, the recurrence coefficient field, and nontriviality/infinite-index requirements for the subsequence.",
+      "sourceHeading": "23. Special Numbers",
+      "sourceId": "23",
+      "sourceStatus": "unresolved-on-author-page",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Special Numbers"
+    },
+    {
+      "fields": [
+        "Number theory",
+        "Sequences"
+      ],
+      "recordType": "research-question",
+      "references": [
+        "http://faculty.evansville.edu/ck6/index.html",
+        "https://oeis.org/A226894"
+      ],
+      "researchStatus": "solved",
+      "reward": {
+        "currentPaymentMode": "donation-to-OEIS-in-solver-name",
+        "notActiveSolverCashPrize": true,
+        "paymentToSolver": false,
+        "policyEffectiveFrom": "2025-01-01",
+        "policyNoticeDate": "2025-01-15",
+        "sourceCurrencySymbol": "$",
+        "sourceDollarAmounts": [
+          30
+        ],
+        "sourcePaymentReported": false
+      },
+      "sourceHeading": "24. Harmonic Limit",
+      "sourceId": "24",
+      "sourceStatus": "solution-reported",
+      "sourceUrl": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+      "title": "Harmonic Limit"
+    }
+  ],
+  "revision": "sha256:ae5894b8aba0ea004fd97f687e192de8b14015d337381cbfedf833beaffc0cb9",
+  "source": "Clark Kimberling: Unsolved Problems and Rewards",
+  "sourceKey": "kimberling",
+  "sourcePageSha256": "ae5894b8aba0ea004fd97f687e192de8b14015d337381cbfedf833beaffc0cb9",
+  "sourceRepository": "https://faculty.evansville.edu/ck6/integer/unsolved.html",
+  "statusPolicy": "The current author page separates solved/paid cases from remaining unresolved entries. These are source-reported statuses, not an independent literature audit. Reward policy is donations after 2025-01-01, not solver cash."
+}
