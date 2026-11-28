@@ -1,0 +1,3 @@
+'Erdos1052Fermat55.exceptional_eq_three_of_large_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052Fermat55.factorization_exclude_fermat55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052Fermat55.exclude_fermat55' depends on axioms: [propext, Classical.choice, Quot.sound]

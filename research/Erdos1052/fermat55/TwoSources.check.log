@@ -1,0 +1,8 @@
+'Erdos1052TwoSources.component_dvd_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052TwoSources.odd_prime_dvd_of_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052TwoSources.odd_prime_dvd_of_simple_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052TwoSources.square_dvd_of_two_simple_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052TwoSources.no_two_linked_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052TwoSources.no_two_mod69' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052TwoSources.at_most_one_of_unique_repeated' depends on axioms: [propext]
+'Erdos1052TwoSources.no_two_mod69_of_unique_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]

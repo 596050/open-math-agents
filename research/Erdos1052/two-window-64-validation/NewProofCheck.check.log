@@ -6,4 +6,5 @@
 '_private.NewProofCheck.0.R3NewProofCheck.prime65537' depends on axioms: [propext, Classical.choice, Quot.sound]
 '_private.NewProofCheck.0.R3NewProofCheck.mem65537' depends on axioms: [propext, Classical.choice, Quot.sound]
 '_private.NewProofCheck.0.R3NewProofCheck.singleWindow65537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.NewProofCheck.0.R3NewProofCheck.high_of_residues' depends on axioms: [propext, Quot.sound]
 'R3NewProofCheck.high_of_two_window' depends on axioms: [propext, Classical.choice, Quot.sound]

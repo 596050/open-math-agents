@@ -1,0 +1,13 @@
+{
+  "Fermat_index": 55,
+  "k": 29,
+  "h": 57,
+  "P": 4179340454199820289,
+  "P_plus_1_div_9": 464371161577757810,
+  "P_plus_1_mod_9": 0,
+  "Proth_base_3": 4179340454199820288,
+  "Fermat_residue": 4179340454199820288,
+  "Lucas_base_3_order_test_2": 4179340454199820288,
+  "Lucas_base_3_order_test_29": 4085804930199681271,
+  "Lucas_full_power": 1
+}

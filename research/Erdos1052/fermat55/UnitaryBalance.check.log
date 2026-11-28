@@ -1,0 +1,1 @@
+'OMA.R_Erdos1052_erdos_1052_R1.prod_eq_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]

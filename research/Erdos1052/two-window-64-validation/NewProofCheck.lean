@@ -136,6 +136,10 @@ private theorem singleWindow65537 {n : ℕ} {S : Finset ℕ}
   omega
 
 
+private theorem high_of_residues {a : ℕ}
+    (h16 : 16 ∣ a) (h32 : a % 64 ≠ 32) (hn16 : a % 32 ≠ 16) : 64 ∣ a := by
+  omega
+
 theorem high_of_two_window {n m : ℕ} {S P : Finset ℕ}
     (hge : ∀ z ∈ S, 25000 ≤ z)
     (thin : ∏ z ∈ S, (1+5/(z:ℚ)) ≤ 5001/5000)
@@ -152,7 +156,7 @@ theorem high_of_two_window {n m : ℕ} {S P : Finset ℕ}
     intro hm
     have hs65537 := mem65537 hge fromTwo sq hm
     exact (ne_of_lt ab) (singleWindow65537 hge thin hs65537 shape ha hb)
-  omega
+  exact high_of_residues h16 h32 hn16
 
 #print axioms pair_budget
 #print axioms floor65537
@@ -162,6 +166,7 @@ theorem high_of_two_window {n m : ℕ} {S P : Finset ℕ}
 #print axioms prime65537
 #print axioms mem65537
 #print axioms singleWindow65537
+#print axioms high_of_residues
 #print axioms high_of_two_window
 
 end R3NewProofCheck
