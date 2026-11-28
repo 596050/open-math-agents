@@ -24,10 +24,7 @@ The helper retains these premises explicitly:
 - If `p ∈ Q` and an odd prime `c ≠ 5` divides `p + 1`, then `c ∈ Q`.
 - If `p ∈ Q`, `p ≠ 3`, and `p ≠ q₃`, then `p % 3 = 1`.
 - For `p ∈ Q`, no odd prime square other than a power of 5 divides `p + 1`.
-- The total 5-adic contribution satisfies
-  $$
-  \sum_{p\in Q}v_5(p+1)\le2.
-  $$
+- The total 5-adic contribution satisfies `∑ p ∈ Q, (p + 1).factorization 5 ≤ 2`.
 
 It concludes that `q₃` lies in the six-element set above. The exception for **3 itself** in the residue premise is essential: the intended residual prime set contains 3.
 
