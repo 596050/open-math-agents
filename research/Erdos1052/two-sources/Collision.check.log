@@ -1,0 +1,2 @@
+'UnitaryCollision.no_shared_successors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCollision.exclude_fermat36' depends on axioms: [propext, Classical.choice, Quot.sound]

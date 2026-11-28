@@ -1,0 +1,2 @@
+'Erdos1052TwoSources.fermat36_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052TwoSources.fermat36_exclusion_of_unique_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]

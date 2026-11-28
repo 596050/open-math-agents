@@ -1,0 +1,22 @@
+[
+  {
+    "k": 5,
+    "h": 39,
+    "p": 2748779069441,
+    "odd_k": true,
+    "proth_size": true,
+    "proth_residue": 2748779069440,
+    "fermat36_residue": 2748779069440,
+    "successor_mod69": 0
+  },
+  {
+    "k": 3759613,
+    "h": 38,
+    "p": 1033434552359452673,
+    "odd_k": true,
+    "proth_size": true,
+    "proth_residue": 1033434552359452672,
+    "fermat36_residue": 1033434552359452672,
+    "successor_mod69": 0
+  }
+]
