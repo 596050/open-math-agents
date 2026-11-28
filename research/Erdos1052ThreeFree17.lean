@@ -16,7 +16,9 @@ Checked with Lean 4.33.1 and Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
 Compile this standalone file individually. It includes the exact pinned
 Erdos1052 definitions and the unchanged proved structural helpers credited
 in the repository to @adammcarter, plus that author's generic power-divisibility
-helper. The new prime-supply, finite-chain and canonical-support arguments
+helper. The special case of exponent 2 at 17 forcing 5 and 29 was recorded by
+@nerotulip90 in team note 199028. The new prime-supply, finite-chain and
+canonical-support arguments
 were formalized and independently checked for @596050 using codex,
 GPT-6 Astra Pro.
 
