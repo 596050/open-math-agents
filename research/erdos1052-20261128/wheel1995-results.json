@@ -1,0 +1,65 @@
+{
+  "modulus": 1995,
+  "alpha_denominator": 1048576,
+  "alpha_floor_numerator": 32768,
+  "multipliers": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "coefficient_scale": 1000000,
+  "cutoff": 14,
+  "valid_states": 255,
+  "unit_residues": 864,
+  "changed_per_iteration": [
+    127,
+    152,
+    117,
+    84,
+    53,
+    37,
+    23,
+    11,
+    12,
+    11,
+    12,
+    11,
+    11,
+    11,
+    9,
+    9,
+    3,
+    2,
+    0
+  ],
+  "checked_transitions": 1275,
+  "table_sha256_le32": "209528d62d1cc2f45010f860afce903ae0acc14188040676ad05556110239192",
+  "nondefault_entries": 251,
+  "distinct_values": 79,
+  "fibers": [
+    {
+      "minimum_u": 2100,
+      "cutoff": 14,
+      "tail_numerator": 82,
+      "coefficient_numerator": 1251259,
+      "coefficient_denominator": 1000000,
+      "worst_residues": [
+        871
+      ]
+    },
+    {
+      "minimum_u": 25000,
+      "cutoff": 14,
+      "tail_numerator": 82,
+      "coefficient_numerator": 1250691,
+      "coefficient_denominator": 1000000,
+      "worst_residues": [
+        871
+      ]
+    }
+  ],
+  "lean_source_sha256": "ce71a57e02c1c28fe5aff445df448f5b52b2ba06a5696e08d3f7b3f6e230e91a",
+  "proof_scope": "Finite integer certificates only; no rational fiber or master bridge."
+}
