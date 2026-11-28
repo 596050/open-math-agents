@@ -1,13 +1,18 @@
 # Erdős 1052: checked research helpers
 
-This directory contains two conditional Lean helpers for the unitary-perfect-number reductions. Both pass Lean 4.33.1 with warnings treated as errors and depend only on subsets of `propext`, `Classical.choice`, and `Quot.sound`. Each keeps the number-theoretic assumptions needed for its application explicit.
+This directory contains seven checked Lean helpers for the unitary-perfect-number reductions. All pass Lean 4.33.1 with warnings treated as errors and depend only on subsets of `propext`, `Classical.choice`, and `Quot.sound`. Each keeps the assumptions needed for its application explicit.
 
 | Helper | Checked source | Documentation | Scope |
 | --- | --- | --- | --- |
 | Mandatory smooth-element correction | [MandatorySmoothCorrection.lean](MandatorySmoothCorrection.lean) | The sections below | Eight lemmas: a finite-sum correction and an exact rational certificate for the reported `65537` subcase |
 | Coprime core and seed split | [CoreSeedSplit.lean](CoreSeedSplit.lean) | [CoreSeedSplit.md](CoreSeedSplit.md) | Nine declarations: a conditional unitary gcd split, an explicit positive-exponent balance adapter, and an exact squarefree-seed example |
+| Seed source rigidity | [SeedSourceRigidity.lean](SeedSourceRigidity.lean) | [FivePrimeRefinements.md](FivePrimeRefinements.md) | Two endpoints: an absent source forces the exceptional prime to divide the seed, then forces core 17 and exponent 4 modulo 8 |
+| Exceptional core from the balance | [SeedSourceBalance.lean](SeedSourceBalance.lean) | [FivePrimeRefinements.md](FivePrimeRefinements.md) | One endpoint: the exact balance and a bad odd core-shift divisor force core 17, a core exponent divisible by 4, and a two-adic exponent 4 modulo 8 |
+| Core-shift residue classification | [CoreShiftResidues.lean](CoreShiftResidues.lean) | [FivePrimeRefinements.md](FivePrimeRefinements.md) | Two endpoints: every odd core-shift prime is 1 modulo 3 throughout the positive balanced five-core family, eliminating the exceptional branch |
+| Parity-refined leaf estimate | [ParityLeafBound.lean](ParityLeafBound.lean) | [FivePrimeRefinements.md](FivePrimeRefinements.md) | Four endpoints: odd powers of two and a uniform finite product bound for prime leaves over cores 1 modulo 3 |
+| Complete core-corrected leaf certificate | [SevenLeafCorrection.lean](SevenLeafCorrection.lean) | [FivePrimeRefinements.md](FivePrimeRefinements.md) | Four endpoints: splitting the first exponent fiber proves the exact finite-mass H1 in PR #41705 for cores 7 and 31 |
 
-Neither file proves its full studied H1 or H2, supplies a checked complete number-theoretic wrapper, or resolves Erdős 1052. The separate documentation distinguishes the checked arithmetic results from the source-audited integration steps.
+The last helper proves a complete finite-product proposition; the other helpers provide structural or conditional arithmetic results. None proves the full five-prime uniform bound or resolves Erdős 1052. The documentation distinguishes checked implications from the unitary-perfect-number wrappers that were only source-audited here, and credits the existing reductions and team estimates they use. These are research publications, not official accepted submissions by this fork.
 
 ## Mandatory smooth-element correction
 
