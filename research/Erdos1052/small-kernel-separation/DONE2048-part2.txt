@@ -1,0 +1,39 @@
+DONE: Checked 2048 separation, part 2/4 (continue the namespace from part 1). Odd-period obstruction and staged modular certificates. Credit: merged Erdos1052C17.no_div. Extra 2048|a remains explicit; no uniform a-bound. Immutable source: https://github.com/596050/open-math-agents/blob/17968148bc60aa64c4c6ed83bdaa471fe592f5b3/research/Erdos1052/small-kernel-separation/SmallKernelSeparation2048.lean
+
+```lean
+-- Adapted from the merged parent Erdos1052C17.no_div.
+private theorem no_div_odd_period {z a c t : ℕ} (hz : 2 < z) (ht : Odd t)
+    (hperiod : (2 ^ c) ^ t % z = 1) (hc : c ∣ a)
+    (hd : z ∣ 2 ^ a + 1) : False := by
+  obtain ⟨k, rfl⟩ := hc
+  have hnegative := neg_one_of_seed hd
+  have hunit : ((2 : ZMod z) ^ c) ^ t = 1 := by
+    have h0 : (((2 ^ c) ^ t : ℕ) : ZMod z) = ((1 : ℕ) : ZMod z) := by
+      rw [ZMod.natCast_eq_natCast_iff', hperiod, Nat.mod_eq_of_lt (by omega)]
+    push_cast at h0
+    exact h0
+  have hminus : ((2 : ZMod z) ^ (c * k)) ^ t = -1 := by
+    rw [hnegative, ht.neg_one_pow]
+  have hone : ((2 : ZMod z) ^ (c * k)) ^ t = 1 := by
+    rw [← pow_mul, mul_right_comm, pow_mul, pow_mul, hunit, one_pow]
+  exact neg_one_ne_one hz (hminus.symm.trans hone)
+
+private theorem composite {p d : ℕ} (hp : p.Prime) (hd : 1 < d)
+    (hlt : d < p) (hdiv : d ∣ p) : False :=
+  (Nat.not_prime_of_dvd_of_lt hdiv hd hlt) hp
+
+-- A small modular certificate: every evaluated exponent is at most21.
+private theorem period_from_stages {z r16 r128 r2048 t : ℕ}
+    (h16 : 2 ^ 16 % z = r16) (h128 : r16 ^ 8 % z = r128)
+    (h2048 : r128 ^ 16 % z = r2048) (ht : r2048 ^ t % z = 1) :
+    (2 ^ 2048) ^ t % z = 1 := by
+  have h128' : 2 ^ 128 % z = r128 := by
+    rw [show 128 = 16 * 8 from rfl, pow_mul, Nat.pow_mod, h16]
+    exact h128
+  have h2048' : 2 ^ 2048 % z = r2048 := by
+    rw [show 2048 = 128 * 16 from rfl, pow_mul, Nat.pow_mod, h128']
+    exact h2048
+  rw [Nat.pow_mod, h2048']
+  exact ht
+
+```

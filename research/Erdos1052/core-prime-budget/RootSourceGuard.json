@@ -1,0 +1,12 @@
+{
+  "properUnitaryDivisors": {
+    "exact_definition_match": true,
+    "whitespace_normalized_match": true
+  },
+  "IsUnitaryPerfect": {
+    "exact_definition_match": true,
+    "whitespace_normalized_match": true
+  },
+  "dependency_sha256": "9c63e58109f253a680d1f09d0cf7c90300018eacbc739dca9c0643f5d020532e",
+  "core_budget_sha256": "3736b582dea3b710a36011b90f19b6f35ef4c0a921f0caf0f3495247af6e1965"
+}

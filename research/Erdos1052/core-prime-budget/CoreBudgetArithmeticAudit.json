@@ -1,0 +1,112 @@
+{
+  "generated_utc": "2026-11-28T23:22:17.639429+00:00",
+  "note": 214398,
+  "author": "luismmolina",
+  "core": [
+    3,
+    5,
+    7,
+    19,
+    31,
+    223,
+    607
+  ],
+  "P": "8388608/4196191",
+  "two_over_P": "4196191/4194304",
+  "delta": "1887/4194304",
+  "delta_decimal": "0.00044989585876464844",
+  "inverse_delta": "4194304/1887",
+  "nine_over_20000_minus_delta": "273/2621440000",
+  "integer_prime_lower_bound": 2237,
+  "excluded_primes_between_2100_and_2222": [
+    2111,
+    2113,
+    2129,
+    2131,
+    2137,
+    2141,
+    2143,
+    2153,
+    2161,
+    2179,
+    2203,
+    2207,
+    2213,
+    2221
+  ],
+  "composites_2223_through_2236": [
+    {
+      "q": 2223,
+      "divisor": 3,
+      "cofactor": 741
+    },
+    {
+      "q": 2224,
+      "divisor": 2,
+      "cofactor": 1112
+    },
+    {
+      "q": 2225,
+      "divisor": 5,
+      "cofactor": 445
+    },
+    {
+      "q": 2226,
+      "divisor": 2,
+      "cofactor": 1113
+    },
+    {
+      "q": 2227,
+      "divisor": 17,
+      "cofactor": 131
+    },
+    {
+      "q": 2228,
+      "divisor": 2,
+      "cofactor": 1114
+    },
+    {
+      "q": 2229,
+      "divisor": 3,
+      "cofactor": 743
+    },
+    {
+      "q": 2230,
+      "divisor": 2,
+      "cofactor": 1115
+    },
+    {
+      "q": 2231,
+      "divisor": 23,
+      "cofactor": 97
+    },
+    {
+      "q": 2232,
+      "divisor": 2,
+      "cofactor": 1116
+    },
+    {
+      "q": 2233,
+      "divisor": 7,
+      "cofactor": 319
+    },
+    {
+      "q": 2234,
+      "divisor": 2,
+      "cofactor": 1117
+    },
+    {
+      "q": 2235,
+      "divisor": 3,
+      "cofactor": 745
+    },
+    {
+      "q": 2236,
+      "divisor": 2,
+      "cofactor": 1118
+    }
+  ],
+  "binary_refinement": "delta_a = (1887*2^a-4194304)/(4194304*(2^a+1))",
+  "member_inequality": "4*z >= 2101*S.card+6299; S.card>=2 implies z>=2626",
+  "scope": "No Lean compilation. Rational arithmetic and exact trial division only. The original note is credited; no novelty claim."
+}

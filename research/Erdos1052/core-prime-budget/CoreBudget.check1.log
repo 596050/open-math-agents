@@ -1,0 +1,7 @@
+'Erdos1052CoreBudget.kernel_member_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052CoreBudget.core_exponents_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052CoreBudget.normalized_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052CoreBudget.remaining_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052CoreBudget.simple_reciprocal_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052CoreBudget.simple_prime_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052CoreBudget.target_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,24 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1",
+  "lease": "d997cf14-9e03-487a-b195-4a34032abf78",
+  "plan_notes": [
+    227767,
+    228313
+  ],
+  "compile_exit": 0,
+  "compile_seconds": 115.96,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sha256": {
+    "CoreBudget.lean": "3736b582dea3b710a36011b90f19b6f35ef4c0a921f0caf0f3495247af6e1965",
+    "CoreBudget.check1.log": "b04d93b56215e3b4ab90d45cda81949a378a0af9b2533bf22774daeadbd8d02d",
+    "CoreBudgetArithmeticAudit.md": "0ce01efd51d51b53ff3b48dcd2555084dd13f4ec7643d83302196ae6b10bbfee",
+    "README.md": "62cedab9d7289e561e0636b072f84b6664e70a22a13636a99b338fb9a305d2df",
+    "UnitaryBalance.lean": "9c63e58109f253a680d1f09d0cf7c90300018eacbc739dca9c0643f5d020532e"
+  }
+}

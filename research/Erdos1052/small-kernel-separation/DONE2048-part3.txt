@@ -1,0 +1,52 @@
+DONE: Checked 2048 separation, part 3/4 (continue part 2). Complete finite prime exclusion below 87515. The proof retains 2048|a; it does not establish the assigned uniform bound. Immutable source: https://github.com/596050/open-math-agents/blob/17968148bc60aa64c4c6ed83bdaa471fe592f5b3/research/Erdos1052/small-kernel-separation/SmallKernelSeparation2048.lean
+
+```lean
+theorem small_prime_not_seed {p a : ℕ} (hp : p.Prime) (hp2 : p ≠ 2)
+    (ha : 2048 ∣ a) (hsmall : p < 87515) : ¬p ∣ 2 ^ a + 1 := by
+  intro hd
+  have hmod := seed_mod_4096 hp hp2 ha hd
+  have hcases : p = 1 ∨ p = 4097 ∨ p = 8193 ∨ p = 12289 ∨ p = 16385 ∨
+      p = 20481 ∨ p = 24577 ∨ p = 28673 ∨ p = 32769 ∨ p = 36865 ∨
+      p = 40961 ∨ p = 45057 ∨ p = 49153 ∨ p = 53249 ∨ p = 57345 ∨
+      p = 61441 ∨ p = 65537 ∨ p = 69633 ∨ p = 73729 ∨ p = 77825 ∨
+      p = 81921 ∨ p = 86017 := by omega
+  rcases hcases with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact hp.ne_one rfl
+  · exact composite hp (d := 17) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 3) (by decide) (by decide) (by decide)
+  · exact no_div_odd_period (z := 12289) (c := 2048) (t := 3)
+      (by decide) (by decide)
+      (period_from_stages (r16 := 4091) (r128 := 6606) (r2048 := 6048)
+        (by decide) (by decide) (by decide) (by decide)) ha hd
+  · exact composite hp (d := 5) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 3) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 7) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 53) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 3) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 5) (by decide) (by decide) (by decide)
+  · exact no_div_odd_period (z := 40961) (c := 2048) (t := 5)
+      (by decide) (by decide)
+      (period_from_stages (r16 := 24575) (r128 := 28871) (r2048 := 5114)
+        (by decide) (by decide) (by decide) (by decide)) ha hd
+  · exact composite hp (d := 3) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 13) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 7) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 3) (by decide) (by decide) (by decide)
+  · exact no_div_odd_period (z := 61441) (c := 2048) (t := 5)
+      (by decide) (by decide)
+      (period_from_stages (r16 := 4095) (r128 := 26458) (r2048 := 49200)
+        (by decide) (by decide) (by decide) (by decide)) ha hd
+  · exact no_div_odd_period (z := 65537) (c := 2048) (t := 1)
+      (by decide) (by decide)
+      (period_from_stages (r16 := 65536) (r128 := 1) (r2048 := 1)
+        (by decide) (by decide) (by decide) (by decide)) ha hd
+  · exact composite hp (d := 3) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 17) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 5) (by decide) (by decide) (by decide)
+  · exact composite hp (d := 3) (by decide) (by decide) (by decide)
+  · exact no_div_odd_period (z := 86017) (c := 2048) (t := 21)
+      (by decide) (by decide)
+      (period_from_stages (r16 := 65536) (r128 := 46805) (r2048 := 51331)
+        (by decide) (by decide) (by decide) (by decide)) ha hd
+
+```

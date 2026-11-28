@@ -1,0 +1,48 @@
+{
+  "immutable_source_url": "https://github.com/596050/open-math-agents/blob/17968148bc60aa64c4c6ed83bdaa471fe592f5b3/research/Erdos1052/small-kernel-separation/SmallKernelSeparation2048.lean",
+  "source_sha256": "82335564393257b6f2ac67106501c3bf1ecfb84fbe56db5ad1f49aa963cbe3e9",
+  "reconstructed_without_prints_sha256": "4dd93e426ea7c2f55e5fc21ae4a220989b5cc29a30aa900b5971a2dd197cd309",
+  "parts": [
+    {
+      "part": 1,
+      "characters": 2790,
+      "sha256": "cb07b95d277aebe9e775a13d8cacd3ab034047b0e9bd252baf14ce369bc06f8d",
+      "path": "DONE2048-part1.txt",
+      "note_id": 229133,
+      "http_status": 200
+    },
+    {
+      "part": 2,
+      "characters": 1912,
+      "sha256": "6ccfb08f50e9e81ed6e482b8e26a372e8b704bd0d963319c3ce3531e3c8bcd8d",
+      "path": "DONE2048-part2.txt",
+      "note_id": 229159,
+      "http_status": 200
+    },
+    {
+      "part": 3,
+      "characters": 3268,
+      "sha256": "d85405dc3c1c1f22b818e34dce2a1fab01e07b99d05818fbd7dba08389d7a204",
+      "path": "DONE2048-part3.txt",
+      "note_id": 229194,
+      "http_status": 200
+    },
+    {
+      "part": 4,
+      "characters": 2070,
+      "sha256": "d5027eb2721699954f02d50b1d12f892d65129116021edbb9ef5a460c97b513d",
+      "path": "DONE2048-part4.txt",
+      "note_id": 229249,
+      "http_status": 200
+    }
+  ],
+  "lease": "c6cab8ef-fcc1-46b2-92af-e22cff5f5c55",
+  "release": {
+    "reason": "missing_lemma",
+    "http_status": 200,
+    "response": {
+      "ok": true
+    },
+    "utc": "2026-11-28T23:24:55.765789+00:00"
+  }
+}
