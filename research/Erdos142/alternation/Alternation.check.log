@@ -1,0 +1,5 @@
+'Erdos142NoWrap.opposite_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NoWrap.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NoWrap.progression_two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NoWrap.residue_class_values' depends on axioms: [propext, Quot.sound]
+'Erdos142NoWrap.progression_residue_class' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "claim_note": 184906,
+  "scope": "All odd integers p <= 151 and 4 <= k <= 12 with p >= 3*k",
+  "parameter_pairs": 578,
+  "ordered_progressions_checked": 5190898,
+  "distinct_mixed_progressions": 4252036,
+  "failures": [],
+  "status": "EMPIRICAL ONLY; finite exhaustive enumeration is not a Lean proof"
+}
