@@ -1,0 +1,24 @@
+{
+  "started_utc": "2026-11-28T23:19:19.601319+00:00",
+  "finished_utc": "2026-11-28T23:20:28.185227+00:00",
+  "command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round25-next/second/SmallKernelSeparation2048.lean"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents",
+  "environment": {
+    "LEAN_PATH": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean",
+    "LEAN_NUM_THREADS": "1"
+  },
+  "timeout_seconds": 150,
+  "exit_code": 0,
+  "wall_seconds": 68.58,
+  "user_seconds": 7.67,
+  "system_seconds": 19.32,
+  "maxrss_kib": 961352,
+  "source_sha256": "82335564393257b6f2ac67106501c3bf1ecfb84fbe56db5ad1f49aa963cbe3e9",
+  "log_sha256": "1397b207351e04a5258e1177613910296b2443f297d950a1f72d654e91bcfb33"
+}

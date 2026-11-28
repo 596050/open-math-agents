@@ -1,0 +1,7 @@
+'Erdos1052SmallKernel2048.seed_mod_4096' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SmallKernel2048.small_prime_not_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SmallKernel2048.exists_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SmallKernel2048.exists_small_nonseed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0
+wall=68.58s user=7.67s system=19.32s maxrss=961352KiB

@@ -1,0 +1,220 @@
+{
+  "generated_utc": "2026-11-28T23:17:17.560296+00:00",
+  "cutoff_strict": 87515,
+  "weaker_condition": "2048 divides a",
+  "necessary_order_modulus": 4096,
+  "coverage": "all integers p=1+4096*j with p<87515, namely j=0,...,21",
+  "prime_verification": "exact trial division through floor(sqrt(p)); no probable-prime test",
+  "rows": [
+    {
+      "j": 0,
+      "p": 1,
+      "kind": "one_not_prime"
+    },
+    {
+      "j": 1,
+      "p": 4097,
+      "kind": "composite",
+      "divisor": 17,
+      "cofactor": 241
+    },
+    {
+      "j": 2,
+      "p": 8193,
+      "kind": "composite",
+      "divisor": 3,
+      "cofactor": 2731
+    },
+    {
+      "j": 3,
+      "p": 12289,
+      "kind": "prime",
+      "trial_division_limit": 110,
+      "r16": 4091,
+      "r256": 997,
+      "r2048": 6048,
+      "odd_period_t": 3,
+      "final_residue": 1,
+      "max_certificate_integer_digits": 58,
+      "r128": 6606
+    },
+    {
+      "j": 4,
+      "p": 16385,
+      "kind": "composite",
+      "divisor": 5,
+      "cofactor": 3277
+    },
+    {
+      "j": 5,
+      "p": 20481,
+      "kind": "composite",
+      "divisor": 3,
+      "cofactor": 6827
+    },
+    {
+      "j": 6,
+      "p": 24577,
+      "kind": "composite",
+      "divisor": 7,
+      "cofactor": 3511
+    },
+    {
+      "j": 7,
+      "p": 28673,
+      "kind": "composite",
+      "divisor": 53,
+      "cofactor": 541
+    },
+    {
+      "j": 8,
+      "p": 32769,
+      "kind": "composite",
+      "divisor": 3,
+      "cofactor": 10923
+    },
+    {
+      "j": 9,
+      "p": 36865,
+      "kind": "composite",
+      "divisor": 5,
+      "cofactor": 7373
+    },
+    {
+      "j": 10,
+      "p": 40961,
+      "kind": "prime",
+      "trial_division_limit": 202,
+      "r16": 24575,
+      "r256": 19252,
+      "r2048": 5114,
+      "odd_period_t": 5,
+      "final_residue": 1,
+      "max_certificate_integer_digits": 71,
+      "r128": 28871
+    },
+    {
+      "j": 11,
+      "p": 45057,
+      "kind": "composite",
+      "divisor": 3,
+      "cofactor": 15019
+    },
+    {
+      "j": 12,
+      "p": 49153,
+      "kind": "composite",
+      "divisor": 13,
+      "cofactor": 3781
+    },
+    {
+      "j": 13,
+      "p": 53249,
+      "kind": "composite",
+      "divisor": 7,
+      "cofactor": 7607
+    },
+    {
+      "j": 14,
+      "p": 57345,
+      "kind": "composite",
+      "divisor": 3,
+      "cofactor": 19115
+    },
+    {
+      "j": 15,
+      "p": 61441,
+      "kind": "prime",
+      "trial_division_limit": 247,
+      "r16": 4095,
+      "r256": 28451,
+      "r2048": 49200,
+      "odd_period_t": 5,
+      "final_residue": 1,
+      "max_certificate_integer_digits": 58,
+      "r128": 26458
+    },
+    {
+      "j": 16,
+      "p": 65537,
+      "kind": "prime",
+      "trial_division_limit": 256,
+      "r16": 65536,
+      "r256": 1,
+      "r2048": 1,
+      "odd_period_t": 1,
+      "final_residue": 1,
+      "max_certificate_integer_digits": 78,
+      "r128": 1
+    },
+    {
+      "j": 17,
+      "p": 69633,
+      "kind": "composite",
+      "divisor": 3,
+      "cofactor": 23211
+    },
+    {
+      "j": 18,
+      "p": 73729,
+      "kind": "composite",
+      "divisor": 17,
+      "cofactor": 4337
+    },
+    {
+      "j": 19,
+      "p": 77825,
+      "kind": "composite",
+      "divisor": 5,
+      "cofactor": 15565
+    },
+    {
+      "j": 20,
+      "p": 81921,
+      "kind": "composite",
+      "divisor": 3,
+      "cofactor": 27307
+    },
+    {
+      "j": 21,
+      "p": 86017,
+      "kind": "prime",
+      "trial_division_limit": 293,
+      "r16": 65536,
+      "r256": 27069,
+      "r2048": 51331,
+      "odd_period_t": 21,
+      "final_residue": 1,
+      "max_certificate_integer_digits": 99,
+      "r128": 46805
+    }
+  ],
+  "period_argument": "If 2048 divides a and (2^2048)^t is 1 mod p for odd t, then 2^a cannot be -1 mod p.",
+  "staging": "2^16; (2^16)^16=2^256; (2^256)^8=2^2048; then odd power t",
+  "counterexamples_1024": [
+    {
+      "p": 12289,
+      "a": 3072,
+      "multiple_of_1024": 3,
+      "residue_2_pow_a_mod_p": 12288,
+      "p_below_cutoff": true
+    },
+    {
+      "p": 40961,
+      "a": 5120,
+      "multiple_of_1024": 5,
+      "residue_2_pow_a_mod_p": 40960,
+      "p_below_cutoff": true
+    },
+    {
+      "p": 86017,
+      "a": 21504,
+      "multiple_of_1024": 21,
+      "residue_2_pow_a_mod_p": 86016,
+      "p_below_cutoff": true
+    }
+  ],
+  "scope": "Counterexamples refute only the standalone assertion that every odd prime below87515 avoids2^a+1 whenever1024|a. They are not actual unitary-perfect-number examples and do not refute the leased target.",
+  "lean_status": "Arithmetic audit only; no Lean compilation; no current helper source edits.",
+  "alternative_staging": "2^16; (2^16)^8=2^128; (2^128)^16=2^2048; then odd power t"
+}
