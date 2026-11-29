@@ -1,0 +1,10 @@
+{
+  "candidate_sha256": "5577524f79557a27c42fb9157db8d08c817e1d507ea540c0a89f1460324f0001",
+  "proposal_before_credit_sha256": "3e12d6bcd4aa7914f8da057964becf77c240cfe2e079e697be391ed8d5e2009b",
+  "target_sha256": "f8b1ab42d7ab627648191cbaf3804ecfd01309aa848c2a1d7f7324e7604af230",
+  "target_exact": true,
+  "unchanged_carries_and_uniqueness": true,
+  "candidate_body_exact": true,
+  "harness_sha256": "b855ee5b592882575690f0c15024f57647e13857dfbba0ac7320c17ca4fdd8a1",
+  "validation_scope": "Exact copied parent H1 and complete unchanged candidate body, with narrow existing Mathlib imports; canonical ancestor imports deferred to official CI."
+}

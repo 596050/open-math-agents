@@ -1,0 +1,1 @@
+{"file": "proofs/Erdos396.erdos_396.R1.H2.R3.H1.lean", "type": "step", "problem": "Erdos396.erdos_396.R1.H2.R3.H1", "ok": true, "kind": "step", "polarity": "proof", "theorem": "OMA.solution", "imports": "OMAReductions.R_Erdos396_erdos_396_R1_H2_R3", "errors": [], "target": "OMA.R_Erdos396_erdos_396_R1_H2_R3.H1", "needsReduction": "Erdos396.erdos_396.R1.H2.R3"}

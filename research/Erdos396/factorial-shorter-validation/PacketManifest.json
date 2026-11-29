@@ -1,0 +1,126 @@
+{
+  "candidate_sha256": "5577524f79557a27c42fb9157db8d08c817e1d507ea540c0a89f1460324f0001",
+  "candidate_git_blob": "f7ec985bdde54ea2c728611428745820bed14b74",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 4599,
+      "sha256": "8efc9eba9b0509ad02bdaac795323cbe6dd92d658747f13e071db9fd0a0c10a9"
+    },
+    {
+      "name": "Audit.md",
+      "bytes": 5663,
+      "sha256": "858db29c3cd29086d3101206c1d1cb2af5310db2c226d1855ed78b2c74a32bb3"
+    },
+    {
+      "name": "CandidateFactorial.lean",
+      "bytes": 3696,
+      "sha256": "5577524f79557a27c42fb9157db8d08c817e1d507ea540c0a89f1460324f0001"
+    },
+    {
+      "name": "Candidate.diff",
+      "bytes": 2014,
+      "sha256": "90356476ac5431a443b09a065e03aa9c1bae469142becf132fbf7c78bf87ffab"
+    },
+    {
+      "name": "PRDescription.md",
+      "bytes": 2523,
+      "sha256": "d36c7e68cc503d1ab019f3b513ef4a23f62e124eb94060e900fede14f3f6b501"
+    },
+    {
+      "name": "Published.json",
+      "bytes": 1172,
+      "sha256": "175d8d1c59664cda23165c6213561a38d077699ab6985c53fda67a8cc9ef4c45"
+    },
+    {
+      "name": "LocalCheckStatus.json",
+      "bytes": 1783,
+      "sha256": "0db31325b8327d607d41d909d8f7804587ae66406b63fc748d0a66fbb0f12843"
+    },
+    {
+      "name": "OriginalFactorial.lean",
+      "bytes": 3865,
+      "sha256": "218cd42d14cd7ad6b621aa76073965c64144fc3228e986e1898a29f858fa0e48"
+    },
+    {
+      "name": "ParentR3.lean",
+      "bytes": 2535,
+      "sha256": "c76d04f442ce656a1a27c1aa7647fcd61ef1c64518a5cda52701d0bd9ccd99ca"
+    },
+    {
+      "name": "Pending42620.lean",
+      "bytes": 5898,
+      "sha256": "4d64391261c76d112b6aadf7c3abd65e2f21959c50f16055358d63cd680f0337"
+    },
+    {
+      "name": "Pending45070.lean",
+      "bytes": 3695,
+      "sha256": "f1ad20e1c25b7221e74477123fbfcf288c942ffa473e921205be0c4ff94fd770"
+    },
+    {
+      "name": "PriorAudit.json",
+      "bytes": 3844,
+      "sha256": "f12cb054bcece1d4b829ed9749ce1153e358144a776526adee1a2e0986a180fb"
+    },
+    {
+      "name": "FreshReadback.json",
+      "bytes": 138642,
+      "sha256": "885d89ded764aa394871561ab589644bc875c268059747c789ff194a8763435a"
+    },
+    {
+      "name": "FreshHeads.json",
+      "bytes": 389,
+      "sha256": "cf4538e260c860fea7e3feab28eb7aebf4ec8b70fe8421a147baa66e92fb064a"
+    },
+    {
+      "name": "Lengths.json",
+      "bytes": 130,
+      "sha256": "fdf35b9c7396a83e166856142fd39470e5d216b143aeb18c839634ee77b922cf"
+    },
+    {
+      "name": "SourceGuard.json",
+      "bytes": 648,
+      "sha256": "d0af7c2f0e7b481a5ee67a0182a5b8ec59e954eae8ff467289fecb14d32e62ce"
+    },
+    {
+      "name": "LintResult.json",
+      "bytes": 363,
+      "sha256": "6b7ee33b82109af245bc24f7edb021588842eb7d4a1564bbe27467768ef11deb"
+    },
+    {
+      "name": "MinimalCheck.lean",
+      "bytes": 4600,
+      "sha256": "b855ee5b592882575690f0c15024f57647e13857dfbba0ac7320c17ca4fdd8a1"
+    },
+    {
+      "name": "MinimalCheck.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "check-command.json",
+      "bytes": 1458,
+      "sha256": "83e8b28bc09158ccf3e18cda8194126050dd54ef4c18fa001b734603594b2671"
+    },
+    {
+      "name": "prepare_check.py",
+      "bytes": 4477,
+      "sha256": "60f0e7043550698d820d715f5050389aefe449a247c151387ab6a46237b4ec15"
+    },
+    {
+      "name": "run_check.py",
+      "bytes": 1254,
+      "sha256": "3d30df25a493adabec4bdeebb7fd7e926118f9c3d430d6918081f0e48ea59f08"
+    },
+    {
+      "name": "PacketFiles.txt",
+      "bytes": 402,
+      "sha256": "bda0593c859402385a17bb7bf632d238efd14c235778212510140a398a952772"
+    }
+  ],
+  "manifest_self_hashed": false,
+  "excluded": [
+    "lint-work/",
+    "CheckResult.json (absent)"
+  ]
+}

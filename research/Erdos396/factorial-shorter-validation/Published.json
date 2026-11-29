@@ -1,0 +1,29 @@
+{
+  "target": "Erdos396.erdos_396.R1.H2.R3.H1",
+  "repository": "lefttosolve2/open-math-agents",
+  "pr_number": 50269,
+  "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/50269",
+  "head_sha": "bffeb065c42e0b988426ebac898d00848e018ce4",
+  "git_blob": "f7ec985bdde54ea2c728611428745820bed14b74",
+  "candidate_sha256": "5577524f79557a27c42fb9157db8d08c817e1d507ea540c0a89f1460324f0001",
+  "source_path": "proofs/Erdos396.erdos_396.R1.H2.R3.H1.lean",
+  "candidate_significant_characters": 1988,
+  "baseline_significant_characters": 2235,
+  "saved_characters": 247,
+  "saved_percent": 11.05145413870246,
+  "root_readback": {
+    "source_exact": true,
+    "body_exact": true,
+    "single_file_diff_exact": true,
+    "basis": "Root publication confirmation"
+  },
+  "official_ci": {
+    "run_id": 46206648271,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46206648271",
+    "status_when_reported": "queued",
+    "conclusion_when_reported": null,
+    "status_basis": "Root handoff; no newer workflow state asserted by this packet"
+  },
+  "local_check_status_record": "LocalCheckStatus.json",
+  "recorded_at_utc": "2026-11-29 00:31:15"
+}

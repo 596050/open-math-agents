@@ -1,0 +1,86 @@
+{
+  "target": "Erdos396.erdos_396.R1.H2.R3.H1",
+  "repository": "lefttosolve2/open-math-agents",
+  "main_revision": "ed630abf46d77570dab322f0de0d6e349acb21f1",
+  "main_pr": 45114,
+  "main_author": "edzhuang",
+  "main_blob": "9d9499462f7fe4de9dc776e20f9fb087de9ad050",
+  "main_source_path": "proofs/Erdos396.erdos_396.R1.H2.R3.H1.lean",
+  "main_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/ed630abf46d77570dab322f0de0d6e349acb21f1/proofs/Erdos396.erdos_396.R1.H2.R3.H1.lean",
+  "main_sha256": "218cd42d14cd7ad6b621aa76073965c64144fc3228e986e1898a29f858fa0e48",
+  "parent_blob": "a28869d6f6c82d3993c4be05f5d3f0ba71ed72bd",
+  "parent_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/ed630abf46d77570dab322f0de0d6e349acb21f1/reductions/Erdos396.erdos_396.R1.H2.R3.lean",
+  "pending": [
+    {
+      "number": 45070,
+      "author": "mijuny",
+      "title": "Erdos396.erdos_396.R1.H2.R3.H1",
+      "head": "3fac04af8db31cecebba4d9f3d836c9944f59bfa",
+      "blob": "8aeed060e897025ac5fdd502f3c6352c55b6ed7c",
+      "source_path": "proofs/Erdos396.erdos_396.R1.H2.R3.H1.lean",
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/3fac04af8db31cecebba4d9f3d836c9944f59bfa/proofs/Erdos396.erdos_396.R1.H2.R3.H1.lean",
+      "significant_length": 2327
+    },
+    {
+      "number": 42620,
+      "author": "DPS0340",
+      "title": "Erdos396.erdos_396.R1.H2.R3.H1",
+      "head": "51441f3d1154131581341c4f32d0ec89de1d0961",
+      "blob": "eca346a8661dd9da71843b826110032fbbbbc634",
+      "source_path": "proofs/Erdos396.erdos_396.R1.H2.R3.H1.lean",
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/51441f3d1154131581341c4f32d0ec89de1d0961/proofs/Erdos396.erdos_396.R1.H2.R3.H1.lean",
+      "significant_length": 3957
+    }
+  ],
+  "search": {
+    "query": "repo:lefttosolve2/open-math-agents is:pr is:open \"Erdos396.erdos_396.R1.H2.R3.H1\" in:title",
+    "total_count": 41,
+    "incomplete_results": false,
+    "exact_matches": [
+      45070,
+      42620
+    ],
+    "timestamp": "Performed during preceding bounded scout; no separate retrieval timestamp was logged."
+  },
+  "proposal": {
+    "significant_length": 1988,
+    "baseline_significant_length": 2235,
+    "saved": 247,
+    "saved_percent": 11.05145413870246,
+    "sha256": "3e12d6bcd4aa7914f8da057964becf77c240cfe2e079e697be391ed8d5e2009b",
+    "delete_lemma": "descFactorial_ne_zero_of_le",
+    "factorization_descFactorial_eq_sum_body": "  rw [Nat.descFactorial_eq_prod_range]\n  exact Nat.factorization_prod_apply (fun i hi => by\n    have := Finset.mem_range.mp hi\n    omega)",
+    "main_nonzero_argument": "(Nat.descFactorial_pos.mpr (show k + 1 ≤ n by omega)).ne'",
+    "unchanged": "All remaining source, including exact import/target, carries proof, large-prime uniqueness, and @edzhuang credit.",
+    "compiled": false,
+    "source_file_written_by_scout": false
+  },
+  "provenance": {
+    "attribution": "Preserve @edzhuang and mention @DPS0340's #42620 as a prior longer use of the direct product-factorization route; the proposed consolidation itself invokes existing Mathlib lemmas.",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "import_chain": [
+      "OMAReductions.R_Erdos396_erdos_396_R1_H2_R3",
+      "OMAReductions.R_Erdos396_erdos_396_R1",
+      "FormalConjectures.ErdosProblems.«396»",
+      "FormalConjecturesUtil",
+      "Mathlib"
+    ],
+    "lemmas": [
+      "Nat.descFactorial_pos",
+      "Nat.descFactorial_eq_prod_range",
+      "Nat.factorization_prod_apply"
+    ]
+  },
+  "scope": {
+    "merged_proofs_inspected": [
+      43258,
+      45114,
+      45275
+    ],
+    "new_lease": false,
+    "local_compiler": false,
+    "canonical_source_mutation": false,
+    "public_action": false
+  }
+}
