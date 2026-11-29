@@ -1,0 +1,43 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R3.H3",
+  "candidate_sha256": "87c29f153a566179daa259dc40af20cef5d6b6acd0fb33ecf744411d7998e8fa",
+  "lengths": {
+    "prime101-Main.lean": 15803,
+    "kernel1052-Main.lean": 2347,
+    "count142-Main.lean": 23274,
+    "kernel1052-Pending44112.lean": 3067,
+    "CandidateCard20.lean": 828
+  },
+  "saved_characters": 1519,
+  "saved_percent": 64.72092032381764,
+  "qualifies_against_main": true,
+  "qualifies_against_pending": true,
+  "check": {
+    "cmd": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+      "-j1",
+      "-M2048",
+      "-DwarningAsError=true",
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-shorter/MinimalCheck.lean"
+    ],
+    "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents",
+    "LEAN_PATH": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean",
+    "LEAN_NUM_THREADS": "1",
+    "timeout_seconds": 150,
+    "exit_code": 0,
+    "elapsed_seconds": 77.94
+  },
+  "lint": {
+    "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R3.H3.lean",
+    "type": "step",
+    "problem": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R3.H3",
+    "ok": true,
+    "kind": "step",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1_H1_R1_H3_R1_H2_R3",
+    "errors": [],
+    "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1_H1_R1_H3_R1_H2_R3.H3",
+    "needsReduction": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R3"
+  }
+}

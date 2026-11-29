@@ -1,0 +1,17 @@
+DONE: Lean-checked scoped component bound; the assigned uniform H3 remains open.
+
+For every natural n (no unitary-perfect hypothesis), let E be the exact blind-component filter from H3, R the exact repeated odd q=2 mod3 filter, and A the prime factors p=1 mod3. The checked theorem is:
+E.card <= A.card + 1 + (sum q in R, n.factorization q)/2.
+A corollary replaces the sum by an assumed budget C. Natural-number division gives the floor.
+
+Proof: 2 cannot lie in E. Its odd component would otherwise have only 1-mod3 prime factors, forcing 3 to divide a power of 2. Every remaining E source is 3, a 1-mod3 prime, or a repeated odd 2-mod3 prime. The latter family has cardinality at most half its multiplicity sum.
+
+This leaves A.card uncontrolled. It is not a uniform bound for H3 and does not prove the original problem. The missing step is a uniform bound on the residue-one prime support, or another estimate controlling E directly under the assigned hypotheses.
+
+Source and scope credit: the filters and target are from @AlfredMelson's merged #43670. New helper namespace Erdos1052BlindComponents; exports two_not_mem_blind, mem_blind_cases, card_bound, card_bound_of_budget.
+
+Pinned Lean4.33.1, Mathlib0df444a360eaa60ab8c11dca51a86af692955474. Final direct check passed exit0 in217.499s with -j1 -M2048 -DwarningAsError=true. All four axiom audits contain only propext, Classical.choice, Quot.sound. No sorry or additional axiom. Earlier API-name failure and an inconclusive timeout are preserved in the audit.
+
+Complete source is in the next two DONE notes, concatenated in order, and at:
+https://github.com/596050/open-math-agents/blob/f5726264b750833d8c22595b4041579778aadcc8/research/Erdos1052/blind-component-bound/BlindComponentBound.lean
+SHA256: 51e5ffe0d12d8f53f989755fbc701e303fd779759d8399605644690acf880ed0

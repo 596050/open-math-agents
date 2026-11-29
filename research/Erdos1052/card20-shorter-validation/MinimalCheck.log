@@ -1,0 +1,7 @@
+'OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1_H1_R1.Erdos1052C7.one_le_prod_one_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1_H1_R1.Erdos1052C7.prod_one_add_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

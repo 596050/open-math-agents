@@ -1,0 +1,39 @@
+{
+  "source_sha256": "51e5ffe0d12d8f53f989755fbc701e303fd779759d8399605644690acf880ed0",
+  "commit": "f5726264b750833d8c22595b4041579778aadcc8",
+  "source_url": "https://github.com/596050/open-math-agents/blob/f5726264b750833d8c22595b4041579778aadcc8/research/Erdos1052/blind-component-bound/BlindComponentBound.lean",
+  "parts": [
+    {
+      "file": "DONE-code-01.txt",
+      "characters": 3200,
+      "code_sha256": "d5393c8b55ed4cb54714a940223883b60af58b516fc084f21fc59c458da0139b"
+    },
+    {
+      "file": "DONE-code-02.txt",
+      "characters": 2357,
+      "code_sha256": "ac62985c0cdb7533c4f541a1dfa0179e0e4696837a150975d20f6c8484c6fb6f"
+    }
+  ],
+  "notes": [
+    {
+      "file": "DONE-summary.txt",
+      "id": 236881,
+      "problem": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R2.H3"
+    },
+    {
+      "file": "DONE-code-01.txt",
+      "id": 237025,
+      "problem": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R2.H3"
+    },
+    {
+      "file": "DONE-code-02.txt",
+      "id": 237163,
+      "problem": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R2.H3"
+    }
+  ],
+  "release": {
+    "ok": true
+  },
+  "release_reason": "missing_lemma",
+  "recorded_at_utc": "2026-11-29T00:10:54.993797+00:00"
+}

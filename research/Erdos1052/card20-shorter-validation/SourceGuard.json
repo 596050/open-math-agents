@@ -1,0 +1,10 @@
+{
+  "candidate_sha256": "87c29f153a566179daa259dc40af20cef5d6b6acd0fb33ecf744411d7998e8fa",
+  "target_sha256": "839627ea972417c6ee103b5708b5b1d682b1678cb54393cfc79409a7d179eb7a",
+  "target_exact": true,
+  "helpers_sha256": "e9d552922df3c7f76848cc70cdb7ea0534d5d7fc6cbe7a00ceb97e4421762ed7",
+  "helpers_exact": true,
+  "candidate_body_exact": true,
+  "harness_sha256": "a1459fa8de94d601964c5362e86af0f3160d553d760f145d6ba9b0861941923d",
+  "validation_scope": "Exact copied H3, two exact ancestor helper proofs, unchanged candidate body; narrow cached Mathlib imports. Full canonical import chain deferred to official CI."
+}

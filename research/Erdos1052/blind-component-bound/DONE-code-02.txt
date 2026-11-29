@@ -1,0 +1,56 @@
+DONE: checked scoped Lean helper, source part 2/2. Concatenate the Lean blocks in order. H3 remains open. Full-source SHA256: 51e5ffe0d12d8f53f989755fbc701e303fd779759d8399605644690acf880ed0.
+
+```lean
+    exact h3 ((Nat.prime_dvd_prime_iff_eq (by decide : Nat.Prime 3) hprime).mp
+      (Nat.dvd_of_mod_eq_zero hz)).symm
+  have hmod : p % 3 = 2 := by omega
+  have h2 : p ≠ 2 := by
+    intro heq
+    subst p
+    exact two_not_mem_blind n hp
+  have hpos := hprime.factorization_pos_of_dvd (Nat.mem_primeFactors.mp hP).2.2
+    (Nat.dvd_of_mem_primeFactors hP)
+  have he : 2 ≤ n.factorization p := by
+    by_contra hlt
+    have hone : n.factorization p = 1 := by omega
+    apply hthree
+    rw [hone, pow_one]
+    omega
+  exact Or.inr (Or.inr (Finset.mem_filter.mpr ⟨hP, h2, hmod, he⟩))
+
+/-- This bounds the blind family while leaving the one-mod-three support
+cardinality uncontrolled; no uniform bound is asserted. -/
+theorem card_bound (n : ℕ) :
+    (blind n).card ≤ (residueOne n).card + 1 +
+      (∑ q ∈ repeated n, n.factorization q) / 2 := by
+  have hsub : blind n ⊆ (residueOne n ∪ {3}) ∪ repeated n := by
+    intro p hp
+    rcases mem_blind_cases hp with h1 | h3 | hr
+    · exact Finset.mem_union_left _ (Finset.mem_union_left _
+        (Finset.mem_filter.mpr ⟨(Finset.mem_filter.mp hp).1, h1⟩))
+    · exact Finset.mem_union_left _ (Finset.mem_union_right _
+        (Finset.mem_singleton.mpr h3))
+    · exact Finset.mem_union_right _ hr
+  have hcard := Finset.card_le_card hsub
+  have houter := Finset.card_union_le (residueOne n ∪ {3}) (repeated n)
+  have hinner := Finset.card_union_le (residueOne n) ({3} : Finset ℕ)
+  have hsingle : ({3} : Finset ℕ).card = 1 := by simp
+  have hweight : 2 * (repeated n).card ≤ ∑ q ∈ repeated n, n.factorization q := by
+    calc
+      _ = ∑ _q ∈ repeated n, 2 := by simp [Nat.mul_comm]
+      _ ≤ _ := Finset.sum_le_sum (fun q hq => (Finset.mem_filter.mp hq).2.2.2)
+  omega
+
+theorem card_bound_of_budget (n C : ℕ)
+    (hC : (∑ q ∈ repeated n, n.factorization q) ≤ C) :
+    (blind n).card ≤ (residueOne n).card + 1 + C / 2 := by
+  have h := card_bound n
+  omega
+
+end Erdos1052BlindComponents
+
+#print axioms Erdos1052BlindComponents.two_not_mem_blind
+#print axioms Erdos1052BlindComponents.mem_blind_cases
+#print axioms Erdos1052BlindComponents.card_bound
+#print axioms Erdos1052BlindComponents.card_bound_of_budget
+```
