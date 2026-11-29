@@ -61,7 +61,7 @@ If the smaller marked prime $q$ divided $m$, its fresh successor would have to b
 The application uses the literal prime-power balance
 
 $$
-\prod_{p\in\operatorname{primeFactors}(n)}
+\prod_{p\in\mathrm{primeFactors}(n)}
 \left(1+p^{v_p(n)}\right)=2n.
 $$
 
