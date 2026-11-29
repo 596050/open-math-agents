@@ -19,6 +19,7 @@ This directory contains checked Lean helpers for the unitary-perfect-number redu
 | Conditional thick-kernel thresholds | [ThickKernelThresholds.lean](ThickKernelThresholds.lean) | [ThickKernelRefinement.md](ThickKernelRefinement.md) | Exact rational comparisons give cardinality limits 17 and 4 only under an explicit new master-inequality hypothesis |
 | Six remaining large suppliers in the sole-5 branch | [FiveSupplierPruning.lean](FiveSupplierPruning.lean) | [FiveSupplierPruning.md](FiveSupplierPruning.md) | Explicit closure, residue, square, and valuation-budget premises reduce PR #44346.H4's sixteen candidates to six |
 | Five reserved Fermat successors | [FermatSuccessorCounting.lean](FermatSuccessorCounting.lean) | [FermatSuccessorCounting.md](FermatSuccessorCounting.md) | Explicit kernel and seed-forcing premises give card S ≤ 119 and v_r(m) ≤ 113 for every residue-two prime dividing 2^m+1; the UPN adapter remains separate |
+| Exact five-adic budget and relative seed support | [SeedFiveBudget.lean](SeedFiveBudget.lean) | [SeedFiveBudget.md](SeedFiveBudget.md) | Exact valuation identity for the literal fixed-core equation; five-free cores have no remaining five-adic costs, and relative seed support of size at most two gives a conditional pair bound of five |
 
 Several helpers prove complete finite-product propositions; others provide structural or conditional arithmetic results. None proves the full five-prime or thick-kernel uniform exponent bound, or resolves Erdős 1052. The documentation distinguishes checked implications from the unfinished unitary-perfect-number integrations, and credits the existing reductions and team estimates they use. These are research publications, not official accepted submissions by this fork.
 
@@ -187,3 +188,4 @@ cbff0480adad67e87e26a047a60dc20264f35eb833b4a18b16663e2ea43e84ba
 ```
 
 The remaining work is to replay the reported membership lemma, assemble and check the number-theoretic wrapper with the generalized node, and address the independent `64 ∣ a` branch. No claim of full-target closure follows from the helper alone.
+
