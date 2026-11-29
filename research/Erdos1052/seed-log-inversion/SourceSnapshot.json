@@ -1,0 +1,47 @@
+{
+  "checked_source_sha256": "7b82183bea101bdd00437dfc9f7c66c3221cbdaa91f057cbfc54aadd414669c3",
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4",
+  "lease": "0fe19ce6-1869-4656-a8cd-82e8e651f85d",
+  "exact_main_proof": {
+    "found": false,
+    "http_status": 404
+  },
+  "exact_prefix_pending_search": {
+    "matches": [],
+    "scope": "Step 0 snapshot before proof work; not a claim about later submissions."
+  },
+  "parent": {
+    "pr": 46682,
+    "merged": true,
+    "state": "closed",
+    "head_sha": "7af5d5291a8997a2cb97f44c2ea0f3bf70adc5b1",
+    "merge_commit_sha": "d588a37a61be998a06f073aa52bb8e1e1a1b8037",
+    "blob": "f609e089cec85512a64faf6700166e5ba07b6944",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.H2.R1.lean",
+    "local_file": "ParentR1.lean",
+    "author": {
+      "login": "DPS0340",
+      "name": "DPS0340",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/32592965?v=4",
+      "id": 32592965
+    }
+  },
+  "grandparent": {
+    "blob": "53625ceb7cdd9f452fa397aaa3a90b50bcb778ae",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/4499f5c52a1034737a87b42703f512f7fe88a609/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.lean",
+    "local_file": "GrandparentR1.lean",
+    "credit": "@yuka30240"
+  },
+  "prior_inversion_search": {
+    "query": "valuation_bound_of_seed_bound",
+    "matches": [
+      {
+        "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.lean",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/4499f5c52a1034737a87b42703f512f7fe88a609/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.lean"
+      }
+    ]
+  },
+  "unchanged_open_gap": "Existence of a constant C uniformly bounding the isolated large-seed-prime tail product.",
+  "new_scope": "Four conditional natural-number estimates. The original H4 proposition is not proved."
+}

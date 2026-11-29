@@ -25,6 +25,6 @@ Credit to @mijuny for merged #46838 and to @DPS0340 for the earlier resultant ap
 - Source guards verify the unchanged helper statement, tower equivalence, all remaining significant code, imports, and target.
 - The exact changed helper and unchanged equivalence definition passed an isolated check with pinned Lean 4.33.1, `-j1 -M2048 -DwarningAsError=true`: exit 0 in **16.480 seconds**. Its axiom report contains only `propext`, `Classical.choice`, and `Quot.sound`.
 - The three narrow imports were already cached. No dependency build, download, or compiler retry was performed.
-- The full canonical file and ancestor imports remain subject to official CI; the local check isolates the only changed proof.
+- The full canonical file and original ancestor imports passed [official run 46210270733](https://github.com/lefttosolve2/open-math-agents/actions/runs/46210270733), job 141182195224, at **2026-11-29 01:26:36.9634494 UTC**, for the unchanged submitted head `700f36c4a81723bc9ca0336027068f5e69ca19a3`. The official verdict is **accepted: kernel accepted; axioms within propext, Classical.choice, Quot.sound**. This completes the full-file validation beyond the earlier isolated helper check.
 
 Candidate SHA-256: `8b2e1b08df46b3b6dad49990902cf9459037cc4575e8564062eaf5b11cb16f8a`.

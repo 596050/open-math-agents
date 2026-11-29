@@ -1,0 +1,4 @@
+'Erdos1052SeedLogInversion.power_budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedLogInversion.logarithmic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedLogInversion.fixed_cutoff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedLogInversion.bound_from_seed_parts' depends on axioms: [propext, Classical.choice, Quot.sound]

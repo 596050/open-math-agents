@@ -1,0 +1,46 @@
+{
+  "source_sha256": "7b82183bea101bdd00437dfc9f7c66c3221cbdaa91f057cbfc54aadd414669c3",
+  "imports": [
+    "Mathlib.Data.Nat.Basic",
+    "Mathlib.Data.Nat.Factorial.Basic",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring"
+  ],
+  "missing_direct_imports": [],
+  "claims": [
+    "a<4L+4 under K<=2^L and even-a seed inequality",
+    "a<4log2K+8 under even-a seed inequality",
+    "a<8B!+4log2C+8 under the exact fixed-cutoff multiplier",
+    "same cutoff bound from explicit split/small-part/tail-part premises"
+  ],
+  "tail_constant_existence_proved": false,
+  "uniform_H4_proved": false,
+  "full_self_contained_source_check_exit_code": 0,
+  "check_wall_seconds": 5.5,
+  "warnings_as_errors": true,
+  "axiom_audits": {
+    "Erdos1052SeedLogInversion.power_budget_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos1052SeedLogInversion.logarithmic_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos1052SeedLogInversion.fixed_cutoff_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos1052SeedLogInversion.bound_from_seed_parts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "original_parent_import_built": false,
+  "canonical_H4_proof_claimed": false
+}

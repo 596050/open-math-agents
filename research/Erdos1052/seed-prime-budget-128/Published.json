@@ -1,0 +1,29 @@
+{
+  "published_commit": "4edac1fad4bba7fdccb263265344b7a8e9b21fc5",
+  "repository": "596050/open-singularity-agents",
+  "folder": "research/Erdos1052/seed-prime-budget-128",
+  "source_path": "research/Erdos1052/seed-prime-budget-128/SeedPrimeBudget128.lean",
+  "source_git_blob": "1f52be446967aea0af5afe27502594357467d1e2",
+  "source_sha256": "71553c4bb19fc81f6c930196b69f385a46fcd455d758a8ba069c922f410f7398",
+  "immutable_source_url": "https://github.com/596050/open-singularity-agents/blob/4edac1fad4bba7fdccb263265344b7a8e9b21fc5/research/Erdos1052/seed-prime-budget-128/SeedPrimeBudget128.lean",
+  "exact_source_readback_verified_by_parent": true,
+  "local_check_exit_code": 0,
+  "local_check_wall_seconds": 16.647,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "done_note_ids": [
+    252543,
+    252555,
+    252565,
+    252578
+  ],
+  "terminal_note_id": 252625,
+  "lease": "4fe99687-e1b8-47df-a905-bd9839dde283",
+  "release_reason": "missing_lemma",
+  "release_http_status": 200,
+  "scope": "Conditional minimum/product/count estimates and explicit-balance 12/13 inequality; no uniform exponent bound.",
+  "recorded_utc": "2026-11-29T01:43:53.498081+00:00"
+}

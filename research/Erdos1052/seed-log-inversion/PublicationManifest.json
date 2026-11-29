@@ -1,0 +1,48 @@
+{
+  "source_sha256": "7b82183bea101bdd00437dfc9f7c66c3221cbdaa91f057cbfc54aadd414669c3",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6178,
+      "sha256": "7d3da45f5d878f20ce4f6bccf8d0d159d1d9db03a8f331a92f2eb284ebb9479c"
+    },
+    {
+      "path": "SeedLogInversion.lean",
+      "bytes": 3764,
+      "sha256": "7b82183bea101bdd00437dfc9f7c66c3221cbdaa91f057cbfc54aadd414669c3"
+    },
+    {
+      "path": "SeedLogInversion.check1.log",
+      "bytes": 426,
+      "sha256": "76ea8f35db7edaed533219b228e99e8f2306fff3747f45d94d27590eb71e9b0b"
+    },
+    {
+      "path": "SeedLogInversion.check1.json",
+      "bytes": 812,
+      "sha256": "582c9df071f7048260f73205ebc4cb521c5e1779df1cf926e4596c5b33145f76"
+    },
+    {
+      "path": "IndependentAudit.md",
+      "bytes": 4681,
+      "sha256": "79fd6836ace50d84afb0055cbd933f42437d6d80afa0079e7bc16469fd73a354"
+    },
+    {
+      "path": "Step0Audit.md",
+      "bytes": 2758,
+      "sha256": "65826f87eeeae157567d93a7fcedf14152da8c351ea106a3141bcc4a85e39462"
+    },
+    {
+      "path": "SourceSnapshot.json",
+      "bytes": 2020,
+      "sha256": "3c0840f196e877deaae062d670bba0e16abce0f5765036dd42c9bd0fe32d5052"
+    },
+    {
+      "path": "StatementGuard.json",
+      "bytes": 1338,
+      "sha256": "1d0090a51a70c2d5d5960dd0ee386901508a26bb566398aeed30b35b80701186"
+    }
+  ],
+  "file_count": 8,
+  "total_bytes": 21977,
+  "scope": "Checked conditional arithmetic refinements; H4 uniform tail-product bound remains open."
+}

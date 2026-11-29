@@ -1,0 +1,21 @@
+{
+  "source_sha256": "7b82183bea101bdd00437dfc9f7c66c3221cbdaa91f057cbfc54aadd414669c3",
+  "command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round33-next-agent/SeedLogInversion.lean"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents",
+  "lean_path_file": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round4-nowrap/lean-path.txt",
+  "LEAN_NUM_THREADS": "1",
+  "timeout_seconds": 240,
+  "started_utc": "2026-11-29T01:43:40.574000+00:00",
+  "finished_utc": "2026-11-29T01:43:46.074045+00:00",
+  "wall_seconds": 5.5,
+  "exit_code": 0,
+  "timed_out": false,
+  "stdout_bytes": 426,
+  "stderr_bytes": 0
+}
