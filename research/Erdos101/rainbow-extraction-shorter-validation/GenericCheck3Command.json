@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round36-shorter-scout/rainbow-extraction/GenericClassCardCheck.olean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round36-shorter-scout/rainbow-extraction/GenericClassCardCheck.lean"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents",
+  "environment": {
+    "LEAN_PATH": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean"
+  },
+  "hard_timeout_seconds": 240,
+  "source_sha256": "4b452ca7ea60f5fef6d37a4054dfbe3e134054333d60b38b1fecef45cbc594ea",
+  "candidate_sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55",
+  "started_at_utc": "2026-11-29T02:22:42.126556+00:00",
+  "status": "running",
+  "attempt": 3,
+  "lean_pin": "4.33.1",
+  "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "scope": "Same generic finite-set changed-body check, restoring the original explicit membership rewrite prefix."
+}

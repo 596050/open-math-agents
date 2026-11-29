@@ -1,0 +1,14 @@
+{
+  "Mathlib.Data.Fintype.Card": {
+    "source": true,
+    "olean": true
+  },
+  "Mathlib.Data.Finset.Image": {
+    "source": true,
+    "olean": true
+  },
+  "Mathlib.Tactic.Ext": {
+    "source": true,
+    "olean": false
+  }
+}

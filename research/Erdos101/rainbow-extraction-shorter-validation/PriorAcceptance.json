@@ -1,0 +1,12 @@
+{
+  "pr": 43025,
+  "head": "9cdecfa0ce65e124abef6ecb57a2051350b4c393",
+  "run_id": 46194771769,
+  "job_id": 141133373846,
+  "accepted_at": "2026-11-28T22:08:31.7190572Z",
+  "verdict": "2026-11-28T22:08:31.7190572Z accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "checkout_lines": [
+    "2026-11-28T22:04:31.5034885Z HEAD is now at 06e07ff Merge 9cdecfa0ce65e124abef6ecb57a2051350b4c393 into 22c68a11e98fc737891e3293fc765988efc3c124"
+  ],
+  "scope": "Acceptance of the reused prior proof only; the new candidate still requires its own official CI."
+}

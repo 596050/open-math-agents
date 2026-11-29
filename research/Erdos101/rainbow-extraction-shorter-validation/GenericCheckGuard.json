@@ -1,0 +1,24 @@
+{
+  "candidate_sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55",
+  "harness_sha256": "4b452ca7ea60f5fef6d37a4054dfbe3e134054333d60b38b1fecef45cbc594ea",
+  "candidate_file": "CandidateRainbow.lean",
+  "harness_file": "GenericClassCardCheck.lean",
+  "generic_type": "For any type α, finite V : Finset α, L : Set α, g : V → Fin 4, and i : Fin 4, the two corresponding filtered finsets have equal cardinality.",
+  "changes_from_canonical": [
+    "Replace ℝ² with arbitrary α in the declarations and the single cast annotation in e101rb_M.",
+    "Replace AffineSubspace ℝ α with Set α in the two relevant argument headers.",
+    "Import cached finite-set modules instead of the canonical geometry import.",
+    "Add a variable binder for α and an external #print axioms diagnostic."
+  ],
+  "proof_body_byte_identical": true,
+  "imports": [
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Finset.Image"
+  ],
+  "compiler_status": "attempt3_passed_with_standard_axioms",
+  "guard": {
+    "attempt3_changes_only_restore_prior_rewrite_prefix": true
+  },
+  "definitions_bodies_identical_modulo_type_substitution": true,
+  "axiom_evidence": "GenericCheck3Axioms.json"
+}

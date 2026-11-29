@@ -1,0 +1,36 @@
+{
+  "fresh_main": "7f584561b4f02579afac9049aa58f6180cf9b332",
+  "pending": [
+    {
+      "number": 44471,
+      "user": "SlipstreamAI",
+      "repository": "SlipstreamAI/open-math-agents",
+      "head": "3e38ac7526265e1e215faf8d09abd7682f7af499",
+      "state": "open",
+      "merged": false,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H1",
+      "source_url": "https://github.com/SlipstreamAI/open-math-agents/blob/3e38ac7526265e1e215faf8d09abd7682f7af499/proofs/Erdos101.erdos_101.R3.H2.R1.H1.lean"
+    },
+    {
+      "number": 44466,
+      "user": "mijuny",
+      "repository": "mijuny/open-math-agents",
+      "head": "2fd839d9ffded84d338104e31559566872af9062",
+      "state": "open",
+      "merged": false,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H1",
+      "source_url": "https://github.com/mijuny/open-math-agents/blob/2fd839d9ffded84d338104e31559566872af9062/proofs/Erdos101.erdos_101.R3.H2.R1.H1.lean"
+    },
+    {
+      "number": 43025,
+      "user": "Salofe",
+      "repository": "Salofe/open-math-agents",
+      "head": "9cdecfa0ce65e124abef6ecb57a2051350b4c393",
+      "state": "open",
+      "merged": false,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H1",
+      "source_url": "https://github.com/Salofe/open-math-agents/blob/9cdecfa0ce65e124abef6ecb57a2051350b4c393/proofs/Erdos101.erdos_101.R3.H2.R1.H1.lean"
+    }
+  ],
+  "query_scope": "Fresh 203-result complete quoted-title query; three exact pending titles. Changed-file audit for nonexact titles not yet performed by this agent."
+}

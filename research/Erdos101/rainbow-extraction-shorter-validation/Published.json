@@ -1,0 +1,64 @@
+{
+  "status": "submitted_ci_queued",
+  "target": "Erdos101.erdos_101.R3.H2.R1.H1",
+  "pr": 54950,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/54950",
+  "created_at": "2026-11-29T02:32:07Z",
+  "state": "open",
+  "merged": false,
+  "repository": "lefttosolve2/open-math-agents",
+  "head_repository": "596050/open-singularity-agents",
+  "branch": "oma/shorter-rainbow-extraction-20261129",
+  "head": "91a786b2d9c405456ae108891372c846547b531d",
+  "tree": "b20d5ec916b702809b7d735a58ec3cc1782b5da5",
+  "source_base": "c87f72b21ea0a2cecf679826eb7b822b1bcda7e0",
+  "pr_base_snapshot": "241d55203040983f64b217ce91364c23badd5e70",
+  "candidate_file": "CandidateRainbow.lean",
+  "candidate_sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55",
+  "candidate_git_blob": "0d72fc5a041f52abd6d57a41e03a44b76cacd4b5",
+  "canonical_path": "proofs/Erdos101.erdos_101.R3.H2.R1.H1.lean",
+  "changed_files": 1,
+  "additions": 223,
+  "deletions": 278,
+  "maintainer_can_modify": false,
+  "verification": {
+    "body_exact": true,
+    "source_exact": true,
+    "head_exact": true,
+    "one_exact_canonical_file": true,
+    "record": "PublicationVerification.json"
+  },
+  "published_body_file": "PRDescription-published.md",
+  "current_body_matches_published": true,
+  "official_workflow": {
+    "run_id": 46216253573,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46216253573",
+    "status": "queued",
+    "conclusion": null,
+    "acceptance_recorded": false,
+    "scope": "Publication snapshot supplied by root; no official verdict yet."
+  },
+  "local_validation": {
+    "static_lint_passed": true,
+    "generic_changed_body_passed": true,
+    "attempt": 3,
+    "returncode": 0,
+    "elapsed_seconds": 8.97222206999868,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "full_canonical_compile": false,
+    "failed_attempts_preserved": [
+      1,
+      2
+    ]
+  },
+  "prior_official_acceptance_scope": "PriorAcceptance.json applies only to reused #43025 at head 9cdecfa0ce65e124abef6ecb57a2051350b4c393.",
+  "significant_chars": 7333,
+  "main_chars": 9799,
+  "shortest_pending_chars": 7765,
+  "saved_vs_shortest": 432,
+  "percent_vs_shortest": 5.563425627817129
+}

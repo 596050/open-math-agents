@@ -1,0 +1,17 @@
+{
+  "attempt": 3,
+  "accepted_generic_helper": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allowed_axioms_only": true,
+  "no_Lean_error_or_warning": true,
+  "returncode": 0,
+  "elapsed_seconds": 8.97222206999868,
+  "source_sha256": "4b452ca7ea60f5fef6d37a4054dfbe3e134054333d60b38b1fecef45cbc594ea",
+  "candidate_sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55",
+  "raw_result_saved_before_parsing": true,
+  "scope": "Exact changed proof body generalized from Euclidean plane/affine line to arbitrary type/set; complete canonical source not compiled locally."
+}

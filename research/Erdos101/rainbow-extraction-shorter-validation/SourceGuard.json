@@ -1,0 +1,62 @@
+{
+  "target": "Erdos101.erdos_101.R3.H2.R1.H1",
+  "candidate_sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55",
+  "first_import_unchanged": true,
+  "all_imports_unchanged": true,
+  "solution_type_unchanged": true,
+  "expected_solution_type": true,
+  "complete_solution_body_unchanged_except_three_parent_calls": true,
+  "original_credit_retained": true,
+  "prior_head_credit_present": true,
+  "generic_check_file": "GenericCheckGuard.json",
+  "parent_has_complete_four_points": true,
+  "local_full_compile": false,
+  "official_ci_required": true,
+  "repair": "After the first simp-list repair, restore the exact prior rw [Finset.mem_map, Finset.mem_filter, Finset.mem_filter] prefix; no other changes.",
+  "generic_helper_check_passed": true,
+  "generic_helper_check_scope": "Exact changed proof body generalized from Euclidean plane/affine line to arbitrary type/set; complete canonical source not compiled locally.",
+  "generic_helper_check_result": "GenericCheck3Result.json",
+  "static_lint_passed": true,
+  "source_hashes": {
+    "Baseline.lean": {
+      "sha256": "ca9c0e0b82631b6f0a5de007cc797ba849291c8f5c66558b97893aff8a44de25",
+      "git_blob": "004d55fec9fd974e5b68f87c168e981e3e8d2c23",
+      "bytes": 15076
+    },
+    "Pending44471.lean": {
+      "sha256": "d254b31db56c74ce0f65e139746f1b5e92cb42b188ac3db08adaaca079b10ea9",
+      "git_blob": "4dc04dfbfc8edf1ce9135a7fa5c3539b157f4b1e",
+      "bytes": 16174
+    },
+    "Pending44466.lean": {
+      "sha256": "a9a1b60943d929943b5109104fe6c99eaceeca4501ec00bbfd8e79b3903e3260",
+      "git_blob": "09ea8a115eb534908c8a5f11a7cc273ad2e443be",
+      "bytes": 15033
+    },
+    "Pending43025.lean": {
+      "sha256": "1a7476c59c343eb80e3a55ce8adb8d3c755ba548cbb93a0dc566e7e7bbeb8a9e",
+      "git_blob": "b24e9fb26e4568ef7f722bda63a74098477f6f9d",
+      "bytes": 11566
+    },
+    "ParentR1.lean": {
+      "sha256": "0bb33ed5318537fe024d71b1a463b2dea31886e0fb2b81ce724075c531e35631",
+      "git_blob": "714f6d127d24745d2ac69c95486622a75d33d682",
+      "bytes": 27828
+    },
+    "AncestorR3.lean": {
+      "sha256": "780f9ea704e0349d2baaaea841dcead113eda95c57e4f8ad9b23b3469db002b7",
+      "git_blob": "69f5ab04af76e2e09c1213e5a7513b21ed2cdbc0",
+      "bytes": 4163
+    },
+    "CandidateRainbow.lean": {
+      "sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55",
+      "git_blob": "0d72fc5a041f52abd6d57a41e03a44b76cacd4b5",
+      "bytes": 11187
+    },
+    "GenericClassCardCheck.lean": {
+      "sha256": "4b452ca7ea60f5fef6d37a4054dfbe3e134054333d60b38b1fecef45cbc594ea",
+      "git_blob": "1ecc03468fd8132a1f70e110e97cfbfbc3882cb3",
+      "bytes": 935
+    }
+  }
+}

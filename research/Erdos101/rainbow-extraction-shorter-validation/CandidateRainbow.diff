@@ -1,0 +1,84 @@
+--- Pending43025.lean
++++ CandidateRainbow.lean
+@@ -3,6 +3,11 @@
+ 
+ /-!
+ Credit: @Salofe
++
++The complete argument is reused from @Salofe's PR #43025, immutable head
++9cdecfa0ce65e124abef6ecb57a2051350b4c393. The already imported parent's
++four_points lemma replaces the duplicated cardinality proof, and the subtype
++filter correspondence is simplified using Finset.card_map and membership simplification.
+ 
+ Rainbow extraction for four-point lines: average over all 4-colourings of the core (each four-point
+ line is rainbow for 24 * 4^(n-4) colourings), then drop colour-0 points of low rainbow degree.
+@@ -68,15 +73,6 @@
+   · rintro rfl
+     exact ⟨hx, rfl⟩
+ 
+-theorem e101rb_card4 (V : Finset ℝ²) (L : AffineSubspace ℝ ℝ²)
+-    (hL : L ∈ linesWithPointsFor 4 (V : Set ℝ²)) : (V.filter (fun p => p ∈ L)).card = 4 := by
+-  obtain ⟨-, h⟩ := hL
+-  have : ((L : Set ℝ²) ∩ (V : Set ℝ²)) = ((V.filter (fun p => p ∈ L) : Finset ℝ²) : Set ℝ²) := by
+-    ext p
+-    simp [and_comm]
+-  rw [this, Set.ncard_coe_finset] at h
+-  exact h
+-
+ noncomputable def e101rb_col (V : Finset ℝ²) (g : V → Fin 4) (p : ℝ²) : Fin 4 :=
+   if h : p ∈ V then g ⟨p, h⟩ else 0
+ 
+@@ -97,23 +93,12 @@
+   congr 1
+   ext p
+   rw [Finset.mem_map, Finset.mem_filter, Finset.mem_filter]
+-  constructor
+-  · rintro ⟨⟨hpV, hc⟩, hpL⟩
+-    refine ⟨⟨p, hpV⟩, ?_, rfl⟩
+-    rw [Finset.mem_filter]
+-    refine ⟨?_, ?_⟩
+-    · simp [e101rb_M, hpL]
+-    · simpa [e101rb_col, hpV] using hc
+-  · rintro ⟨x, hx, rfl⟩
+-    rw [Finset.mem_filter] at hx
+-    obtain ⟨hxL, hx⟩ := hx
+-    refine ⟨⟨x.2, ?_⟩, ?_⟩
+-    · simpa [e101rb_col, x.2] using hx
+-    · simpa [e101rb_M] using hxL
++  by_cases hp : p ∈ V <;>
++    simp [Finset.mem_filter, e101rb_M, e101rb_col, hp, and_comm]
+ 
+ end OMA.Helpers
+ 
+-open EuclideanGeometry OMA.Helpers
++open EuclideanGeometry OMA.Helpers OMA.R_Erdos101_erdos_101_R3_H2_R1
+ open scoped Classical
+ 
+ theorem OMA.solution : OMA.R_Erdos101_erdos_101_R3_H2_R1.H1 := by
+@@ -138,7 +123,7 @@
+       simp only [Finset.card_filter]
+       exact Finset.sum_comm
+     have h3 : ∑ L ∈ Lines, (V.filter (fun p => p ∈ L)).card = 4 * Lines.card := by
+-      rw [Finset.sum_congr rfl (fun L hL => e101rb_card4 V L (hLines4 L hL))]
++      rw [Finset.sum_congr rfl (fun L hL => four_points (hLines4 L hL))]
+       simp [mul_comm]
+     have h4 : τ * (V.card : ℝ) * V.card ≤ ∑ p ∈ V, ((Ap p).card : ℝ) := by
+       have := Finset.card_nsmul_le_sum V (fun p => ((Ap p).card : ℝ)) (τ * V.card)
+@@ -156,7 +141,7 @@
+         = 24 * 4 ^ V.card := by
+     intro L hL
+     have := e101rb_inj_count (e101rb_M V L)
+-      (by rw [e101rb_M_card, e101rb_card4 V L (hLines4 L hL)])
++      (by rw [e101rb_M_card, four_points (hLines4 L hL)])
+     rw [Fintype.card_coe] at this
+     exact this
+   obtain ⟨g, -, hg⟩ : ∃ g ∈ (Finset.univ : Finset (V → Fin 4)), 24 * Lines.card ≤
+@@ -183,7 +168,7 @@
+     obtain ⟨hL1, hL2⟩ := Finset.mem_filter.mp hL
+     simp only [hW]
+     rw [e101rb_class_card]
+-    exact e101rb_inj_fiber _ (by rw [e101rb_M_card, e101rb_card4 V L (hLines4 L hL1)]) g hL2 i
++    exact e101rb_inj_fiber _ (by rw [e101rb_M_card, four_points (hLines4 L hL1)]) g hL2 i
+   have hWdisj : ∀ i j, i ≠ j → Disjoint (W i) (W j) := by
+     intro i j hij
+     exact Finset.disjoint_filter.2 (fun p _ h1 h2 => hij (h1 ▸ h2))

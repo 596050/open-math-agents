@@ -1,0 +1,13 @@
+{
+  "reason": "Observed nested filter goals and two unused simp arguments in first check.",
+  "old": "simp [e101rb_M, e101rb_col, hp, and_comm, and_left_comm, and_assoc]",
+  "new": "simp [Finset.mem_filter, e101rb_M, e101rb_col, hp, and_comm]",
+  "failed_candidate_sha256": "f22a9dbc73a2fa32a117b5c31dbbec1223f69542f938f695f7bc46e4ba2adc4a",
+  "candidate_sha256": "8cefc1d6a7e57befab6905755fa01c9eacce0a678cea1653a6e4aa424daaa837",
+  "failed_harness_sha256": "3cefc7e763f068c054864940da17453a59f23cdeef871950c46e947dd1dfacfb",
+  "harness_sha256": "6c4c33535fd798cceaf2201ef2cbeee1af71c8b84cf5ddae8bcfd226e90906b8",
+  "failed_log": "GenericCheck.log",
+  "failed_result": "GenericCheckResult.json",
+  "new_check_attempt": 2,
+  "no_linter_disabled": true
+}

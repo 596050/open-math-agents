@@ -1,0 +1,19 @@
+{
+  "attempt": 2,
+  "returncode": 1,
+  "elapsed_seconds": 6.88846473099693,
+  "source_sha256": "6c4c33535fd798cceaf2201ef2cbeee1af71c8b84cf5ddae8bcfd226e90906b8",
+  "candidate_sha256": "8cefc1d6a7e57befab6905755fa01c9eacce0a678cea1653a6e4aa424daaa837",
+  "proof_accepted": false,
+  "diagnostic_summary": "The same hp/\u00achp nested-filter goals remain. The two unused-simp diagnostics are resolved.",
+  "axioms_reported": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proposed_next_change": "Restore the original prior proof's explicit rw [Finset.mem_map, Finset.mem_filter, Finset.mem_filter] before the shortened case split.",
+  "next_change_applied": false,
+  "no_linter_disabled": true,
+  "raw_result_saved_before_parsing": true
+}

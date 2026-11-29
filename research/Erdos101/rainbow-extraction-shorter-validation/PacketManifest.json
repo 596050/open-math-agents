@@ -1,0 +1,224 @@
+{
+  "target": "Erdos101.erdos_101.R3.H2.R1.H1",
+  "status": "submitted_ci_queued",
+  "candidate_sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55",
+  "selected_file_count": 54,
+  "hash_scope": "Every selected file except PacketManifest.json itself. Build artifacts, isolated lint root, and redundant search-page archives are excluded.",
+  "files": {
+    "README.md": {
+      "bytes": 4134,
+      "sha256": "64d9254cef14645141362db0bffe552b90957aa57693f7f0defe80957ea463f8"
+    },
+    "Audit.md": {
+      "bytes": 8444,
+      "sha256": "84feeab049eff9f6e7cf6f13ad1c646c84c750747f68e9b58196426b643a9a7e"
+    },
+    "PRDescription.md": {
+      "bytes": 3010,
+      "sha256": "5d9390a5d01720826c2a29ff01c41072b05f5c444793a3aea2287f90bab3ebb0"
+    },
+    "FinalHandoff.md": {
+      "bytes": 2241,
+      "sha256": "a49c415a0657dca5e53c72639823ce470b210a68be7741b8320da201b80fb91d"
+    },
+    "HandoffStatus.json": {
+      "bytes": 1553,
+      "sha256": "ada496cf9f3dcf81a5102db182ea66d48354aa679dd150dbc255e85ca7fd308c"
+    },
+    "Published.json": {
+      "bytes": 2253,
+      "sha256": "48143831cd8c1e6ef51864d33c8752305cd5f784a088fbae9f33498a79ffecc6"
+    },
+    "PublicationVerification.json": {
+      "bytes": 845,
+      "sha256": "52d791ba79f57d918b1b35fa25f272c086f0916f3f8a9ef827213a2644e83de2"
+    },
+    "PublishedPRMetadata.json": {
+      "bytes": 22444,
+      "sha256": "8f14bb2342f25dcf82ef02d0dbf57a4cff2c18795f221030f86c69ff669a7cbc"
+    },
+    "PRDescription-published.md": {
+      "bytes": 3010,
+      "sha256": "5d9390a5d01720826c2a29ff01c41072b05f5c444793a3aea2287f90bab3ebb0"
+    },
+    "CandidateRainbow.lean": {
+      "bytes": 11187,
+      "sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55"
+    },
+    "CandidateRainbow.diff": {
+      "bytes": 3417,
+      "sha256": "ca253929e0331c86582518104e47ce2b7d961b29a7932514edae7080b4164839"
+    },
+    "CandidateCounts.json": {
+      "bytes": 397,
+      "sha256": "520c90b8798d59af1325e98d7de0ff478367de3ff29227d785989c19a9c67ad4"
+    },
+    "Baseline.lean": {
+      "bytes": 15076,
+      "sha256": "ca9c0e0b82631b6f0a5de007cc797ba849291c8f5c66558b97893aff8a44de25"
+    },
+    "Pending43025.lean": {
+      "bytes": 11566,
+      "sha256": "1a7476c59c343eb80e3a55ce8adb8d3c755ba548cbb93a0dc566e7e7bbeb8a9e"
+    },
+    "Pending44466.lean": {
+      "bytes": 15033,
+      "sha256": "a9a1b60943d929943b5109104fe6c99eaceeca4501ec00bbfd8e79b3903e3260"
+    },
+    "Pending44471.lean": {
+      "bytes": 16174,
+      "sha256": "d254b31db56c74ce0f65e139746f1b5e92cb42b188ac3db08adaaca079b10ea9"
+    },
+    "ParentR1.lean": {
+      "bytes": 27828,
+      "sha256": "0bb33ed5318537fe024d71b1a463b2dea31886e0fb2b81ce724075c531e35631"
+    },
+    "AncestorR3.lean": {
+      "bytes": 4163,
+      "sha256": "780f9ea704e0349d2baaaea841dcead113eda95c57e4f8ad9b23b3469db002b7"
+    },
+    "SourceGuard.json": {
+      "bytes": 2670,
+      "sha256": "147b50f27a0d7b7e515c1ec145dd9c9aa7da07ff5a30689e60dbb56f79ed1e7b"
+    },
+    "SourceSnapshot.json": {
+      "bytes": 156,
+      "sha256": "92f9e63072e3d2c9713b49087f5fb1e982fd6953405a7103cb4365f227ee3865"
+    },
+    "FreshSourceReadback.json": {
+      "bytes": 437,
+      "sha256": "1897c3741764e8712a145bebb6543701541de97bb304169fd140c7f8b24258a4"
+    },
+    "PriorMetadata.json": {
+      "bytes": 1508,
+      "sha256": "b66607f0643c3eca7146e2aaa6c9e14c1c5734958326124d2cb9bc323ce003d8"
+    },
+    "PendingAudit.json": {
+      "bytes": 49180,
+      "sha256": "7af75f526fe255f8cd1e113935cf5d7a60ed914f0fed3246fb5113c87ef28ed1"
+    },
+    "RootFreshPendingAudit.json": {
+      "bytes": 55278,
+      "sha256": "7172771a323551382269e155c2f55a887681dd1b959d151167636032faada801"
+    },
+    "RootFinalPendingRefresh.json": {
+      "bytes": 3862,
+      "sha256": "92abd5a7b3d31f15eaa00f39e8031e525cec015fd937176df325320561eff9e1"
+    },
+    "PriorAcceptance.json": {
+      "bytes": 586,
+      "sha256": "5cd7a23db10df600f881a8f7ecc56a1eecf32edb747e779bd346b68a17aac01c"
+    },
+    "PriorAcceptedCI.log": {
+      "bytes": 34469,
+      "sha256": "d416d5f46c52a6588504b466236bd2838cbe06efbcc323e52bc589e87e306241"
+    },
+    "IndependentReview.md": {
+      "bytes": 5140,
+      "sha256": "0f4c16413854723044062eea0b008b39c213241f68793ee89728f745a36d290b"
+    },
+    "IndependentGuards.json": {
+      "bytes": 1074,
+      "sha256": "f89eee4fbfd0eb46096bbf91d4ef916bf788bc7aca5f7fb4a9a89937cedfc6e1"
+    },
+    "GenericClassCardCheck.lean": {
+      "bytes": 935,
+      "sha256": "4b452ca7ea60f5fef6d37a4054dfbe3e134054333d60b38b1fecef45cbc594ea"
+    },
+    "GenericCacheProbe.json": {
+      "bytes": 225,
+      "sha256": "582a945ad77ee96a908d201d512da3d279b80312d125d1108080d04210923817"
+    },
+    "GenericCheckGuard.json": {
+      "bytes": 1202,
+      "sha256": "08625d1256df340a1d5ce021a2b6bdf1dff0ad65bef86be47e39165734ad57f1"
+    },
+    "GenericCheck3Command.json": {
+      "bytes": 2113,
+      "sha256": "1f25135e6163ace30388129b88c1bd8842da8361564a4c19a6fb79625af6fcdf"
+    },
+    "GenericCheck3Result.json": {
+      "bytes": 2383,
+      "sha256": "800dcbd0471dfac422fe1786ea2a527510caaad13079f2895540e116d24fd9bb"
+    },
+    "GenericCheck3Axioms.json": {
+      "bytes": 629,
+      "sha256": "f0dfe3bad789b77257cae16485378a2101d0ef1111f5512df81585efeecbf30a"
+    },
+    "GenericCheck3.log": {
+      "bytes": 91,
+      "sha256": "9d96745ebfb5b5f203bf63ffa3dcf993210e1152d32d4d6802362d6d007515ac"
+    },
+    "CandidateRainbow-failed.lean": {
+      "bytes": 11134,
+      "sha256": "f22a9dbc73a2fa32a117b5c31dbbec1223f69542f938f695f7bc46e4ba2adc4a"
+    },
+    "GenericClassCardCheck-failed.lean": {
+      "bytes": 882,
+      "sha256": "3cefc7e763f068c054864940da17453a59f23cdeef871950c46e947dd1dfacfb"
+    },
+    "GenericCheckCommand.json": {
+      "bytes": 2101,
+      "sha256": "8d3ad76e0b29fdb56e2e29e8c25eaecd3985ff95a113ed589dc63f685325c7ac"
+    },
+    "GenericCheckResult.json": {
+      "bytes": 2372,
+      "sha256": "550537017dc5c70c85770130408f7b313a4a8b02aea60defab3d0cdfd2e1c5f1"
+    },
+    "GenericCheck.log": {
+      "bytes": 1371,
+      "sha256": "ba2ff46f30e7ba93886780d775436cb000b684de488b877250e3472ad34df23d"
+    },
+    "GenericFirstFailure.json": {
+      "bytes": 838,
+      "sha256": "d6ea828d5d1dc65df0c3213140f6365992c01d838ba808b38a3d0f6a228ad8cd"
+    },
+    "CandidateRainbow-attempt2.lean": {
+      "bytes": 11127,
+      "sha256": "8cefc1d6a7e57befab6905755fa01c9eacce0a678cea1653a6e4aa424daaa837"
+    },
+    "GenericClassCardCheck-attempt2.lean": {
+      "bytes": 875,
+      "sha256": "6c4c33535fd798cceaf2201ef2cbeee1af71c8b84cf5ddae8bcfd226e90906b8"
+    },
+    "GenericCheck2Command.json": {
+      "bytes": 2097,
+      "sha256": "09c5550920fce341e4f48858ece0e65c1209966f29c2522f1186c297316b7735"
+    },
+    "GenericCheck2Result.json": {
+      "bytes": 2367,
+      "sha256": "7234756465d487dc0eaf636f5c84002ca5e1a7d43c4cf410ac675d87013e61d0"
+    },
+    "GenericCheck2.log": {
+      "bytes": 631,
+      "sha256": "d45655b309e57c87bc32eea996ee7016ed1aba1d0f5ca2c9eb550b6d8e9fd4e2"
+    },
+    "GenericSecondFailure.json": {
+      "bytes": 771,
+      "sha256": "16ac011e83e4f2ae695fc64f221fbdde30215911c8193b30f4c6864c3ee9e2da"
+    },
+    "RepairRecord.json": {
+      "bytes": 754,
+      "sha256": "b78f8d1d9fe3804921725b05462c628a01e02150efd21089264930c9d159ce45"
+    },
+    "Repair2Record.json": {
+      "bytes": 750,
+      "sha256": "d2f304bf9da5279555cd1a77fad69f6423a70e5d1c311dd9f509fd9335560dd1"
+    },
+    "Lint.json": {
+      "bytes": 363,
+      "sha256": "d862e949d41a104a2f509ba94374f86a63a61116f55f46ac9d050fea41b5fadf"
+    },
+    "LintStatus.json": {
+      "bytes": 457,
+      "sha256": "d33b4a16c0f4db47e815d24c0ef78cc01f2d009ab41740cbdebf5f5af38ccd4f"
+    },
+    "PacketFiles.txt": {
+      "bytes": 1152,
+      "sha256": "2c199656b517ef6a9a76c396164abe15a7408d8c78154f61f425019396bd9500"
+    }
+  },
+  "pr": 54950,
+  "head": "91a786b2d9c405456ae108891372c846547b531d",
+  "official_workflow_run": 46216253573
+}

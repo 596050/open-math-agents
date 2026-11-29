@@ -1,0 +1,13 @@
+{
+  "reason": "The same nested filter goals remained after adding Finset.mem_filter to simp.",
+  "restored_exact_prior_prefix": "rw [Finset.mem_map, Finset.mem_filter, Finset.mem_filter]",
+  "attempt2_candidate_sha256": "8cefc1d6a7e57befab6905755fa01c9eacce0a678cea1653a6e4aa424daaa837",
+  "candidate_sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55",
+  "attempt2_harness_sha256": "6c4c33535fd798cceaf2201ef2cbeee1af71c8b84cf5ddae8bcfd226e90906b8",
+  "harness_sha256": "4b452ca7ea60f5fef6d37a4054dfbe3e134054333d60b38b1fecef45cbc594ea",
+  "failed_log": "GenericCheck2.log",
+  "failed_result": "GenericCheck2Result.json",
+  "new_check_attempt": 3,
+  "no_linter_disabled": true,
+  "qualifies_against_shortest_pending": true
+}

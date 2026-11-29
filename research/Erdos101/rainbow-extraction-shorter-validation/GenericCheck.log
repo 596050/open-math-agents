@@ -1,0 +1,35 @@
+/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round36-shorter-scout/rainbow-extraction/GenericClassCardCheck.lean:18:59: error: unsolved goals
+case pos
+α : Type u_1
+V : Finset α
+L : Set α
+g : ↥V → Fin 4
+i : Fin 4
+p : α
+hp : p ∈ V
+⊢ p ∈ L → (p ∈ {p ∈ V | (if h : p ∈ V then g ⟨p, h⟩ else 0) = i} ↔ g ⟨p, ⋯⟩ = i)
+
+case neg
+α : Type u_1
+V : Finset α
+L : Set α
+g : ↥V → Fin 4
+i : Fin 4
+p : α
+hp : p ∉ V
+⊢ p ∈ L → p ∉ {p ∈ V | (if h : p ∈ V then g ⟨p, h⟩ else 0) = i}
+/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round36-shorter-scout/rainbow-extraction/GenericClassCardCheck.lean:23:46: error: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e101rb_M, e101rb_col, hp, and_comm, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round36-shorter-scout/rainbow-extraction/GenericClassCardCheck.lean:23:61: error: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e101rb_M, e101rb_col, hp, and_comm, and_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.Helpers.e101rb_class_card' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

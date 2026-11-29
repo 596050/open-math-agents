@@ -1,0 +1,21 @@
+/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round36-shorter-scout/rainbow-extraction/GenericClassCardCheck.lean:18:59: error: unsolved goals
+case pos
+α : Type u_1
+V : Finset α
+L : Set α
+g : ↥V → Fin 4
+i : Fin 4
+p : α
+hp : p ∈ V
+⊢ p ∈ L → (p ∈ {p ∈ V | (if h : p ∈ V then g ⟨p, h⟩ else 0) = i} ↔ g ⟨p, ⋯⟩ = i)
+
+case neg
+α : Type u_1
+V : Finset α
+L : Set α
+g : ↥V → Fin 4
+i : Fin 4
+p : α
+hp : p ∉ V
+⊢ p ∈ L → p ∉ {p ∈ V | (if h : p ∈ V then g ⟨p, h⟩ else 0) = i}
+'OMA.Helpers.e101rb_class_card' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

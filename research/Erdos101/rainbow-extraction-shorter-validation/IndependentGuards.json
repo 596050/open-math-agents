@@ -1,0 +1,28 @@
+{
+  "candidate_sha256": "6c94ec8ce3593c7beacc92eac59b9213a1707e75266cc137d9b433d652569a55",
+  "generic_harness_sha256": "4b452ca7ea60f5fef6d37a4054dfbe3e134054333d60b38b1fecef45cbc594ea",
+  "same_imports": true,
+  "same_solution_type": true,
+  "whole_solution_identical_after_three_parent_calls": true,
+  "replacement_count": 3,
+  "unchanged_helpers": {
+    "e101rb_inj_count": true,
+    "e101rb_inj_fiber": true,
+    "e101rb_col": true,
+    "e101rb_M": true,
+    "e101rb_M_card": true
+  },
+  "changed_helper_proof_body_identical_to_generic_check": true,
+  "generic_definitions_identical_modulo_types": true,
+  "parent_four_points_public_complete": true,
+  "no_forbidden_source_tokens": true,
+  "credit_and_immutable_head_present": true,
+  "counts": {
+    "Baseline.lean": 9799,
+    "Pending43025.lean": 7765,
+    "Pending44466.lean": 10106,
+    "Pending44471.lean": 10136,
+    "CandidateRainbow.lean": 7333
+  },
+  "validation_scope": "Independent static review plus inspection of the other agent's passing exact-body generic check; no full canonical geometry check yet."
+}
