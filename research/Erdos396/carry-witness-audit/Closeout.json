@@ -1,0 +1,29 @@
+{
+  "lease": "f70e003d-8f9b-4ade-b022-49bbdf8a77ed",
+  "target": "Erdos396.erdos_396.R3.H2.R2.H2.R2.H3",
+  "terminal_note_id": 256194,
+  "release": {
+    "utc": "2026-11-29T01:59:13.891318+00:00",
+    "http_status": "200",
+    "curl_exit": 0,
+    "stderr": "",
+    "reason": "missing_lemma"
+  },
+  "release_body": {
+    "ok": true
+  },
+  "full_target_proved": false,
+  "new_Lean_source_or_compile": false,
+  "remaining_gap": "A simultaneous witness for every k controlling higher carries at all large prime divisors of the interval factors.",
+  "avoided_pending_duplicates": [
+    51914,
+    51919
+  ],
+  "reused_prior_note_ids": [
+    189925,
+    192574,
+    192770,
+    193945,
+    194382
+  ]
+}

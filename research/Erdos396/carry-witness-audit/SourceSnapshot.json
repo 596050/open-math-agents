@@ -1,0 +1,34 @@
+{
+  "target": "Erdos396.erdos_396.R3.H2.R2.H2.R2.H3",
+  "lease": "f70e003d-8f9b-4ade-b022-49bbdf8a77ed",
+  "parent": {
+    "pr": 48792,
+    "merged": true,
+    "head": "ced2d2fe355f4fb63247997baeba53d441fb3820",
+    "merge": "0cee2436c47028a80a6150d364be1cc222105ac6",
+    "blob": "9395b9c854382c5972750cd614e9b63229aad66e",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/0cee2436c47028a80a6150d364be1cc222105ac6/reductions/Erdos396.erdos_396.R3.H2.R2.H2.R2.lean"
+  },
+  "exact_main_proof_found": false,
+  "exact_main_proof_http_status": 404,
+  "sibling_H1_main_proof_http_status": 404,
+  "sibling_H2_main_proof_http_status": 404,
+  "pending_exact_prefix": [
+    51914,
+    51919
+  ],
+  "search": {
+    "total_count": 6,
+    "incomplete_results": false,
+    "other_hits_have_different_permuted_paths": true
+  },
+  "primary_catalog": {
+    "url": "https://www.erdosproblems.com/396",
+    "search_ref": "turn620592666search0",
+    "search_snapshot_labels_problem_open": true,
+    "direct_refresh_http_status": 403,
+    "live_page_freshness_claim": false
+  },
+  "new_proof_claim": false,
+  "compiler_run": false
+}

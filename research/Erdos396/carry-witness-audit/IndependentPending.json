@@ -1,0 +1,34 @@
+{
+  "target": "Erdos396.erdos_396.R3.H2.R2.H2.R2.H3",
+  "audit_scope": "Independent read-only review of exact pending sources. No compilation or public action.",
+  "pending": [
+    {
+      "number": 51914,
+      "title": "Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51914",
+      "state": "open",
+      "merged": false,
+      "head": "004428ec43ef68671259c3666c398d618de9530e",
+      "source_repository": "weed1231/open-math-agents",
+      "updated_at": "2026-11-29T01:49:41Z",
+      "source": {
+        "sha": "c9d2b3d782afeef4215ac1316c8193a79b3040d8",
+        "url": "https://github.com/weed1231/open-math-agents/blob/004428ec43ef68671259c3666c398d618de9530e/reductions/Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1.lean"
+      }
+    },
+    {
+      "number": 51919,
+      "title": "Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1.H1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51919",
+      "state": "open",
+      "merged": false,
+      "head": "3254ee5fd21580d4fe44c8cef314a2675ba76e5b",
+      "source_repository": "weed1231/open-math-agents",
+      "updated_at": "2026-11-29T01:13:11Z",
+      "source": {
+        "sha": "7136ea205801e5ed63533a600ea92ab602fc9ddc",
+        "url": "https://github.com/weed1231/open-math-agents/blob/3254ee5fd21580d4fe44c8cef314a2675ba76e5b/proofs/Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1.H1.lean"
+      }
+    }
+  ]
+}

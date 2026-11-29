@@ -1,0 +1,82 @@
+{
+  "files": [
+    {
+      "path": "Step0Audit.md",
+      "bytes": 4256,
+      "sha256": "e472ab56d957d82ecc5977ce820b0398d22e462ba846e8e1aca68d1252f1930c"
+    },
+    {
+      "path": "SourceSnapshot.json",
+      "bytes": 1130,
+      "sha256": "9f7148e391103a69803f890c527dff6f2ac597f05644a15eaa9a4a8480a91d5c"
+    },
+    {
+      "path": "IndependentAudit.md",
+      "bytes": 4287,
+      "sha256": "49ae0425c11742ea2dd996f3bdd9d8b9b5ed2d7464b3e2b3dfa6b7fb93b8b968"
+    },
+    {
+      "path": "IndependentPending.json",
+      "bytes": 1430,
+      "sha256": "1d26332824611cb3123beb5318f8ec64661b45e1cc18cee1cf88a1e8bf16b9ca"
+    },
+    {
+      "path": "RelevantPriorNotes.json",
+      "bytes": 7882,
+      "sha256": "676e9fc4751b0be30c36a18d6c593625e14026d28809b64013f7efd9785351f7"
+    },
+    {
+      "path": "ParentR2.lean",
+      "bytes": 1741,
+      "sha256": "6fb384511cd6de77ae3b599a97d748f5a60f0ed354f997ea2462ef906d8bde49"
+    },
+    {
+      "path": "Pending51914.lean",
+      "bytes": 1961,
+      "sha256": "7cf0090bcb6b2b66829659c89a8d1f6da0ffce02adf0471aa62ef32836fe38e7"
+    },
+    {
+      "path": "Pending51919.lean",
+      "bytes": 504,
+      "sha256": "7aef474b3a76c4ee964fe2b5827ab9874634ab492f4cf067761be596a83c685d"
+    },
+    {
+      "path": "DEADEND.txt",
+      "bytes": 1845,
+      "sha256": "a1b320cfe07620396f925e323c955e767db2d51cce2e5b9f7e6bd4d08fccabe7"
+    },
+    {
+      "path": "deadend-response.json",
+      "bytes": 72,
+      "sha256": "ba3889fc3e811e481866cc7895f40fe15b4c439a83a0ce79dc7568aa7ab76415"
+    },
+    {
+      "path": "deadend-metadata.json",
+      "bytes": 128,
+      "sha256": "d47972388aa2516182c50395355942109ba62de1da5a565d29adc70818d39592"
+    },
+    {
+      "path": "release-response.json",
+      "bytes": 11,
+      "sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    {
+      "path": "release-metadata.json",
+      "bytes": 135,
+      "sha256": "5190b0f9aa3a7afd510079e9a8b149cb4187e0594458a751a03935faa93d1e75"
+    },
+    {
+      "path": "Closeout.json",
+      "bytes": 697,
+      "sha256": "44dee6f6f55d8a3290e19da2365e04d418e11f47189edd9392ee981251d03a31"
+    },
+    {
+      "path": "FinalHandoff.md",
+      "bytes": 1097,
+      "sha256": "045ff92e8de5131b3b1b9f29f385f1a8e49ca4fef3b5039ace887021267e479c"
+    }
+  ],
+  "file_count": 15,
+  "total_bytes": 27176,
+  "scope": "Read-only source/obstruction audit and honest missing-lemma closeout; no new theorem."
+}

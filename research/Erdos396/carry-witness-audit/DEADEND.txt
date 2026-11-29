@@ -1,0 +1,10 @@
+DEAD END: Bounded Step 0 and independent source audit found no exact proof of this H3. Exact pending #51914 (head 004428ec43ef68671259c3666c398d618de9530e) only restricts the large-prime clause to p<=n; #51919 (head 3254ee5fd21580d4fe44c8cef314a2675ba76e5b) already proves valuations vanish for i<=k<n<p. Both actual sources were read; no workflow acceptance claim is made. Do not duplicate that zero-valuation helper or split.
+
+The first carry premise has a precise limitation: if p>k+1 and p divides n-i with i<=k<n, then p cannot divide n+1, since it would divide (n+1)-(n-i)=i+1 with 0<i+1<p. Thus exactly the large primes with positive interval valuation provide no positive-L input to the n+1 carry estimate. This is a limitation of that route, not a refutation of H3.
+
+Small-prime factorial/AP constructions are already covered. Archived DONE #193945 by @AmfixXx reports a checked prime-specific modulus and gives the full carry_tail source; its theorem is Amfixx396.governor_window_on_small_progression, refining @connoranderson. DONE #192574 and PR #39779 cover the density-zero governor-run transfer while leaving positive density of long runs open. The finite k<=16 certificate also does not supply every k.
+
+The remaining gap is a simultaneous construction controlling the higher carries of all large prime divisors of n,n-1,...,n-k. The two carry premises alone do not construct n. No new Lean source or compiler run, no solved-elsewhere claim, and no new reduction are submitted from this pass. Releasing missing_lemma.
+
+Pending sources: https://github.com/weed1231/open-math-agents/blob/004428ec43ef68671259c3666c398d618de9530e/reductions/Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1.lean
+https://github.com/weed1231/open-math-agents/blob/3254ee5fd21580d4fe44c8cef314a2675ba76e5b/proofs/Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1.H1.lean
