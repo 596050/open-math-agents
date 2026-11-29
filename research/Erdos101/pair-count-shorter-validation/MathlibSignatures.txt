@@ -1,0 +1,27 @@
+Pinned Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Lean: 4.33.1
+
+Source: /workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/Mathlib/Data/Finset/Prod.lean
+URL: https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Finset/Prod.lean
+SHA256: ea0f132dc48b81a7a1f4683dd04459d81bc1a04b664d0281d6dc42f08599d1d8
+301: theorem offDiag_card : (offDiag s).card = s.card * s.card - s.card := by
+302:   rw [← sq]
+303:   rcases s with ⟨⟨s⟩, hs⟩
+304:   apply List.length_offDiag
+305: 
+306: @[gcongr, mono]
+307: theorem diag_mono : Monotone (diag : Finset α → Finset (α × α)) := fun _ _ ↦ by simp [diag]
+308: 
+309: @[gcongr, mono]
+310: theorem offDiag_mono : Monotone (offDiag : Finset α → Finset (α × α)) := fun _ _ h _ hx =>
+311:   mem_offDiag.2 <| And.imp (@h _) (And.imp_left <| @h _) <| mem_offDiag.1 hx
+
+Source: /workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/Mathlib/Data/Finset/Union.lean
+URL: https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Finset/Union.lean
+SHA256: e2202bb257f2d4de339beca0096c576027027af52ee5976733a214525464735a
+217: @[simp]
+218: lemma disjiUnion_eq_biUnion (s : Finset α) (f : α → Finset β) (hf) :
+219:     s.disjiUnion f hf = s.biUnion f := eq_of_veq (s.disjiUnion f hf).nodup.dedup.symm
+220: 
+221: lemma biUnion_subset {s' : Finset β} : s.biUnion t ⊆ s' ↔ ∀ x ∈ s, t x ⊆ s' := by grind
+

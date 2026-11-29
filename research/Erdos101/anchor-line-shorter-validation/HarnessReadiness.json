@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-11-29T01:23:54.490110+00:00",
+  "candidate_sha256": "4a9d633e5888f64c0ed50639bae89da135ed775ec20573eb1178e657bfab34f5",
+  "lean_path": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean"
+  ],
+  "modules": [
+    {
+      "module": "Mathlib.Data.Finset.Card",
+      "cached_olean_paths": [
+        "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean"
+      ],
+      "cached": true
+    },
+    {
+      "module": "Mathlib.Data.Finset.Prod",
+      "cached_olean_paths": [
+        "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Prod.olean"
+      ],
+      "cached": true
+    },
+    {
+      "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+      "cached_olean_paths": [],
+      "cached": false
+    },
+    {
+      "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+      "cached_olean_paths": [],
+      "cached": false
+    },
+    {
+      "module": "FormalConjecturesForMathlib.Geometry.2d",
+      "cached_olean_paths": [],
+      "cached": false
+    }
+  ],
+  "exact_body_harness_ready": false,
+  "missing_modules": [
+    "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "FormalConjecturesForMathlib.Geometry.2d"
+  ],
+  "compiler_invoked": false,
+  "builds_or_downloads_performed": false,
+  "scope": "Static source/signature/target review and lint only. No local Lean verdict or axiom audit. Exact geometry imports are missing; full canonical validation remains for official CI."
+}

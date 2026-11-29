@@ -1,0 +1,26 @@
+[
+  {
+    "path": "Mathlib/Data/Nat/Prime/Defs.lean",
+    "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "source_sha256": "617c1a2a927a2a282092f11c8d254036454e7ffa2eab12f8dd16880cf83d0d61",
+    "start_line": 152,
+    "end_line": 163,
+    "source": "/--\nThis instance is set up to work in the kernel (`by decide`) for small values.\n\nBelow (`decidablePrime'`) we will define a faster variant to be used by the compiler\n(e.g. in `#eval` or `by native_decide`).\n\nIf you need to prove that a particular number is prime, in any case\nyou should not use `by decide`, but rather `by norm_num`, which is\nmuch faster.\n-/\ninstance decidablePrime (p : ℕ) : Decidable (Prime p) :=\n  decidable_of_iff' _ prime_def_lt'"
+  },
+  {
+    "path": "Mathlib/Data/Fintype/Defs.lean",
+    "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "source_sha256": "879110eb5e7729b034797ea9a3283751f25b26889324ab73c841055c3fc071dc",
+    "start_line": 209,
+    "end_line": 211,
+    "source": "instance decidableForallFintype {p : α → Prop} [DecidablePred p] [Fintype α] :\n    Decidable (∀ a, p a) :=\n  decidable_of_iff (∀ a ∈ @univ α _, p a) (by simp)"
+  },
+  {
+    "path": "Mathlib/Data/Fintype/Basic.lean",
+    "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "source_sha256": "c6a92133267056799173b5cada4edf8dce0733e7027db68bf2d9e0107ec2ad7a",
+    "start_line": 36,
+    "end_line": 39,
+    "source": "instance Fin.fintype (n : ℕ) : Fintype (Fin n) :=\n  ⟨⟨List.finRange n, List.nodup_finRange n⟩, List.mem_finRange⟩\n\ntheorem Fin.univ_def (n : ℕ) : (univ : Finset (Fin n)) = ⟨List.finRange n, List.nodup_finRange n⟩ :="
+  }
+]

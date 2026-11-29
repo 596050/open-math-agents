@@ -1,0 +1,13 @@
+{
+  "verdict": "accepted",
+  "head": "c699cb2c071b8b42e19c22e18a44e5a5a34461a9",
+  "run_id": 46211375738,
+  "job_id": 141185648363,
+  "accepted_at_utc": "2026-11-29T01:37:58.5680441Z",
+  "full_original_imports": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

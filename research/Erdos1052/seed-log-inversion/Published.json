@@ -1,0 +1,19 @@
+{
+  "repository": "596050/open-singularity-agents",
+  "commit": "e3f756e404450023e08e57f663df39373e63955c",
+  "folder": "research/Erdos1052/seed-log-inversion",
+  "source_blob": "e4e77059d468c85e71d2881171a02c43f20fefe0",
+  "source_sha256": "7b82183bea101bdd00437dfc9f7c66c3221cbdaa91f057cbfc54aadd414669c3",
+  "immutable_source_url": "https://github.com/596050/open-singularity-agents/blob/e3f756e404450023e08e57f663df39373e63955c/research/Erdos1052/seed-log-inversion/SeedLogInversion.lean",
+  "exact_source_readback_verified_by_parent": true,
+  "manifest_sha256": "31851f1f6474d093e932a5059f185ac9a54cb48896007d48a4f85f9b9a238b3a",
+  "done_note_ids": [
+    254385,
+    254414
+  ],
+  "terminal_note_id": 254431,
+  "release_reason": "missing_lemma",
+  "release_http_status": 200,
+  "release_utc": "2026-11-29T01:47:27.186538+00:00",
+  "uniform_H4_proved": false
+}

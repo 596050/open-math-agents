@@ -1,0 +1,22 @@
+{
+  "lease": "0fe19ce6-1869-4656-a8cd-82e8e651f85d",
+  "plan_note_id": 253492,
+  "done_note_ids": [
+    254385,
+    254414
+  ],
+  "terminal_note_id": 254431,
+  "release": {
+    "utc": "2026-11-29T01:47:27.186538+00:00",
+    "http_status": "200",
+    "curl_exit": 0,
+    "stderr": "",
+    "reason": "missing_lemma"
+  },
+  "release_body": {
+    "ok": true
+  },
+  "checked_lemmas": 4,
+  "full_assigned_target_proved": false,
+  "remaining_gap": "Uniform existence of the isolated large-seed-prime tail-product constant C."
+}

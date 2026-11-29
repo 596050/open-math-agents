@@ -1,0 +1,38 @@
+{
+  "commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sources": [
+    {
+      "path": "Mathlib/Data/Finset/Card.lean",
+      "declarations": [
+        "Finset.card_le_card_of_surjOn"
+      ],
+      "line_start": 445,
+      "line_end": 450,
+      "excerpt": "\ngrind_pattern card_le_card_of_injective => f.Injective, #s\ngrind_pattern card_le_card_of_injective => f.Injective, #t\n\nlemma card_le_card_of_surjOn (f : \u03b1 \u2192 \u03b2) (hf : Set.SurjOn f s t) : #t \u2264 #s := by\n  classical unfold Set.SurjOn at hf; exact (card_le_card (mod_cast hf)).trans card_image_le",
+      "sha256": "174ec68882bf10567b17c3f4d278d6647cef92574dadfa8f7f0821b949967c8f",
+      "matches_pinned_source": true
+    },
+    {
+      "path": "Mathlib/Data/Finset/Prod.lean",
+      "declarations": [
+        "Finset.card_product"
+      ],
+      "line_start": 139,
+      "line_end": 142,
+      "excerpt": "\n@[simp]\ntheorem card_product (s : Finset \u03b1) (t : Finset \u03b2) : card (s \u00d7\u02e2 t) = card s * card t :=\n  Multiset.card_product _ _",
+      "sha256": "ea0f132dc48b81a7a1f4683dd04459d81bc1a04b664d0281d6dc42f08599d1d8",
+      "matches_pinned_source": true
+    },
+    {
+      "path": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+      "declarations": [
+        "affineSpan_pair_eq_of_mem_of_mem_of_ne"
+      ],
+      "line_start": 1012,
+      "line_end": 1020,
+      "excerpt": "\nopen AffineSubspace\n\nvariable {k V P : Type*} [DivisionRing k] [AddCommGroup V] [Module k V] [AffineSpace V P]\n\n/-- The span of two different points that lie in a line through two points equals that line. -/\nlemma affineSpan_pair_eq_of_mem_of_mem_of_ne {p\u2081 p\u2082 p\u2083 p\u2084 : P} (hp\u2081 : p\u2081 \u2208 line[k, p\u2083, p\u2084])\n    (hp\u2082 : p\u2082 \u2208 line[k, p\u2083, p\u2084]) (hp\u2081\u2082 : p\u2081 \u2260 p\u2082) : line[k, p\u2081, p\u2082] = line[k, p\u2083, p\u2084] := by\n  refine le_antisymm (affineSpan_pair_le_of_mem_of_mem hp\u2081 hp\u2082) ?_",
+      "sha256": "aa287f683d101b0bd67ee02616f5f756eebd8b77d58c12bbecb8b6ed24bd1c9c",
+      "matches_pinned_source": true
+    }
+  ]
+}

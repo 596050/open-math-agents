@@ -1,0 +1,89 @@
+{
+  "recorded_at_utc": "2026-11-29T01:33:25.666118+00:00",
+  "status": "Official CI accepted; acceptance description published and API verified; PR open and unmerged at the recorded snapshot.",
+  "pr": 52611,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/52611",
+  "head": "6bff965a41b49a7d51acee5ce4a0912e00986c16",
+  "tree": "5911591b97352bc1d55459b832157ea8c694a85f",
+  "branch": "oma/shorter-pair-count-20261129",
+  "fork": "596050/open-singularity-agents",
+  "fork_repository_id": 1475827545,
+  "target": "Erdos101.erdos_101.R3.H1.R1.H2",
+  "canonical_path": "proofs/Erdos101.erdos_101.R3.H1.R1.H2.lean",
+  "source_file": "Candidate.lean",
+  "candidate_sha256": "663dcc064ea6bedce294d7a41e89fa28c388e6f1043e8bb8f309887cb908f73f",
+  "candidate_git_blob": "c09509c39ad3e6832285bfa70f29ed897cf6ef61",
+  "source_url": "https://github.com/596050/open-singularity-agents/blob/6bff965a41b49a7d51acee5ce4a0912e00986c16/proofs/Erdos101.erdos_101.R3.H1.R1.H2.lean",
+  "files_changed": 1,
+  "additions": 29,
+  "deletions": 79,
+  "body_file": "PRDescription.md",
+  "body_sha256": "4d4df6b47fcb79b21181c61b27dc1265700b7cad41bd10d7078ee9c2d1b76df7",
+  "exact_local_body_used": true,
+  "publication_evidence_basis": "The coordinator verified the public PR in the browser and then by API. The exact body, head, canonical source blob and single-file statistics match the reviewed local materials. The packet preparer independently verified the local source SHA-256 and Git blob.",
+  "api_verification_status": "Verified by the coordinator: the exact body, head, single-file statistics and canonical source blob match the reviewed local materials.",
+  "official_ci_status": "The full canonical proof and original imports produced an accepted kernel verdict.",
+  "official_run_id": 46211648163,
+  "official_run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46211648163",
+  "official_ci_conclusion": "accepted",
+  "full_official_acceptance_confirmed": true,
+  "local_static_lint_passed": true,
+  "local_isolated_block_check": "Accepted on the first invocation in 8.7369 seconds, with warnings treated as errors and only propext, Classical.choice and Quot.sound.",
+  "local_full_candidate_compiled": false,
+  "scope_of_local_check": "Only the exact changed generic finite-set inclusion, with the same points and pairs local definitions.",
+  "prior_proof_acceptance": "The reused PR #43786 passed official run 46192276377 at its recorded immutable head. That verdict does not certify this modified submission.",
+  "source_unchanged_since_review": true,
+  "public_mutation_by_packet_preparer": false,
+  "created_at_utc": "2026-11-29T01:32:19Z",
+  "updated_at_utc": "2026-11-29T01:50:11.298186+00:00",
+  "api_body_readback_exact": true,
+  "api_head_matches": true,
+  "api_source_blob_matches": true,
+  "api_changed_files_and_line_counts_match": true,
+  "official_run_snapshot_at_utc": "2026-11-29T01:41:59.0218417Z",
+  "official_run_snapshot_precision": "Exact timestamp from the official check-proof job log.",
+  "official_ci_evidence_basis": "The coordinator saved the official job log and acceptance metadata. The packet preparer inspected the exact head association, canonical path, shortening check and acceptance line without a new remote lookup.",
+  "official_ci_history": [
+    {
+      "status": "Queued as of approximately 2026-11-29 01:33 UTC; official acceptance is pending.",
+      "run_id": 46211648163,
+      "snapshot_at_utc": "2026-11-29T01:33Z",
+      "snapshot_precision": "Approximately one minute."
+    }
+  ],
+  "official_job_id": 141186486977,
+  "official_acceptance_at_utc": "2026-11-29T01:41:59.0218417Z",
+  "official_acceptance_line": "2026-11-29T01:41:59.0218417Z accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "official_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "full_original_imports_checked": true,
+  "official_evidence": {
+    "log_file": "OfficialAccepted.log",
+    "log_sha256": "36f8185ca7fdf72dc1a6d63f95d0864dcb772fe0bae1721e2dca9524077892c5",
+    "metadata_file": "OfficialAccepted.json",
+    "metadata_sha256": "8d00287767eb2111f4f942621c06b9e7523cc7017e3e8b9b70688934621ef568"
+  },
+  "submitted_description": {
+    "file": "PRDescription-submitted.md",
+    "sha256": "8334987db4383e9358fea7c5daa06d1cf7fbf9f0644639b12c79084b34139f54",
+    "status": "Preserved exact original public body."
+  },
+  "proposed_description_update": {
+    "file": "PRDescription-accepted.md",
+    "sha256": "4d4df6b47fcb79b21181c61b27dc1265700b7cad41bd10d7078ee9c2d1b76df7",
+    "status": "Published and verified by exact API readback at 2026-11-29 01:48:43 UTC.",
+    "only_change": "The last validation bullet reports the full official acceptance instead of pending official CI."
+  },
+  "local_compiler_runs_during_status_update": 0,
+  "current_body_also_preserved_as": "PRDescription-accepted.md",
+  "body_api_verified_at_utc": "2026-11-29T01:48:43Z",
+  "pr_state_snapshot": {
+    "state": "open",
+    "merged": false,
+    "observed_at_utc": "2026-11-29T01:48:43Z",
+    "basis": "Coordinator API verification of the published accepted-description update."
+  }
+}

@@ -9,3 +9,5 @@ The full checked source, omitting only final diagnostic #print commands, is post
 The lease 4fe99687-e1b8-47df-a905-bd9839dde283 was released with reason missing_lemma; HTTP 200 and {"ok":true}. Exact timestamps and response are saved in release-metadata.json and release-response.json.
 
 PublicationManifest.json selects the nine source/log/reproduction/audit/source-map files for the parent to publish. No full-ancestor import was compiled. The independent audit and successful kernel check concern exactly the accepted source hash above.
+
+The checked source and evidence are now published at research commit `4edac1fad4bba7fdccb263265344b7a8e9b21fc5`, folder `research/Erdos1052/seed-prime-budget-128`. Root verified the source byte-for-byte through API readback. `Published.json` records the immutable source link and completed release.

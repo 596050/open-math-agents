@@ -1,0 +1,8 @@
+Observed wrapper terminal result: exit code 1.
+
+Traceback (most recent call last):
+  File "<stdin>", line 21, in <module>
+  File "<stdin>", line 21, in <genexpr>
+AttributeError: 'NoneType' object has no attribute 'group'
+
+The Python wrapper parsed each axiom-output line separately with a regular expression requiring both brackets on one line. Lean wrapped the private theorem's axiom output onto three lines. The wrapper had already returned from subprocess.run and found the log, but failed before writing its final metadata. The original running-status record is preserved in CheckResult-before-recovery.json. CheckResult.json was recovered from existing files without another Lean invocation; the subprocess return code and exact runtime are not retained.

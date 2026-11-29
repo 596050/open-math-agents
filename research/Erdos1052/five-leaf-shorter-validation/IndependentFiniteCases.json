@@ -1,0 +1,220 @@
+{
+  "kind": "Independent exact trial-division arithmetic, not a Lean kernel check",
+  "strict_q_bound": 499,
+  "divisor_test_bound_exclusive": 42,
+  "prime_q_with_5_dvd_q_plus_one": [
+    19,
+    29,
+    59,
+    79,
+    89,
+    109,
+    139,
+    149,
+    179,
+    199,
+    229,
+    239,
+    269,
+    349,
+    359,
+    379,
+    389,
+    409,
+    419,
+    439,
+    449,
+    479
+  ],
+  "cases": [
+    {
+      "q": 19,
+      "q_plus_one": 20,
+      "forbidden_odd_prime_divisors_below_42": [],
+      "survives_finite_premise": true
+    },
+    {
+      "q": 29,
+      "q_plus_one": 30,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 59,
+      "q_plus_one": 60,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 79,
+      "q_plus_one": 80,
+      "forbidden_odd_prime_divisors_below_42": [],
+      "survives_finite_premise": true
+    },
+    {
+      "q": 89,
+      "q_plus_one": 90,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 109,
+      "q_plus_one": 110,
+      "forbidden_odd_prime_divisors_below_42": [
+        11
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 139,
+      "q_plus_one": 140,
+      "forbidden_odd_prime_divisors_below_42": [
+        7
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 149,
+      "q_plus_one": 150,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 179,
+      "q_plus_one": 180,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 199,
+      "q_plus_one": 200,
+      "forbidden_odd_prime_divisors_below_42": [],
+      "survives_finite_premise": true
+    },
+    {
+      "q": 229,
+      "q_plus_one": 230,
+      "forbidden_odd_prime_divisors_below_42": [
+        23
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 239,
+      "q_plus_one": 240,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 269,
+      "q_plus_one": 270,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 349,
+      "q_plus_one": 350,
+      "forbidden_odd_prime_divisors_below_42": [
+        7
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 359,
+      "q_plus_one": 360,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 379,
+      "q_plus_one": 380,
+      "forbidden_odd_prime_divisors_below_42": [
+        19
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 389,
+      "q_plus_one": 390,
+      "forbidden_odd_prime_divisors_below_42": [
+        3,
+        13
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 409,
+      "q_plus_one": 410,
+      "forbidden_odd_prime_divisors_below_42": [
+        41
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 419,
+      "q_plus_one": 420,
+      "forbidden_odd_prime_divisors_below_42": [
+        3,
+        7
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 439,
+      "q_plus_one": 440,
+      "forbidden_odd_prime_divisors_below_42": [
+        11
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 449,
+      "q_plus_one": 450,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    },
+    {
+      "q": 479,
+      "q_plus_one": 480,
+      "forbidden_odd_prime_divisors_below_42": [
+        3
+      ],
+      "survives_finite_premise": false
+    }
+  ],
+  "survivors": [
+    19,
+    79,
+    199
+  ],
+  "range_boundary_checks": {
+    "q499_prime": true,
+    "q499_all_odd_prime_divisors_are_5": true,
+    "q409_requires_c41": {
+      "q": 409,
+      "q_plus_one": 410,
+      "forbidden_odd_prime_divisors_below_42": [
+        41
+      ],
+      "survives_finite_premise": false
+    }
+  }
+}

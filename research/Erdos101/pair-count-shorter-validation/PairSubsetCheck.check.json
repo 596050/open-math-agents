@@ -1,0 +1,35 @@
+{
+  "command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round32-paircount/PairSubsetCheck.olean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round32-paircount/PairSubsetCheck.lean"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents",
+  "environment": {
+    "LEAN_PATH": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean"
+  },
+  "source_sha256": "2a82452a64c8b46d9e1860b0fe79e871d2601f3f274a86306b329b6f29c4c5b5",
+  "candidate_sha256": "663dcc064ea6bedce294d7a41e89fa28c388e6f1043e8bb8f309887cb908f73f",
+  "lean_version_pin": "4.33.1",
+  "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "hard_timeout_seconds": 240,
+  "scope": "Exact changed generic finite-set inclusion only. The full geometric candidate and its original parent imports are not locally compiled.",
+  "started_at_utc": "2026-11-29T01:26:37.895758+00:00",
+  "status": "accepted isolated block",
+  "compiler_invoked": true,
+  "attempt": 1,
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 8.736932870997407,
+  "finished_at_utc": "2026-11-29T01:26:46.633064+00:00",
+  "log_sha256": "56918e3f46a15dcf2533086a0d50e4dda80135a330119c5482586253a483c8af",
+  "source_unchanged": true,
+  "axiom_lines": [
+    "'pair_subset_check' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "allowed_axioms_only": true
+}

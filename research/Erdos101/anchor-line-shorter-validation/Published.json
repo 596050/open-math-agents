@@ -1,0 +1,106 @@
+{
+  "target": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H1",
+  "repository": "lefttosolve2/open-math-agents",
+  "pr_number": 52493,
+  "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/52493",
+  "submitted_at_utc": "2026-11-29T01:28:53Z",
+  "branch": "oma/shorter-anchor-line-20261129",
+  "head_sha": "c699cb2c071b8b42e19c22e18a44e5a5a34461a9",
+  "tree_sha": "408d78a66ffcdbdfeebd746a9920c8741faa67ee",
+  "git_blob": "abd6fa448af76a11162f741684c74f12bdb90f69",
+  "candidate_sha256": "4a9d633e5888f64c0ed50639bae89da135ed775ec20573eb1178e657bfab34f5",
+  "candidate_utf8_bytes": 1520,
+  "source_path": "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H1.lean",
+  "fork": {
+    "repository": "596050/open-singularity-agents",
+    "repository_id": 1475827545
+  },
+  "baseline_significant_characters": 1094,
+  "candidate_significant_characters": 914,
+  "saved_characters": 180,
+  "saved_percent": 16.453382084095065,
+  "diff": {
+    "files": 1,
+    "additions": 14,
+    "deletions": 18
+  },
+  "root_readback": {
+    "source_exact": true,
+    "body_exact": true,
+    "head_exact": true,
+    "single_file_diff_exact": true,
+    "basis": "Root verified the public source, body, head and diff through the GitHub API."
+  },
+  "published_description": {
+    "file": "PRDescription-accepted.md",
+    "current_copy": "PRDescription.md",
+    "sha256": "8ed6ffbef5724ae29fc5032f103282771115954fa94aa1a919083d59239533a0",
+    "status": "Acceptance-status public body; exact API readback verified by root."
+  },
+  "preserved_draft": {
+    "file": "PRDescription-draft.md",
+    "sha256": "dda5492f4545b65a811a5d958b8bd6378183eaabee5519b1c7b49a8bab4c0329",
+    "status": "Original draft before root added the required Lease/Agent/Model/Problem prefix and removed the duplicate trailing Model line."
+  },
+  "official_ci": {
+    "run_id": 46211375738,
+    "job_id": 141185648363,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46211375738",
+    "head_sha": "c699cb2c071b8b42e19c22e18a44e5a5a34461a9",
+    "status_when_reported": "accepted",
+    "status_kind": "official proof-checker verdict",
+    "verdict": "accepted",
+    "accepted_at_utc": "2026-11-29T01:37:58.5680441Z",
+    "full_original_imports": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "metadata_file": "OfficialAccepted.json",
+    "log_file": "OfficialAccepted.log"
+  },
+  "official_ci_accepted": true,
+  "pr_state_snapshot": {
+    "state": "open",
+    "merged": false,
+    "reported_at_utc": "2026-11-29T01:48:41Z",
+    "basis": "Root exact body/head/state API readback"
+  },
+  "local_validation": {
+    "static_lint": "passed",
+    "source_guards": "passed",
+    "independent_source_review": "passed",
+    "lean_compilation": "not performed",
+    "axiom_audit": "not performed",
+    "reason": "Exact affine-space/Euclidean imports absent from existing cache; no build/download performed.",
+    "readiness_record": "HarnessReadiness.json"
+  },
+  "recorded_at_utc": "2026-11-29T01:33:36.525295+00:00",
+  "submission_ci_snapshot": {
+    "run_id": 46211375738,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46211375738",
+    "status_when_reported": "queued",
+    "conclusion_when_reported": null,
+    "reported_at": "2026-11-29 01:33 UTC (approximately)",
+    "precision": "minute",
+    "head_sha": "c699cb2c071b8b42e19c22e18a44e5a5a34461a9",
+    "basis": "Root official-workflow status handoff"
+  },
+  "accepted_description": {
+    "file": "PRDescription-accepted.md",
+    "sha256": "8ed6ffbef5724ae29fc5032f103282771115954fa94aa1a919083d59239533a0",
+    "status": "published; exact API readback confirmed by root",
+    "public_update_confirmed": true,
+    "public_updated_at_utc": "2026-11-29T01:48:41Z",
+    "api_readback_exact": true,
+    "current_copy": "PRDescription.md"
+  },
+  "updated_at_utc": "2026-11-29T01:48:41Z",
+  "merge_status": "Open and unmerged at the confirmed 2026-11-29T01:48:41Z update.",
+  "submitted_description": {
+    "file": "PRDescription-published.md",
+    "sha256": "e7c579f6e62196ef01ae6879af3d55647b24332bf19a1c0c591dff00a253be1f",
+    "status": "Original submitted body; preserved unchanged."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-11-29T01:26:14.117667+00:00",
+  "compiled_imports": {
+    "Mathlib/Data/Finset/Prod.olean": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Prod.olean"
+    ],
+    "Mathlib/Data/Finset/Union.olean": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Union.olean"
+    ]
+  },
+  "all_required_imports_cached": true,
+  "no_dependencies_built_or_downloaded": true
+}

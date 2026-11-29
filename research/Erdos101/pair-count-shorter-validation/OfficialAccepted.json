@@ -1,0 +1,13 @@
+{
+  "verdict": "accepted",
+  "head": "6bff965a41b49a7d51acee5ce4a0912e00986c16",
+  "run_id": 46211648163,
+  "job_id": 141186486977,
+  "acceptance_line": "2026-11-29T01:41:59.0218417Z accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "full_original_imports": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

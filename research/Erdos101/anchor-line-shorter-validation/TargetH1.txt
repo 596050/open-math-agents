@@ -1,0 +1,4 @@
+def H1 : Prop :=
+  ∀ (T B : Finset ℝ²) (L4 : Finset (AffineSubspace ℝ ℝ²)),
+    (∀ L ∈ L4, L ∈ linesWithPointsFor 4 (T : Set ℝ²)) →
+    (L4.filter (fun L => ∃ b ∈ B, b ∈ L)).card ≤ B.card * T.card

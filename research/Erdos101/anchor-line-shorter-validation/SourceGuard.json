@@ -1,0 +1,35 @@
+{
+  "target": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H1",
+  "candidate_sha256": "4a9d633e5888f64c0ed50639bae89da135ed775ec20573eb1178e657bfab34f5",
+  "candidate_git_blob": "abd6fa448af76a11162f741684c74f12bdb90f69",
+  "candidate_utf8_bytes": 1520,
+  "main_git_blob": "7a4c877458742476198bdedc2031e2e87fd67cf1",
+  "parent_git_blob": "0434418af586b8481f9d5f8ef979ce574a3d6e9f",
+  "pending_git_blob": "cc2ae2ebc96bef195cb6bd43d5411c7a6069f146",
+  "imports_unchanged": true,
+  "helper_statement_unchanged": true,
+  "helper_statement_equals_exact_H1": true,
+  "exact_H1_sha256": "6ab51f17e115b45bd9daf7e32f5f9b777f870a0723ab639343c74392b8b4cb1f",
+  "final_OMA_solution_unchanged": true,
+  "original_credit_unchanged": true,
+  "two_point_witness_code_unchanged_modulo_whitespace": true,
+  "existential_pair_and_equality_unchanged_modulo_whitespace": true,
+  "forbidden_constructs": [],
+  "local_kernel_check": "not attempted; exact geometry imports absent from the existing cache",
+  "full_canonical_validation": "accepted by official CI; no local kernel check was attempted",
+  "official_kernel_validation": {
+    "verdict": "accepted",
+    "head": "c699cb2c071b8b42e19c22e18a44e5a5a34461a9",
+    "run_id": 46211375738,
+    "job_id": 141185648363,
+    "accepted_at_utc": "2026-11-29T01:37:58.5680441Z",
+    "full_original_imports": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "metadata_file": "OfficialAccepted.json",
+    "log_file": "OfficialAccepted.log"
+  }
+}

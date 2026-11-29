@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round33-fiveleaf/ClassificationCheck.olean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round33-fiveleaf/ClassificationCheck.lean"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents",
+  "environment": {
+    "LEAN_PATH": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean"
+  },
+  "hard_timeout_seconds": 240,
+  "attempt": 1,
+  "source_sha256": "2a2f64a408efdfb41b98e5993c47c6a1d0af581f5ebd5e8bf20f27d4e7c1d7e8",
+  "candidate_sha256": "e998b46ea7d497a77321e68bc2c50eaff7378e49fe54906dfb1ec821034d0b2d",
+  "lean_pin": "4.33.1",
+  "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "started_at_utc": "2026-11-29T01:42:25.243530+00:00",
+  "status": "Running the authorized isolated classifier check.",
+  "scope": "Exact replacement classify_lt_499 declaration, including finite certificate and wrapper. The full canonical product proof and original ancestor imports are not locally compiled."
+}

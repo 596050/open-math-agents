@@ -1,0 +1,27 @@
+{
+  "recorded_at_utc": "2026-11-29T01:29:06.982372+00:00",
+  "coordinator_reported": true,
+  "public_write_by_packet_preparer": false,
+  "status": "candidate branch prepared; coordinator owns PR creation",
+  "fork": "596050/open-singularity-agents",
+  "fork_repository_id": 1475827545,
+  "branch": "oma/shorter-pair-count-20261129",
+  "head": "6bff965a41b49a7d51acee5ce4a0912e00986c16",
+  "tree": "5911591b97352bc1d55459b832157ea8c694a85f",
+  "candidate_git_blob": "c09509c39ad3e6832285bfa70f29ed897cf6ef61",
+  "candidate_sha256": "663dcc064ea6bedce294d7a41e89fa28c388e6f1043e8bb8f309887cb908f73f",
+  "submission_base": "6ec7b8b6b68691c9b645c94a7c2393a663868441",
+  "submission_base_tree": "1d2dd98463b6688a063e4766f9aa3c31aa2ec4a2",
+  "fresh_guard_at_utc": "2026-11-29T01:27:57Z",
+  "fresh_main_blob": "bd23756a15e1606a9b42e60e9b42a4c76a71979c",
+  "fresh_parent_blob": "2e37799906d1991aa74d589a426dd5049ddb6944",
+  "fresh_search_results": 219,
+  "fresh_search_pages": 3,
+  "exact_pending_prs": [
+    43786,
+    42727,
+    42272
+  ],
+  "all_exact_pending_heads_unchanged": true,
+  "evidence_basis": "Explicit coordinator report after its separate fresh main/parent/pending checks. The earlier 218-result complete snapshot remains preserved in SearchAudit.json."
+}

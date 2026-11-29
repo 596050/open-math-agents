@@ -1,0 +1,8 @@
+{
+  "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "path": "FormalConjecturesForMathlib/Geometry/2d.lean",
+  "sha256": "16ed84f52b7486c493d268730d593fef7fc4a328a7b613b3eef3c34601804677",
+  "matches_pinned_source": true,
+  "plane_notation": "scoped[EuclideanGeometry] notation \"ℝ²\" => EuclideanSpace ℝ (Fin 2)",
+  "linesWithPointsFor": "noncomputable def linesWithPointsFor (k : ℕ) (S : Set ℝ²) : Set (AffineSubspace ℝ ℝ²) :=\n  let determined_lines := { affineSpan ℝ {p, q} | (p ∈ S) (q ∈ S) (_ : p ≠ q) }\n  { L ∈ determined_lines | (↑L ∩ S).ncard = k }"
+}

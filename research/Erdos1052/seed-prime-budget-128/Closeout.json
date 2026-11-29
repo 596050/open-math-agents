@@ -23,6 +23,8 @@
     "ok": true
   },
   "publication_manifest": "PublicationManifest.json",
-  "publication_by_parent_pending": true,
-  "no_further_local_compiles": true
+  "publication_by_parent_pending": false,
+  "no_further_local_compiles": true,
+  "published_commit": "4edac1fad4bba7fdccb263265344b7a8e9b21fc5",
+  "exact_source_readback_verified": true
 }

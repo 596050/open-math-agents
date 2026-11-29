@@ -1,0 +1,163 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1",
+  "canonical_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1.lean",
+  "baseline_sha256": "45fd327c600ff0552c0419a287490a3fa992bd441ea34a11298b3569e40f76cb",
+  "baseline_git_blob": "03037ba4baeee4d17a1315ff55a0baffa9405a8e",
+  "candidate_sha256": "e998b46ea7d497a77321e68bc2c50eaff7378e49fe54906dfb1ec821034d0b2d",
+  "candidate_git_blob": "ad9996fb0f1cc74f81f4fe06e0a6a3398e09c6b7",
+  "baseline_significant_characters": 4312,
+  "candidate_significant_characters": 3032,
+  "saved_characters": 1280,
+  "saved_percent": 29.684601113172537,
+  "passes_shortening_rule": true,
+  "classification_type_unchanged": true,
+  "downstream_from_term_definition_byte_identical": true,
+  "imports_unchanged": true,
+  "original_module_credit_preserved": true,
+  "old_block": "private def sp (q : ℕ) : Bool :=\n  decide (1 < q) && (List.range 24).all fun m => m < 2 || q < m * m || q % m != 0\n\nprivate lemma sp_iff {q : ℕ} (hq : q < 501) : sp q = true ↔ q.Prime := by\n  constructor\n  · intro h\n    simp only [sp, Bool.and_eq_true, decide_eq_true_eq, List.all_eq_true, List.mem_range,\n      Bool.or_eq_true, bne_iff_ne, ne_eq] at h\n    refine Nat.prime_def_le_sqrt.2 ⟨h.1, fun m h2 hm hd => ?_⟩\n    have := Nat.le_sqrt.1 hm\n    rcases h.2 m (by nlinarith) with (h3 | h3) | h3\n    · omega\n    · omega\n    · exact h3 (Nat.mod_eq_zero_of_dvd hd)\n  · intro hp\n    simp only [sp, Bool.and_eq_true, decide_eq_true_eq, List.all_eq_true, List.mem_range,\n      Bool.or_eq_true, bne_iff_ne, ne_eq]\n    refine ⟨hp.one_lt, fun m _ => ?_⟩\n    by_cases h2 : m < 2\n    · exact Or.inl (Or.inl h2)\n    by_cases hsq : q < m * m\n    · exact Or.inl (Or.inr hsq)\n    refine Or.inr fun hmod => ?_\n    have hd := Nat.dvd_of_mod_eq_zero hmod\n    rcases hp.eq_one_or_self_of_dvd m hd with rfl | rfl <;> nlinarith\n\nprivate def goodBelow499 (q : ℕ) : Bool :=\n  sp q && ((q + 1) % 5 == 0) &&\n    ((List.range (q + 2)).all fun c =>\n      !(sp c) || c == 2 || c == 5 || (q + 1) % c != 0)\n\nprivate lemma goodBelow499_cases :\n    ∀ q ∈ List.range 499, goodBelow499 q = true → q = 19 ∨ q = 79 ∨ q = 199 := by\n  decide +kernel\n\nprivate lemma classify_lt_499 {q : ℕ} (hqlt : q < 499) (hp : q.Prime) (h5 : 5 ∣ q + 1)\n    (honly : ∀ c : ℕ, c.Prime → c ≠ 2 → c ∣ q + 1 → c = 5) :\n    q = 19 ∨ q = 79 ∨ q = 199 := by\n  apply goodBelow499_cases q (List.mem_range.mpr hqlt)\n  simp only [goodBelow499, Bool.and_eq_true, beq_iff_eq,\n    List.all_eq_true, List.mem_range, Bool.or_eq_true, Bool.not_eq_true',\n    bne_iff_ne, ne_eq]\n  refine ⟨⟨(sp_iff (by omega)).mpr hp, Nat.mod_eq_zero_of_dvd h5⟩, fun c hc_lt => ?_⟩\n  by_cases hc : c.Prime\n  · by_cases hc2 : c = 2\n    · exact Or.inl (Or.inl (Or.inr hc2))\n    · by_cases hcd : (q + 1) % c = 0\n      · exact Or.inl (Or.inr (honly c hc hc2 (Nat.dvd_of_mod_eq_zero hcd)))\n      · exact Or.inr hcd\n  · refine Or.inl (Or.inl (Or.inl ?_))\n    rw [Bool.eq_false_iff]\n    intro ht\n    exact hc ((sp_iff (by omega)).mp ht)\n\n",
+  "new_block": "private lemma classify_lt_499 {q : ℕ} (hqlt : q < 499) (hp : q.Prime) (h5 : 5 ∣ q + 1)\n    (honly : ∀ c : ℕ, c.Prime → c ≠ 2 → c ∣ q + 1 → c = 5) :\n    q = 19 ∨ q = 79 ∨ q = 199 := by\n  have hcases : ∀ q : Fin 499, 5 ∣ q.val + 1 → q.val.Prime →\n      (∀ c : Fin 42, c.val.Prime → c.val ≠ 2 → c.val ∣ q.val + 1 → c.val = 5) →\n      q.val = 19 ∨ q.val = 79 ∨ q.val = 199 := by\n    decide +kernel\n  exact hcases ⟨q, hqlt⟩ h5 hp (fun c hc hc2 hd => honly c hc hc2 hd)\n\n",
+  "candidate_body_is_single_block_substitution": true,
+  "finite_q_bound": 499,
+  "finite_prime_divisor_bound": 42,
+  "finite_prime_candidates": [
+    19,
+    29,
+    59,
+    79,
+    89,
+    109,
+    139,
+    149,
+    179,
+    199,
+    229,
+    239,
+    269,
+    349,
+    359,
+    379,
+    389,
+    409,
+    419,
+    439,
+    449,
+    479
+  ],
+  "survivors": [
+    19,
+    79,
+    199
+  ],
+  "excluded_cases": [
+    {
+      "q": 29,
+      "forbidden_prime": 3,
+      "cofactor": 10
+    },
+    {
+      "q": 59,
+      "forbidden_prime": 3,
+      "cofactor": 20
+    },
+    {
+      "q": 89,
+      "forbidden_prime": 3,
+      "cofactor": 30
+    },
+    {
+      "q": 109,
+      "forbidden_prime": 11,
+      "cofactor": 10
+    },
+    {
+      "q": 139,
+      "forbidden_prime": 7,
+      "cofactor": 20
+    },
+    {
+      "q": 149,
+      "forbidden_prime": 3,
+      "cofactor": 50
+    },
+    {
+      "q": 179,
+      "forbidden_prime": 3,
+      "cofactor": 60
+    },
+    {
+      "q": 229,
+      "forbidden_prime": 23,
+      "cofactor": 10
+    },
+    {
+      "q": 239,
+      "forbidden_prime": 3,
+      "cofactor": 80
+    },
+    {
+      "q": 269,
+      "forbidden_prime": 3,
+      "cofactor": 90
+    },
+    {
+      "q": 349,
+      "forbidden_prime": 7,
+      "cofactor": 50
+    },
+    {
+      "q": 359,
+      "forbidden_prime": 3,
+      "cofactor": 120
+    },
+    {
+      "q": 379,
+      "forbidden_prime": 19,
+      "cofactor": 20
+    },
+    {
+      "q": 389,
+      "forbidden_prime": 3,
+      "cofactor": 130
+    },
+    {
+      "q": 409,
+      "forbidden_prime": 41,
+      "cofactor": 10
+    },
+    {
+      "q": 419,
+      "forbidden_prime": 3,
+      "cofactor": 140
+    },
+    {
+      "q": 439,
+      "forbidden_prime": 11,
+      "cofactor": 40
+    },
+    {
+      "q": 449,
+      "forbidden_prime": 3,
+      "cofactor": 150
+    },
+    {
+      "q": 479,
+      "forbidden_prime": 3,
+      "cofactor": 160
+    }
+  ],
+  "numeric_audit_scope": "Exact integer trial-division check of all 499 natural candidates and all divisor tests below 42; this arithmetic audit is not Lean acceptance.",
+  "kernel_certificate_status": "A compiled isolated classifier and standard-axiom output were produced. The wrapper failed after compilation; the Lean return code and exact runtime are not retained.",
+  "cached_imports": {
+    "Mathlib/Data/Nat/Prime/Defs.olean": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Prime/Defs.olean"
+    ],
+    "Mathlib/Data/Fintype/Basic.olean": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Basic.olean"
+    ]
+  },
+  "frozen_at_utc": "2026-11-29T01:40:08.203207+00:00",
+  "harness_source_sha256": "2a2f64a408efdfb41b98e5993c47c6a1d0af581f5ebd5e8bf20f27d4e7c1d7e8",
+  "harness_contains_exact_classification_block": true,
+  "local_check_metadata": "CheckResult.json",
+  "full_candidate_compiled_locally": false
+}

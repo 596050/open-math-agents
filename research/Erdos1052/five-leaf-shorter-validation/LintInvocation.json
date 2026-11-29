@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python3",
+    "-I",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/tools/lint.py",
+    "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1.lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/data/catalog.json"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round33-fiveleaf/lint-work",
+  "exit_code": 0,
+  "linter_sha256": "c4cd5863af9ce1fb9f013e97fb3b21f751a33173fd1828dca526acc84700cd53",
+  "compiler_invoked": false
+}

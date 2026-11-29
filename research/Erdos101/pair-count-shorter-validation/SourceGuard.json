@@ -1,0 +1,105 @@
+{
+  "target": "Erdos101.erdos_101.R3.H1.R1.H2",
+  "canonical_path": "proofs/Erdos101.erdos_101.R3.H1.R1.H2.lean",
+  "solution_target": "OMA.R_Erdos101_erdos_101_R3_H1_R1.H2",
+  "main": "d81dd3f1c7bca51de97b88b9db9ba9b1b57c9b3f",
+  "files": [
+    {
+      "file": "Baseline.lean",
+      "bytes": 4511,
+      "sha256": "dd743c87f831afcbe5e187fb57b4f598ec2f635f3c11569719791b6acceba210",
+      "git_blob": "bd23756a15e1606a9b42e60e9b42a4c76a71979c",
+      "significant_characters": 2531
+    },
+    {
+      "file": "ParentR1.lean",
+      "bytes": 3152,
+      "sha256": "e95a476a530cbe6be29f1c99bd30b9449f80c6f348222720d711387d0092334e",
+      "git_blob": "2e37799906d1991aa74d589a426dd5049ddb6944",
+      "significant_characters": 1026
+    },
+    {
+      "file": "Pending43786.lean",
+      "bytes": 1528,
+      "sha256": "f828b8ece9a9191ff5444b1e32dfe5205a258d068c7cac4cb67e5f30e313e2ab",
+      "git_blob": "e18adf7dbd78b571bd526b7c9014c04bf3b39c7a",
+      "significant_characters": 1135
+    },
+    {
+      "file": "Pending42727.lean",
+      "bytes": 3424,
+      "sha256": "b5d77d96779d37a687a11e1e1cd098ca38c7ca241e57e6d3d2819c0cd53e0d5b",
+      "git_blob": "40e0ccf733ea622890b4e80a210775288a745c9a",
+      "significant_characters": 2431
+    },
+    {
+      "file": "Pending42272.lean",
+      "bytes": 3655,
+      "sha256": "ad6f9668ecdc6f521ffa13ceb977dd0321ae3c773b93d048a253aa55a9ad0b64",
+      "git_blob": "e385cb964ba697e55ec20199a7b386ef208b5ded",
+      "significant_characters": 2556
+    },
+    {
+      "file": "Candidate.lean",
+      "bytes": 1879,
+      "sha256": "663dcc064ea6bedce294d7a41e89fa28c388e6f1043e8bb8f309887cb908f73f",
+      "git_blob": "c09509c39ad3e6832285bfa70f29ed897cf6ef61",
+      "significant_characters": 1053
+    }
+  ],
+  "import_lines_unchanged": true,
+  "target_unchanged": true,
+  "exact_single_code_replacement": true,
+  "all_remaining_pending_code_bytes_unchanged": true,
+  "added_comment_only": true,
+  "old_block": "  have sub : A.biUnion pairs ⊆ S.offDiag := by\n    intro x hx\n    obtain ⟨L, _, h⟩ := mem_biUnion.mp hx\n    obtain ⟨hp, hq, hn⟩ := mem_offDiag.mp h\n    exact mem_offDiag.mpr ⟨(mem_filter.mp hp).1, (mem_filter.mp hq).1, hn⟩\n",
+  "new_block": "  have sub : A.biUnion pairs ⊆ S.offDiag :=\n    biUnion_subset.mpr (fun _ _ => offDiag_mono (filter_subset _ _))\n",
+  "credit_retained": [
+    "ChristFollower873461 (direct reused proof PR43786)",
+    "SulkBash (merged original)",
+    "ubuwaits (merged original counting lemmas)",
+    "PetrouilFan (parent reduction)"
+  ],
+  "significant_characters": {
+    "Baseline.lean": 2531,
+    "Pending43786.lean": 1135,
+    "Pending42727.lean": 2431,
+    "Pending42272.lean": 2556,
+    "Candidate.lean": 1053
+  },
+  "savings_vs_shortest_pending": {
+    "characters": 82,
+    "percent": 7.224669603524225
+  },
+  "savings_vs_main": {
+    "characters": 1478,
+    "percent": 58.39589095219281
+  },
+  "passes_both_shortening_thresholds": true,
+  "full_candidate_compiled": false,
+  "canonical_paths_not_edited": true,
+  "frozen_at_utc": "2026-11-29T01:26:14.116085+00:00",
+  "isolated_generic_block_check": {
+    "status": "accepted isolated block",
+    "metadata": "PairSubsetCheck.check.json",
+    "log": "PairSubsetCheck.check.log",
+    "source": "PairSubsetCheck.lean",
+    "exit_code": 0,
+    "elapsed_seconds": 8.736932870997407,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exact_new_proof_term_preserved": true,
+    "does_not_check_full_geometric_candidate": true
+  },
+  "prior_full_proof_CI": {
+    "pr": 43786,
+    "head": "844799e1a052b3ca2e223ec43f36e6d83ee7f18d",
+    "run": 46192276377,
+    "verdict": "accepted",
+    "verdict_file": "Pending43786Official.json",
+    "status_file": "Pending43786Status.json"
+  }
+}

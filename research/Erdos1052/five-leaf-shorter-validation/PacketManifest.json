@@ -1,0 +1,177 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1",
+  "canonical_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1.lean",
+  "candidate_sha256": "e998b46ea7d497a77321e68bc2c50eaff7378e49fe54906dfb1ec821034d0b2d",
+  "candidate_git_blob": "ad9996fb0f1cc74f81f4fe06e0a6a3398e09c6b7",
+  "local_evidence_status": "The compiled isolated classifier and permitted-axiom report are preserved. The post-run wrapper failed; the Lean return code and exact runtime are not retained.",
+  "full_canonical_candidate_compiled_locally": false,
+  "official_acceptance_status": "Submitted; full official acceptance is pending.",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 3701,
+      "sha256": "fb7639b622deb9fae682abbce281b50946e7df8b6605cd7b570b7303153895ba"
+    },
+    {
+      "name": "Audit.md",
+      "bytes": 8289,
+      "sha256": "a16775331b02e8bfc69846793d11cd64c8e38f85a3757e1ce3cc3d92cbcf0037"
+    },
+    {
+      "name": "IndependentAudit.md",
+      "bytes": 4202,
+      "sha256": "ef4b926655be968219d2f21ccd0afd5eefff471a854575e962de8530994e72bf"
+    },
+    {
+      "name": "IndependentFiniteCases.json",
+      "bytes": 4238,
+      "sha256": "2f1ef54117b5c40a2027ed0fb396fbf108ba1affde1946ea9a45cb418ba76790"
+    },
+    {
+      "name": "Candidate.lean",
+      "bytes": 4834,
+      "sha256": "e998b46ea7d497a77321e68bc2c50eaff7378e49fe54906dfb1ec821034d0b2d"
+    },
+    {
+      "name": "Candidate.diff",
+      "bytes": 2968,
+      "sha256": "285f6934139251e95c5053a31bec5439487b0179d7c7c8f78e74b6e315bc149a"
+    },
+    {
+      "name": "ClassificationBlock.lean",
+      "bytes": 517,
+      "sha256": "275c88a0b9cfd4740c14ad8d698bcff06fb53fb0f1ce8fa398e7bf3a8a3b2cd7"
+    },
+    {
+      "name": "Baseline.lean",
+      "bytes": 6344,
+      "sha256": "45fd327c600ff0552c0419a287490a3fa992bd441ea34a11298b3569e40f76cb"
+    },
+    {
+      "name": "ParentR2.lean",
+      "bytes": 22732,
+      "sha256": "169f7df5ca4b5702da3501568d96d6ee38dc83d3f6ad25cbedb2889b4a5f0866"
+    },
+    {
+      "name": "PriorMetadata.json",
+      "bytes": 922,
+      "sha256": "03fdef41e0920a2ca12f47ee54567c54ad3a33cbc5f287b6a80571768e15807d"
+    },
+    {
+      "name": "PendingAudit.json",
+      "bytes": 24081,
+      "sha256": "64c9d0ecbad1621a42fbc0c0eff9aa039aad6b00f08442298cdf8b38ba843c20"
+    },
+    {
+      "name": "SourceGuard.json",
+      "bytes": 6685,
+      "sha256": "64d3cf7b66da7e9bca6c15ab4c7bf8f332d7ce328a403035d348a91a3a4c2eae"
+    },
+    {
+      "name": "ProofLength.log",
+      "bytes": 18,
+      "sha256": "f0a7e1f39825528445156e277255cf6d8880f76d95c46be75ea1d1c0c9620f15"
+    },
+    {
+      "name": "LintInvocation.json",
+      "bytes": 494,
+      "sha256": "3d520c611fc3058cb22be572c62473c76b89d1e3f5f78dc45bd12060db6ca474"
+    },
+    {
+      "name": "LintResult.json",
+      "bytes": 517,
+      "sha256": "b22caf2d9896dadf959c93e1de2362525c7d6a532d6c517c5132b6c2a6709588"
+    },
+    {
+      "name": "Lint.log",
+      "bytes": 493,
+      "sha256": "ed8f7fd5ca1e9e8acc5fa9e6c0f17ec78165c4e2cd17781c3237cd5314ccbcc0"
+    },
+    {
+      "name": "Lint.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "MathlibEvidence.json",
+      "bytes": 1679,
+      "sha256": "1da50fd62c7daebfb8032466c21ab1b81d4409649cfff3935ac8bac84381f674"
+    },
+    {
+      "name": "CacheCheck.json",
+      "bytes": 559,
+      "sha256": "f5359c42eee729a11f74dfba551a6f28bf264139ae596b02aba0b2f09bdcc9a6"
+    },
+    {
+      "name": "ClassificationCheck.lean",
+      "bytes": 710,
+      "sha256": "2a2f64a408efdfb41b98e5993c47c6a1d0af581f5ebd5e8bf20f27d4e7c1d7e8"
+    },
+    {
+      "name": "CheckResult.json",
+      "bytes": 3857,
+      "sha256": "1de8a60d86d87e017f00b0c0edb79f119b0399c19cfb1d7696d8e6b467ec7402"
+    },
+    {
+      "name": "Check.log",
+      "bytes": 140,
+      "sha256": "b9786f19d66c1cd67ca7c4f3d07a03110670fbda33ea685d2e82453ba7eaec81"
+    },
+    {
+      "name": "CheckWrapperError.log",
+      "bytes": 761,
+      "sha256": "cfb4418669e7bea19da8af5fdea6fda5c789e8c276b40eaf2e58cf4780f3079b"
+    },
+    {
+      "name": "CheckResult-before-recovery.json",
+      "bytes": 2178,
+      "sha256": "568fb40aced82a7c3d6d12603b094edcef27ffcf717199a0133dcbb04f64cc10"
+    },
+    {
+      "name": "PRDescription.md",
+      "bytes": 2816,
+      "sha256": "b7ce5021448be1d54dc59b6033ef67a39066409b4ba58eab86d186649d526d72"
+    },
+    {
+      "name": "PRTitle.txt",
+      "bytes": 74,
+      "sha256": "d0cf7126184b8cdc11349180249393accbf9ba64eb85e75e098683a1ca53fa40"
+    },
+    {
+      "name": "FreshnessGuard.json",
+      "bytes": 993,
+      "sha256": "7eb59f365fb879850b292e10cb7155fd1c0dfb1e062682539e04e426cddf0627"
+    },
+    {
+      "name": "PRDescription-published.md",
+      "bytes": 3099,
+      "sha256": "2f8d99d1d00abd29f67d9dd859196eb805d776aabe46c5bdcde02f23809f76a0"
+    },
+    {
+      "name": "Published.json",
+      "bytes": 3260,
+      "sha256": "e60c7fdb81206159c3fb9e60a0299a7da11ba9db1d2a9f6a803316f94ba1ac4e"
+    },
+    {
+      "name": "FinalHandoff.md",
+      "bytes": 3165,
+      "sha256": "cc2d47033811c7ff535de1cb23c322d6f3861b016ab37967f39d390546b03696"
+    },
+    {
+      "name": "PacketFiles.txt",
+      "bytes": 564,
+      "sha256": "f3f2d0ac11e3c459767f455f2b3fae8468749d437c3fb48c6aead906e64978e8"
+    }
+  ],
+  "manifest_self_hashed": false,
+  "excluded": [
+    "lint-work/",
+    "ClassificationCheck.olean (compiled artifact metadata and hash retained in CheckResult.json)",
+    "ReviewPacket.zip (archive of selected files)"
+  ],
+  "published_pr": 53099,
+  "published_head": "abe2ae9aa14826af59059be291ad3854779bd472",
+  "official_run_id": 46212840041,
+  "official_ci_status": "Queued at approximately 2026-11-29 01:49 UTC.",
+  "full_official_acceptance_confirmed": false
+}

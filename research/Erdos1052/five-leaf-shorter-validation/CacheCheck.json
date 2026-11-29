@@ -1,0 +1,13 @@
+{
+  "inspected_at_utc": "2026-11-29T01:41:01.521479+00:00",
+  "compiled_modules": {
+    "Mathlib/Data/Nat/Prime/Defs.olean": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Prime/Defs.olean"
+    ],
+    "Mathlib/Data/Fintype/Basic.olean": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Basic.olean"
+    ]
+  },
+  "all_cached": true,
+  "no_build_or_download": true
+}

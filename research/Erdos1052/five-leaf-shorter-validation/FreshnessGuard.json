@@ -1,0 +1,26 @@
+{
+  "reported_by": "The submission coordinator.",
+  "reported_snapshot_utc": "2026-11-29T01:45Z",
+  "timestamp_precision": "Approximately one minute.",
+  "main_commit": "2a65bf543e58c5f645653ae039d1e4443ea41f8c",
+  "main_tree": "5f5fba1f4ba2218c66f01f100497b89e779090e9",
+  "baseline_blob": "03037ba4baeee4d17a1315ff55a0baffa9405a8e",
+  "parent_blob": "6ce8e33ec601834e3b2911a2787d5bbb3c433f98",
+  "both_source_blobs_unchanged": true,
+  "search_total": 46,
+  "incomplete_results": false,
+  "exact_title_matches": [],
+  "new_pr_paths_inspected": [
+    52833,
+    52860,
+    52863,
+    52746
+  ],
+  "updated_pr_paths_inspected": [
+    52505
+  ],
+  "all_changed_paths_different_from_target": true,
+  "other_prs_unchanged_since_step0": 41,
+  "scope": "This later coordinator freshness guard is separate from the preparer's full initial 44-PR changed-path audit in PendingAudit.json. No exact pending target was found in either snapshot.",
+  "recorded_at_utc": "2026-11-29T01:45:57.113383+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round33-fiveleaf/ClassificationCheck.olean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round33-fiveleaf/ClassificationCheck.lean"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents",
+  "environment": {
+    "LEAN_PATH": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean"
+  },
+  "hard_timeout_seconds": 240,
+  "attempt": 1,
+  "source_sha256": "2a2f64a408efdfb41b98e5993c47c6a1d0af581f5ebd5e8bf20f27d4e7c1d7e8",
+  "candidate_sha256": "e998b46ea7d497a77321e68bc2c50eaff7378e49fe54906dfb1ec821034d0b2d",
+  "lean_pin": "4.33.1",
+  "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "started_at_utc": "2026-11-29T01:42:25.243530+00:00",
+  "status": "The isolated declaration produced a compiled artifact and a permitted-axiom report; the post-run metadata wrapper failed.",
+  "scope": "Exact replacement classify_lt_499 declaration, including finite certificate and wrapper. The full canonical product proof and original ancestor imports are not locally compiled.",
+  "lean_exit_code": null,
+  "elapsed_seconds": null,
+  "wrapper_exit_code": 1,
+  "wrapper_error": "AttributeError while parsing a multiline axiom list: a single-line regular expression returned no match. This occurred after the subprocess call completed and before final metadata was written.",
+  "source_unchanged": true,
+  "allowed_axioms_only": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axiom_output": "depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+  "log_sha256": "b9786f19d66c1cd67ca7c4f3d07a03110670fbda33ea685d2e82453ba7eaec81",
+  "no_Lean_error_or_warning_in_saved_log": true,
+  "compiled_artifact": {
+    "file": "ClassificationCheck.olean",
+    "bytes": 21144,
+    "sha256": "468b59a075a466143c3bd80b7ea862b9469e6a1f9e4dad0746dc0da4dd4343eb",
+    "mtime_utc": "2026-11-29T01:42:37.950684+00:00"
+  },
+  "seconds_from_recorded_start_to_artifact_mtime": 12.707154,
+  "timing_limitation": "This difference uses a filesystem artifact timestamp. It is not the retained subprocess elapsed duration, which was lost when the wrapper failed.",
+  "exit_code_limitation": "The wrapper did not persist the Lean subprocess return code. No exact Lean exit code is asserted.",
+  "metadata_recovered_at_utc": "2026-11-29T01:45:25.867113+00:00",
+  "recovery_method": "Read existing source, compiled artifact and multiline log only. No compiler rerun, dependency build or download.",
+  "full_canonical_proof_checked_locally": false,
+  "next_gate": "Official CI must check the complete canonical candidate with its original imports and full axiom audit."
+}

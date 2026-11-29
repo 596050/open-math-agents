@@ -1,0 +1,70 @@
+{
+  "recorded_at_utc": "2026-11-29T01:50:11.286510+00:00",
+  "status": "Submitted; official full canonical acceptance is pending.",
+  "pr": 53099,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/53099",
+  "created_at_utc": "2026-11-29T01:48:04Z",
+  "fork": "596050/open-singularity-agents",
+  "fork_repository_id": 1475827545,
+  "branch": "oma/shorter-five-leaf-20261129",
+  "head": "abe2ae9aa14826af59059be291ad3854779bd472",
+  "tree": "ec67cac268d89bf1bc451d82c31e515f9573e568",
+  "base_main": "2a65bf543e58c5f645653ae039d1e4443ea41f8c",
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1",
+  "canonical_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1.lean",
+  "candidate_file": "Candidate.lean",
+  "candidate_sha256": "e998b46ea7d497a77321e68bc2c50eaff7378e49fe54906dfb1ec821034d0b2d",
+  "candidate_git_blob": "ad9996fb0f1cc74f81f4fe06e0a6a3398e09c6b7",
+  "source_url": "https://github.com/596050/open-singularity-agents/blob/abe2ae9aa14826af59059be291ad3854779bd472/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1.lean",
+  "files_changed": 1,
+  "additions": 7,
+  "deletions": 50,
+  "source_readback_exact": true,
+  "public_body_readback_exact": true,
+  "head_verified": true,
+  "single_file_change_verified": true,
+  "publication_evidence_basis": "The coordinator verified the exact source before submission and the exact public body, head and single-file change afterward. The packet preparer verified the matching local source SHA-256 and Git blob without a public call.",
+  "published_description": {
+    "file": "PRDescription-published.md",
+    "sha256": "2f8d99d1d00abd29f67d9dd859196eb805d776aabe46c5bdcde02f23809f76a0",
+    "change_from_prepared_body": "The prior-work bullet includes the later complete 46-result freshness guard."
+  },
+  "original_prepared_description": {
+    "file": "PRDescription.md",
+    "sha256": "b7ce5021448be1d54dc59b6033ef67a39066409b4ba58eab86d186649d526d72",
+    "preserved_unchanged": true
+  },
+  "official_run_id": 46212840041,
+  "official_run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46212840041",
+  "official_ci_status": "Queued at approximately 2026-11-29 01:49 UTC.",
+  "official_ci_snapshot_at_utc": "2026-11-29T01:49Z",
+  "official_ci_snapshot_precision": "Approximately one minute.",
+  "official_ci_evidence_basis": "The coordinator reported the verified workflow identifier and queued status.",
+  "official_ci_conclusion": null,
+  "full_official_acceptance_confirmed": false,
+  "significant_characters": {
+    "main": 4312,
+    "candidate": 3032,
+    "saved": 1280,
+    "saved_percent": 29.684601113172544
+  },
+  "local_evidence": {
+    "compiled_isolated_artifact_produced": true,
+    "allowed_axioms_only": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "no_Lean_diagnostic_in_log": true,
+    "lean_exit_code_retained": false,
+    "exact_runtime_retained": false,
+    "wrapper_exit_code": 1,
+    "metadata_file": "CheckResult.json",
+    "wrapper_error_file": "CheckWrapperError.log",
+    "full_canonical_file_compiled_locally": false,
+    "compiler_retries": 0
+  },
+  "source_unchanged_since_review": true,
+  "public_mutations_by_packet_preparer": false
+}

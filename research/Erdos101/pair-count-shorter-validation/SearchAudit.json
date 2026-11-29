@@ -1,0 +1,39 @@
+{
+  "target": "Erdos101.erdos_101.R3.H1.R1.H2",
+  "search_scope": "Coordinator-supplied quoted fuzzy search, all 218 results across three pages; exact full-title match audited locally.",
+  "source": "PendingSearch.json",
+  "source_sha256": "7464f58f7a20cabc431c00f82a2d2d1c1225b9ab64cc88ae25bd2889b4b1e2a1",
+  "total_count": 218,
+  "page_lengths": [
+    100,
+    100,
+    18
+  ],
+  "incomplete_results": false,
+  "exact_matches": [
+    {
+      "pr": 43786,
+      "author": "ChristFollower873461",
+      "title": "Erdos101.erdos_101.R3.H1.R1.H2",
+      "state": "open",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/43786"
+    },
+    {
+      "pr": 42727,
+      "author": "mijuny",
+      "title": "Erdos101.erdos_101.R3.H1.R1.H2",
+      "state": "open",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/42727"
+    },
+    {
+      "pr": 42272,
+      "author": "DPS0340",
+      "title": "Erdos101.erdos_101.R3.H1.R1.H2",
+      "state": "open",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/42272"
+    }
+  ],
+  "source_heads_and_blobs": "PriorMetadata.json",
+  "no_missing_exact_result_in_supplied_pages": true,
+  "note": "This records the inspection snapshot; coordinator owns final pre-publication refresh."
+}

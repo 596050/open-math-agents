@@ -1,0 +1,11 @@
+{
+  "args": [
+    "python3",
+    "-I",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/tools/lint.py",
+    "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H1.lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/data/catalog.json"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round32-anchor/lint-work",
+  "compiler_invoked": false
+}

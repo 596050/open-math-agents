@@ -1,0 +1,221 @@
+{
+  "target": "Erdos101.erdos_101.R3.H1.R1.H2",
+  "canonical_path": "proofs/Erdos101.erdos_101.R3.H1.R1.H2.lean",
+  "candidate_sha256": "663dcc064ea6bedce294d7a41e89fa28c388e6f1043e8bb8f309887cb908f73f",
+  "candidate_git_blob": "c09509c39ad3e6832285bfa70f29ed897cf6ef61",
+  "local_isolated_block_status": "accepted",
+  "full_candidate_compiled_locally": false,
+  "public_submission_status": "Submitted; full official CI accepted.",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 3880,
+      "sha256": "10a9b8bf6a01340106dc0bf4787345288bd99100b25e63601b5cbb0af794569c"
+    },
+    {
+      "name": "Audit.md",
+      "bytes": 8883,
+      "sha256": "fbe30c1c6cfb25278d9ec7f21d7490e7e73b616070e5e10e1ca7403bc965b138"
+    },
+    {
+      "name": "Candidate.lean",
+      "bytes": 1879,
+      "sha256": "663dcc064ea6bedce294d7a41e89fa28c388e6f1043e8bb8f309887cb908f73f"
+    },
+    {
+      "name": "Baseline.lean",
+      "bytes": 4511,
+      "sha256": "dd743c87f831afcbe5e187fb57b4f598ec2f635f3c11569719791b6acceba210"
+    },
+    {
+      "name": "ParentR1.lean",
+      "bytes": 3152,
+      "sha256": "e95a476a530cbe6be29f1c99bd30b9449f80c6f348222720d711387d0092334e"
+    },
+    {
+      "name": "Pending43786.lean",
+      "bytes": 1528,
+      "sha256": "f828b8ece9a9191ff5444b1e32dfe5205a258d068c7cac4cb67e5f30e313e2ab"
+    },
+    {
+      "name": "Pending42727.lean",
+      "bytes": 3424,
+      "sha256": "b5d77d96779d37a687a11e1e1cd098ca38c7ca241e57e6d3d2819c0cd53e0d5b"
+    },
+    {
+      "name": "Pending42272.lean",
+      "bytes": 3655,
+      "sha256": "ad6f9668ecdc6f521ffa13ceb977dd0321ae3c773b93d048a253aa55a9ad0b64"
+    },
+    {
+      "name": "PriorMetadata.json",
+      "bytes": 974,
+      "sha256": "d2b395d37dd7c6f27b176d35922c88559df54ade66b76d79f5c5b660fb9b4cd2"
+    },
+    {
+      "name": "SearchAudit.json",
+      "bytes": 1269,
+      "sha256": "39f68a283f46468ce63de3cc318082f77d74ff3dc15276dea590f53497a3e390"
+    },
+    {
+      "name": "ProofChange.diff",
+      "bytes": 802,
+      "sha256": "08a478bb8b25d7cc741d0e6a4557d4a51049d14d0a5bc61ed08ea33879d6b04e"
+    },
+    {
+      "name": "Candidate.diff",
+      "bytes": 1385,
+      "sha256": "107f305fe82d98cf9f3ec24d18d0a10c8581740b9a330a9d55be8a35890dcaf8"
+    },
+    {
+      "name": "Main.diff",
+      "bytes": 6363,
+      "sha256": "526e9eb76259c77e88ba9b4437f51a2ba66cf4c7797a5c87b7c32d0f437f7ef4"
+    },
+    {
+      "name": "MathlibSignatures.txt",
+      "bytes": 1554,
+      "sha256": "4e38cab856c3d42240b7d519097d706ffabbcbda1e581d3293c2d041bfbb592a"
+    },
+    {
+      "name": "SourceGuard.json",
+      "bytes": 3774,
+      "sha256": "8611afa812726199032731bb1e2e21ba7628c94b6bbc20d2808f945d5302f97e"
+    },
+    {
+      "name": "ProofLength.log",
+      "bytes": 144,
+      "sha256": "f4e43fc43e4ac144e7f3f271285c87f7d347ff61e58ee47a22e462bbd8d5adba"
+    },
+    {
+      "name": "Pending43786Status.json",
+      "bytes": 2838,
+      "sha256": "72b156f5dfdc5fe281f8942145ee8ad68e452414adee92c44d76206a024c7ab3"
+    },
+    {
+      "name": "Pending43786Official.json",
+      "bytes": 809,
+      "sha256": "e4572d9ae15943f7944968d3b19f9f1f405264363173dc72c325446b990c4c98"
+    },
+    {
+      "name": "Pending43786Official.zip",
+      "bytes": 658,
+      "sha256": "a88909f069a0ebf512457b2f1c1f08b061149452d5a68b05d7711c062ff66a6c"
+    },
+    {
+      "name": "CacheCheck.json",
+      "bytes": 581,
+      "sha256": "65d132e35c08b7852245f4db8a7183a5bc8bd2a3f42f209a52f5a6a7db36ce58"
+    },
+    {
+      "name": "PairSubsetCheck.lean",
+      "bytes": 626,
+      "sha256": "2a82452a64c8b46d9e1860b0fe79e871d2601f3f274a86306b329b6f29c4c5b5"
+    },
+    {
+      "name": "PairSubsetCheck.check.json",
+      "bytes": 2529,
+      "sha256": "b7753c603f4fddafcc3d09b8ed5de6673965d8f36166faae7597a662e40cfd16"
+    },
+    {
+      "name": "PairSubsetCheck.check.log",
+      "bytes": 79,
+      "sha256": "56918e3f46a15dcf2533086a0d50e4dda80135a330119c5482586253a483c8af"
+    },
+    {
+      "name": "LintInvocation.json",
+      "bytes": 461,
+      "sha256": "ffb0ace3172adfb5a9c52f36f86c85a70c3544a6af35cb10de70c8706ec7b1a0"
+    },
+    {
+      "name": "LintResult.json",
+      "bytes": 387,
+      "sha256": "b41729442775b73411436162dae148ff4bb9dfb70d174c42a94d18de9ce7e923"
+    },
+    {
+      "name": "Lint.log",
+      "bytes": 363,
+      "sha256": "9e6455dec9797a4f9a854559e033a13964efa9d1bb1c9485741be80043087cbe"
+    },
+    {
+      "name": "Lint.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "PRDescription.md",
+      "bytes": 2784,
+      "sha256": "4d4df6b47fcb79b21181c61b27dc1265700b7cad41bd10d7078ee9c2d1b76df7"
+    },
+    {
+      "name": "PRTitle.txt",
+      "bytes": 48,
+      "sha256": "d1f8e6f254c99ba3304e40a224aba0a27b1837b5e14f29a262bf34fab8eda9b9"
+    },
+    {
+      "name": "IndependentAudit.md",
+      "bytes": 1252,
+      "sha256": "fb144db528278b5f2ada58a4cf75dc859f4ad58f4b62785d5e9a0c41a9af6f76"
+    },
+    {
+      "name": "Prepublication.json",
+      "bytes": 1264,
+      "sha256": "d81ea49a4c7212e8a4ad482cbf174f7f3c7beb77505c7bfeae2b869d67c66a4f"
+    },
+    {
+      "name": "Published.json",
+      "bytes": 5170,
+      "sha256": "ae42122170b95529791ad6ef4cb7239978d3cd729e738d5361ad3a3cef97c780"
+    },
+    {
+      "name": "FinalHandoff.md",
+      "bytes": 2602,
+      "sha256": "4d6ea8d33630f00e0f0610c9724a2a8d729ef998dae3f2ae59519a063f156470"
+    },
+    {
+      "name": "PRDescription-submitted.md",
+      "bytes": 2493,
+      "sha256": "8334987db4383e9358fea7c5daa06d1cf7fbf9f0644639b12c79084b34139f54"
+    },
+    {
+      "name": "PRDescription-accepted.md",
+      "bytes": 2784,
+      "sha256": "4d4df6b47fcb79b21181c61b27dc1265700b7cad41bd10d7078ee9c2d1b76df7"
+    },
+    {
+      "name": "Published-submitted.json",
+      "bytes": 3104,
+      "sha256": "11a73b05f5def649e57552c12e0213741e748576d17dd666db0daa70fb384043"
+    },
+    {
+      "name": "OfficialAccepted.log",
+      "bytes": 34134,
+      "sha256": "36f8185ca7fdf72dc1a6d63f95d0864dcb772fe0bae1721e2dca9524077892c5"
+    },
+    {
+      "name": "OfficialAccepted.json",
+      "bytes": 374,
+      "sha256": "8d00287767eb2111f4f942621c06b9e7523cc7017e3e8b9b70688934621ef568"
+    },
+    {
+      "name": "PacketFiles.txt",
+      "bytes": 728,
+      "sha256": "1254e83d087b19da01a77a6c4696cd234268d1b3e68f2bab0d1fb4f6f7f78b63"
+    }
+  ],
+  "manifest_self_hashed": false,
+  "excluded": [
+    "lint-work/",
+    "PairSubsetCheck.olean",
+    "PendingSearch.json (full fuzzy dump, hash/scope recorded in SearchAudit.json)",
+    "ReviewPacket.zip (archive of selected files)"
+  ],
+  "pr": 52611,
+  "head": "6bff965a41b49a7d51acee5ce4a0912e00986c16",
+  "official_run_id": 46211648163,
+  "full_official_acceptance_confirmed": true,
+  "official_ci_status": "Accepted at 2026-11-29 01:41:59.0218417 UTC.",
+  "official_job_id": 141186486977,
+  "official_verdict": "accepted",
+  "description_update_status": "Published and API verified at 2026-11-29 01:48:43 UTC; current PRDescription.md mirrors the accepted public body."
+}

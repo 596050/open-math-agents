@@ -1,0 +1,13 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1",
+  "canonical_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1.lean",
+  "parent_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.lean",
+  "main": "5e2a5aefe875d0a2f3318d3c82d93fbb900ca5b4",
+  "tree": "3d5214097ddf15a7cb43b4fa4fddd95ee6e26158",
+  "baseline_blob": "03037ba4baeee4d17a1315ff55a0baffa9405a8e",
+  "parent_blob": "6ce8e33ec601834e3b2911a2787d5bbb3c433f98",
+  "main_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/5e2a5aefe875d0a2f3318d3c82d93fbb900ca5b4/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.H1.lean",
+  "parent_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/5e2a5aefe875d0a2f3318d3c82d93fbb900ca5b4/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R2.lean",
+  "baseline_author": "DPS0340",
+  "parent_pr": 39683
+}
