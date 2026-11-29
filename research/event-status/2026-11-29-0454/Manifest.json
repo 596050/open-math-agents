@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "file": "Status.json",
+      "sha256": "44fa08a74466e2c8a0a5f0038d7a6bb9bfb97dcfa7dd67f5a40d52da23ba5750",
+      "bytes": 31619,
+      "characters": 31619
+    },
+    {
+      "file": "RainbowOfficialAccepted.json",
+      "sha256": "aea3d04a7e230330ec157e7a18a952823dda408ea50372fd66b71686289c6116",
+      "bytes": 2225,
+      "characters": 2225
+    },
+    {
+      "file": "RainbowOfficialAccepted.log",
+      "sha256": "d46433ceecb17fb4a2e7619f112bb7597dead188b1080fad514749e6f2d99886",
+      "bytes": 34051,
+      "characters": 34049
+    },
+    {
+      "file": "README.md",
+      "sha256": "50c900dc2b9ed7d268dbc4094c36de4838e7aced0ae8146256593fecc88914a8",
+      "bytes": 4182,
+      "characters": 4181
+    },
+    {
+      "file": "CURRENT-rainbow.md",
+      "sha256": "a5c9cfa830abfe8b18d7c4237a283d4e85e1472634b0d797bd4d5db920b297af",
+      "bytes": 1460,
+      "characters": 1460
+    }
+  ],
+  "scope": "Status-only evidence; no historical packet was changed."
+}
