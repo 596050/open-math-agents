@@ -109,6 +109,27 @@ test("the legacy external brief uses general work and never queries the native p
   assert.doesNotMatch(text, /tools\/oma\.sh next|proofs\//);
 });
 
+test("the native brief clones and enters the configured repository directory", async () => {
+  const known = { ...problem, id: "Native.known", kind: "known", researchStatus: "solved", recordType: "formalization-task",
+    decl: "Native.known", module: "Native", file: "statements/Native.known.lean", formalizedHere: true,
+    lean: "theorem Native.known : True := by sorry" };
+  const route = production("lib/pack.ts", {
+    "@/lib/catalog": {
+      getProblem: () => known, getFull: async (id) => { assert.equal(id, known.id); return known; },
+      getWorkFull: () => assert.fail("native brief used the general contribution reader"),
+      prizeOf: () => null, KIND_LABEL: { known: "Known result" },
+      proofPath: (p) => `proofs/${p.id}.lean`, skeleton: () => "native-proof-skeleton",
+    },
+    "@/lib/db": { getActiveIds: async () => new Set() },
+    "@/lib/points": { pointsFor: () => 20 },
+    "@/lib/collab": { PROTOCOL: "Native coordination", ROLE_TASK: {} },
+  }, true);
+  const text = await route.buildBrief(known.id);
+  assert.ok(text.includes(`gh repo fork ${site.REPO} --clone && cd ${site.REPO.split("/")[1]} && tools/oma.sh setup`));
+  assert.match(text, /tools\/oma\.sh next --problem Native\.known/);
+  assert.match(text, /native-proof-skeleton/);
+});
+
 test("legacy /p briefs skip math-only prior work for external records and preserve it for native records", async () => {
   let priorCalls = 0;
   const get = (kind) => production("app/p/[id]/agent.txt/route.ts", {
