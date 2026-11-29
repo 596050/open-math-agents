@@ -1,0 +1,4 @@
+'_private.«.oma».«round30-shorter».ConditionalBridgeCheck.0.full_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.conditional_solution' depends on axioms: [propext, Classical.choice, Quot.sound]

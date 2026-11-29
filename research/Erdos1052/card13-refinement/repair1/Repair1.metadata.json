@@ -1,0 +1,43 @@
+{
+  "utc": "2026-11-29T00:47:57.883442+00:00",
+  "original_head": "d78edb833d1e625ba431164554b6f9a7563e4790",
+  "original_hashes": {
+    "ReductionR1.lean": "b20add9f7be147961dfb4f9dbf618cbe9830c2a4e03652e01988f8082f1a3a12",
+    "Card13Bridge.lean": "d4e96acc52844e2c6f34530bb7a305997c930e79da6aa66f38e1afb7393aa408"
+  },
+  "repaired_hashes": {
+    "ReductionR1.lean": "6b1812634aa3a110b836a5411157320b92a6b94dde59f3d86df54ffb70d1fef9",
+    "Card13Bridge.lean": "646fd6f24b556723a1d39c2c68884430cf0058366be64ae75345b5087fd86afc"
+  },
+  "diff_sha256": "63fc101cbde5404680ac51fd4a8cbf52904071757c5ca9b57e637ae25f0cb648",
+  "linter_command": [
+    "python3",
+    "-I",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/tools/lint.py",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R2.H2.R1.lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/data/catalog.json"
+  ],
+  "linter_cwd": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-next/second/lint-root",
+  "linter_sha256": "c4cd5863af9ce1fb9f013e97fb3b21f751a33173fd1828dca526acc84700cd53",
+  "linter_exit": 0,
+  "linter_elapsed_seconds": 1.441,
+  "linter_ok": true,
+  "linter_errors": [],
+  "static_target_fields_unchanged_from_local": [
+    "file",
+    "type",
+    "problem",
+    "hypotheses",
+    "module",
+    "kind",
+    "polarity",
+    "theorem",
+    "imports",
+    "target",
+    "needsReduction"
+  ],
+  "hypotheses_match_official_verdict_exactly": true,
+  "intermediate_without_section_sha256": "3bd4cf2437978f40bd52967bbc3e85430e53fc430513d33fb35f1b8e5e0a189e",
+  "section_reason": "Both tools/lint.py and lib/steps.ts stop hypothesis extraction at section but not set_option.",
+  "no_lean_compiler_run": true
+}

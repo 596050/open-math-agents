@@ -1,16 +1,19 @@
 {
   "candidate_sha256": "5577524f79557a27c42fb9157db8d08c817e1d507ea540c0a89f1460324f0001",
   "candidate_git_blob": "f7ec985bdde54ea2c728611428745820bed14b74",
+  "published_pr": 50269,
+  "published_head": "bffeb065c42e0b988426ebac898d00848e018ce4",
+  "official_verdict": "accepted",
   "files": [
     {
       "name": "README.md",
-      "bytes": 4599,
-      "sha256": "8efc9eba9b0509ad02bdaac795323cbe6dd92d658747f13e071db9fd0a0c10a9"
+      "bytes": 5320,
+      "sha256": "4ffa6c9ebfa7225ab476e4fe6c997cdc211843f508647aa0f4cf123a1838557a"
     },
     {
       "name": "Audit.md",
-      "bytes": 5663,
-      "sha256": "858db29c3cd29086d3101206c1d1cb2af5310db2c226d1855ed78b2c74a32bb3"
+      "bytes": 6393,
+      "sha256": "e1ff4986f4a1229f3480d94c038f22fbd2a10f3949b3db24ce674aecb6a234ce"
     },
     {
       "name": "CandidateFactorial.lean",
@@ -24,13 +27,13 @@
     },
     {
       "name": "PRDescription.md",
-      "bytes": 2523,
-      "sha256": "d36c7e68cc503d1ab019f3b513ef4a23f62e124eb94060e900fede14f3f6b501"
+      "bytes": 2949,
+      "sha256": "a9bb776ab8dddb8f06e24816332f215a808006d7d6dace013547effa2398526c"
     },
     {
       "name": "Published.json",
-      "bytes": 1172,
-      "sha256": "175d8d1c59664cda23165c6213561a38d077699ab6985c53fda67a8cc9ef4c45"
+      "bytes": 2451,
+      "sha256": "dd48e5834cdda11074f16f22a2cb92a0270500c4ea224606db909668970a18c7"
     },
     {
       "name": "LocalCheckStatus.json",
@@ -113,9 +116,24 @@
       "sha256": "3d30df25a493adabec4bdeebb7fd7e926118f9c3d430d6918081f0e48ea59f08"
     },
     {
+      "name": "PRDescription-accepted.md",
+      "bytes": 2949,
+      "sha256": "a9bb776ab8dddb8f06e24816332f215a808006d7d6dace013547effa2398526c"
+    },
+    {
+      "name": "OfficialAcceptance.json",
+      "bytes": 366,
+      "sha256": "adb9cfd5ebf110bda21f742a37b1186ed84da556c35d28addf1895b0a7c8b143"
+    },
+    {
+      "name": "OfficialAcceptedCI.log",
+      "bytes": 34029,
+      "sha256": "fe420dc4b45ea59b735df070a82b92e3639b03b749ca16378997c64c406a64b9"
+    },
+    {
       "name": "PacketFiles.txt",
-      "bytes": 402,
-      "sha256": "bda0593c859402385a17bb7bf632d238efd14c235778212510140a398a952772"
+      "bytes": 475,
+      "sha256": "87654a55cb2e8bd96ee36f07732a2b306cd93e4dd6426f72392ca6e72607f91a"
     }
   ],
   "manifest_self_hashed": false,

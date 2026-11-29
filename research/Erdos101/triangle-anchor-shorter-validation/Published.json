@@ -1,0 +1,52 @@
+{
+  "target": "Erdos101.erdos_101.R2.H2.R1.H1",
+  "repository": "lefttosolve2/open-math-agents",
+  "pr_number": 51113,
+  "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/51113",
+  "submitted_at_utc": "2026-11-29T00:54:00Z",
+  "head_sha": "91efc743e401ecacb8c4848fb6723e3f634e529d",
+  "tree_sha": "9c3925173f0cae2342b13f8bb2944af4b99afe5c",
+  "git_blob": "95cf631f27f9b8056effa2d44a4d6902ad9b4336",
+  "candidate_sha256": "c29385bf7803c24b9b4fc9d6db9de0ab428930a74c719fe776207bb5d2be75a6",
+  "source_path": "proofs/Erdos101.erdos_101.R2.H2.R1.H1.lean",
+  "branch": "oma/shorter-triangle-anchors-20261129",
+  "fork": {
+    "repository": "596050/open-singularity-agents",
+    "repository_id": 1475827545,
+    "previous_name": "596050/open-math-agents",
+    "rename_verified_by": "Root, same repository ID"
+  },
+  "candidate_significant_characters": 3109,
+  "baseline_significant_characters": 3331,
+  "saved_characters": 222,
+  "saved_percent": 6.66466526568598,
+  "diff": {
+    "files": 1,
+    "additions": 14,
+    "deletions": 17
+  },
+  "root_readback": {
+    "source_exact": true,
+    "body_exact": true,
+    "single_file_diff_exact": true,
+    "basis": "Root publication confirmation"
+  },
+  "submission_ci_snapshot": {
+    "run_id": 46208608629,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46208608629",
+    "status": "queued",
+    "conclusion": null,
+    "head_sha": "91efc743e401ecacb8c4848fb6723e3f634e529d",
+    "basis": "Root handoff at submission; this is not a later live-status claim"
+  },
+  "official_ci_accepted": false,
+  "local_validation": {
+    "static_lint": "passed",
+    "significant_length_rule": "passed",
+    "target_import_body_guards": "passed",
+    "lean_compilation": "not performed",
+    "axiom_audit": "not performed",
+    "reason": "Essential graph/pigeonhole and exact Euclidean-plane cached modules absent; no dependency preparation authorized."
+  },
+  "recorded_at_utc": "2026-11-29T00:56:27.067967+00:00"
+}

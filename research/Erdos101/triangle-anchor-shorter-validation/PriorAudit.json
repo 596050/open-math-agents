@@ -1,0 +1,981 @@
+{
+  "target": "Erdos101.erdos_101.R2.H2.R1.H1",
+  "original_main": "7cceb0b69bd9224cfb26f8c0c751d59dcb25ba60",
+  "proposed_submission_base": "460b6c7f87fa16078a6b43db10c5643c6e823a5d",
+  "baseline_blob": "897e56ac39e9b45a00e5d4dac6666fc7d30b09d4",
+  "parent_blob": "1f85174584e2516fd956777d7764cec2f6a35238",
+  "pending_audit": {
+    "checked_at_utc": "2026-11-29T00:39:00Z",
+    "query": "repo:lefttosolve2/open-math-agents is:pr is:open \"Erdos101.erdos_101.R2.H2.R1.H1\" in:title",
+    "pages": [
+      {
+        "page": 1,
+        "total_count": 234,
+        "returned": 100,
+        "incomplete_results": false
+      },
+      {
+        "page": 2,
+        "total_count": 234,
+        "returned": 100,
+        "incomplete_results": false
+      },
+      {
+        "page": 3,
+        "total_count": 234,
+        "returned": 34,
+        "incomplete_results": false
+      }
+    ],
+    "total_distinct": 234,
+    "exact_title_matches": [],
+    "result_titles": [
+      {
+        "number": 50150,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H1"
+      },
+      {
+        "number": 49625,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H1"
+      },
+      {
+        "number": 49616,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H1"
+      },
+      {
+        "number": 45004,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H1"
+      },
+      {
+        "number": 49595,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R3.H1"
+      },
+      {
+        "number": 49563,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 48906,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R1.H1"
+      },
+      {
+        "number": 50434,
+        "title": "Erdos101.erdos_101.R2.H1.R4.H2.R1.H1"
+      },
+      {
+        "number": 50290,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 50140,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 49267,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H1"
+      },
+      {
+        "number": 45564,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 45508,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H1"
+      },
+      {
+        "number": 45008,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H1"
+      },
+      {
+        "number": 49516,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 48520,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1"
+      },
+      {
+        "number": 48048,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1"
+      },
+      {
+        "number": 47157,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R2"
+      },
+      {
+        "number": 47314,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R3"
+      },
+      {
+        "number": 47326,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R3.H2"
+      },
+      {
+        "number": 47321,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R3.H1"
+      },
+      {
+        "number": 47199,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R2.H2"
+      },
+      {
+        "number": 47170,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R2.H1"
+      },
+      {
+        "number": 45978,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R1.H1"
+      },
+      {
+        "number": 49583,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R3"
+      },
+      {
+        "number": 49542,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2"
+      },
+      {
+        "number": 48899,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R1"
+      },
+      {
+        "number": 49606,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R3.H2"
+      },
+      {
+        "number": 49575,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2.H2"
+      },
+      {
+        "number": 48919,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R1.H2"
+      },
+      {
+        "number": 49480,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R1"
+      },
+      {
+        "number": 48706,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R2"
+      },
+      {
+        "number": 47289,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2"
+      },
+      {
+        "number": 46982,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R3.H2.R2"
+      },
+      {
+        "number": 49509,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1"
+      },
+      {
+        "number": 49495,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R1.H2"
+      },
+      {
+        "number": 49491,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R1.H1"
+      },
+      {
+        "number": 49248,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 48979,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 49290,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R3.H1"
+      },
+      {
+        "number": 48996,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R3.H1"
+      },
+      {
+        "number": 48980,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R1.H1"
+      },
+      {
+        "number": 48937,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H1"
+      },
+      {
+        "number": 49833,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2"
+      },
+      {
+        "number": 49500,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 49699,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 48713,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R2.H2"
+      },
+      {
+        "number": 48710,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R2.H1"
+      },
+      {
+        "number": 47000,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R3.H2.R2.H2"
+      },
+      {
+        "number": 46993,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H1.R3.H2.R2.H1"
+      },
+      {
+        "number": 49522,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H2"
+      },
+      {
+        "number": 48693,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2"
+      },
+      {
+        "number": 48581,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R3"
+      },
+      {
+        "number": 48491,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R2"
+      },
+      {
+        "number": 48479,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1"
+      },
+      {
+        "number": 48449,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R2"
+      },
+      {
+        "number": 48394,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3"
+      },
+      {
+        "number": 48206,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R2"
+      },
+      {
+        "number": 48126,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2"
+      },
+      {
+        "number": 48018,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R3"
+      },
+      {
+        "number": 47973,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R3"
+      },
+      {
+        "number": 47931,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1"
+      },
+      {
+        "number": 47910,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R2"
+      },
+      {
+        "number": 47871,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R2"
+      },
+      {
+        "number": 47773,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R3"
+      },
+      {
+        "number": 47749,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2"
+      },
+      {
+        "number": 47738,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2"
+      },
+      {
+        "number": 47640,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R3"
+      },
+      {
+        "number": 46970,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R1"
+      },
+      {
+        "number": 45745,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R1"
+      },
+      {
+        "number": 46703,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R2"
+      },
+      {
+        "number": 46632,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R1"
+      },
+      {
+        "number": 46503,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R1"
+      },
+      {
+        "number": 50387,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 50252,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 49666,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R1.H1"
+      },
+      {
+        "number": 49507,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R1.H1"
+      },
+      {
+        "number": 49488,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 49447,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R3.H1"
+      },
+      {
+        "number": 49446,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 49410,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 49398,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 48929,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R3.H2.R1.H1"
+      },
+      {
+        "number": 49012,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R1.H1"
+      },
+      {
+        "number": 48830,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R2.H1"
+      },
+      {
+        "number": 48537,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H1"
+      },
+      {
+        "number": 48749,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H1"
+      },
+      {
+        "number": 48402,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H1"
+      },
+      {
+        "number": 48596,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R3.H2"
+      },
+      {
+        "number": 48585,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R3.H1"
+      },
+      {
+        "number": 48497,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R2.H2"
+      },
+      {
+        "number": 48493,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R2.H1"
+      },
+      {
+        "number": 48462,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R2.H1"
+      },
+      {
+        "number": 48408,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H2"
+      },
+      {
+        "number": 48382,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R2.H1"
+      },
+      {
+        "number": 47888,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R2.H2"
+      },
+      {
+        "number": 48142,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2.H1"
+      },
+      {
+        "number": 48026,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R3.H2"
+      },
+      {
+        "number": 48022,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R3.H1"
+      },
+      {
+        "number": 47785,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R3.H2"
+      },
+      {
+        "number": 47781,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R3.H1"
+      },
+      {
+        "number": 47990,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R3.H2"
+      },
+      {
+        "number": 47981,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R3.H1"
+      },
+      {
+        "number": 47945,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H1"
+      },
+      {
+        "number": 47922,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R2.H2"
+      },
+      {
+        "number": 47916,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R2.H1"
+      },
+      {
+        "number": 47663,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R3.H2"
+      },
+      {
+        "number": 47876,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R2.H1"
+      },
+      {
+        "number": 47822,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R3.H1"
+      },
+      {
+        "number": 47796,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R2.H1"
+      },
+      {
+        "number": 47766,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H2"
+      },
+      {
+        "number": 47757,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2.H2"
+      },
+      {
+        "number": 47760,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H1"
+      },
+      {
+        "number": 47748,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2.H1"
+      },
+      {
+        "number": 47653,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R3.H1"
+      },
+      {
+        "number": 47089,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 46983,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R1.H1"
+      },
+      {
+        "number": 46719,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R2.H2"
+      },
+      {
+        "number": 46714,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R2.H1"
+      },
+      {
+        "number": 46638,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R1.H1"
+      },
+      {
+        "number": 46643,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R1.H2"
+      },
+      {
+        "number": 46529,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R3.H2.R1.H1"
+      },
+      {
+        "number": 46374,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R1.H2"
+      },
+      {
+        "number": 46280,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R1.H2"
+      },
+      {
+        "number": 45700,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R1.H1"
+      },
+      {
+        "number": 45377,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R1.H1"
+      },
+      {
+        "number": 49036,
+        "title": "Erdos101.erdos_101.R3.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 45967,
+        "title": "Erdos101.erdos_101.R3.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 50478,
+        "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R1.H2.R1"
+      },
+      {
+        "number": 45309,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H1"
+      },
+      {
+        "number": 42356,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H1"
+      },
+      {
+        "number": 49892,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H1.R2"
+      },
+      {
+        "number": 49822,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H2.R2"
+      },
+      {
+        "number": 49758,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H1.R2"
+      },
+      {
+        "number": 48198,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R1.H1.R2"
+      },
+      {
+        "number": 48099,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R1.H1.R2"
+      },
+      {
+        "number": 47940,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R3.H2.R2"
+      },
+      {
+        "number": 47699,
+        "title": "Erdos101.erdos_101.R2.H1.R4.H2.R1"
+      },
+      {
+        "number": 49780,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2"
+      },
+      {
+        "number": 50021,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 49906,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2"
+      },
+      {
+        "number": 49897,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H1.R2.H1"
+      },
+      {
+        "number": 49854,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H2.R2.H2"
+      },
+      {
+        "number": 49845,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H2.R2.H1"
+      },
+      {
+        "number": 49768,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H1.R2.H1"
+      },
+      {
+        "number": 49696,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2"
+      },
+      {
+        "number": 49493,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R2"
+      },
+      {
+        "number": 50081,
+        "title": "Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 48208,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R1.H1.R2.H1"
+      },
+      {
+        "number": 47983,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R3.H2.R2.H1"
+      },
+      {
+        "number": 48212,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H1.R1.H1.R2.H2"
+      },
+      {
+        "number": 48112,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R1.H1.R2.H2"
+      },
+      {
+        "number": 48108,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R1.H1.R2.H1"
+      },
+      {
+        "number": 47724,
+        "title": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R2.H1"
+      },
+      {
+        "number": 50532,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R3.H3"
+      },
+      {
+        "number": 50531,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R3.H1"
+      },
+      {
+        "number": 50530,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R3.H2"
+      },
+      {
+        "number": 50224,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H1"
+      },
+      {
+        "number": 46536,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1"
+      },
+      {
+        "number": 46333,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R3.H2"
+      },
+      {
+        "number": 46338,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R3.H3"
+      },
+      {
+        "number": 46327,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R3.H1"
+      },
+      {
+        "number": 46139,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H1"
+      },
+      {
+        "number": 45817,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H1"
+      },
+      {
+        "number": 49711,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2.H2"
+      },
+      {
+        "number": 49518,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R2.H2"
+      },
+      {
+        "number": 49979,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R3"
+      },
+      {
+        "number": 49940,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R2"
+      },
+      {
+        "number": 49076,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R3"
+      },
+      {
+        "number": 49060,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R2"
+      },
+      {
+        "number": 49283,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R3"
+      },
+      {
+        "number": 49236,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R2"
+      },
+      {
+        "number": 48976,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R1"
+      },
+      {
+        "number": 48989,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R3"
+      },
+      {
+        "number": 48974,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R2"
+      },
+      {
+        "number": 48933,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1"
+      },
+      {
+        "number": 50000,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R3.H2"
+      },
+      {
+        "number": 49988,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R3.H1"
+      },
+      {
+        "number": 49961,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R2.H2"
+      },
+      {
+        "number": 49948,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R2.H1"
+      },
+      {
+        "number": 49271,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R2.H2"
+      },
+      {
+        "number": 49299,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R3.H2"
+      },
+      {
+        "number": 49087,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R3.H2"
+      },
+      {
+        "number": 49081,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R3.H1"
+      },
+      {
+        "number": 49070,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R2.H2"
+      },
+      {
+        "number": 49067,
+        "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R2.H1"
+      },
+      {
+        "number": 49018,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R3.H2"
+      },
+      {
+        "number": 48988,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R1.H2"
+      },
+      {
+        "number": 48985,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R2.H2"
+      },
+      {
+        "number": 48942,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H2"
+      },
+      {
+        "number": 48760,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R2"
+      },
+      {
+        "number": 48717,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R2"
+      },
+      {
+        "number": 47675,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R2"
+      },
+      {
+        "number": 47454,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R2"
+      },
+      {
+        "number": 49784,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3"
+      },
+      {
+        "number": 49759,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R2"
+      },
+      {
+        "number": 48958,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R1"
+      },
+      {
+        "number": 49987,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H2.R2"
+      },
+      {
+        "number": 50228,
+        "title": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 49773,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R2.H2"
+      },
+      {
+        "number": 49750,
+        "title": "Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R3.H1"
+      },
+      {
+        "number": 49871,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R3.H1"
+      },
+      {
+        "number": 49832,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R2.H1"
+      },
+      {
+        "number": 49802,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3.H2"
+      },
+      {
+        "number": 49796,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3.H1"
+      },
+      {
+        "number": 49767,
+        "title": "Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R1.H1"
+      },
+      {
+        "number": 49766,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R2.H1"
+      },
+      {
+        "number": 49709,
+        "title": "Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 49659,
+        "title": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1"
+      },
+      {
+        "number": 49611,
+        "title": "Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 49062,
+        "title": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 48992,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R1.H1"
+      },
+      {
+        "number": 48975,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R1.H2"
+      },
+      {
+        "number": 48963,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R1.H1"
+      },
+      {
+        "number": 47487,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R2.H3"
+      },
+      {
+        "number": 47469,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R2.H2"
+      },
+      {
+        "number": 47692,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R2.H1"
+      },
+      {
+        "number": 47461,
+        "title": "Erdos101.erdos_101.R1.H1.R3.H2.R2.H1"
+      },
+      {
+        "number": 46553,
+        "title": "Erdos101.erdos_101.R1.H2.R3.H2.R2.H1"
+      },
+      {
+        "number": 50032,
+        "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2"
+      },
+      {
+        "number": 50305,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R2.H2.R1"
+      },
+      {
+        "number": 49481,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R1"
+      },
+      {
+        "number": 49437,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R2.H2.R1"
+      },
+      {
+        "number": 48920,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R3.H2.R1"
+      },
+      {
+        "number": 50053,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R3.H1"
+      },
+      {
+        "number": 50030,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R2.H1"
+      },
+      {
+        "number": 49478,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R2.H1"
+      },
+      {
+        "number": 49514,
+        "title": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R3.H1"
+      },
+      {
+        "number": 49496,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R1.H2"
+      },
+      {
+        "number": 49452,
+        "title": "Erdos101.erdos_101.R2.H1.R3.H2.R2.H2.R1.H2"
+      },
+      {
+        "number": 48938,
+        "title": "Erdos101.erdos_101.R2.H1.R2.H2.R3.H2.R1.H2"
+      },
+      {
+        "number": 49634,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 49321,
+        "title": "Erdos101.erdos_101.R3.H2.R3.H2.R1.H2.R2.H1"
+      },
+      {
+        "number": 49077,
+        "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1"
+      }
+    ]
+  },
+  "merged_pr": {
+    "number": 46198,
+    "author": "johnlong-dev",
+    "head": "f775bbfc5ad51e958b226a12d48ab8ede68b699a",
+    "merge_commit": "d7fdec8a0d25d38fc781881f781d7a615d66952c",
+    "merged_at": "2026-11-29T00:33:57Z",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/46198"
+  },
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "observation": "Root independently confirmed proof and parent blobs also match the proposed newer submission base."
+}

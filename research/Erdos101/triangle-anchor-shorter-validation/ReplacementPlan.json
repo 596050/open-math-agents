@@ -1,0 +1,17 @@
+[
+  {
+    "name": "triangle cardinality via surjection",
+    "old": "  have hsub : (graph T).cliqueFinset 3 ⊆ (shadows T).map toTriangle := by\n    intro s hs\n    obtain ⟨u,v,w, huv,huw,hvw,rfl⟩ := SimpleGraph.is3Clique_iff.mp (mem_cliqueFinset_iff.mp hs)\n    obtain ⟨x,y,z,he,hxy,hxz,hyz⟩ := graph_triple huv huw hvw\n    apply mem_map.mpr\n    refine ⟨(x,y,z),?_,he⟩\n    apply mem_filter.mpr\n    exact ⟨mem_univ _,Graph.in₀₁_iff.mp hxy,Graph.in₀₂_iff.mp hxz,Graph.in₁₂_iff.mp hyz⟩\n  have hsize : (((graph T).cliqueFinset 3).card : ℝ) ≤ (shadows T).card := by\n    norm_cast\n    simpa using card_le_card hsub\n",
+    "new": "  have hsize : (((graph T).cliqueFinset 3).card : ℝ) ≤ (shadows T).card := by\n    exact_mod_cast card_le_card_of_surjOn toTriangle (by\n      intro s hs\n      obtain ⟨u,v,w, huv,huw,hvw,rfl⟩ := SimpleGraph.is3Clique_iff.mp (mem_cliqueFinset_iff.mp hs)\n      obtain ⟨x,y,z,he,hxy,hxz,hyz⟩ := graph_triple huv huw hvw\n      exact ⟨(x,y,z),mem_filter.mpr\n        ⟨mem_univ _,Graph.in₀₁_iff.mp hxy,Graph.in₀₂_iff.mp hxz,Graph.in₁₂_iff.mp hyz⟩,he⟩)\n"
+  },
+  {
+    "name": "record projection cardinality via surjection",
+    "old": "  have inclusion : Q.filter (fun t => role t = v) ⊆ U.image (replace v) := by\n    rintro ⟨x,y,z⟩ h\n    obtain ⟨hq, hr⟩ := mem_filter.mp h\n    obtain ⟨t, ht, eq⟩ := cover x y z (mem_filter.mp hq).2\n    rw [hr] at eq\n    exact mem_image.mpr ⟨t, mem_filter.mpr ⟨ht, eq ▸ hq⟩, eq⟩\n  exact_mod_cast (card_le_card inclusion).trans card_image_le",
+    "new": "  exact_mod_cast card_le_card_of_surjOn (replace v) (by\n    rintro ⟨x,y,z⟩ h\n    obtain ⟨hq, hr⟩ := mem_filter.mp h\n    obtain ⟨t, ht, eq⟩ := cover x y z (mem_filter.mp hq).2\n    rw [hr] at eq\n    exact ⟨t, mem_filter.mpr ⟨ht, eq ▸ hq⟩, eq⟩)"
+  },
+  {
+    "name": "nonnegative shadow count",
+    "old": "  have := mul_nonneg (triangleRemovalBound_pos (by positivity : 0 < δ/9)).le\n    (pow_nonneg (Nat.cast_nonneg (Fintype.card P)) 3)\n  nlinarith",
+    "new": "  nlinarith [show (0 : ℝ) ≤ (shadows T).card by positivity]"
+  }
+]

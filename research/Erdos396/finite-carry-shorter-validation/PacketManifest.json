@@ -1,0 +1,158 @@
+{
+  "candidate_sha256": "49b3fe2ab7d30100f983f20b0fd22e10f41f636606cda917a03d8a2bc50a0531",
+  "candidate_git_blob": "5870a744e0450c746b6a68c7e7520cb634fba12b",
+  "published_pr": 50894,
+  "published_head": "660d5db495c0798a750d5e22ac964efaf9919e8c",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 4921,
+      "sha256": "cc480c9aa594b6be934bda27ba9bad3c7b252e4e4dcad9d41568ada93162de40"
+    },
+    {
+      "name": "Audit.md",
+      "bytes": 8294,
+      "sha256": "a2d21aa5c5c440a254376a3ac195dc51806c882d2d8b21c18eaf6ae9a2da1d2c"
+    },
+    {
+      "name": "PRDescription.md",
+      "bytes": 3002,
+      "sha256": "cff6127b659825e51e2746b5f12beb3a786bc4fa37cb52c431d6ec52b67a5c1d"
+    },
+    {
+      "name": "Published.json",
+      "bytes": 1619,
+      "sha256": "ba25c11981e0236cd46627b9c27c6534c4d9f42b34742c17eaf2423ad1c74520"
+    },
+    {
+      "name": "PRDescription-published.md",
+      "bytes": 3002,
+      "sha256": "cff6127b659825e51e2746b5f12beb3a786bc4fa37cb52c431d6ec52b67a5c1d"
+    },
+    {
+      "name": "IndependentReview.md",
+      "bytes": 5095,
+      "sha256": "c5677bda66f0b2bdfd235769e43c5501a4c631f7745100a3dc6ebfff91ec0e27"
+    },
+    {
+      "name": "CandidateFiniteCarry.lean",
+      "bytes": 4025,
+      "sha256": "49b3fe2ab7d30100f983f20b0fd22e10f41f636606cda917a03d8a2bc50a0531"
+    },
+    {
+      "name": "Candidate.diff",
+      "bytes": 89784,
+      "sha256": "bdd8bd66f5451dfbb92afd76fbd0b10ac426d29f3752fe29d22b4fa97dbc03a8"
+    },
+    {
+      "name": "Main396.lean",
+      "bytes": 85115,
+      "sha256": "334671012e870cadea1f65bd930c29e1645514777eb929a5152c090fdde0fe41"
+    },
+    {
+      "name": "Parent396.lean",
+      "bytes": 2321,
+      "sha256": "b2d7f4e672786c15d851ef1f70daf69d2f20312e717989bedf6bd147ec8d88a4"
+    },
+    {
+      "name": "ReusedCertificate39134.lean",
+      "bytes": 2672,
+      "sha256": "c965084cf28f255d07e25ad2b8a8a5d59b268af135ec69a8a837a77a57829dc7"
+    },
+    {
+      "name": "Pending49269.lean",
+      "bytes": 41879,
+      "sha256": "613debd2b472d1bf19ae50911a808f17ee0dbb3d404690d4f7a45ae67b169d93"
+    },
+    {
+      "name": "PriorAudit.json",
+      "bytes": 149683,
+      "sha256": "755a8bdbd8fabfff9117758f8b8de4c1847c08970bfc4ea9d00cb166cf774d3d"
+    },
+    {
+      "name": "PendingSearch396.json",
+      "bytes": 75635,
+      "sha256": "ba1860ea80869ec8136f3a0cace77cee8c64fe5f2bc8a6998b1e03542ee3cf7a"
+    },
+    {
+      "name": "MainRef.json",
+      "bytes": 395,
+      "sha256": "8d48783d6f239e5814a1cc740f92ea5e0b9dfe75898a363ef598b51d050b90c8"
+    },
+    {
+      "name": "SourcesMetadata.json",
+      "bytes": 849,
+      "sha256": "da26184b0e8fd985676d7474aee93bcaf2fe7b0bb7422ed87c3fb05e9c865a9c"
+    },
+    {
+      "name": "MathlibSignatures.json",
+      "bytes": 5661,
+      "sha256": "b31fe83406909bf85be70034237667de7e182520d26b453dbc13ed80b26594dd"
+    },
+    {
+      "name": "CandidateLengths.json",
+      "bytes": 233,
+      "sha256": "68338327dfca514b054086bcd026d4bfd932d185072e5f10a9c4b154f4f84ec0"
+    },
+    {
+      "name": "SourceGuard.json",
+      "bytes": 2560,
+      "sha256": "45f229f23ad0baf36dd5ad0dab7fc46a7600f5fec0b89c46e260cb7264dc69fc"
+    },
+    {
+      "name": "LintResult.json",
+      "bytes": 393,
+      "sha256": "8c4b307542294af58ada1c884ce0757eb2ac41f3e8633bcd13ffd3c8fc25e89b"
+    },
+    {
+      "name": "ConditionalBridgeCheck.lean",
+      "bytes": 2387,
+      "sha256": "13bc9fade4cf2fcb82676d183e4ae6f0455124737ed18525b15bced96e022e43"
+    },
+    {
+      "name": "BridgeCheck-command.json",
+      "bytes": 1692,
+      "sha256": "d74fb1cd9561b769d7d83df9f4af5dff7b1a23bed6277328ff9e391eddc3ea91"
+    },
+    {
+      "name": "BridgeCheck-result.json",
+      "bytes": 1824,
+      "sha256": "edc802e6c59cded3e6fc042a4e1b5118840e1444d75756117bee64b1c29be9fe"
+    },
+    {
+      "name": "BridgeCheck.log",
+      "bytes": 196,
+      "sha256": "48bc2200174632932b9ea98fd0a0c30e6dc353ce535531045f1c7efc7b79940a"
+    },
+    {
+      "name": "BridgeCheck2-command.json",
+      "bytes": 1831,
+      "sha256": "f87861edbef87436d7f4fddf8d15d1f32db93ed07d3fb3d6bf58a64fd3e2760b"
+    },
+    {
+      "name": "BridgeCheck2-result.json",
+      "bytes": 1962,
+      "sha256": "14df290f19dd0cf6bfcef4a791b4948f108df9e3d3075f42038d2223c7f63d42"
+    },
+    {
+      "name": "BridgeCheck2.log",
+      "bytes": 225,
+      "sha256": "dead9a4bc51541ab3418a040925c24d5ee88d1d528e3c1db08524914d665bc37"
+    },
+    {
+      "name": "prepare_audit.py",
+      "bytes": 6603,
+      "sha256": "c76dd79402d0d1e46b634cb205646af6abee8482e525ba01fe93ef3a9c08bccd"
+    },
+    {
+      "name": "PacketFiles.txt",
+      "bytes": 578,
+      "sha256": "1eab4b6a7c915bf260678dda4e765cb82f68504fe34616f27ae210704dd48b5e"
+    }
+  ],
+  "manifest_self_hashed": false,
+  "excluded": [
+    "lint-work/",
+    "unrelated rejected-scout source snapshots"
+  ]
+}

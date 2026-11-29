@@ -1,0 +1,77 @@
+{
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "entries": [
+    {
+      "path": "Mathlib/Data/Nat/Factorial/BigOperators.lean",
+      "declaration": "theorem descFactorial_eq_prod_range",
+      "first_line": 53,
+      "source": "theorem descFactorial_eq_prod_range (n : \u2115) : \u2200 k, n.descFactorial k = \u220f i \u2208 range k, (n - i)\n  | 0 => rfl\n  | k + 1 => by rw [descFactorial, prod_range_succ_comm, descFactorial_eq_prod_range n k]\n\n/-- `k!` divides the product of any `k` consecutive integers. -/\nlemma factorial_coe_dvd_prod (k : \u2115) (n : \u2124) : (k ! : \u2124) \u2223 \u220f i \u2208 range k, (n + i) := by\n  rw [Int.dvd_iff_emod_eq_zero, Finset.prod_int_mod]\n  simp_rw [\u2190 Int.emod_add_emod n]",
+      "source_matches_pinned_git": true,
+      "file_sha256": "784d9aa990e125c1d9b6c06c65186f894692569cc909b2ff792045c8f5db8bd0",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Factorial/BigOperators.lean"
+    },
+    {
+      "path": "Mathlib/Data/Nat/Factorial/Basic.lean",
+      "declaration": "lemma descFactorial_pos",
+      "first_line": 374,
+      "source": "lemma descFactorial_pos {n k : \u2115} : 0 < n.descFactorial k \u2194 k \u2264 n := by simp [Nat.pos_iff_ne_zero]\n\nalias \u27e8_, descFactorial_of_lt\u27e9 := descFactorial_eq_zero_iff_lt",
+      "source_matches_pinned_git": true,
+      "file_sha256": "25fc9752f155b265be6c262e44ac5e92bdff54f1777ca2ea344b76fc4c1fa57f",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Factorial/Basic.lean"
+    },
+    {
+      "path": "Mathlib/Data/Nat/Factorization/Basic.lean",
+      "declaration": "theorem factorization_prod_apply",
+      "first_line": 52,
+      "source": "theorem factorization_prod_apply {\u03b1 : Type*} {p : \u2115}\n    {S : Finset \u03b1} {g : \u03b1 \u2192 \u2115} (hS : \u2200 x \u2208 S, g x \u2260 0) :\n    (S.prod g).factorization p = S.sum fun x => (g x).factorization p := by\n  rw [factorization_prod hS, finsetSum_apply]\n\n/-- A product over `n.factorization` can be written as a product over `n.primeFactors`; -/",
+      "source_matches_pinned_git": true,
+      "file_sha256": "f55d16777a1c7e9b48769ec98f75238b81fb2bb9d4fd79215d76885509aa9059",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Factorization/Basic.lean"
+    },
+    {
+      "path": "Mathlib/Data/Nat/Factorization/Defs.lean",
+      "declaration": "theorem factorization_def",
+      "first_line": 58,
+      "source": "theorem factorization_def (n : \u2115) {p : \u2115} (pp : p.Prime) : n.factorization p = padicValNat p n := by\n  simpa [factorization] using absurd pp\n",
+      "source_matches_pinned_git": true,
+      "file_sha256": "313a70752c2f3500c51f407c55e1aca328b6df381702da6c0fcf03585eb08298",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Factorization/Defs.lean"
+    },
+    {
+      "path": "Mathlib/Data/Nat/Choose/Factorization.lean",
+      "declaration": "theorem factorization_le_factorization_of_dvd_right",
+      "first_line": 137,
+      "source": "theorem factorization_le_factorization_of_dvd_right (h : b \u2223 c) (hb : b \u2260 0) (hc : c \u2260 0) :\n    b.factorization a \u2264 c.factorization a := by\n  obtain \u27e8k, rfl\u27e9 := h; simp [factorization_mul hb (Nat.ne_zero_of_mul_ne_zero_right hc)]\n",
+      "source_matches_pinned_git": true,
+      "file_sha256": "f7e4d90e1d3d74af322feb3731f98186b4f701c747d66d822bef8a799d6d5f38",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Choose/Factorization.lean"
+    },
+    {
+      "path": "Mathlib/Data/Nat/Choose/Factorization.lean",
+      "declaration": "theorem factorization_choose'",
+      "first_line": 114,
+      "source": "theorem factorization_choose' {p n k b : \u2115} (hp : p.Prime) (hnb : log p (n + k) < b) :\n    (choose (n + k) k).factorization p = #{i \u2208 Ico 1 b | p ^ i \u2264 k % p ^ i + n % p ^ i} := by\n  have h\u2081 : (choose (n + k) k).factorization p + (k ! * n !).factorization p",
+      "source_matches_pinned_git": true,
+      "file_sha256": "f7e4d90e1d3d74af322feb3731f98186b4f701c747d66d822bef8a799d6d5f38",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Choose/Factorization.lean"
+    },
+    {
+      "path": "Mathlib/Data/Nat/Choose/Central.lean",
+      "declaration": "theorem centralBinom_pos",
+      "first_line": 42,
+      "source": "theorem centralBinom_pos (n : \u2115) : 0 < centralBinom n :=\n  choose_pos (Nat.le_mul_of_pos_left _ zero_lt_two)\n",
+      "source_matches_pinned_git": true,
+      "file_sha256": "4e506ec3297069021a686f3818af8972e54cff0a36518851343b26af85d375e5",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Choose/Central.lean"
+    },
+    {
+      "path": "Mathlib/Data/Nat/Log.lean",
+      "declaration": "lemma log_le_self",
+      "first_line": 192,
+      "source": "lemma log_le_self (b x : \u2115) : log b x \u2264 x :=\n  if hx : x = 0 then by simp [hx]\n  else (log_lt_self b hx).le\n",
+      "source_matches_pinned_git": true,
+      "file_sha256": "9800e6942155e28138ed981a06340d7333aacccfafcd1aa35147147ae57d8e3f",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Data/Nat/Log.lean"
+    }
+  ]
+}

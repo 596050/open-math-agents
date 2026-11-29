@@ -1,0 +1,63 @@
+{
+  "candidate_sha256": "49b3fe2ab7d30100f983f20b0fd22e10f41f636606cda917a03d8a2bc50a0531",
+  "candidate_git_blob": "5870a744e0450c746b6a68c7e7520cb634fba12b",
+  "candidate_utf8_bytes": 4025,
+  "canonical_imports_unchanged": true,
+  "main_git_blob": "8474a07a1ddbd7fbce6c5a47fe233e7b58041afe",
+  "parent_git_blob": "cfdac007c81e87abd59ba626b6f745321be2d854",
+  "target_id": "Erdos396.erdos_396.R1.H2.R3.H2.R1.H1",
+  "target_sha256": "47cd98ad90334ed4e91a15f5dc72b18fd7db92da0dc2769cb6629b429486815f",
+  "exact_target_copied": true,
+  "certificate_39134_byte_exact": true,
+  "certificate_sha256": "665eddab2d61734031c5f038f7500834fa87ac0a8b300cac35f90a8e46762581",
+  "witness_unchanged": true,
+  "all_74_prime_power_pairs_unchanged": true,
+  "finite_product_equal_to_original": true,
+  "candidate_forbidden_constructs": [],
+  "harness_sha256": "13bc9fade4cf2fcb82676d183e4ae6f0455124737ed18525b15bced96e022e43",
+  "conditional_bridge_bodies_exact": true,
+  "harness_changes": [
+    "Add explicit witnessDivides premise to full_carries.",
+    "Rename solution to conditional_solution and add the same premise.",
+    "Supply that premise at the two full_carries call sites.",
+    "Use four narrow Mathlib imports and the exact copied parent H1."
+  ],
+  "local_kernel_check": "Conditional bridge passed; unchanged numerical certificate and full canonical imports await official CI.",
+  "conditional_kernel_validation": {
+    "status": "passed",
+    "result": "BridgeCheck2-result.json",
+    "log": "BridgeCheck2.log",
+    "exit_code": 0,
+    "elapsed_seconds": 2.123,
+    "lean_version": "4.33.1",
+    "flags": [
+      "-j1",
+      "-M2048",
+      "-DwarningAsError=true"
+    ],
+    "harness_sha256": "13bc9fade4cf2fcb82676d183e4ae6f0455124737ed18525b15bced96e022e43",
+    "audited_theorems": [
+      "full_carries",
+      "OMA.conditional_solution"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scope": "Exact parent H1 and unchanged bridge/solution bodies with witnessDivides as an explicit hypothesis.",
+    "earlier_attempt": {
+      "result": "BridgeCheck-result.json",
+      "log": "BridgeCheck.log",
+      "memory_mib": 1536,
+      "exit_code": -6,
+      "elapsed_seconds": 5.331,
+      "outcome": "lean::memory_exception at configured cap; no proof verdict"
+    }
+  },
+  "full_canonical_validation": {
+    "status": "awaiting_official_ci",
+    "local_numeric_certificate_rechecked": false,
+    "certificate_provenance": "Byte-identical private helpers from merged PR39134; accepted run46187851562."
+  }
+}

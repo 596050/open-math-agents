@@ -1,0 +1,11 @@
+--- CandidateBeforeBinderPrecaution.lean
++++ Candidate.lean
+@@ -34,7 +34,7 @@
+   exact univ.filter fun t => shadowAt T t.1 t.2.1 t.2.2
+ 
+ theorem many_shadows [Fintype P] (T : Finset (P × P × P)) [ExplicitDisjoint T]
+-    (δ : ℝ) (hδ : 0 < δ) (hT : δ * (Fintype.card P : ℝ)^2 ≤ T.card) :
++    (δ : ℝ) (_hδ : 0 < δ) (hT : δ * (Fintype.card P : ℝ)^2 ≤ T.card) :
+     triangleRemovalBound (δ / 9) * (Fintype.card P : ℝ)^3 ≤ (shadows T).card := by
+   classical
+   have hsz := (farFromTriangleFree (t := T) (ε := δ/9) (by

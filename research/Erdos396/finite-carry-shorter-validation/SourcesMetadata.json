@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Erdos396.erdos_396.R1.H2.R3.H2.R1.H1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/4fa7816f2c4585410cc5075d288baa87827069e1/proofs/Erdos396.erdos_396.R1.H2.R3.H2.R1.H1.lean",
+    "main": "4fa7816f2c4585410cc5075d288baa87827069e1"
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H2.R1.H1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/4fa7816f2c4585410cc5075d288baa87827069e1/proofs/Erdos101.erdos_101.R2.H2.R1.H1.lean",
+    "main": "4fa7816f2c4585410cc5075d288baa87827069e1"
+  },
+  {
+    "id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/4fa7816f2c4585410cc5075d288baa87827069e1/proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2.lean",
+    "main": "4fa7816f2c4585410cc5075d288baa87827069e1"
+  }
+]

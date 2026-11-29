@@ -1,0 +1,52 @@
+{
+  "target": "Erdos101.erdos_101.R2.H2.R1.H1",
+  "solution_header": "theorem OMA.solution : OMA.R_Erdos101_erdos_101_R2_H2_R1.H1 := by",
+  "imports": [
+    "import OMAReductions.R_Erdos101_erdos_101_R2_H2_R1",
+    "import Mathlib"
+  ],
+  "target_unchanged": true,
+  "imports_unchanged": true,
+  "main_solution_body_unchanged": true,
+  "attribution_addition_comment_only": true,
+  "original_attribution_preserved": true,
+  "significant_characters": {
+    "baseline": 3331,
+    "candidate": 3109,
+    "noCredit": 3109
+  },
+  "saved": 222,
+  "saved_percent": 6.66466526568598,
+  "passes_length_rule": true,
+  "sha256": {
+    "baseline": "6deff6909278f090b0c3240412d2ce6a755422a6f54b19adcd6cb2424d87bf37",
+    "candidate": "c29385bf7803c24b9b4fc9d6db9de0ab428930a74c719fe776207bb5d2be75a6",
+    "noCredit": "6bc21415fdf82ca95ba6880e802e6d315c2cb1ff4c5a3610e9ced0e34431103b",
+    "parent": "87275d6a33f388470a242ccda11775749d9f69753d57a9b1e0dfbd595df2aa81",
+    "candidate_before_binder_precaution": "db54cf7f23407c7c2a21e5a49228f407c0095e45b608b195cc7cef3e7f0ef56b",
+    "math_changes_only_before_comment": "ac026e867df114b07633062192af440296b1ca681b33e1a479e18880b398cd37"
+  },
+  "linter_sha256": "c4cd5863af9ce1fb9f013e97fb3b21f751a33173fd1828dca526acc84700cd53",
+  "linter_identical_to_repository_HEAD": true,
+  "prooflen_sha256": "29e3ce5940a6dc6727973e3d1be6cd1f669db8dc3b7095059afb165da8158ba4",
+  "lean_compiled": false,
+  "kernel_checked": false,
+  "static_lint": {
+    "ok": true,
+    "exit_code": 0,
+    "target": "OMA.R_Erdos101_erdos_101_R2_H2_R1.H1",
+    "log": "Lint.log",
+    "invocation": "LintInvocation.json"
+  },
+  "checked_at_utc": "2026-11-29T00:48:15.816143+00:00",
+  "three_mathematical_replacements_reconstruct_math_candidate": true,
+  "binder_precaution_reconstructs_candidate_before_comment": true,
+  "binder_precaution": {
+    "old": "hδ",
+    "new": "_hδ",
+    "theorem": "TriangleAnchors.many_shadows",
+    "hypothesis_type_unchanged": true,
+    "callers_unchanged": true,
+    "observed_compiler_warning": false
+  }
+}

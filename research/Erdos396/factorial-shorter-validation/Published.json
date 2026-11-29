@@ -19,11 +19,46 @@
   },
   "official_ci": {
     "run_id": 46206648271,
+    "job_id": 141170779464,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46206648271",
+    "status_when_reported": "accepted",
+    "status_kind": "official proof-checker verdict",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "accepted_at_utc": "2026-11-29T00:44:52.4632561Z",
+    "head_sha": "bffeb065c42e0b988426ebac898d00848e018ce4",
+    "candidate_significant_characters": 1988,
+    "baseline_significant_characters": 2235,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "metadata_file": "OfficialAcceptance.json",
+    "log_file": "OfficialAcceptedCI.log"
+  },
+  "local_check_status_record": "LocalCheckStatus.json",
+  "recorded_at_utc": "2026-11-29 00:31:15",
+  "submission_ci_snapshot": {
+    "run_id": 46206648271,
     "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46206648271",
     "status_when_reported": "queued",
     "conclusion_when_reported": null,
     "status_basis": "Root handoff; no newer workflow state asserted by this packet"
   },
-  "local_check_status_record": "LocalCheckStatus.json",
-  "recorded_at_utc": "2026-11-29 00:31:15"
+  "pr_state_snapshot": {
+    "state": "open",
+    "merged": false,
+    "readback_at_utc": "2026-11-29T00:52:51Z",
+    "basis": "Root API readback"
+  },
+  "accepted_description": {
+    "file": "PRDescription-accepted.md",
+    "current_description_file": "PRDescription.md",
+    "copies_identical": true,
+    "sha256": "a9bb776ab8dddb8f06e24816332f215a808006d7d6dace013547effa2398526c",
+    "public_readback_exact": true,
+    "readback_at_utc": "2026-11-29T00:52:51Z"
+  },
+  "updated_at_utc": "2026-11-29T00:52:51Z"
 }

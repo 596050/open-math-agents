@@ -1,0 +1,78 @@
+{
+  "checked_at_utc": "2026-11-29T00:47:32.249024+00:00",
+  "candidate_sha256": "c29385bf7803c24b9b4fc9d6db9de0ab428930a74c719fe776207bb5d2be75a6",
+  "lean_path": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean"
+  ],
+  "modules": [
+    {
+      "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Tripartite",
+      "cached_olean_paths": [],
+      "cached": false
+    },
+    {
+      "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+      "cached_olean_paths": [],
+      "cached": false
+    },
+    {
+      "module": "Mathlib.Combinatorics.Pigeonhole",
+      "cached_olean_paths": [],
+      "cached": false
+    },
+    {
+      "module": "Mathlib.Tactic.Linarith",
+      "cached_olean_paths": [
+        "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean"
+      ],
+      "cached": true
+    },
+    {
+      "module": "Mathlib.Tactic.Positivity",
+      "cached_olean_paths": [
+        "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Positivity.olean"
+      ],
+      "cached": true
+    },
+    {
+      "module": "Mathlib.Tactic.NormNum",
+      "cached_olean_paths": [
+        "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/NormNum.olean"
+      ],
+      "cached": true
+    },
+    {
+      "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+      "cached_olean_paths": [],
+      "cached": false
+    },
+    {
+      "module": "FormalConjecturesForMathlib.Geometry.2d",
+      "cached_olean_paths": [],
+      "cached": false
+    }
+  ],
+  "exact_body_harness_ready": false,
+  "reason": "Essential Tripartite, Removal, Pigeonhole and Euclidean-space support modules are not cached. No builds/downloads authorized. No incomplete or weakened harness created.",
+  "compiler_invoked": false,
+  "candidate_changed": "Only the root-authorized hδ-to-_hδ binder precaution since the initial readiness check.",
+  "unused_parameter_review": {
+    "parameter": "TriangleAnchors.many_shadows._hδ",
+    "explicit_occurrences_after_binder": 0,
+    "warning_confirmed": false,
+    "source_evidence": "Pinned Lean/Linter/UnusedVariables.lean lines17-38,83-106,400-413 and480-581: declaration parameters remain analyzed via final instantiated body even when analyzeTactics=false.",
+    "conclusion": "Pinned linter behavior motivated an underscore-prefixed name. No actual compiler diagnostic was observed and no compiler check was run.",
+    "prior_parameter_name": "hδ",
+    "binder_precaution_applied": true,
+    "hypothesis_retained": true,
+    "callers_unchanged": true
+  }
+}

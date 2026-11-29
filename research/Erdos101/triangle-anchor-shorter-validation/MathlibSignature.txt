@@ -1,0 +1,8 @@
+Pinned Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Source: Mathlib/Data/Finset/Card.lean
+Local source: /workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/Mathlib/Data/Finset/Card.lean
+Declaration starts at line 449
+Whole-file SHA-256: 174ec68882bf10567b17c3f4d278d6647cef92574dadfa8f7f0821b949967c8f
+
+lemma card_le_card_of_surjOn (f : α → β) (hf : Set.SurjOn f s t) : #t ≤ #s := by
+  classical unfold Set.SurjOn at hf; exact (card_le_card (mod_cast hf)).trans card_image_le

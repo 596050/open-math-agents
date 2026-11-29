@@ -23,7 +23,7 @@ Credit remains with @edzhuang for the merged proof #45114. The candidate additio
 | Submitted Git blob | `f7ec985bdde54ea2c728611428745820bed14b74` |
 | Official CI | [Run 46206648271](https://github.com/lefttosolve2/open-math-agents/actions/runs/46206648271) |
 
-Root verified the published source and single-file diff against the frozen candidate. The official run was queued at the publication handoff; this packet does not claim a later CI outcome.
+Root verified the published source and single-file diff against the frozen candidate. **Official CI accepted the unchanged head** at 00:44:52.4632561 UTC on 29 November 2026. Run `46206648271`, job `141170779464`, reported kernel acceptance with axioms restricted to `propext`, `Classical.choice`, and `Quot.sound`, and independently confirmed 1988 versus 2235 significant characters. **The PR was still open and not merged** at root's API readback at 00:52:51 UTC. `OfficialAcceptance.json` and `OfficialAcceptedCI.log` preserve the acceptance evidence.
 
 ## Validation status
 
@@ -31,11 +31,12 @@ Root verified the published source and single-file diff against the frozen candi
 
 **Local kernel result unavailable:** one narrow check was started with Lean 4.33.1, `-j1 -M1536 -DwarningAsError=true`, and a 240-second limit. The execution environment became unavailable before its final result was observed. After recovery, its log remained empty and no `CheckResult.json` existed. No successful kernel check, axiom output, timeout exit code, or Lean rejection is inferred. No compiler retry was made.
 
-The complete canonical import chain was not built locally. Full proof acceptance is delegated to the official CI run above. `LocalCheckStatus.json` and `Published.json` keep the local interruption separate from the public workflow status.
+**Accepted by official CI:** the successful official run compiled the complete canonical proof through its original parent import and audited the final theorem. The canonical import chain was not built locally, and the interrupted local check remains incomplete. `LocalCheckStatus.json` and `Published.json` keep that local history separate from the established official acceptance.
 
 ## Packet contents
 
-- **Submission and review:** `CandidateFactorial.lean`, `Candidate.diff`, `Audit.md`, `README.md`, `Published.json`, and the submitted `PRDescription.md`.
+- **Submission and review:** `CandidateFactorial.lean`, `Candidate.diff`, `Audit.md`, `README.md`, `Published.json`, and the actual accepted-status description in identical `PRDescription.md` and `PRDescription-accepted.md` copies.
+- **Official acceptance:** `OfficialAcceptance.json` and `OfficialAcceptedCI.log`.
 - **Immutable comparison sources:** `OriginalFactorial.lean`, `ParentR3.lean`, `Pending42620.lean`, `Pending45070.lean`, `PriorAudit.json`, `FreshReadback.json`, and `FreshHeads.json`.
 - **Local evidence:** `Lengths.json`, `SourceGuard.json`, `LintResult.json`, `MinimalCheck.lean`, the empty `MinimalCheck.log`, `check-command.json`, and `LocalCheckStatus.json`.
 - **Recorded reproduction scripts:** `prepare_check.py` and `run_check.py`.
@@ -48,4 +49,4 @@ The pinned dependencies are formal-conjectures `9097e2f90e66d2f6244209cb1c07f712
 
 The scripts preserve the original `.oma/round29-shorter` workspace layout. `prepare_check.py` regenerates the candidate from the immutable original and the recorded proposal, checks the pre-attribution hash, creates the exact-H1 narrow harness, measures proof size, and runs static lint in isolated staging. `run_check.py` records and invokes the bounded command; its historical absolute toolchain and `LEAN_PATH` locations are in `check-command.json` and must be adapted in a different checkout. The script remains in the packet for reproducibility, and was not rerun after the interruption.
 
-For final verification, the canonical proof is checked by the repository's normal CI with its actual parent reduction imports. The narrow harness is supporting evidence only.
+The repository's normal CI has verified the canonical proof with its actual parent reduction imports. The narrow local harness remains an incomplete supporting check; no local success is inferred from the official acceptance.

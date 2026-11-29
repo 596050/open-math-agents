@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python3",
+    "-I",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/tools/lint.py",
+    "proofs/Erdos101.erdos_101.R2.H2.R1.H1.lean",
+    "data/catalog.json"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round30-graph/lint-work",
+  "started_at_utc": "2026-11-29T00:48:15.816143+00:00",
+  "elapsed_seconds": 0.17360303299938096,
+  "exit_code": 0,
+  "stdout": "{\"file\": \"proofs/Erdos101.erdos_101.R2.H2.R1.H1.lean\", \"type\": \"step\", \"problem\": \"Erdos101.erdos_101.R2.H2.R1.H1\", \"ok\": true, \"kind\": \"step\", \"polarity\": \"proof\", \"theorem\": \"OMA.solution\", \"imports\": \"OMAReductions.R_Erdos101_erdos_101_R2_H2_R1\", \"errors\": [], \"target\": \"OMA.R_Erdos101_erdos_101_R2_H2_R1.H1\", \"needsReduction\": \"Erdos101.erdos_101.R2.H2.R1\"}\n",
+  "stderr": "",
+  "scope": "Unchanged repository static linter; final candidate with binder precaution, isolated canonical filename and immutable parent; full original catalog symlinked."
+}

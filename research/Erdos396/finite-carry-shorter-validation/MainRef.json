@@ -1,0 +1,10 @@
+{
+  "ref": "refs/heads/main",
+  "node_id": "REF_kwDOV7yKIK9yZWZzL2hlYWRzL21haW4",
+  "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/refs/heads/main",
+  "object": {
+    "sha": "4fa7816f2c4585410cc5075d288baa87827069e1",
+    "type": "commit",
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/commits/4fa7816f2c4585410cc5075d288baa87827069e1"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "old": "(δ : ℝ) (hδ : 0 < δ) (hT : δ * (Fintype.card P : ℝ)^2 ≤ T.card)",
+  "new": "(δ : ℝ) (_hδ : 0 < δ) (hT : δ * (Fintype.card P : ℝ)^2 ≤ T.card)",
+  "scope": "Only the local binder name changes. Hypothesis type, theorem type, all callers and OMA.solution body are unchanged.",
+  "reason": "Root authorized a warning precaution after inspecting pinned unused-variable linter behavior; no compiler warning has been observed."
+}

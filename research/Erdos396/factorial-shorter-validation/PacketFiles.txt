@@ -20,5 +20,8 @@ MinimalCheck.log
 check-command.json
 prepare_check.py
 run_check.py
+PRDescription-accepted.md
+OfficialAcceptance.json
+OfficialAcceptedCI.log
 PacketFiles.txt
 PacketManifest.json

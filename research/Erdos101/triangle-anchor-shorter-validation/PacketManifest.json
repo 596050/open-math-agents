@@ -1,0 +1,130 @@
+{
+  "candidate_sha256": "c29385bf7803c24b9b4fc9d6db9de0ab428930a74c719fe776207bb5d2be75a6",
+  "candidate_git_blob": "95cf631f27f9b8056effa2d44a4d6902ad9b4336",
+  "published_pr": 51113,
+  "published_head": "91efc743e401ecacb8c4848fb6723e3f634e529d",
+  "official_verdict": "not yet observed; queued snapshot at submission",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 4628,
+      "sha256": "8441e3b8fa1796011279d4cfbb7dc17a659848e3653215e89e47fae2943324b3"
+    },
+    {
+      "name": "Audit.md",
+      "bytes": 7765,
+      "sha256": "a953ffb95aa87b9a8e5ba4a724ac29d1925e87556b80aa9a8cb9db1c56878373"
+    },
+    {
+      "name": "Candidate.lean",
+      "bytes": 4927,
+      "sha256": "c29385bf7803c24b9b4fc9d6db9de0ab428930a74c719fe776207bb5d2be75a6"
+    },
+    {
+      "name": "Baseline.lean",
+      "bytes": 5005,
+      "sha256": "6deff6909278f090b0c3240412d2ce6a755422a6f54b19adcd6cb2424d87bf37"
+    },
+    {
+      "name": "ParentR1.lean",
+      "bytes": 6812,
+      "sha256": "87275d6a33f388470a242ccda11775749d9f69753d57a9b1e0dfbd595df2aa81"
+    },
+    {
+      "name": "Full.diff",
+      "bytes": 3021,
+      "sha256": "52b1935656aca1202a3c15975c3518580a76ecf42fa67bb8e3660f856444a5bc"
+    },
+    {
+      "name": "ThreeReplacements.diff",
+      "bytes": 2574,
+      "sha256": "991b1c449599f98d60c72e238a48c0990ddc4422dea013868dc9be1ce1681a12"
+    },
+    {
+      "name": "BinderPrecaution.diff",
+      "bytes": 546,
+      "sha256": "246906d043bcff7f45659e302fb55bf59ea18a3bd75ef5a9769a77ec4630cf5c"
+    },
+    {
+      "name": "BinderPrecaution.json",
+      "bytes": 454,
+      "sha256": "20dc524fdbeaf151a8b0319394aac25eea64fe9d5ff83c54f11140b60a0c3bb6"
+    },
+    {
+      "name": "CandidateBeforeBinderPrecaution.lean",
+      "bytes": 4926,
+      "sha256": "db54cf7f23407c7c2a21e5a49228f407c0095e45b608b195cc7cef3e7f0ef56b"
+    },
+    {
+      "name": "ReplacementPlan.json",
+      "bytes": 2176,
+      "sha256": "6c012567d1f59d8adc243919846ff4237953793ffedd8ab30ee3127d7057cfd1"
+    },
+    {
+      "name": "SourceGuard.json",
+      "bytes": 2046,
+      "sha256": "88144390e1e153d70c627c23c84202ac5cf2af58fe5a0adaa3fc55a3d32c6888"
+    },
+    {
+      "name": "PriorAudit.json",
+      "bytes": 25440,
+      "sha256": "e87b9960d9ab96ace859bf9cb063e65a2eec374f6d971fdefaf8952f6baf3c3a"
+    },
+    {
+      "name": "MathlibSignature.txt",
+      "bytes": 531,
+      "sha256": "f064e33b02018031bd8b0e4494306a6a11b60b34cba82bfb4818ac7195f2e0c0"
+    },
+    {
+      "name": "LintInvocation.json",
+      "bytes": 1007,
+      "sha256": "374b5a64d2086fe02db9fbce8103a97a91f18e677f2ba8f2f2728654ff11d4b0"
+    },
+    {
+      "name": "LintResult.json",
+      "bytes": 363,
+      "sha256": "f81fc23253cd07e74c250f53b907683c4db6ea6a73712e8bc8c8f065728fe3ab"
+    },
+    {
+      "name": "Lint.log",
+      "bytes": 363,
+      "sha256": "f81fc23253cd07e74c250f53b907683c4db6ea6a73712e8bc8c8f065728fe3ab"
+    },
+    {
+      "name": "ProofLength.log",
+      "bytes": 18,
+      "sha256": "eca80db68da57c96614052ef0c58567a7a8d921226ff8d253f61ac9e6e0d1666"
+    },
+    {
+      "name": "HarnessReadiness.md",
+      "bytes": 2262,
+      "sha256": "74c7cbb601f48bf5ec6a305950d822934f643c96e512d626e05c83532077d7da"
+    },
+    {
+      "name": "HarnessReadiness.json",
+      "bytes": 3795,
+      "sha256": "969917637db3d066443ab94e37350e1bc47a838a6cf81cb813dd4fa6e00144b2"
+    },
+    {
+      "name": "PRDescription.md",
+      "bytes": 2783,
+      "sha256": "554cd20d891e8ba33f42fdd253241859568f69200ef571e835d8e407f4485d88"
+    },
+    {
+      "name": "Published.json",
+      "bytes": 1984,
+      "sha256": "5d9db5193743a055570bbff3bc424f041d06dbc7af742a41fa596fcbad2dd72e"
+    },
+    {
+      "name": "PacketFiles.txt",
+      "bytes": 422,
+      "sha256": "da0360cc43919f357a286d7435d8023f5aeded4eff7f16c2175011bdf720a18e"
+    }
+  ],
+  "manifest_self_hashed": false,
+  "excluded": [
+    "lint-work/",
+    "ReviewPacket.zip (archive of the selected files)"
+  ],
+  "created_at_utc": "2026-11-29T00:56:27.072889+00:00"
+}

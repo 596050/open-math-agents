@@ -1,0 +1,50 @@
+{
+  "README.md": {
+    "sha256": "a1918fd7deff3952e9bf7d94b021e4457e81684fe72ca66f88dce4ea88e86b90",
+    "bytes": 3478
+  },
+  "ReductionR1.lean": {
+    "sha256": "6b1812634aa3a110b836a5411157320b92a6b94dde59f3d86df54ffb70d1fef9",
+    "bytes": 26895
+  },
+  "Card13Bridge.lean": {
+    "sha256": "646fd6f24b556723a1d39c2c68884430cf0058366be64ae75345b5087fd86afc",
+    "bytes": 23234
+  },
+  "Repair1.diff": {
+    "sha256": "63fc101cbde5404680ac51fd4a8cbf52904071757c5ca9b57e637ae25f0cb648",
+    "bytes": 1923
+  },
+  "OfficialRejected1.json": {
+    "sha256": "275b1aeeeff27edb34adb3d74f362d7fb94f0983ec383780d8e10ff0919dc0f3",
+    "bytes": 4451
+  },
+  "Repair1Audit.md": {
+    "sha256": "74b69b124842e10ca0d4718885b74ac03102685957f566f15f13d98cc7ddaf89",
+    "bytes": 3740
+  },
+  "Repair1.metadata.json": {
+    "sha256": "814267b4a15b3a05c3e858a0727d725705d6c98a6fe9e61de3caf358cd15dfe3",
+    "bytes": 1722
+  },
+  "Repair1.lint.json": {
+    "sha256": "ee68323ac95974e9617135c8c9a80ac5365201ba65b9d038eb5621c8be0a8ac6",
+    "bytes": 3301
+  },
+  "Repair1.lint.stderr": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "PRDescription-repair1.md": {
+    "sha256": "7e69688be5ae29918d9ab61e71d3823cea1ba685772b9da1e2f6b66511fe15ba",
+    "bytes": 4741
+  },
+  "Published.json": {
+    "sha256": "a150c0af14971dcd213d912de150221466dfec66e3e0bab75ba3997335fb003f",
+    "bytes": 2525
+  },
+  "SelectedFiles.json": {
+    "sha256": "b9ea11e3cde5a7782bf9fde2cbd70861c6cdcaabe6e0eacaee36a7f5d544ca25",
+    "bytes": 298
+  }
+}

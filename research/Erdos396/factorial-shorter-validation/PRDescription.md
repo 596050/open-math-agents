@@ -24,11 +24,13 @@ Baseline: https://github.com/lefttosolve2/open-math-agents/blob/a5df939f2e7ede55
 
 ## Validation
 
+**Accepted by official CI.** [Run 46206648271](https://github.com/lefttosolve2/open-math-agents/actions/runs/46206648271) checked head `bffeb065c42e0b988426ebac898d00848e018ce4` and reported `accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound` at 2026-11-29 00:44:52 UTC. The same run independently recorded 1,988 characters against 2,235 on main.
+
 Repository static lint passes under the exact canonical proof path. Source guards confirm the verbatim parent H1, unchanged candidate body in the narrow harness, and byte-for-byte preservation of the carry and uniqueness declarations. Independent source review checked the three Mathlib declarations at pinned commit `0df444a360eaa60ab8c11dca51a86af692955474` and the nonzero-factor premise.
 
 A single narrow Lean 4.33.1 check was started with `-j1 -M1536 -DwarningAsError=true` and a 240-second bound. The execution environment became unavailable before a final result could be collected. No final exit code or axiom audit was observed. The workspace subsequently recovered with the frozen source and lint/guard records intact; no new compiler run was started.
 
-Following the project's documented official-CI fallback, this exact canonical file is submitted for the full original-import compilation and axiom audit. **Local kernel acceptance is not claimed.**
+The successful official run compiled the exact canonical file through its original parent import and audited the final theorem. The interrupted local check remains recorded as incomplete; full acceptance is established by the official run above.
 
 Candidate SHA-256: `5577524f79557a27c42fb9157db8d08c817e1d507ea540c0a89f1460324f0001`.
 

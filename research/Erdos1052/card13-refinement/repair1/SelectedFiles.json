@@ -1,0 +1,15 @@
+[
+  "README.md",
+  "ReductionR1.lean",
+  "Card13Bridge.lean",
+  "Repair1.diff",
+  "OfficialRejected1.json",
+  "Repair1Audit.md",
+  "Repair1.metadata.json",
+  "Repair1.lint.json",
+  "Repair1.lint.stderr",
+  "PRDescription-repair1.md",
+  "Published.json",
+  "SelectedFiles.json",
+  "Manifest.json"
+]
