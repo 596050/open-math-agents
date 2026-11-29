@@ -21,8 +21,7 @@ $$
 \left(\prod_{z\mid 2^a c,\ z\ {\rm prime}}
        (1+z^{v_z(2^a c)})\right)
  \prod_{q\in S}(1+q)
- =
- 2^{a+1}c\prod_{q\in S}q.
+ = 2^{a+1}c\prod_{q\in S}q.
 $$
 
 The copied fixed-core product lemma rewrites the first parenthesis as $(2^a+1)D(c)$. The new wrappers perform this conversion inside Lean, so the result applies directly to the displayed equation. The identity does not require the core to be powerful, the primes in $S$ to avoid the core, or a lower bound on the size of $S$.
@@ -37,8 +36,7 @@ The prime product over a finite set contributes exactly one factor of five if th
 
 $$
 1+v_5(a)+v_5(D(c))+\sum_{q\in S}v_5(1+q)
-=
-v_5(c)+\mathbf 1_{\{5\in S\}}.
+=v_5(c)+\mathbf 1_{\{5\in S\}}.
 $$
 
 This is an equality, so it accounts for the seed, every fixed core component, and every simple-prime successor.
