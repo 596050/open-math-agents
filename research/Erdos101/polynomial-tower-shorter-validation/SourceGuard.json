@@ -1,0 +1,19 @@
+{
+  "candidate_sha256": "8b2e1b08df46b3b6dad49990902cf9459037cc4575e8564062eaf5b11cb16f8a",
+  "candidate_git_blob": "0a06ff936916fa05022d0174ffda8668107ed13a",
+  "candidate_utf8_bytes": 8743,
+  "main_git_blob": "b7a594e6bb01ee066833b8adc2126247ccbbde0d",
+  "parent_git_blob": "fc648c015d5c547eb661cfd62423b92522e4b6e1",
+  "pending_git_blob": "14e0bd7ff5c4c8d00e0e8e8d04fe8f4fc580aa2b",
+  "imports_unchanged": true,
+  "target": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H1",
+  "exact_H1_sha256": "8a5ba31fd8c5b688bf98c7c2c553509e67112340ef4da999c74b14c3e20a6c4f",
+  "tower_equivalence_definition_unchanged": true,
+  "tower_eval_statement_unchanged": true,
+  "all_later_declarations_unchanged": true,
+  "helper_copied_exactly_to_harness": true,
+  "harness_sha256": "2ba21ef1355a9f9bb5da6ac58e338592d26ed5d128dda858438aee69a3ce65f0",
+  "forbidden_constructs": [],
+  "local_validation_scope": "The exact tower equivalence definition and changed helper declaration only; full canonical proof and imports remain for official CI.",
+  "all_remaining_significant_code_unchanged": true
+}

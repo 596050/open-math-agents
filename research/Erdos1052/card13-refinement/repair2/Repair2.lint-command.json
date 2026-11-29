@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python3",
+    "-I",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/tools/lint.py",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R2.H2.R1.lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/data/catalog.json"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-next/second/repair2-lint-root",
+  "exit_code": 0,
+  "elapsed_seconds": 1.5275610660028178
+}

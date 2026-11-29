@@ -1,0 +1,12 @@
+{
+  "pr": 51113,
+  "head": "91efc743e401ecacb8c4848fb6723e3f634e529d",
+  "run": 46208608629,
+  "job": 141176964046,
+  "accepted_at": "2026-11-29T01:09:21.9121775Z",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "main_significant": 3331,
+  "candidate_significant": 3109,
+  "merged": false
+}

@@ -1,0 +1,154 @@
+{
+  "candidate_sha256": "02c54b62a72c52fe344f2864066fb909d189896ab4bc07aeadf290ff6140f618",
+  "candidate_git_blob": "51df4afd77c683f182ca73184812c2c8c2daff89",
+  "target": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2",
+  "canonical_path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2.lean",
+  "local_compiler_status": "not started: missing cached imports",
+  "official_ci_status": "queued",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 3183,
+      "sha256": "fb1ea685f84ea9f0211a81a7c06a88127a5ff3c94ef3017fe754f2bfa33960b8"
+    },
+    {
+      "name": "Audit.md",
+      "bytes": 9180,
+      "sha256": "afb73b5fc868e417d2c35bbab7949e89637c8011f2fe412c659e56bbd634dbad"
+    },
+    {
+      "name": "Candidate.lean",
+      "bytes": 3930,
+      "sha256": "02c54b62a72c52fe344f2864066fb909d189896ab4bc07aeadf290ff6140f618"
+    },
+    {
+      "name": "Baseline.lean",
+      "bytes": 4007,
+      "sha256": "70025b96425d5d7c5360721b6ad045014df9281fa40ad226e5d38ec5cd1cca20"
+    },
+    {
+      "name": "ParentR3.lean",
+      "bytes": 2403,
+      "sha256": "b1859aa28feb809570d18135dab9e174338217559c1320154e1e88c9522de26e"
+    },
+    {
+      "name": "ProofChange.diff",
+      "bytes": 712,
+      "sha256": "585ba14c5d9e0107793984058ff09d9bfc9718664571ac32721e157bee6fd385"
+    },
+    {
+      "name": "Candidate.diff",
+      "bytes": 1037,
+      "sha256": "fdbaa8c2eec8a4958fa1335945d5289313c6fa5adb6c44416c0e65e5e0614e86"
+    },
+    {
+      "name": "ReplacementPlan.json",
+      "bytes": 698,
+      "sha256": "ad911e568cf1cba11c8d9c65812207c11c56efa3448f410b5aefa74585d2a154"
+    },
+    {
+      "name": "MathlibSignature.txt",
+      "bytes": 752,
+      "sha256": "28636647ccec8465930440aae7e4d867980950ae565d26c33a8204a8d186bec0"
+    },
+    {
+      "name": "PriorAudit.json",
+      "bytes": 4649,
+      "sha256": "549d72840f80fa8b36753f474253f7f96d9ddf36c276cb3eeb8011ce0ba6459e"
+    },
+    {
+      "name": "Pending39585.lean",
+      "bytes": 13699,
+      "sha256": "2f24585bd60c1824b3235fe26720ef70a75b377bb4508ebd2885585549fba91f"
+    },
+    {
+      "name": "Pending40778.lean",
+      "bytes": 10744,
+      "sha256": "3b406d1870cc1497dfba5fa62c0c02e9329f2aec3af0093a49c869ee64e71e9b"
+    },
+    {
+      "name": "Pending41749.lean",
+      "bytes": 12582,
+      "sha256": "4cc5dcf339cf77c1106999b2e8daef3b1c2fd60976152e6dba4cbebec8a82216"
+    },
+    {
+      "name": "Pending43296.lean",
+      "bytes": 4866,
+      "sha256": "685e80a92f37f3bded9871690ca9882e30899006e9aa3f976d21552b8bb7821b"
+    },
+    {
+      "name": "Pending44011.lean",
+      "bytes": 4184,
+      "sha256": "8388db554e19c3cbed0adc2f650370e84d1f1c172c701f28b0263d61f46b9a4e"
+    },
+    {
+      "name": "SourceGuard.json",
+      "bytes": 2912,
+      "sha256": "9772e5b8c82870ff871c33d3616f0432c906af1f1c4b2d718495e836726950e1"
+    },
+    {
+      "name": "LintInvocation.json",
+      "bytes": 1168,
+      "sha256": "9a046aaac5c42a7425a631be3d4bcce1889a951e90ecb1eb82b057b3ff5a6e38"
+    },
+    {
+      "name": "LintResult.json",
+      "bytes": 498,
+      "sha256": "95778570ee2dfd2ef9b9e8e22bf776f6063b49a326042ece1a014e15bb783b73"
+    },
+    {
+      "name": "Lint.log",
+      "bytes": 498,
+      "sha256": "95778570ee2dfd2ef9b9e8e22bf776f6063b49a326042ece1a014e15bb783b73"
+    },
+    {
+      "name": "ProofLength.log",
+      "bytes": 18,
+      "sha256": "3a5bca517c6790f004850de0043f63226a047b8a188ec5fecc0544b036b9b257"
+    },
+    {
+      "name": "CacheCheck.json",
+      "bytes": 1541,
+      "sha256": "f1f242dfdca760423a41d98f6fc20899a7ef085b53bd42eb1771a219bbedf5f2"
+    },
+    {
+      "name": "CountingCheck.lean",
+      "bytes": 645,
+      "sha256": "8095a0f5be9d2868e045e92ba027fd8be9e4f57381c6982453801bd21f7fc3d6"
+    },
+    {
+      "name": "LocalCheckStatus.json",
+      "bytes": 2150,
+      "sha256": "c91305bf901eac148caa5289fee74f78eaf906a9ea873ed55fdeebfeda37bfed"
+    },
+    {
+      "name": "PRDescription.md",
+      "bytes": 2649,
+      "sha256": "50621810550f0c7c02304c600d4ff45a7e3f6336dd29b7223cd63ac01201d152"
+    },
+    {
+      "name": "PRTitle.txt",
+      "bytes": 73,
+      "sha256": "f699e5a6238590b8bdbba9bcf7c9577854f2cd645eda41a77eef480bf074833c"
+    },
+    {
+      "name": "Published.json",
+      "bytes": 2262,
+      "sha256": "4022d81555e6802b78d0f491aa82da2f017e47c87248920daf070ec704cce5bb"
+    },
+    {
+      "name": "PacketFiles.txt",
+      "bytes": 457,
+      "sha256": "ab5ce0d73b7dedb16b8bca05040924e7d6f9e2c2ef843e30854b716aa2169b0e"
+    }
+  ],
+  "manifest_self_hashed": false,
+  "excluded": [
+    "lint-work/",
+    "ReviewPacket.zip (archive of selected files)"
+  ],
+  "pr": 52045,
+  "head": "89ee5b2f9f104c5999583bc33274aa0df3e49aa4",
+  "official_run_id": 46210359152,
+  "official_run_snapshot_at_utc": "2026-11-29T01:18Z"
+}

@@ -1,0 +1,12 @@
+Pinned Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Source: Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean
+Local source: /workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean
+Whole-source SHA-256: cf7e0808d4ae24d304766013f8d9c8184cc5a02cf4ed3f4768eac5f2a73badfc
+Declaration starts at line 105
+
+lemma two_mul_card_edgeFinset : 2 * #G.edgeFinset = #(univ.filter fun (x, y) ↦ G.Adj x y) := by
+  rw [← dart_card_eq_twice_card_edges, ← card_univ]
+  refine card_bij' (fun d _ ↦ (d.fst, d.snd)) (fun xy h ↦ ⟨xy, (mem_filter.1 h).2⟩) ?_ ?_ ?_ ?_
+    <;> simp
+
+Ambient parameters: {V : Type u} (G : SimpleGraph V), [Fintype V] [DecidableRel G.Adj].

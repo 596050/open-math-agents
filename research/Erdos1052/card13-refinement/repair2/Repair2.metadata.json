@@ -1,0 +1,83 @@
+{
+  "updated_at_utc": "2026-11-29T01:12:50.046351+00:00",
+  "pr": 49708,
+  "prior_head": "e8678a2e1f699bda02e3ab20928b034928cb1502",
+  "prior_source_read_back_exact": true,
+  "prior_git_blob": "77cc36055e2301672b33e19efce754f7bbe86d1e",
+  "prior_source_sha256": "6b1812634aa3a110b836a5411157320b92a6b94dde59f3d86df54ffb70d1fef9",
+  "preserved_source": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-next/second/submitted-e8678a2e1f699bda02e3ab20928b034928cb1502/ReductionR1.lean",
+  "repaired_source_sha256": "59fcfa4436240f7bc2c1ab503f1724f7d0abe5d2d90c0eab839aa600f87e3e65",
+  "repaired_git_blob": "73f0d3320f5585710a012d0bc57920570259d860",
+  "source_file": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-next/second/ReductionR1.lean",
+  "canonical_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R2.H2.R1.lean",
+  "only_change": {
+    "old": "  · have h11 : 11 ≤ S.card := by omega",
+    "new": "  · have h11 : 11 ≤ S.card := Nat.lt_of_not_ge hc10"
+  },
+  "all_other_bytes_unchanged": true,
+  "H1_H2_source_section_byte_identical": true,
+  "H1_H2_sha256": "1faae3823d549ba6296a18395b197ee079ee4ccc63f6df6a1dbd5af85c6c6a87",
+  "hypotheses_match_official1_and_official2_exactly": true,
+  "hypothesis_sha256": [
+    "40c44263487fc3771a25752e8660d9691a09f95d8c8ae2ff2d6bf3d510a2a4eb",
+    "d40326097af1bd4f351566395c808db112d334c5e8e951a2fb49f6aaf0991d7b"
+  ],
+  "static_fields_match_prior_local_metadata_exactly": [
+    "file",
+    "type",
+    "problem",
+    "hypotheses",
+    "module",
+    "kind",
+    "polarity",
+    "theorem",
+    "imports",
+    "target",
+    "needsReduction"
+  ],
+  "static_fields_match_official2_exactly": [
+    "file",
+    "type",
+    "problem",
+    "hypotheses",
+    "module",
+    "polarity",
+    "theorem",
+    "imports",
+    "target",
+    "needsReduction"
+  ],
+  "preexisting_local_kind_difference": {
+    "local": "step",
+    "official": "open",
+    "reason": "The local isolated staging contains only the direct merged parent, so it cannot recursively recover the root problem kind. This is identical in canonical-lint.json and Repair1.lint.json; target and hypotheses match official exactly."
+  },
+  "settings_unchanged": [
+    "set_option maxHeartbeats 2000000 in",
+    "set_option maxHeartbeats 2000000 in",
+    "set_option maxHeartbeats 2000000 in"
+  ],
+  "anonymous_section_and_main_signature_unchanged": true,
+  "main_signature": "theorem main : H1 → H2 → OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1_H1_R1_H3_R1_H3_R2.H2 := by",
+  "bridge_unchanged_sha256": "646fd6f24b556723a1d39c2c68884430cf0058366be64ae75345b5087fd86afc",
+  "rejected_run": 46208225585,
+  "rejected_verdict": "OfficialRejected2.json",
+  "rejected_reason": "2,000,000-heartbeat deterministic timeout at line509 by omega",
+  "repair_diff_sha256": "04f3ffb6e7bf37d095c33e87e27d3eb9fb6d6fa58c9ac686b79a2706b429b261",
+  "linter_command": [
+    "python3",
+    "-I",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/tools/lint.py",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R2.H2.R1.lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/data/catalog.json"
+  ],
+  "linter_cwd": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-next/second/repair2-lint-root",
+  "linter_elapsed_seconds": 1.5275610660028178,
+  "linter_exit": 0,
+  "linter_ok": true,
+  "linter_errors": [],
+  "linter_sha256": "c4cd5863af9ce1fb9f013e97fb3b21f751a33173fd1828dca526acc84700cd53",
+  "static_check_history": "Both static invocations passed. The second used the same full catalog path as Repair1 to investigate the preexisting local kind classification difference; no source change between checks.",
+  "no_compiler_run": true,
+  "no_public_mutation": true
+}

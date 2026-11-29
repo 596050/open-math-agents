@@ -42,11 +42,20 @@
   "three_mathematical_replacements_reconstruct_math_candidate": true,
   "binder_precaution_reconstructs_candidate_before_comment": true,
   "binder_precaution": {
-    "old": "hδ",
-    "new": "_hδ",
+    "old": "h\u03b4",
+    "new": "_h\u03b4",
     "theorem": "TriangleAnchors.many_shadows",
     "hypothesis_type_unchanged": true,
     "callers_unchanged": true,
     "observed_compiler_warning": false
+  },
+  "official_kernel_validation": {
+    "status": "accepted",
+    "run_id": 46208608629,
+    "job_id": 141176964046,
+    "accepted_at_utc": "2026-11-29T01:09:21.9121775Z",
+    "head_sha": "91efc743e401ecacb8c4848fb6723e3f634e529d",
+    "evidence": "OfficialAcceptance.json",
+    "scope": "Complete canonical proof and imports; local records remain unchanged."
   }
 }

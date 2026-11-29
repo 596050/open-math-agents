@@ -1,0 +1,71 @@
+{
+  "target": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2",
+  "canonical_path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2.lean",
+  "parent_path": "reductions/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.lean",
+  "solution_target": "OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1_R3.H2",
+  "imports": [
+    "import OMAReductions.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1_R3"
+  ],
+  "imports_unchanged": true,
+  "target_unchanged": true,
+  "entire_OMA_solution_body_unchanged": true,
+  "single_mathematical_replacement": true,
+  "original_attribution_comment_unchanged": true,
+  "added_attribution_comment_only": true,
+  "overlaps_existing_user_edits": false,
+  "existing_user_edits_before": {
+    "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R2.H2.lean": {
+      "sha256": "4c3d669c8c2e17c21714e90b625b3b40064ef63d918cb48f300b15ecf76989c1",
+      "bytes": 2572
+    },
+    "proofs/Erdos142.erdos_142.variants.lower.R2.H2.lean": {
+      "sha256": "95af4f5d1cd228bc7c43f2464cf61dd31294eee0848a217752b1fa3ec4c6fcb3",
+      "bytes": 1207
+    }
+  },
+  "significant_characters": {
+    "baseline": 2784,
+    "candidate": 2634,
+    "noCredit": 2634
+  },
+  "saved": 150,
+  "saved_percent": 5.387931034482759,
+  "passes_length_rule": true,
+  "sha256": {
+    "baseline": "70025b96425d5d7c5360721b6ad045014df9281fa40ad226e5d38ec5cd1cca20",
+    "candidate": "02c54b62a72c52fe344f2864066fb909d189896ab4bc07aeadf290ff6140f618",
+    "noCredit": "44340d621cb416fdd376462fad35bc549fcd3f1f7de4c06f7e1349a08ce175b7",
+    "parent": "b1859aa28feb809570d18135dab9e174338217559c1320154e1e88c9522de26e"
+  },
+  "candidate_git_blob": "51df4afd77c683f182ca73184812c2c8c2daff89",
+  "linter_sha256": "c4cd5863af9ce1fb9f013e97fb3b21f751a33173fd1828dca526acc84700cd53",
+  "linter_unchanged_from_repository_HEAD": true,
+  "prooflen_sha256": "29e3ce5940a6dc6727973e3d1be6cd1f669db8dc3b7095059afb165da8158ba4",
+  "lean_compiled": false,
+  "kernel_checked": false,
+  "static_lint": {
+    "ok": true,
+    "exit_code": 0,
+    "target": "OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1_R3.H2",
+    "result": "LintResult.json",
+    "invocation": "LintInvocation.json"
+  },
+  "existing_user_edits_after": {
+    "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R2.H2.lean": {
+      "sha256": "4c3d669c8c2e17c21714e90b625b3b40064ef63d918cb48f300b15ecf76989c1",
+      "bytes": 2572
+    },
+    "proofs/Erdos142.erdos_142.variants.lower.R2.H2.lean": {
+      "sha256": "95af4f5d1cd228bc7c43f2464cf61dd31294eee0848a217752b1fa3ec4c6fcb3",
+      "bytes": 1207
+    }
+  },
+  "existing_user_edits_bytes_unchanged": true,
+  "intended_isolated_check": {
+    "file": "CountingCheck.lean",
+    "sha256": "8095a0f5be9d2868e045e92ba027fd8be9e4f57381c6982453801bd21f7fc3d6",
+    "exact_changed_lines_preserved": true,
+    "executed": false,
+    "status_file": "LocalCheckStatus.json"
+  }
+}

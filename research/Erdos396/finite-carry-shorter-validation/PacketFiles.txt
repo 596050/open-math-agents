@@ -26,5 +26,8 @@ BridgeCheck2-command.json
 BridgeCheck2-result.json
 BridgeCheck2.log
 prepare_audit.py
+OfficialAcceptance.json
+OfficialAcceptedCI.log
+PRDescription-accepted.md
 PacketFiles.txt
 PacketManifest.json

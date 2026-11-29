@@ -1,0 +1,126 @@
+{
+  "target": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2",
+  "main": "46ababa5aa05db25f69060a7656db2d61d392016",
+  "baseline_blob": "2586aca159d606b8fa3764e8901b3abbb4581cab",
+  "parent_blob": "7433c79f98c24e162ad79a7e245dd2b845477189",
+  "search": {
+    "total_count": 12,
+    "incomplete_results": false,
+    "returned": 12,
+    "result_titles": [
+      {
+        "number": 44011,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2"
+      },
+      {
+        "number": 43296,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2"
+      },
+      {
+        "number": 40778,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2"
+      },
+      {
+        "number": 41749,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2"
+      },
+      {
+        "number": 39585,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2"
+      },
+      {
+        "number": 50282,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R1"
+      },
+      {
+        "number": 49426,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R1"
+      },
+      {
+        "number": 50678,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R1.H2"
+      },
+      {
+        "number": 49548,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R1.H2"
+      },
+      {
+        "number": 48753,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.H2.R3.H1.R3.H1"
+      },
+      {
+        "number": 48149,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.H2.R3.H2.R3.H1"
+      },
+      {
+        "number": 47515,
+        "title": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R3.H2.R3.H1"
+      }
+    ],
+    "query": "repo:lefttosolve2/open-math-agents is:pr is:open \"Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2\" in:title",
+    "checked_at_utc": "2026-11-29T00:55:00Z"
+  },
+  "merged_pr": {
+    "number": 46256,
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/46256",
+    "author": "Louis454545",
+    "head": "0ee4cb8c56d7cdc10b57e69256ca5aa8d2822325",
+    "merge_commit": "65263882001c056ba5fe2dba998b91e46e48d656",
+    "merged_at": "2026-11-29T00:36:05Z"
+  },
+  "canonical_path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2.lean",
+  "pending_comparisons": [
+    {
+      "number": 44011,
+      "author": "ChristFollower873461",
+      "head": "512cd3b61437e158068ba2fc18b8b2ef58e3f0c4",
+      "git_blob": "eb3578ceb82a822ae799d62c145c41dc1e5d3283",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/44011",
+      "state": "open",
+      "significant_characters": 2941,
+      "source_sha256": "8388db554e19c3cbed0adc2f650370e84d1f1c172c701f28b0263d61f46b9a4e"
+    },
+    {
+      "number": 43296,
+      "author": "midnitefox",
+      "head": "e02b574ae00107a15a42d5b09bffddabcf836185",
+      "git_blob": "c396106ace503339eb77366769eca854dff99ef1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/43296",
+      "state": "open",
+      "significant_characters": 3253,
+      "source_sha256": "685e80a92f37f3bded9871690ca9882e30899006e9aa3f976d21552b8bb7821b"
+    },
+    {
+      "number": 40778,
+      "author": "Salofe",
+      "head": "de817d64b42b6ca0cee2590c350a5e2c51f7a14f",
+      "git_blob": "76c6d92e7df23382825baea4c2df37f38da16837",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/40778",
+      "state": "open",
+      "significant_characters": 6393,
+      "source_sha256": "3b406d1870cc1497dfba5fa62c0c02e9329f2aec3af0093a49c869ee64e71e9b"
+    },
+    {
+      "number": 41749,
+      "author": "DPS0340",
+      "head": "c73afd8d21c04031215451d72bd3901c20234070",
+      "git_blob": "f3a19a8f092d61b5f7b84f7e28d1dbf88747b4bc",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/41749",
+      "state": "open",
+      "significant_characters": 7731,
+      "source_sha256": "4cc5dcf339cf77c1106999b2e8daef3b1c2fd60976152e6dba4cbebec8a82216"
+    },
+    {
+      "number": 39585,
+      "author": "sntntHb",
+      "head": "0cef4b43ba7cd0ce9dd34e1b34a1c0457fea9237",
+      "git_blob": "d7265ab1a26f46f0de62fc240e3189f7dcb3b8be",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/39585",
+      "state": "open",
+      "significant_characters": 8725,
+      "source_sha256": "2f24585bd60c1824b3235fe26720ef70a75b377bb4508ebd2885585549fba91f"
+    }
+  ],
+  "best_inspected_baseline": "merged main:2784",
+  "pinned_mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,32 @@
+{
+  "repository": "596050/open-singularity-agents",
+  "repository_id": 1475827545,
+  "commit": "27f86c60ec8d75f89ac6f63fe29dec8d7e720402",
+  "tree": "b689cd258a902849f1d0b06b4c10a55ab9efdb7c",
+  "folder": "research/Erdos1052/seed-prime-budget",
+  "source_url": "https://github.com/596050/open-singularity-agents/blob/27f86c60ec8d75f89ac6f63fe29dec8d7e720402/research/Erdos1052/seed-prime-budget/SeedPrimeBudget.lean",
+  "source_sha256": "8530ff41198e82c20de661ee476a4dd1c0bb798760717201efa6b161219f3646",
+  "source_bridge_manifest_readback_exact": true,
+  "readback_verified_by": "parent agent /root",
+  "generic_helper_kernel_accepted": true,
+  "concrete_parent_bridge_locally_checked": false,
+  "check_log": "SeedPrimeBudget.check3.log",
+  "check_metadata": "SeedPrimeBudget.check3.json",
+  "done_note_ids": [
+    250445,
+    250460
+  ],
+  "lease": "ce217d80-5c5c-4b1c-ac99-458cf65a47ef",
+  "release": {
+    "utc": "2026-11-29T01:19:17.043425+00:00",
+    "http_status": "200",
+    "curl_exit": 0,
+    "stderr": "",
+    "reason": "missing_lemma",
+    "remaining_gap": "A uniform upper bound on E remains open; the checked helper only proves 5(a+1)<12E under its explicit premises."
+  },
+  "release_response": {
+    "ok": true
+  },
+  "remaining_gap": "A uniform upper bound on E remains open; the checked helper only proves 5(a+1)<12E under its explicit premises."
+}

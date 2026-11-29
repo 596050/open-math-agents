@@ -1,0 +1,27 @@
+{
+  "status": "not started: missing cached imports",
+  "compiler_invoked": false,
+  "exit_code": null,
+  "axiom_audit_result": null,
+  "planned_command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round31-endpoint/CountingCheck.olean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round31-endpoint/CountingCheck.lean"
+  ],
+  "planned_cwd": "/workspace/scratch/ef580b829d8d/open-math-agents",
+  "planned_environment": {
+    "LEAN_PATH": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/ef580b829d8d/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean"
+  },
+  "planned_hard_timeout_seconds": 240,
+  "cache_evidence": "CacheCheck.json",
+  "harness": "CountingCheck.lean",
+  "harness_sha256": "8095a0f5be9d2868e045e92ba027fd8be9e4f57381c6982453801bd21f7fc3d6",
+  "exact_changed_lines_preserved": true,
+  "scope_if_executed": "Only the exact changed graph counting identity; does not by itself check the full canonical H2 import chain.",
+  "no_retry_or_dependency_preparation": true,
+  "reported_to_root": true
+}

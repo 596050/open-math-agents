@@ -1,0 +1,20 @@
+[
+  "README.md",
+  "ReductionR1.lean",
+  "BeforeRepair2.lean",
+  "ParentR2.lean",
+  "OfficialRejected2.json",
+  "Repair2.diff",
+  "Repair2CoreEvidence.txt",
+  "Repair2.metadata.json",
+  "Repair2Audit.md",
+  "Repair2.lint.json",
+  "Repair2.lint-first.json",
+  "Repair2.lint.stderr",
+  "Repair2.lint-command.json",
+  "PRDescription-repair2.md",
+  "PublicationGuard.json",
+  "Published.json",
+  "SelectedFiles.json",
+  "Manifest.json"
+]

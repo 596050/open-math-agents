@@ -1,0 +1,140 @@
+{
+  "candidate_sha256": "8b2e1b08df46b3b6dad49990902cf9459037cc4575e8564062eaf5b11cb16f8a",
+  "candidate_git_blob": "0a06ff936916fa05022d0174ffda8668107ed13a",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 3079,
+      "sha256": "7ae386a5d764c1e7959d87c5e84c7e9e76fc150941a2a27974da12abf0e72d68"
+    },
+    {
+      "name": "Audit.md",
+      "bytes": 6853,
+      "sha256": "3c8780c54fdf64a8d67ee6666d32ae8a0172e0ffbd721959d694973f349ae736"
+    },
+    {
+      "name": "PRDescription.md",
+      "bytes": 2121,
+      "sha256": "237003f71b6a89cab8fbe2c54293ee433dc71f6d8e6b05ada9d7dac8fbdefd85"
+    },
+    {
+      "name": "Published.json",
+      "bytes": 2477,
+      "sha256": "34b5b83eb16ffb4a2e47533bc55b21d1a204fe25ffea74b87fd336e4bb5ebfde"
+    },
+    {
+      "name": "CandidateTowerEval.lean",
+      "bytes": 8743,
+      "sha256": "8b2e1b08df46b3b6dad49990902cf9459037cc4575e8564062eaf5b11cb16f8a"
+    },
+    {
+      "name": "Candidate.diff",
+      "bytes": 2734,
+      "sha256": "dab83de79b7e4b11632768889004d86eeaea3fd44e93aea890d6369f901aaa70"
+    },
+    {
+      "name": "Main3.lean",
+      "bytes": 9262,
+      "sha256": "557129aa38d3bc798c6e30025cc672b7848100687c79e6f430617b08c6664fe2"
+    },
+    {
+      "name": "Parent101.lean",
+      "bytes": 21561,
+      "sha256": "306ec5f3868fd7bcaacd4d355fad154323749d4dab441f162b1b6ab9170ad253"
+    },
+    {
+      "name": "Pending43775.lean",
+      "bytes": 19095,
+      "sha256": "47db09f23ad2ba719871a7daa2b7752c63b2d26b27ae16beae5eef3939abfc75"
+    },
+    {
+      "name": "TargetH1.txt",
+      "bytes": 320,
+      "sha256": "2b4bc9121f99d2dd6c607b0d9cd40aee84a288cb7f90afc0138dfe6bd0e3b699"
+    },
+    {
+      "name": "Metadata.json",
+      "bytes": 1400,
+      "sha256": "c438aa6263cba020d13dbf2b2384bf6547c95f0ee63a20265bfa582757453580"
+    },
+    {
+      "name": "PendingSearch3.json",
+      "bytes": 274416,
+      "sha256": "d2010aae79825fe07e7f810fba2b4b593ee9a13d6d370989a92b9ce401e1b1a3"
+    },
+    {
+      "name": "FreshPending.json",
+      "bytes": 296793,
+      "sha256": "388c3a2e990e21e04e532f05f98de1b87c5db9bd211653029deefc418764a0c7"
+    },
+    {
+      "name": "FreshHeads.json",
+      "bytes": 211,
+      "sha256": "f18517c0d6af3ea0f6c9b186e25cd1a49ee09039870de7cfe8786938d00a725d"
+    },
+    {
+      "name": "MathlibSignatures.json",
+      "bytes": 2817,
+      "sha256": "aa6baa4ddac8d4cd9a8ddee332ee7f5be3a57162bdc27967aa52d26b8b3d578a"
+    },
+    {
+      "name": "CandidateLengths.json",
+      "bytes": 143,
+      "sha256": "3431de114c7e69f14ec5553fe6566ab927d04bf309575cba21dba005833ee969"
+    },
+    {
+      "name": "SourceGuard.json",
+      "bytes": 1071,
+      "sha256": "faa11b0888ae4d67155f093daaa5dc160ddd5ec3497e450f995bb2f3f2b11746"
+    },
+    {
+      "name": "LintResult.json",
+      "bytes": 393,
+      "sha256": "869d7ef05346046fef315348492b69cea1fa5e06480a5c81cd6514679381cdf6"
+    },
+    {
+      "name": "TowerEvalCheck.lean",
+      "bytes": 999,
+      "sha256": "2ba21ef1355a9f9bb5da6ac58e338592d26ed5d128dda858438aee69a3ce65f0"
+    },
+    {
+      "name": "Check-command.json",
+      "bytes": 1738,
+      "sha256": "78f5f8f649df917ac9795729244c44881d3508811003ae263d9139e7e3e9e18f"
+    },
+    {
+      "name": "CheckResult.json",
+      "bytes": 1869,
+      "sha256": "c030ef8a1faefd1365786e98c6f7fa4777b1acc140fa3d4bdeca235fdb69760b"
+    },
+    {
+      "name": "Check.log",
+      "bytes": 129,
+      "sha256": "b8d78b22ccda7857a3bd31fbef4a853330ebe6324a2918687d8a49e43e1108a4"
+    },
+    {
+      "name": "prepare_audit.py",
+      "bytes": 4010,
+      "sha256": "df052fee6e84e7d8be46f3b5689e561399003cf7a0be5c4f7f09e437bc40d306"
+    },
+    {
+      "name": "run_check.py",
+      "bytes": 1789,
+      "sha256": "d9c9ea83f92fb55a560fd144cbd242acef63d8d28d457da09c916207a713d4a6"
+    },
+    {
+      "name": "PacketFiles.txt",
+      "bytes": 425,
+      "sha256": "f593f5d60d389d5133580081c020db7306f4a8e06610ea7aa0039ead196cf56b"
+    }
+  ],
+  "manifest_self_hashed": false,
+  "excluded": [
+    "lint-work/",
+    "unrelated rejected-scout source snapshots"
+  ],
+  "published_pr": 52005,
+  "published_head": "700f36c4a81723bc9ca0336027068f5e69ca19a3",
+  "official_ci_status": "queued; 01:18 UTC snapshot",
+  "official_verdict": null
+}

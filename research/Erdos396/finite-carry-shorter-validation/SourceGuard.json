@@ -22,7 +22,7 @@
     "Supply that premise at the two full_carries call sites.",
     "Use four narrow Mathlib imports and the exact copied parent H1."
   ],
-  "local_kernel_check": "Conditional bridge passed; unchanged numerical certificate and full canonical imports await official CI.",
+  "local_kernel_check": "Conditional bridge passed; complete canonical proof subsequently accepted by official CI.",
   "conditional_kernel_validation": {
     "status": "passed",
     "result": "BridgeCheck2-result.json",
@@ -56,8 +56,21 @@
     }
   },
   "full_canonical_validation": {
-    "status": "awaiting_official_ci",
+    "status": "accepted_by_official_ci",
     "local_numeric_certificate_rechecked": false,
-    "certificate_provenance": "Byte-identical private helpers from merged PR39134; accepted run46187851562."
+    "certificate_provenance": "Byte-identical private helpers from merged PR39134; accepted run46187851562.",
+    "run_id": 46208142625,
+    "job_id": 141175474859,
+    "accepted_at_utc": "2026-11-29T00:59:44.3812826Z",
+    "evidence": "OfficialAcceptance.json"
+  },
+  "official_kernel_validation": {
+    "status": "accepted",
+    "run_id": 46208142625,
+    "job_id": 141175474859,
+    "accepted_at_utc": "2026-11-29T00:59:44.3812826Z",
+    "head_sha": "660d5db495c0798a750d5e22ac964efaf9919e8c",
+    "evidence": "OfficialAcceptance.json",
+    "scope": "Complete canonical proof and imports; local records remain unchanged."
   }
 }

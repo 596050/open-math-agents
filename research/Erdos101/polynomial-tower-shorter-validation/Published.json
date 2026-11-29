@@ -1,0 +1,70 @@
+{
+  "target": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H1",
+  "repository": "lefttosolve2/open-math-agents",
+  "pr_number": 52005,
+  "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/52005",
+  "submitted_at_utc": "2026-11-29T01:14:48Z",
+  "head_sha": "700f36c4a81723bc9ca0336027068f5e69ca19a3",
+  "git_blob": "0a06ff936916fa05022d0174ffda8668107ed13a",
+  "candidate_sha256": "8b2e1b08df46b3b6dad49990902cf9459037cc4575e8564062eaf5b11cb16f8a",
+  "candidate_utf8_bytes": 8743,
+  "source_path": "proofs/Erdos101.erdos_101.R1.H2.R1.H2.R3.H1.lean",
+  "fork": {
+    "repository": "596050/open-singularity-agents",
+    "repository_id": 1475827545
+  },
+  "baseline_significant_characters": 7088,
+  "candidate_significant_characters": 6538,
+  "saved_characters": 550,
+  "saved_percent": 7.759593679458239,
+  "diff": {
+    "files": 1,
+    "additions": 15,
+    "deletions": 26
+  },
+  "root_readback": {
+    "source_exact": true,
+    "body_exact": true,
+    "single_file_diff_exact": true,
+    "body_comparison": "Existing PRDescription.md matched; GitHub trailing-newline trimming ignored by the guard.",
+    "basis": "Root publication confirmation and subsequent exact-body confirmation"
+  },
+  "published_description": {
+    "file": "PRDescription.md",
+    "sha256": "237003f71b6a89cab8fbe2c54293ee433dc71f6d8e6b05ada9d7dac8fbdefd85",
+    "public_match_confirmed_by_root": true,
+    "normalization": "GitHub trailing-newline trimming only"
+  },
+  "official_ci": {
+    "run_id": 46210270733,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46210270733",
+    "status_when_reported": "queued",
+    "conclusion_when_reported": null,
+    "reported_at": "2026-11-29 01:18 UTC",
+    "precision": "minute",
+    "head_sha": "700f36c4a81723bc9ca0336027068f5e69ca19a3",
+    "basis": "Root fresh CI-status handoff"
+  },
+  "official_ci_accepted": false,
+  "pr_state_snapshot": {
+    "state": "open",
+    "merged": false,
+    "basis": "Root submission handoff; no merge reported"
+  },
+  "local_validation": {
+    "exact_helper_check": "passed",
+    "result_file": "CheckResult.json",
+    "elapsed_seconds": 16.48,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "static_lint": "passed",
+    "source_guards": "passed",
+    "full_canonical_proof": "Not compiled locally; official CI pending.",
+    "local_compiler_runs": 1,
+    "builds_or_downloads": false
+  },
+  "updated_at_utc": "2026-11-29 01:18 UTC (root CI snapshot)"
+}

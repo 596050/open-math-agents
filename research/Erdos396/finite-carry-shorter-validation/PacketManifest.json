@@ -3,26 +3,27 @@
   "candidate_git_blob": "5870a744e0450c746b6a68c7e7520cb634fba12b",
   "published_pr": 50894,
   "published_head": "660d5db495c0798a750d5e22ac964efaf9919e8c",
+  "official_verdict": "accepted",
   "files": [
     {
       "name": "README.md",
-      "bytes": 4921,
-      "sha256": "cc480c9aa594b6be934bda27ba9bad3c7b252e4e4dcad9d41568ada93162de40"
+      "bytes": 5943,
+      "sha256": "48617113c6c3cffeccb10856055902994a9caa9e8a6ad808f4bfad118163a89a"
     },
     {
       "name": "Audit.md",
-      "bytes": 8294,
-      "sha256": "a2d21aa5c5c440a254376a3ac195dc51806c882d2d8b21c18eaf6ae9a2da1d2c"
+      "bytes": 9441,
+      "sha256": "746ac666c728edd0f9e47ca277574923e4d4bf30088ce1314801ae5cb279dd01"
     },
     {
       "name": "PRDescription.md",
-      "bytes": 3002,
-      "sha256": "cff6127b659825e51e2746b5f12beb3a786bc4fa37cb52c431d6ec52b67a5c1d"
+      "bytes": 3478,
+      "sha256": "8a9a13911be61a662bbcc84793b574ec66fcb97cd85acf43d95414b0d486e6b0"
     },
     {
       "name": "Published.json",
-      "bytes": 1619,
-      "sha256": "ba25c11981e0236cd46627b9c27c6534c4d9f42b34742c17eaf2423ad1c74520"
+      "bytes": 3562,
+      "sha256": "b220de22b188afe10d6444632f5d5a4d7ec1883ceb777938d2178244eb92177b"
     },
     {
       "name": "PRDescription-published.md",
@@ -96,8 +97,8 @@
     },
     {
       "name": "SourceGuard.json",
-      "bytes": 2560,
-      "sha256": "45f229f23ad0baf36dd5ad0dab7fc46a7600f5fec0b89c46e260cb7264dc69fc"
+      "bytes": 3064,
+      "sha256": "2b215e9270323f76bfeb7e1e367e8e58393a0ffd86c1c55f2f9c2260129ce67e"
     },
     {
       "name": "LintResult.json",
@@ -145,14 +146,30 @@
       "sha256": "c76dd79402d0d1e46b634cb205646af6abee8482e525ba01fe93ef3a9c08bccd"
     },
     {
+      "name": "OfficialAcceptance.json",
+      "bytes": 367,
+      "sha256": "96237be742e914096dbf45c9782bfa26bf169f8bf2f5ab3ea3278d5b0df0f125"
+    },
+    {
+      "name": "OfficialAcceptedCI.log",
+      "bytes": 33562,
+      "sha256": "f6f9d0a5b122a472b76db507393329e41493871534b2877a69bf6f5440c18a73"
+    },
+    {
+      "name": "PRDescription-accepted.md",
+      "bytes": 3478,
+      "sha256": "8a9a13911be61a662bbcc84793b574ec66fcb97cd85acf43d95414b0d486e6b0"
+    },
+    {
       "name": "PacketFiles.txt",
-      "bytes": 578,
-      "sha256": "1eab4b6a7c915bf260678dda4e765cb82f68504fe34616f27ae210704dd48b5e"
+      "bytes": 651,
+      "sha256": "d4ddc71ee92002891ee482f0cc038af1777d696a81345d087fbe9e3d8e46788f"
     }
   ],
   "manifest_self_hashed": false,
   "excluded": [
     "lint-work/",
-    "unrelated rejected-scout source snapshots"
+    "unrelated rejected-scout source snapshots",
+    "pre-existing archives (not regenerated)"
   ]
 }

@@ -9,7 +9,7 @@ Target: `Erdos396.erdos_396.R1.H2.R3.H2.R1.H1`, the refined carry comparisons fo
 Frozen candidate SHA-256: `49b3fe2ab7d30100f983f20b0fd22e10f41f636606cda917a03d8a2bc50a0531`.
 Git blob: `5870a744e0450c746b6a68c7e7520cb634fba12b`. UTF-8 bytes: 4,025.
 
-This is a proposed shortening, not a newly discovered witness or a proof of the open range `k ≥ 17`.
+This submitted shortening has been accepted by official CI. It is not a newly discovered witness or a proof of the open range `k ≥ 17`; the PR remains open rather than merged.
 
 ## Source and prior-work audit
 
@@ -56,9 +56,15 @@ Harness SHA-256: `13bc9fade4cf2fcb82676d183e4ae6f0455124737ed18525b15bced96e022e
 
 The earlier run at `-M1536` returned exit -6 after 5.331 seconds with an explicit `lean::memory_exception` at the configured memory cap; it produced no proof verdict. `BridgeCheck-command.json`, `BridgeCheck-result.json`, and `BridgeCheck.log` preserve that attempt. Only the memory cap changed for the successful run; the harness SHA remained `13bc9fade4cf2fcb82676d183e4ae6f0455124737ed18525b15bced96e022e43`.
 
-This local check validates the new bridge with the divisibility certificate as an explicit hypothesis. It does **not** locally recheck the copied numerical certificate or the full canonical import chain. Those remain subject to official CI. The copied certificate separately has the already accepted #39134 provenance described above. This scout agent ran no compiler, build, or dependency download; root owns the two recorded checks. `prepare_audit.py` reproduces the source guards, lengths, harness, diff, and static lint while preserving recorded validation metadata.
+This local check validates the new bridge with the divisibility certificate as an explicit hypothesis. It does **not** locally recheck the copied numerical certificate or the full canonical import chain. The subsequent successful official run checked the complete canonical submission, including that certificate and the final theorem. The copied certificate separately has the already accepted #39134 provenance described above. This scout agent ran no compiler, build, or dependency download; root owns the two recorded local checks. `prepare_audit.py` reproduces the source guards, lengths, harness, diff, and static lint while preserving recorded validation metadata.
 
 The independent reviewer found no mathematical or interface gap by source inspection, independently compared the complete copied certificate block, and confirmed the implicit `(a := p)` parameter of the valuation monotonicity theorem. This static review is distinct from the subsequent conditional kernel check; its separate report is `IndependentReview.md`.
+
+## Official acceptance and public status
+
+[PR #50894](https://github.com/lefttosolve2/open-math-agents/pull/50894) retains head `660d5db495c0798a750d5e22ac964efaf9919e8c`. [Run 46208142625](https://github.com/lefttosolve2/open-math-agents/actions/runs/46208142625), job `141175474859`, reported **accepted** at **2026-11-29T00:59:44.3812826Z**: kernel acceptance with axioms within `propext`, `Classical.choice`, and `Quot.sound`. It confirmed 2843 versus 76289 significant characters.
+
+Root updated the public description at **2026-11-29T01:16:19Z** and verified the exact API readback; the unchanged head remained **open and not merged**. `Published.json`, `OfficialAcceptance.json`, and `OfficialAcceptedCI.log` preserve this status and evidence. `PRDescription.md` and `PRDescription-accepted.md` now contain that confirmed public body. `PRDescription-published.md` preserves the original submission description, and every local validation record remains unchanged.
 
 ## Other bounded source inspections
 

@@ -1,0 +1,6 @@
+def H1 : Prop :=
+  ∀ d : ℕ, ∃ C : ℕ, ∀ S : Finset ℝ²,
+    ∀ F G : MvPolynomial (Fin 2) ℝ,
+      Irreducible F → Irreducible G → ¬ Associated F G →
+      F.totalDegree ≤ d → G.totalDegree ≤ d →
+      (S.filter (fun p => eval (fun i => p i) F = 0 ∧ eval (fun i => p i) G = 0)).card ≤ C

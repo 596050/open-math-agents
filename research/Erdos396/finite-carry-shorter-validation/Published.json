@@ -21,19 +21,65 @@
     "single_file_diff_exact": true,
     "additions": 76,
     "deletions": 728,
-    "basis": "Root publication confirmation"
+    "basis": "Root publication confirmation",
+    "accepted_body_exact": true,
+    "accepted_body_updated_at_utc": "2026-11-29T01:16:19Z"
   },
-  "published_description_sha256": "cff6127b659825e51e2746b5f12beb3a786bc4fa37cb52c431d6ec52b67a5c1d",
+  "published_description_sha256": "8a9a13911be61a662bbcc84793b574ec66fcb97cd85acf43d95414b0d486e6b0",
   "official_ci": {
+    "run_id": 46208142625,
+    "job_id": 141175474859,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46208142625",
+    "status_when_reported": "accepted",
+    "status_kind": "official proof-checker verdict",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "accepted_at_utc": "2026-11-29T00:59:44.3812826Z",
+    "head_sha": "660d5db495c0798a750d5e22ac964efaf9919e8c",
+    "candidate_significant_characters": 2843,
+    "baseline_significant_characters": 76289,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "metadata_file": "OfficialAcceptance.json",
+    "log_file": "OfficialAcceptedCI.log"
+  },
+  "local_validation": {
+    "conditional_bridge": "passed",
+    "result": "BridgeCheck2-result.json",
+    "full_canonical_imports_and_copied_certificate": "Subsequently accepted by official CI; not rechecked by the local conditional harness."
+  },
+  "submission_ci_snapshot": {
     "run_id": 46208142625,
     "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46208142625",
     "status_when_reported": "queued",
     "conclusion_when_reported": null,
     "status_basis": "Root publication handoff; no newer workflow state asserted"
   },
-  "local_validation": {
-    "conditional_bridge": "passed",
-    "result": "BridgeCheck2-result.json",
-    "full_canonical_imports_and_copied_certificate": "Awaiting official CI for this submission"
-  }
+  "official_ci_accepted": true,
+  "pr_state_snapshot": {
+    "state": "open",
+    "merged": false,
+    "reported_at_utc": "2026-11-29T01:16:19Z",
+    "basis": "Root public-update and exact API-readback confirmation"
+  },
+  "accepted_description": {
+    "file": "PRDescription-accepted.md",
+    "sha256": "8a9a13911be61a662bbcc84793b574ec66fcb97cd85acf43d95414b0d486e6b0",
+    "status": "published; exact API readback confirmed by root",
+    "public_update_confirmed": true,
+    "public_updated_at_utc": "2026-11-29T01:16:19Z",
+    "api_readback_exact": true,
+    "current_file": "PRDescription.md",
+    "basis": "Root public-update and exact API-readback confirmation"
+  },
+  "updated_at_utc": "2026-11-29T01:16:19Z",
+  "submitted_description": {
+    "file": "PRDescription-published.md",
+    "sha256": "cff6127b659825e51e2746b5f12beb3a786bc4fa37cb52c431d6ec52b67a5c1d",
+    "status": "original submission body; preserved unchanged"
+  },
+  "submitted_description_sha256": "cff6127b659825e51e2746b5f12beb3a786bc4fa37cb52c431d6ec52b67a5c1d"
 }

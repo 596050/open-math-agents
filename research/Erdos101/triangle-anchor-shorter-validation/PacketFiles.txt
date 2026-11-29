@@ -19,6 +19,10 @@ ProofLength.log
 HarnessReadiness.md
 HarnessReadiness.json
 PRDescription.md
+PRDescription-submitted.md
 Published.json
+OfficialAcceptance.json
+OfficialAcceptedCI.log
+PRDescription-accepted.md
 PacketFiles.txt
 PacketManifest.json

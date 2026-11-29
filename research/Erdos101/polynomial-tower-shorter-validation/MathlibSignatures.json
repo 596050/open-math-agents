@@ -1,0 +1,41 @@
+{
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "entries": [
+    {
+      "path": "Mathlib/Algebra/MvPolynomial/Equiv.lean",
+      "declaration": "theorem eval\u2082_const_uniqueAlgEquiv",
+      "first_line": 219,
+      "source": "theorem eval\u2082_const_uniqueAlgEquiv_symm [Unique \u03c3] {f : Polynomial R}\n    {\u03c6 : R \u2192+* S} {a : S} :\n    ((MvPolynomial.uniqueAlgEquiv R \u03c3).symm f : MvPolynomial \u03c3 R).eval\u2082 \u03c6 (fun _ \u21a6 a) =\n      f.eval\u2082 \u03c6 a := by\n  rw [eval\u2082_uniqueAlgEquiv_symm]",
+      "file_sha256": "6cda6fafaa75bc07bf4142355a563a458799e09b102db9ed005c5e3e1afa95a2",
+      "source_matches_pinned_git": true,
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Algebra/MvPolynomial/Equiv.lean"
+    },
+    {
+      "path": "Mathlib/Algebra/MvPolynomial/Equiv.lean",
+      "declaration": "theorem eval_eq_eval_mv_eval'",
+      "first_line": 712,
+      "source": "theorem eval_eq_eval_mv_eval' (s : Fin n \u2192 R) (y : R) (f : MvPolynomial (Fin (n + 1)) R) :\n    eval (Fin.cons y s : Fin (n + 1) \u2192 R) f =\n      Polynomial.eval y (Polynomial.map (eval s) (finSuccEquiv R n f)) := by",
+      "file_sha256": "6cda6fafaa75bc07bf4142355a563a458799e09b102db9ed005c5e3e1afa95a2",
+      "source_matches_pinned_git": true,
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Algebra/MvPolynomial/Equiv.lean"
+    },
+    {
+      "path": "Mathlib/Algebra/Polynomial/Eval/Coeff.lean",
+      "declaration": "theorem map_map",
+      "first_line": 86,
+      "source": "theorem map_map [Semiring T] (g : S \u2192+* T) (p : R[X]) : (p.map f).map g = p.map (g.comp f) :=\n  ext (by simp [coeff_map])",
+      "file_sha256": "e50ab9bdc373e93d51ebdbfbac8dccf066f6316052a4e5f9326ab9433ff613f2",
+      "source_matches_pinned_git": true,
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Algebra/Polynomial/Eval/Coeff.lean"
+    },
+    {
+      "path": "Mathlib/Algebra/Polynomial/AlgebraMap.lean",
+      "declaration": "def mapAlgEquiv",
+      "first_line": 207,
+      "source": "def mapAlgEquiv (f : A \u2243\u2090[R] B) : Polynomial A \u2243\u2090[R] Polynomial B :=\n  AlgEquiv.ofAlgHom (mapAlgHom f.toAlgHom) (mapAlgHom f.symm.toAlgHom) (by simp) (by simp)\n\n@[simp]\ntheorem coe_mapAlgEquiv (f : A \u2243\u2090[R] B) : \u21d1(mapAlgEquiv f) = map f :=\n  rfl",
+      "file_sha256": "44480220e8998fc94589b1648a673d868dfc6d381d627bf0cbc901d58540d2e1",
+      "source_matches_pinned_git": true,
+      "url": "https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Algebra/Polynomial/AlgebraMap.lean"
+    }
+  ]
+}

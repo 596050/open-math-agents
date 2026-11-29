@@ -1,0 +1,44 @@
+{
+  "main": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOV7yKIK9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/refs/heads/main",
+    "object": {
+      "sha": "9d02ee9041028415724fb831eff52732f13dfba9",
+      "type": "commit",
+      "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/commits/9d02ee9041028415724fb831eff52732f13dfba9"
+    }
+  },
+  "excluded_pr51113": "Erdos101.erdos_101.R2.H2.R1.H1 (shorter proof)",
+  "ids": [
+    "Erdos396.erdos_396.R1.H2.R1.H3.R3.H2",
+    "Erdos396.erdos_396.R4.H1",
+    "Erdos101.erdos_101.R1.H2.R1.H2.R3.H1"
+  ],
+  "pending": [
+    {
+      "n": 43775,
+      "head": "e2d1bf7c2bdc1b505caec05ab7507cb6c4be8fc3",
+      "repo": "DPS0340/open-math-agents",
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H1"
+    },
+    {
+      "n": 48344,
+      "head": "ed8c1e20c41204491e121b5664cf12ba47cd3267",
+      "repo": "ChristFollower873461/open-math-agents",
+      "title": "Erdos396.erdos_396.R1.H2.R1.H3.R3.H2"
+    },
+    {
+      "n": 43417,
+      "head": "8281b35e4f864370f3df9683cf090f894e00bbcb",
+      "repo": "DPS0340/open-math-agents",
+      "title": "Erdos396.erdos_396.R1.H2.R1.H3.R3.H2"
+    },
+    {
+      "n": 50385,
+      "head": "2056b3ad3bca7f2feb8d9c989173ec2f4d776ae4",
+      "repo": "Cameron-Lyons/open-math-agents",
+      "title": "Erdos396.erdos_396.R4.H1"
+    }
+  ]
+}

@@ -29,7 +29,9 @@
     "source_exact": true,
     "body_exact": true,
     "single_file_diff_exact": true,
-    "basis": "Root publication confirmation"
+    "basis": "Root publication confirmation",
+    "accepted_body_exact": true,
+    "accepted_body_updated_at_utc": "2026-11-29T01:16:42Z"
   },
   "submission_ci_snapshot": {
     "run_id": 46208608629,
@@ -39,7 +41,7 @@
     "head_sha": "91efc743e401ecacb8c4848fb6723e3f634e529d",
     "basis": "Root handoff at submission; this is not a later live-status claim"
   },
-  "official_ci_accepted": false,
+  "official_ci_accepted": true,
   "local_validation": {
     "static_lint": "passed",
     "significant_length_rule": "passed",
@@ -48,5 +50,49 @@
     "axiom_audit": "not performed",
     "reason": "Essential graph/pigeonhole and exact Euclidean-plane cached modules absent; no dependency preparation authorized."
   },
-  "recorded_at_utc": "2026-11-29T00:56:27.067967+00:00"
+  "recorded_at_utc": "2026-11-29T00:56:27.067967+00:00",
+  "official_ci": {
+    "run_id": 46208608629,
+    "job_id": 141176964046,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46208608629",
+    "status_when_reported": "accepted",
+    "status_kind": "official proof-checker verdict",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "accepted_at_utc": "2026-11-29T01:09:21.9121775Z",
+    "head_sha": "91efc743e401ecacb8c4848fb6723e3f634e529d",
+    "candidate_significant_characters": 3109,
+    "baseline_significant_characters": 3331,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "metadata_file": "OfficialAcceptance.json",
+    "log_file": "OfficialAcceptedCI.log"
+  },
+  "pr_state_snapshot": {
+    "state": "open",
+    "merged": false,
+    "reported_at_utc": "2026-11-29T01:16:42Z",
+    "basis": "Root public-update and exact API-readback confirmation"
+  },
+  "accepted_description": {
+    "file": "PRDescription-accepted.md",
+    "sha256": "86b9023c4cfd6140e3cd3d2d7942e0f945a3fb88b679d3b604fb9ee1eb01f55e",
+    "status": "published; exact API readback confirmed by root",
+    "public_update_confirmed": true,
+    "public_updated_at_utc": "2026-11-29T01:16:42Z",
+    "api_readback_exact": true,
+    "current_file": "PRDescription.md",
+    "basis": "Root public-update and exact API-readback confirmation"
+  },
+  "updated_at_utc": "2026-11-29T01:16:42Z",
+  "submitted_description": {
+    "file": "PRDescription-submitted.md",
+    "sha256": "554cd20d891e8ba33f42fdd253241859568f69200ef571e835d8e407f4485d88",
+    "status": "original submission body; preserved unchanged"
+  },
+  "submitted_description_sha256": "554cd20d891e8ba33f42fdd253241859568f69200ef571e835d8e407f4485d88",
+  "published_description_sha256": "86b9023c4cfd6140e3cd3d2d7942e0f945a3fb88b679d3b604fb9ee1eb01f55e"
 }

@@ -1,0 +1,10 @@
+Pinned Lean: leanprover/lean4:v4.33.1
+
+/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/src/lean/Init/Data/Nat/Basic.lean:435
+protected theorem lt_of_not_ge : ∀{a b : Nat}, ¬(b ≥ a) → b < a := Nat.gt_of_not_le
+
+/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/src/lean/Init/Prelude.lean:1914
+@[implicit_reducible] protected def Nat.lt (n m : Nat) : Prop :=
+  Nat.le (succ n) m
+
+Instantiation: a := S.card, b := 10. The assumption is hc10 : ¬ S.card ≤ 10. The conclusion 10 < S.card is definitionally 11 ≤ S.card.

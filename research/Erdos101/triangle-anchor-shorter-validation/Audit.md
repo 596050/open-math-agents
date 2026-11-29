@@ -4,7 +4,13 @@
 
 The candidate preserves the exact target `OMA.R_Erdos101_erdos_101_R2_H2_R1.H1` and both original imports. Its significant length is **3,109**, versus **3,331** in the immutable merged baseline: **222 characters saved (6.664665%)**. The unchanged repository `tools/prooflen.py` reports `shorter 3109 3331`.
 
-The unchanged repository static linter passed at the canonical proof filename, with exit code 0, `ok: true`, and no errors. **No Lean compilation, kernel check, axiom audit, dependency build, or download was performed.** Static acceptance does not establish elaboration or kernel acceptance; official CI or a later authorized compiler check remains necessary.
+The unchanged repository static linter passed at the canonical proof filename, with exit code 0, `ok: true`, and no errors. **No local Lean compilation, kernel check, axiom audit, dependency build, or download was performed.** The later official CI run accepted the full canonical proof and its allowed-axiom audit. Static validation and the missing-cache limitation remain separate historical records; no local Lean success is inferred.
+
+## Official acceptance and public status
+
+[PR #51113](https://github.com/lefttosolve2/open-math-agents/pull/51113) retains head `91efc743e401ecacb8c4848fb6723e3f634e529d`. [Run 46208608629](https://github.com/lefttosolve2/open-math-agents/actions/runs/46208608629), job `141176964046`, reported **accepted** at **2026-11-29T01:09:21.9121775Z**: kernel acceptance with axioms within `propext`, `Classical.choice`, and `Quot.sound`. It confirmed 3109 versus 3331 significant characters.
+
+Root updated the public description at **2026-11-29T01:16:42Z** and verified the exact API readback; the unchanged head remained **open and not merged**. `Published.json`, `OfficialAcceptance.json`, and `OfficialAcceptedCI.log` preserve that state and evidence. `PRDescription.md` and `PRDescription-accepted.md` contain the confirmed public body. The original submission description remains in `PRDescription-submitted.md`, and all local validation records remain unchanged.
 
 ## Immutable source provenance
 
@@ -39,7 +45,7 @@ lemma card_le_card_of_surjOn (f : α → β) (hf : Set.SurjOn f s t) : #t ≤ #s
   classical unfold Set.SurjOn at hf; exact (card_le_card (mod_cast hf)).trans card_image_le
 ```
 
-The exact local excerpt, declaration line, path, and whole-source SHA-256 are recorded in `MathlibSignature.txt`. The existing `import Mathlib` makes the helper available. Read-only inspection of Lean's `mod_cast` elaborator also confirmed that it elaborates the supplied term against the normalized expected type; compilation remains the final elaboration check.
+The exact local excerpt, declaration line, path, and whole-source SHA-256 are recorded in `MathlibSignature.txt`. The existing `import Mathlib` makes the helper available. Read-only inspection of Lean's `mod_cast` elaborator also confirmed that it elaborates the supplied term against the normalized expected type; the subsequent successful official compilation resolved the remaining elaboration check.
 
 ## Warning precaution and cached-import limitation
 

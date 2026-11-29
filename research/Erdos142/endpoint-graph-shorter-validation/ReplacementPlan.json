@@ -1,0 +1,5 @@
+{
+  "old": "  let e : {u : V × V // G.Adj u.1 u.2} ≃ G.Dart :=\n    ⟨fun u => ⟨u.val, u.property⟩, fun d => ⟨d.toProd, d.adj⟩, fun _ => rfl, fun _ => rfl⟩\n  have tt := card_filter_add_card_filter_not (s := univ) (fun u : V × V => G.Adj u.1 u.2)\n  rw [← Fintype.card_subtype, Fintype.card_congr e, G.dart_card_eq_twice_card_edges,\n    card_univ, Fintype.card_prod, ← sq] at tt\n",
+  "new": "  have tt := card_filter_add_card_filter_not (s := univ) (fun u : V × V => G.Adj u.1 u.2)\n  rw [← G.two_mul_card_edgeFinset, card_univ, Fintype.card_prod, ← sq] at tt\n",
+  "scope": "Replace one local ordered-edge/dart counting argument with the same proved Mathlib identity."
+}

@@ -1,0 +1,101 @@
+{
+  "revision": "repair2",
+  "pr": 49708,
+  "head": "242569fe6c4bb769d2ccff74782e683b465c0cb4",
+  "canonical_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R2.H2.R1.lean",
+  "canonical_sha256": "59fcfa4436240f7bc2c1ab503f1724f7d0abe5d2d90c0eab839aa600f87e3e65",
+  "official_ci_status": "queued",
+  "official_run_id": 46210181077,
+  "status_snapshot_at_utc": "2026-11-29T01:18Z",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 3497,
+      "sha256": "f81e0c164282262f6377347ab4656667564b1b389d3c069ea52d00d72eee083f"
+    },
+    {
+      "name": "ReductionR1.lean",
+      "bytes": 26908,
+      "sha256": "59fcfa4436240f7bc2c1ab503f1724f7d0abe5d2d90c0eab839aa600f87e3e65"
+    },
+    {
+      "name": "BeforeRepair2.lean",
+      "bytes": 26895,
+      "sha256": "6b1812634aa3a110b836a5411157320b92a6b94dde59f3d86df54ffb70d1fef9"
+    },
+    {
+      "name": "ParentR2.lean",
+      "bytes": 38989,
+      "sha256": "1d37bc3c580a13b9597e84552efb2fdb924282f4bc346db60e3bce0b72e9e31b"
+    },
+    {
+      "name": "OfficialRejected2.json",
+      "bytes": 4140,
+      "sha256": "92d5edf559003628309bc7c11ad22bc86ddbaad42c37ebd0b9aaec1b7471b823"
+    },
+    {
+      "name": "Repair2.diff",
+      "bytes": 585,
+      "sha256": "04f3ffb6e7bf37d095c33e87e27d3eb9fb6d6fa58c9ac686b79a2706b429b261"
+    },
+    {
+      "name": "Repair2CoreEvidence.txt",
+      "bytes": 623,
+      "sha256": "0e247f000f4ef81efb32962253139d5c12b7c04dd214eaaa6e42225f4de83fc8"
+    },
+    {
+      "name": "Repair2.metadata.json",
+      "bytes": 3761,
+      "sha256": "0cc5cf346f12889a96fd51405a288664779f61b176d376a2b521fa75a74eb620"
+    },
+    {
+      "name": "Repair2Audit.md",
+      "bytes": 3842,
+      "sha256": "66110c92659342bc10ebd36e347fbfcb385ce3752e1291445ffe1a43b94261be"
+    },
+    {
+      "name": "Repair2.lint.json",
+      "bytes": 3301,
+      "sha256": "ee68323ac95974e9617135c8c9a80ac5365201ba65b9d038eb5621c8be0a8ac6"
+    },
+    {
+      "name": "Repair2.lint-first.json",
+      "bytes": 3301,
+      "sha256": "ee68323ac95974e9617135c8c9a80ac5365201ba65b9d038eb5621c8be0a8ac6"
+    },
+    {
+      "name": "Repair2.lint.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "Repair2.lint-command.json",
+      "bytes": 443,
+      "sha256": "82042dd424b892bc6feb21a2574a4a33a86253b4e5bebaf623e658b837fdeb3b"
+    },
+    {
+      "name": "PRDescription-repair2.md",
+      "bytes": 5682,
+      "sha256": "0e233d6150cfe2964c2cea653caee59311271a20eec74130c89217277681578a"
+    },
+    {
+      "name": "PublicationGuard.json",
+      "bytes": 1016,
+      "sha256": "e3d25919bbb8d7f61484819808a59f81c72e90fc30b8d07fb8c3cf3bff3e4361"
+    },
+    {
+      "name": "Published.json",
+      "bytes": 2519,
+      "sha256": "1c8189daca71de150f6c3eac07674648676497efd93716f43602ee6a10735b7a"
+    },
+    {
+      "name": "SelectedFiles.json",
+      "bytes": 434,
+      "sha256": "e66e9e44025110f515dc969168fcf8633dcae93b20718fa369ac1d2cc72ff6a9"
+    }
+  ],
+  "manifest_self_hashed": false,
+  "excluded": [
+    "Repair2Packet.zip (archive of selected files)"
+  ]
+}
