@@ -427,11 +427,12 @@ def load_problems(root: Path, wanted: set[str]) -> dict[str, dict]:
     cards_path = root / "data/gen/cards.json"
     if cards_path.exists():
         cards = json.loads(cards_path.read_text(encoding="utf-8"))
-        for row in cards.get("rows", []):
-            if row[0] in found and len(row) >= 17:
-                found[row[0]]["kind"] = cards["kinds"][row[3]]
-                found[row[0]]["recordType"] = cards["recordTypes"][row[14]]
-                found[row[0]]["researchStatus"] = cards["researchStatuses"][row[15]]
+        for group in ("rows", "workOnlyRows"):
+            for row in cards.get(group, []):
+                if row[0] in found and len(row) >= 17:
+                    found[row[0]]["kind"] = cards["kinds"][row[3]]
+                    found[row[0]]["recordType"] = cards["recordTypes"][row[14]]
+                    found[row[0]]["researchStatus"] = "solved" if group == "workOnlyRows" else cards["researchStatuses"][row[15]]
     editorial = root / "catalogue/status-overrides.json"
     if editorial.exists():
         for row in json.loads(editorial.read_text(encoding="utf-8")).get("entries", []):

@@ -42,15 +42,23 @@ export default function WorkBrowser({ initialFilters, initialOffset = 0, discipl
     params.set("limit", String(LIMIT));
     setLoading(true); setError(""); setResult(null);
     (async () => {
+      let correctingOffset = false;
       try {
         const response = await fetch(`/api/work?${params}`, { signal: controller.signal, headers: { Accept: "application/json" } });
         if (!response.ok) throw new Error(response.status === 400 ? "This filter combination is not supported. Adjust the filters and search again." : "The work catalogue could not be loaded. Please try again.");
         const data: WorkResult = await response.json();
-        if (!Array.isArray(data.items) || !Number.isFinite(data.total)) throw new Error("The catalogue returned an incomplete response. Please try again.");
-        if (!controller.signal.aborted) setResult(data);
+        if (!Array.isArray(data.items) || !Number.isInteger(data.total) || data.total < 0) throw new Error("The catalogue returned an incomplete response. Please try again.");
+        if (!controller.signal.aborted) {
+          // A shared URL can outlive its result set. Fetch a real page instead of
+          // displaying an impossible range or stranding a small result set.
+          if (offset > 0 && offset >= data.total) {
+            correctingOffset = true;
+            setOffset(Math.max(0, Math.floor((data.total - 1) / LIMIT) * LIMIT));
+          } else setResult(data);
+        }
       } catch (cause) {
         if (!controller.signal.aborted) setError(cause instanceof Error ? cause.message : "The work catalogue could not be loaded.");
-      } finally { if (!controller.signal.aborted) setLoading(false); }
+      } finally { if (!controller.signal.aborted && !correctingOffset) setLoading(false); }
     })();
     return () => controller.abort();
   }, [filters, offset, retry]);
@@ -61,7 +69,7 @@ export default function WorkBrowser({ initialFilters, initialOffset = 0, discipl
       const next = { ...EMPTY };
       for (const key of KEYS) next[key] = query.get(key) ?? "";
       setDraft(next); setFilters(next);
-      setOffset(Math.max(0, Math.floor(Number(query.get("offset")) || 0)));
+      setOffset(Math.min(1_000_000, Math.max(0, Math.floor(Number(query.get("offset")) || 0))));
     }
     window.addEventListener("popstate", back);
     return () => window.removeEventListener("popstate", back);
@@ -82,29 +90,29 @@ export default function WorkBrowser({ initialFilters, initialOffset = 0, discipl
     </fieldset>
     <form onSubmit={submit} role="search" aria-label="Search academic work">
       <div className={styles.filters}>
-        <label className={styles.query} htmlFor="work-query">Search by title, identifier or topic
-          <input id="work-query" className="input" type="search" maxLength={200} placeholder="Search research questions, formal targets and benchmarks" value={draft.q} onChange={(event) => field("q", event.target.value)} />
+        <label className={styles.query} htmlFor="work-query"><span id="work-query-label">Search by title, identifier or topic</span>
+          <input id="work-query" aria-labelledby="work-query-label" className="input" type="search" maxLength={200} placeholder="Search research questions, formal targets and benchmarks" value={draft.q} onChange={(event) => field("q", event.target.value)} />
         </label>
-        <label htmlFor="work-discipline">Subject
-          <select id="work-discipline" className="select" value={draft.discipline} onChange={(event) => field("discipline", event.target.value)}>
+        <label htmlFor="work-discipline"><span id="work-discipline-label">Subject</span>
+          <select id="work-discipline" aria-labelledby="work-discipline-label" className="select" value={draft.discipline} onChange={(event) => field("discipline", event.target.value)}>
             <option value="">All subjects</option>
             {disciplines.map((value) => <option value={value} key={value}>{label(DISCIPLINE_LABEL, value)}</option>)}
           </select>
         </label>
-        <label htmlFor="work-source">Source catalogue
-          <select id="work-source" className="select" value={draft.source} onChange={(event) => field("source", event.target.value)}>
+        <label htmlFor="work-source"><span id="work-source-label">Source catalogue</span>
+          <select id="work-source" aria-labelledby="work-source-label" className="select" value={draft.source} onChange={(event) => field("source", event.target.value)}>
             <option value="">All sources</option>
             {sources.map((value) => <option value={value} key={value}>{value}</option>)}
           </select>
         </label>
-        <label htmlFor="work-type">Record type
-          <select id="work-type" className="select" value={draft.recordType} onChange={(event) => field("recordType", event.target.value)}>
+        <label htmlFor="work-type"><span id="work-type-label">Record type</span>
+          <select id="work-type" aria-labelledby="work-type-label" className="select" value={draft.recordType} onChange={(event) => field("recordType", event.target.value)}>
             <option value="">All record types</option>
             {Object.entries(RECORD_TYPE_LABEL).filter(([value]) => value !== "benchmark").map(([value, name]) => <option value={value} key={value}>{name}</option>)}
           </select>
         </label>
-        <label htmlFor="work-status">Source-reported status
-          <select id="work-status" className="select" value={draft.researchStatus} onChange={(event) => field("researchStatus", event.target.value)}>
+        <label htmlFor="work-status"><span id="work-status-label">Source-reported status</span>
+          <select id="work-status" aria-labelledby="work-status-label" className="select" value={draft.researchStatus} onChange={(event) => field("researchStatus", event.target.value)}>
             <option value="">All source statuses</option>
             {Object.entries(RESEARCH_STATUS_LABEL).map(([value, name]) => <option value={value} key={value}>{name}</option>)}
           </select>

@@ -39,7 +39,7 @@ The workspace offers only compatible tracks. Its default is a starting suggestio
 
 REFERENCE CLI
 Get a current checkout of ${REPO} and install the Python schema dependency from
-catalogue/requirements.txt. Configure OMA_SITE for ${SITE} and OMA_REPOSITORY for
+scripts/catalogue/requirements.txt. Configure OMA_SITE for ${SITE} and OMA_REPOSITORY for
 ${REPO}. Python and GitHub CLI gh are sufficient for general contribution management;
 Lean and Mathlib are needed only for work that actually uses them.
 

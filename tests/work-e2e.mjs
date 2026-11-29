@@ -1,6 +1,7 @@
 /** End-to-end work against the local Worker and its actual D1. Never writes to a public deployment. */
 import assert from "node:assert/strict";
 import { createHash, randomUUID } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { chromium } from "playwright";
 
 const base = process.env.BASE ?? "http://localhost:3123";
@@ -17,6 +18,17 @@ async function post(path, payload, status = 200) {
   assert.equal(response.status, status, `POST ${path}`); assertions++;
   return response.json();
 }
+
+const cards = JSON.parse(readFileSync(new URL("../data/gen/cards.json", import.meta.url), "utf8"));
+const expectedWorkIds = new Set([...cards.rows, ...(cards.workOnlyRows ?? [])].map((row) => row[0]));
+const allWork = await (await get("/api/work?limit=1")).json();
+check(allWork.total === expectedWorkIds.size, "General discovery includes every built catalogue record, including settled records");
+const archivedId = cards.workOnlyRows?.[0]?.[0];
+check(archivedId, "Coverage fixture includes a settled record without a native Lean statement");
+const archived = await (await get(`/api/work/${encodeURIComponent(archivedId)}?track=reproduce`)).json();
+check(archived.problem.researchStatus === "solved" && archived.task.id === "reproduce", "Previously omitted settled records support reproduction with their source status intact");
+check(archived.profile.native.enabled === false, "General access does not enroll settled records in the native proof desk");
+await get(`/api/work/${encodeURIComponent(archivedId)}?track=research`, 400);
 
 const listing = await (await get("/api/work?discipline=physics&track=research&limit=8")).json();
 check(listing.total > 0 && listing.items.length > 0 && listing.items.length <= 8, "Subject/track search returns bounded work");
@@ -65,6 +77,13 @@ try {
   check(activity.available && activity.leases.some((row) => row.id === claim.lease.id), "A second request reads the persisted reservation");
   check(activity.notes.some((row) => row.id === note.note.id), "A second request reads the persisted note");
   check(!rawActivity.includes(claim.token) && !rawActivity.includes("token_hash"), "Public activity redacts bearer credentials");
+  const recentMarker = `Newest progress ${randomUUID()}`;
+  for (let i = 0; i < 20; i++) {
+    await post("/api/work/note", { token: claim.token, text: `${recentMarker} ${i}` }, 201);
+  }
+  const updatedBrief = await (await get(detail.links.brief)).text();
+  check(updatedBrief.includes(`${recentMarker} 19`), "Agent brief includes the latest note after more than 20 notes");
+  check(updatedBrief.indexOf(`${recentMarker} 19`) < updatedBrief.indexOf(`${recentMarker} 0`), "Agent brief shows the most recent progress first");
 } finally {
   const release = await post("/api/work/release", { token: claim.token, reason: "completed" });
   check(release.stored === true && release.released === true, "Owner can release the reservation");
@@ -75,18 +94,41 @@ check(!after.leases.some((row) => row.id === claim.lease.id), "Released reservat
 const benchmarks = await (await get("/api/work?track=benchmark&limit=5")).json();
 check(benchmarks.items.length > 0 && benchmarks.items.every((item) => item.profile.tasks.some((t) => t.id === "benchmark")), "Benchmark dispatch only returns compatible tasks");
 
+if (process.argv.includes("--api-only")) {
+  console.log(`Academic work e2e: ${assertions} API and persistence assertions passed. Browser checks were explicitly not run (--api-only).`);
+} else {
 const browser = await chromium.launch({ headless: true });
 try {
-  const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   const pageErrors = [];
   page.on("pageerror", (error) => pageErrors.push(error.message));
   await page.goto(`${base}/work?discipline=physics&track=research`, { waitUntil: "networkidle" });
   await page.getByRole("link", { name: /^Open workspace for / }).first().waitFor({ state: "visible" });
   check(await page.getByLabel("Subject", { exact: true }).inputValue() === "physics", "Browser preserves subject filter");
+  for (const name of ["Subject", "Source catalogue", "Record type", "Source-reported status"]) {
+    check(await page.getByRole("combobox", { name, exact: true }).count() === 1, `${name} filter has its exact visible accessible name`);
+  }
+  check(await page.getByRole("searchbox", { name: "Search by title, identifier or topic", exact: true }).count() === 1, "Query field has its exact visible accessible name");
+  await page.getByRole("link", { name: "Work", exact: true }).click();
+  await page.waitForFunction(() => document.querySelector("#work-discipline")?.value === "");
+  check(await page.getByRole("button", { name: "All work", exact: true }).getAttribute("aria-pressed") === "true", "Same-route navigation resets the work track");
+  check(new URL(page.url()).search === "", "Same-route navigation keeps its requested URL");
+  await page.goto(`${base}/work?discipline=physics&track=research&offset=1000000`, { waitUntil: "networkidle" });
+  await page.getByRole("link", { name: /^Open workspace for / }).first().waitFor({ state: "visible" });
+  const expectedOffset = Math.max(0, Math.floor((listing.total - 1) / 24) * 24);
+  check(Number(new URL(page.url()).searchParams.get("offset") ?? 0) === expectedOffset, "Shared out-of-range offset recovers to the last real page");
+  await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(`${base}/work/${encodeURIComponent(id)}?track=research`, { waitUntil: "networkidle" });
   await page.getByRole("heading", { name: "Source statement and scope" }).waitFor();
   await page.getByRole("link", { name: "Read the full agent brief" }).waitFor();
+  const manifestHref = await page.getByRole("link", { name: "Download manifest template" }).getAttribute("href");
+  const reportHref = await page.getByRole("link", { name: "Download report template" }).getAttribute("href");
+  check(manifestHref && reportHref && new URL(manifestHref, base).searchParams.get("id") === new URL(reportHref, base).searchParams.get("id"), "Browser downloads share one contribution identifier");
   check(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 2), "Mobile workspace does not overflow horizontally");
+  await page.goto(`${base}/work/${encodeURIComponent(id)}?track=not-a-track`, { waitUntil: "networkidle" });
+  await page.getByRole("alert").filter({ hasText: "The requested task is unavailable" }).waitFor();
+  check(await page.getByRole("link", { name: "Read the full agent brief" }).count() === 0, "Unsupported track displays no actionable brief");
   check(pageErrors.length === 0, `No browser runtime errors: ${pageErrors.join("; ")}`);
 } finally { await browser.close(); }
 console.log(`Academic work e2e: ${assertions} API, persistence and browser assertions passed.`);
+}

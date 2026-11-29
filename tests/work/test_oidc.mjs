@@ -30,6 +30,9 @@ test("workflow policy defaults bind the configured fork name, immutable numeric 
 test("foreign repository IDs, names, workflows and PR refs fail independently", () => {
   for (const patch of [
     { repository_id: "1471973920" },
+    // GitHub redirects the previous URL, but callback trust must use the current
+    // canonical name as well as the unchanged immutable repository ID.
+    { repository: "596050/open-math-agents", workflow_ref: "596050/open-math-agents/.github/workflows/verdict.yml@refs/heads/main" },
     { repository: "lefttosolve2/open-math-agents" },
     { repository: "attacker/open-math-agents", workflow_ref: "attacker/open-math-agents/.github/workflows/verdict.yml@refs/heads/main" },
     { workflow_ref: `${config.repository}/.github/workflows/check-proof.yml@refs/heads/main` },
@@ -122,20 +125,6 @@ test("valid RSA signatures from an untrusted repository or workflow are still re
   assert.equal(await check.verify(await signed({ repository_id: "1471973920" })), null);
   assert.equal(await check.verify(await signed({ ref: "refs/pull/4/merge" })), null);
   assert.equal(await check.verify(await signed({ workflow_ref: `${config.repository}/.github/workflows/test.yml@refs/heads/main` })), null);
-});
-
-test("the former repository name is rejected even with the unchanged numeric ID and a valid signature", async () => {
-  const check = verifier();
-  const former = "596050/open-math-agents";
-  assert.equal(policy.workflowTrust({ repository: former }), null);
-  assert.equal(config.repositoryId, "1475827545");
-  for (const aud of [config.audience, `https://github.com/${former}`]) {
-    const token = await signed({
-      repository: former, repository_id: "1475827545", aud,
-      workflow_ref: `${former}/.github/workflows/verdict.yml@refs/heads/main`,
-    });
-    assert.equal(await check.verify(token), null);
-  }
 });
 
 test("invalid deployment trust fails closed without a JWKS network request", async () => {

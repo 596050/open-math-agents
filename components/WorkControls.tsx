@@ -278,7 +278,7 @@ export default function WorkControls({ problemId, track, repositoryUrl }: { prob
         {report && <a className="btn" href={report} download="report.md">Download report template</a>}
       </div>
       {templateId && <p className={styles.small}>Save both files under <code className={styles.code}>work/submissions/{templateId}/</code>. These are editable drafts; complete the required evidence before validation.</p>}
-      {!templates && <p className={styles.small}>{loading ? "Loading the paired templates…" : "Template downloads are unavailable. The repository tool can create the same package locally."}</p>}
+      {!templates && <p className={styles.small}>{loading ? "Loading the paired templates…" : "Template downloads are unavailable. Package initialization needs the catalogue service; keep research notes locally and refresh when it is available."}</p>}
       <ol className={styles.list}>
         <li>Initialize a package with the repository tool, or use the paired templates above.</li>
         <li>Complete its scoped claim and report. Put optional files under <code>artifacts/</code>, and update report and artifact SHA-256 values after editing.</li>

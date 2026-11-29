@@ -23,6 +23,7 @@ export type WorkflowProblem = {
   sourceRevision?: string;
   ref?: string | null;
   formalizationAvailability?: string;
+  nativeWorkflowAvailable?: boolean;
   formalization?: {
     availability?: string;
     language?: string | null;
@@ -127,7 +128,7 @@ const researchAllowed = (p: WorkflowProblem) => !SETTLED.has(p.researchStatus) &
 /** Tracks accept scoped proposals. An unavailable evaluator is never implied by track availability. */
 export function workProfile(p: WorkflowProblem): WorkProfile {
   const tasks = TASK_GROUPS[(BENCHMARK.has(p.recordType) ? 1 : 0) | (researchAllowed(p) ? 2 : 0)];
-  const mode = NATIVE_PROVE.has(p.kind) ? "prove" : p.kind === "unformalized" ? "formalize" : null;
+  const mode = p.nativeWorkflowAvailable === false ? null : NATIVE_PROVE.has(p.kind) ? "prove" : p.kind === "unformalized" ? "formalize" : null;
   return {
     schemaVersion: "1.0.0", problemId: p.id, defaultTrack: defaultTrack(p), tasks,
     native: { enabled: mode !== null, mode, url: mode ? `/p/${encodeURIComponent(p.id)}` : null },

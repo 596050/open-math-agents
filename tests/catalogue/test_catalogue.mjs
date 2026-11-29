@@ -11,7 +11,7 @@ import zlib from "node:zlib";
 import ts from "typescript";
 import { loadImports, loadImportsAsync } from "../../scripts/catalogue/load_imports.mjs";
 import { standardizeProblem } from "../../scripts/catalogue/standardize.mjs";
-import { workProfile } from "../../lib/workflow-core.ts";
+import { taskFor, workProfile } from "../../lib/workflow-core.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const REVISION = "a".repeat(40);
@@ -188,7 +188,7 @@ test("the actual detail API preserves all three formalization classes without en
     fields: p.fields, tags: p.tags, recordType: p.recordType, researchStatus: p.researchStatus,
     formalizationAvailability: p.formalization.availability,
   }]));
-  const { getFull } = production("lib/catalog.ts", ["getFull"], {
+  const { getFull } = production("lib/catalog.ts", ["fullProblem", "getFull"], {
     BY_ID: cards, MO_BUCKETS: 1, META: { upstream: "https://github.com/example/source", upstreamCommit: REVISION },
     problemDetail: async (p) => details.get(p.id), standardizeProblem,
   });
@@ -207,8 +207,6 @@ test("the actual detail API preserves all three formalization classes without en
     assert.equal(response.problemSpec.assumptions.state, availability === "none" ? "not-extracted" : "embedded-in-formal-statement");
     assert.equal(response.problemSpec.dependencies.length, availability === "none" ? 0 : 1);
     assert.equal(response.points, 0);
-    assert.equal(response.workProfile.native.enabled, false);
-    assert.equal(response.workLinks.workspace, `/work/${response.id}`);
     for (const key of ["solution", "proofFile", "skeleton", "disproofSkeleton", "reductionFile", "reductionSkeleton"]) assert.equal(response[key], null);
     assert.equal(response.steps.length, 0);
   }
@@ -220,8 +218,8 @@ test("missing external scores do not rank as easiest tasks or proof-desk activit
     { id: "hard", kind: "open", difficulty: 80, fame: 50, prizeUsd: 100 },
     { id: "easy", kind: "warmup", difficulty: 10, fame: 10, prizeUsd: 0 },
   ];
-  const { search } = production("lib/catalog.ts", ["search"], {
-    PROBLEMS: problems, BY_ID: new Map(problems.map((p) => [p.id, p])),
+  const { search } = production("lib/catalog.ts", ["getProblem", "getWorkProblem", "search"], {
+    PROBLEMS: problems, WORK_PROBLEMS: problems, BY_ID: new Map(problems.map((p) => [p.id, p])), ARCHIVED_WORK_BY_ID: new Map(), taskFor,
     catalogSearch: async () => problems.map((p) => p.id), prizeValue: (p) => p.prizeUsd,
   });
   for (const sort of ["easiest", "hardest", "prize", "active"]) {

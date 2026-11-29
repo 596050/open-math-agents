@@ -53,7 +53,7 @@ function checkedWork(id, track) {
 }
 
 test("downloaded manifest and Markdown share UUID, exact report hash and source provenance", async () => {
-  const route = production("app/api/work/[id]/submission/route.ts", { "@/lib/catalog": { getFull: async () => problem }, "@/lib/work-catalog": { checkedWork } });
+  const route = production("app/api/work/[id]/submission/route.ts", { "@/lib/work-catalog": { checkedWork, workSource: async (id) => { assert.equal(id, problem.id); return problem; } } });
   const json = await route.GET(new Request(templateURL("&format=json")), context());
   const markdown = await route.GET(new Request(templateURL("&format=markdown")), context());
   assert.equal(json.status, 200); assert.equal(markdown.status, 200);
@@ -69,7 +69,7 @@ test("downloaded manifest and Markdown share UUID, exact report hash and source 
 
 test("template endpoint rejects bad UUID, handle, format and incompatible tracks before detail reads", async () => {
   let reads = 0;
-  const route = production("app/api/work/[id]/submission/route.ts", { "@/lib/catalog": { getFull: async () => { reads++; return problem; } }, "@/lib/work-catalog": { checkedWork } });
+  const route = production("app/api/work/[id]/submission/route.ts", { "@/lib/work-catalog": { checkedWork, workSource: async () => { reads++; return problem; } } });
   for (const [key, value, error] of [["id", "../../escape", "invalid_submission_id"], ["handle", "bad/handle", "invalid_handle"], ["format", "executable", "invalid_format"], ["track", "benchmark", "unsupported_track"]]) {
     const url = new URL(templateURL()); url.searchParams.set(key, value);
     const response = await route.GET(new Request(url), context());
@@ -97,7 +97,11 @@ test("generic brief exposes availability and bounded notes as data without lease
 
 test("the legacy external brief uses general work and never queries the native proof desk", async () => {
   const route = production("lib/pack.ts", {
-    "@/lib/catalog": { getFull: async () => problem },
+    "@/lib/catalog": {
+      getProblem: (id) => id === problem.id ? problem : undefined,
+      getWorkFull: async (id) => { assert.equal(id, problem.id); return problem; },
+      getFull: () => assert.fail("external brief used the fallback detail reader"),
+    },
     "@/lib/db": { getActiveIds: () => assert.fail("external brief queried native desk") },
   }, true);
   const text = await route.buildBrief(problem.id);

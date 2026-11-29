@@ -100,7 +100,9 @@ for (let i = mo.length - 1; i >= 0; i--) if (statements[mo[i].id]) { const [p] =
 // Only unsolved problems are listed as open. A problem already settled elsewhere (found by the statement review,
 // content/open_review.json "known"; by the solved-elsewhere scan, data/settled_elsewhere.json; or marked solved in
 // data/status_overrides.json) is not an open problem: with a Lean statement it becomes a known result (formalize the
-// existing proof; work already merged on it keeps its page), without one it is not listed at all.
+// existing proof; work already merged on it keeps its page). Unformalized settled
+// records stay out of the native desk but remain available in the general work
+// catalogue for reproduction, specification, formalisation and review.
 const REVIEW_KNOWN = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, "content", "open_review.json"), "utf8")).known ?? {}));
 // data/settled_elsewhere.json plus one file per scan in data/settled_elsewhere/ (each {"entries": {id: {reason, source, ...}}}).
 const ELSEWHERE = Object.assign(
@@ -114,13 +116,18 @@ const ELSEWHERE = Object.assign(
 const OVERRIDE_SOLVED = new Set(overrides.filter((o) => o.status === "solved").map((o) => o.id));
 const settledElsewhere = (id) => REVIEW_KNOWN.has(id) || id in ELSEWHERE || OVERRIDE_SOLVED.has(id);
 let dropped = 0, relabelled = 0;
+const workOnly = [];
 const all = [...core, ...mo].flatMap((p) => {
   if (!settledElsewhere(p.id) || (p.kind !== "open" && p.kind !== "unformalized")) return [p];
-  if (p.kind === "unformalized") { dropped++; return []; }
+  if (p.kind === "unformalized") {
+    dropped++;
+    workOnly.push({ ...p, researchStatus: "solved", category: "already solved elsewhere", settledElsewhere: ELSEWHERE[p.id] ?? null });
+    return [];
+  }
   relabelled++;
   return [{ ...p, kind: "known", category: "already solved elsewhere", settledElsewhere: ELSEWHERE[p.id] ?? null }];
 });
-console.log(`solved elsewhere: ${relabelled} open problems relabelled known results, ${dropped} unformalized ones no longer listed`);
+console.log(`solved elsewhere: ${relabelled} open problems relabelled known results, ${dropped} unformalized records retained for general work only`);
 
 // Same TeX → Unicode as lib/texplain.ts, for the one-line excerpt kept in memory.
 const TEX = {
@@ -179,7 +186,7 @@ function texPlain(s) {
 }
 
 // ---- cards.json ----------------------------------------------------------------------------------------
-const sources = Array.from(new Set(all.map((p) => p.source))).sort();
+const sources = Array.from(new Set([...all, ...workOnly].map((p) => p.source))).sort();
 const KINDS = ["open", "known", "warmup", "unformalized", "external"];
 const disciplines = Object.keys(taxonomy.disciplines), recordTypes = Object.keys(taxonomy.recordTypes), researchStatuses = Object.keys(taxonomy.researchStatuses);
 // Original catalogue entries are mathematical tasks; imported records keep explicit, possibly multiple subjects.
@@ -190,17 +197,19 @@ const availabilityOf = (p) => formalizationAvailabilityOf(p);
 const MO_BUCKETS = Math.max(1, Math.ceil(mo.length / 20));
 // id, title, source index, kind index, fields, tags, difficulty, fame, prize, forumPosts, erdos, decl, shard (0 core, 1 MathOverflow)
 // Statement excerpts are not kept in memory: list pages read them from D1 for the rows they show.
-const rows = all.map((p) => [
+const cardRow = (p) => [
   p.id, p.title, sources.indexOf(p.source), KINDS.indexOf(p.kind), p.fields ?? [], [], p.difficulty, p.fame, // tags: searched in D1, not kept in memory
   p.prize ?? null, p.forumPosts ?? 0, p.erdos ?? null, p.decl ?? "", p.qid ? 1 : 0,
   subjectOf(p).map((s) => disciplines.indexOf(s)), recordTypes.indexOf(typeOf(p)), researchStatuses.indexOf(statusOf(p)),
   ["none", "statement", "proof"].indexOf(availabilityOf(p)),
-]);
+];
+const rows = all.map(cardRow);
+const workOnlyRows = workOnly.map(cardRow);
 fs.mkdirSync(path.join(ROOT, "data", "gen"), { recursive: true });
 // TypeScript must not infer a type for tens of thousands of JSON tuples. Runtime loading stays ordinary JSON.
 fs.writeFileSync(path.join(ROOT, "data", "gen", "cards.d.json.ts"), "/** Generated data is validated at build time and decoded in lib/catalog.ts. */\ndeclare const cards: unknown;\nexport default cards;\n");
 fs.writeFileSync(path.join(ROOT, "data", "gen", "cards.json"), JSON.stringify({
-  meta: { ...catalog.meta, extra: extra.meta, extra2: e2.meta, extra3: e3.meta, moBuckets: MO_BUCKETS }, sources, kinds: KINDS, disciplines, recordTypes, researchStatuses, rows,
+  meta: { ...catalog.meta, extra: extra.meta, extra2: e2.meta, extra3: e3.meta, moBuckets: MO_BUCKETS }, sources, kinds: KINDS, disciplines, recordTypes, researchStatuses, rows, workOnlyRows,
 }));
 const tally = (key) => Object.fromEntries([...new Set(imported.rows.map((p) => p[key]))].sort().map((v) => [v, imported.rows.filter((p) => p[key] === v).length]));
 const visibleRecords = all.filter((p) => !OVERRIDE_SOLVED.has(p.id));
@@ -208,6 +217,7 @@ const coverage = {
   schemaVersion: 1, snapshotDigest: imported.digest,
   totalRecords: visibleRecords.length, originalRecords: visibleRecords.length - imported.rows.length, importedRecords: imported.rows.length,
   builtRecords: all.length, settledOriginalRecordsHidden: all.length - visibleRecords.length,
+  workRecords: all.length + workOnly.length, settledOriginalWorkOnly: workOnly.length,
   // Counts are catalogue records, not a claim that overlapping sources contain distinct scientific questions.
   countsMeaning: "Source records retained separately; cross-listed subject totals can overlap. No fuzzy deduplication or independent solution verification.",
   byDiscipline: Object.fromEntries(disciplines.map((d) => [d, visibleRecords.filter((p) => subjectOf(p).includes(d)).length]).filter(([, n]) => n)),

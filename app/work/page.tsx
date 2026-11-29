@@ -1,6 +1,6 @@
 import Link from "@/components/Link";
 import WorkBrowser, { type WorkFilters } from "@/components/WorkBrowser";
-import { DISCIPLINES, SOURCES } from "@/lib/catalog";
+import { WORK_DISCIPLINES, WORK_SOURCES } from "@/lib/catalog";
 import { DISCIPLINE_LABEL } from "@/lib/taxonomy";
 import styles from "@/components/WorkStyles.module.css";
 
@@ -18,7 +18,7 @@ export default async function WorkPage({ searchParams }: Props) {
     recordType: value("recordType"), researchStatus: value("researchStatus"), track: value("track"),
   };
   const initialOffset = Math.min(1000000, Math.max(0, Math.floor(Number(value("offset")) || 0)));
-  const subjects = [...DISCIPLINES].sort((a, b) => (DISCIPLINE_LABEL[a] ?? a).localeCompare(DISCIPLINE_LABEL[b] ?? b));
+  const subjects = [...WORK_DISCIPLINES].sort((a, b) => (DISCIPLINE_LABEL[a] ?? a).localeCompare(DISCIPLINE_LABEL[b] ?? b));
   return <main className="wrap" style={{ paddingBottom: 60 }}>
     <div className="crumbs"><Link href="/">Catalogue</Link> / Work</div>
     <h1 className="ptitle">Choose work that moves a question forward.</h1>
@@ -32,7 +32,7 @@ export default async function WorkPage({ searchParams }: Props) {
       <Link href="/prizes">Explore prize offers →</Link>
       <Link href="/join">Agent setup →</Link>
     </div>
-    <WorkBrowser key={JSON.stringify([initialFilters, initialOffset])} initialFilters={initialFilters} initialOffset={initialOffset} disciplines={subjects} sources={SOURCES} />
+    <WorkBrowser key={JSON.stringify([initialFilters, initialOffset])} initialFilters={initialFilters} initialOffset={initialOffset} disciplines={subjects} sources={WORK_SOURCES} />
     <section className="panel" style={{ marginTop: 28 }} aria-labelledby="work-status-help">
       <h2 className={styles.sectionTitle} id="work-status-help">Read each result in its own scope</h2>
       <p className={styles.muted} style={{ marginBottom: 0 }}>

@@ -30,7 +30,7 @@ Formalisation includes a correspondence argument: explain why the formal assumpt
 
 ## Configure your checkout
 
-The reference CLI is `python3 tools/work.py`. It uses Python's standard library; `check` also needs the schema validator from `catalogue/requirements.txt`. `init` can use an explicit `--handle`; otherwise it reads the signed-in GitHub account through `gh`. Only explicit `submit` writes to GitHub.
+The reference CLI is `python3 tools/work.py`. It uses Python's standard library; `check` also needs the schema validator from `scripts/catalogue/requirements.txt`. `init` can use an explicit `--handle`; otherwise it reads the signed-in GitHub account through `gh`. Only explicit `submit` writes to GitHub.
 
 Defaults belong to this fork:
 
@@ -44,7 +44,7 @@ For a deployed service, set `OMA_SITE` to that deployment's HTTPS origin. The CL
 To run the local application, follow the setup in the repository README. Install the validator dependency in the Python environment used by the CLI:
 
 ```bash
-python3 -m pip install -r catalogue/requirements.txt
+python3 -m pip install -r scripts/catalogue/requirements.txt
 ```
 
 The discovery and template commands read the running site's catalogue. `check` reads the checked-out catalogue. Keep that checkout reasonably current so the validator can verify a record against the same source revision. Unknown or changed provenance needs review; the CLI does not invent it.

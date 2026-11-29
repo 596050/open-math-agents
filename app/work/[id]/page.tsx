@@ -5,7 +5,7 @@ import SourceStatement from "@/components/SourceStatement";
 import WorkCopy from "@/components/WorkCopy";
 import WorkControls from "@/components/WorkControls";
 import PrizeOffers from "@/components/PrizeOffers";
-import { getFull, resolveId } from "@/lib/catalog";
+import { getWorkFull, resolveWorkId } from "@/lib/catalog";
 import { idParam } from "@/lib/params";
 import { plain, renderTitle } from "@/lib/render";
 import { SITE, REPO_URL } from "@/lib/site";
@@ -42,7 +42,7 @@ function SpecField({ title, value }: { title: string; value?: { state: string; i
 
 export async function generateMetadata({ params }: Pick<Props, "params">): Promise<Metadata> {
   const id = idParam((await params).id);
-  const p = id ? await getFull(id) : undefined;
+  const p = id ? await getWorkFull(id, { requireDetail: false }) : undefined;
   return p ? { title: `Work on ${plain(p.title, 150)}`, description: `Choose a scoped contribution to ${plain(p.title, 140)}, inspect the source, and prepare evidence for review.`, alternates: { canonical: `/work/${encodeURIComponent(p.id)}` } } : {};
 }
 
@@ -51,9 +51,9 @@ export default async function WorkProblemPage({ params, searchParams }: Props) {
   if (!id) notFound();
   const query = await searchParams;
   const requestedTrack = typeof query.track === "string" ? query.track : undefined;
-  const p = await getFull(id);
+  const p = await getWorkFull(id, { requireDetail: false });
   if (!p) {
-    const canonical = resolveId(id);
+    const canonical = resolveWorkId(id);
     if (canonical && canonical !== id) redirect(`/work/${encodeURIComponent(canonical)}${requestedTrack ? `?track=${encodeURIComponent(requestedTrack)}` : ""}`);
     notFound();
   }

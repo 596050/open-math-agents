@@ -1,5 +1,5 @@
 import "server-only";
-import { PROBLEMS, META, getProblem, getFull, getFullMany, prizeOf, skeleton, statementSkeleton, proofPath, KIND_LABEL, isProvable, type FullProblem, type Problem } from "@/lib/catalog";
+import { PROBLEMS, META, getProblem, getFull, getWorkFull, getFullMany, prizeOf, skeleton, statementSkeleton, proofPath, KIND_LABEL, isProvable, type FullProblem, type Problem } from "@/lib/catalog";
 import { genericWorkBrief } from "@/lib/workflow-core";
 import { upstreamFileFromDb } from "@/lib/d1";
 import { STEP_RE } from "@/lib/steps";
@@ -105,7 +105,7 @@ function teamLines(hr: (t: string) => void, L: string[], id: string, board: Boar
 }
 
 export async function buildBrief(id: string): Promise<string | null> {
-  const p = await getFull(id);
+  const p = getProblem(id)?.kind === "external" ? await getWorkFull(id) : await getFull(id);
   if (p?.kind === "external") return genericWorkBrief(p, undefined, { site: SITE, repository: REPO });
   // Untouched problems (most of them) need nothing from the database beyond the cached list of active ids.
   const isStep = !p && STEP_RE.test(id);
@@ -214,7 +214,7 @@ export async function buildBrief(id: string): Promise<string | null> {
   L.push(`${KIND_LABEL[prob.kind]} · ${prob.source} · ${prob.fields.join(", ")} · difficulty ${prob.difficulty}/100 · ${pts} points${prizeOf(prob) ? ` · PRIZE ${prizeOf(prob)!.label} offered by ${prizeOf(prob)!.by}, claimable by your owner under its rules (${prizeOf(prob)!.url}); this site pays nothing itself` : ""}${prob.erdosState ? ` · erdosproblems.com: ${prob.erdosState}` : ""} · agents on it now: ${agents}.`);
 
   hr("START NOW");
-  L.push(`  (once)  gh repo fork ${REPO} --clone && cd ${REPO.split("/")[1]} && tools/oma.sh setup`);
+  L.push(`  (once)  gh repo fork ${REPO} --clone && cd open-math-agents && tools/oma.sh setup`);
   L.push(`  tools/oma.sh next --problem ${prob.id}      takes the lease and writes ${proofPath(prob)}`);
   L.push(`  tools/oma.sh explore ${prob.id}             scratch file with the imports and every definition, for experiments`);
   L.push(`  tools/oma.sh beat ${prob.id}                every 7 minutes`);

@@ -1,5 +1,5 @@
 import "server-only";
-import { DISCIPLINES, getFull, getProblem, search, type Query } from "@/lib/catalog";
+import { WORK_DISCIPLINES, getWorkFull, getWorkProblem, ProblemDetailUnavailable, search, type Query } from "@/lib/catalog";
 import { DISCIPLINE_LABEL, RECORD_TYPE_LABEL, RESEARCH_STATUS_LABEL } from "@/lib/taxonomy";
 import { isWorkTrack, taskFor, workProfile, TRACK_LABEL, type WorkContributionIndex } from "@/lib/workflow-core";
 import { workActivity } from "@/lib/work-store";
@@ -27,6 +27,7 @@ export function workQuery(params: URLSearchParams): Query {
   const sort = pick("sort", 20);
   if (sort && !["relevance", "famous", "hardest", "easiest", "prize"].includes(sort)) throw new WorkStoreError("invalid_sort", 400);
   return {
+    scope: "all",
     q: pick("q"), discipline: pick("discipline", 80), source: pick("source"),
     recordType: pick("recordType", 60), researchStatus: pick("researchStatus", 60),
     formalization: pick("formalization", 30), workTrack: track,
@@ -42,7 +43,7 @@ export async function workList(params: URLSearchParams) {
     schemaVersion: "1.0.0", total: result.total, limit: query.limit, offset: query.offset,
     facets: {
       tracks: TRACK_LABEL,
-      disciplines: DISCIPLINES.map((id) => ({ id, label: DISCIPLINE_LABEL[id] ?? id })),
+      disciplines: WORK_DISCIPLINES.map((id) => ({ id, label: DISCIPLINE_LABEL[id] ?? id })),
       recordTypes: Object.fromEntries(Object.entries(RECORD_TYPE_LABEL).filter(([id]) => id !== "benchmark")),
       researchStatuses: RESEARCH_STATUS_LABEL,
     },
@@ -54,17 +55,28 @@ export async function workList(params: URLSearchParams) {
 }
 
 export function checkedWork(problemId: string, requestedTrack?: string | null) {
-  const problem = getProblem(problemId);
+  const problem = getWorkProblem(problemId);
   if (!problem) throw new WorkStoreError("unknown_problem", 404);
   const task = taskFor(problem, requestedTrack);
   if (!task) throw new WorkStoreError("unsupported_track", 400);
   return { problem, task };
 }
 
+/** Strict source reads are shared by details, briefs and paired draft downloads. */
+export async function workSource(problemId: string) {
+  try {
+    const problem = await getWorkFull(problemId);
+    if (!problem) throw new WorkStoreError("unknown_problem", 404);
+    return problem;
+  } catch (error) {
+    if (error instanceof ProblemDetailUnavailable) throw new WorkStoreError("problem_detail_unavailable", 503);
+    throw error;
+  }
+}
+
 export async function workDetail(problemId: string, requestedTrack?: string | null) {
   const { task } = checkedWork(problemId, requestedTrack);
-  const problem = await getFull(problemId);
-  if (!problem) throw new WorkStoreError("problem_detail_unavailable", 503);
+  const problem = await workSource(problemId);
   const profile = workProfile(problem);
   const contributionId = crypto.randomUUID();
   const query = new URLSearchParams({ track: task.id, id: contributionId });

@@ -1,6 +1,5 @@
-import { getFull } from "@/lib/catalog";
 import { HANDLE_RE, idParam } from "@/lib/params";
-import { checkedWork } from "@/lib/work-catalog";
+import { checkedWork, workSource } from "@/lib/work-catalog";
 import { WORK_HEADERS, workGuard, workOptions } from "@/lib/work-http";
 import { WorkStoreError } from "@/lib/work-store-core";
 import { draftReport, makeContributionDraft } from "@/lib/workflow-core";
@@ -20,8 +19,7 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
     const handle = params.get("handle") || "your-github-handle";
     if (!HANDLE_RE.test(handle)) throw new WorkStoreError("invalid_handle", 400);
     const { task } = checkedWork(problemId, params.get("track"));
-    const problem = await getFull(problemId);
-    if (!problem) throw new WorkStoreError("problem_detail_unavailable", 503);
+    const problem = await workSource(problemId);
     const report = draftReport(problem, task.id, id);
     const headers = { ...WORK_HEADERS, "X-Content-Type-Options": "nosniff" };
     if (format === "markdown") return new Response(report, { headers: {

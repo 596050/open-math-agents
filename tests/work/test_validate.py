@@ -312,6 +312,24 @@ class ContributionTests(unittest.TestCase):
         self.assertEqual(found[row["id"]]["researchStatus"], "solved")
         self.assertNotIn("research", validator.allowed_tracks(found[row["id"]]))
 
+    def test_source_loader_retains_settled_work_only_cards_without_reopening_them(self):
+        data = self.root / "data"; (data / "gen").mkdir(parents=True)
+        ident = "archived.question"
+        (data / "catalog.json").write_text(json.dumps({"meta": {}, "problems": [
+            {"id": ident, "kind": "unformalized", "source": "Historical source", "ref": "https://example.org/archive"},
+        ]}))
+        card = [ident, "Historical result", 0, 0, [], [], 1, 1, None, 0, None, "", 0, [0], 0, 0, 0]
+        (data / "gen/cards.json").write_text(json.dumps({
+            "kinds": ["unformalized"], "recordTypes": ["research-question"], "researchStatuses": ["solved"],
+            "rows": [], "workOnlyRows": [card],
+        }))
+        found = validator.load_problems(self.root, {ident})
+        self.assertEqual(found[ident]["kind"], "unformalized")
+        self.assertEqual(found[ident]["researchStatus"], "solved")
+        self.assertEqual(found[ident]["ref"], "https://example.org/archive")
+        self.assertNotIn("research", validator.allowed_tracks(found[ident]))
+        self.assertIn("reproduce", validator.allowed_tracks(found[ident]))
+
     def test_trusted_validator_ignores_candidate_catalogue_and_schema_changes(self):
         import shutil
         trusted = self.root / "trusted"; (trusted / "scripts/work").mkdir(parents=True)
