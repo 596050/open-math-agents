@@ -24,5 +24,10 @@ LocalCheckStatus.json
 PRDescription.md
 PRTitle.txt
 Published.json
+OfficialAccepted.json
+OfficialAccepted.log
+PRDescription-submitted.md
+PRDescription-accepted.md
+FinalHandoff.md
 PacketFiles.txt
 PacketManifest.json

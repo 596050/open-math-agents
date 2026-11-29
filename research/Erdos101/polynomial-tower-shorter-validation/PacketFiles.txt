@@ -22,5 +22,11 @@ CheckResult.json
 Check.log
 prepare_audit.py
 run_check.py
+PRDescription-submitted.md
+PRDescription-accepted.md
+Published-submitted.json
+OfficialAccepted.log
+OfficialAccepted.json
+FinalHandoff.md
 PacketFiles.txt
 PacketManifest.json

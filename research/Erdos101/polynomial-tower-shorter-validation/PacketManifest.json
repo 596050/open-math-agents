@@ -4,23 +4,23 @@
   "files": [
     {
       "name": "README.md",
-      "bytes": 3079,
-      "sha256": "7ae386a5d764c1e7959d87c5e84c7e9e76fc150941a2a27974da12abf0e72d68"
+      "bytes": 3754,
+      "sha256": "6cfa31ddb1cafaed0e9f01f3f363d374afcdc56d6a69ef88d4123659d5f3ad81"
     },
     {
       "name": "Audit.md",
-      "bytes": 6853,
-      "sha256": "3c8780c54fdf64a8d67ee6666d32ae8a0172e0ffbd721959d694973f349ae736"
+      "bytes": 8377,
+      "sha256": "fc08efeb3f544d1f257da836353be1437b1cd551578f44a4c94f9d2057fb2eda"
     },
     {
       "name": "PRDescription.md",
-      "bytes": 2121,
-      "sha256": "237003f71b6a89cab8fbe2c54293ee433dc71f6d8e6b05ada9d7dac8fbdefd85"
+      "bytes": 2485,
+      "sha256": "43684d204396ee6a15cf481363841e6b642a38173e5c01d8c3c19bd22d15cade"
     },
     {
       "name": "Published.json",
-      "bytes": 2477,
-      "sha256": "34b5b83eb16ffb4a2e47533bc55b21d1a204fe25ffea74b87fd336e4bb5ebfde"
+      "bytes": 4882,
+      "sha256": "49c97017efabafe82dfd76bb1d37ac8bb339a32cba44ac9dbdb9503062741ec8"
     },
     {
       "name": "CandidateTowerEval.lean",
@@ -123,18 +123,53 @@
       "sha256": "d9c9ea83f92fb55a560fd144cbd242acef63d8d28d457da09c916207a713d4a6"
     },
     {
+      "name": "PRDescription-submitted.md",
+      "bytes": 2121,
+      "sha256": "237003f71b6a89cab8fbe2c54293ee433dc71f6d8e6b05ada9d7dac8fbdefd85"
+    },
+    {
+      "name": "PRDescription-accepted.md",
+      "bytes": 2485,
+      "sha256": "43684d204396ee6a15cf481363841e6b642a38173e5c01d8c3c19bd22d15cade"
+    },
+    {
+      "name": "Published-submitted.json",
+      "bytes": 2477,
+      "sha256": "34b5b83eb16ffb4a2e47533bc55b21d1a204fe25ffea74b87fd336e4bb5ebfde"
+    },
+    {
+      "name": "OfficialAccepted.log",
+      "bytes": 33389,
+      "sha256": "42cd89254b72918a0d22b580eb64a00afbffa870786470adfee0294e5263e4c0"
+    },
+    {
+      "name": "OfficialAccepted.json",
+      "bytes": 513,
+      "sha256": "16360863c2edd2c8b8dc6e244fe05a70c60f1f2926ae59319a00e012be5a2345"
+    },
+    {
+      "name": "FinalHandoff.md",
+      "bytes": 2506,
+      "sha256": "f467c03766dccf20b88c3f37b48d3060d7748ef31c035b7ef92d0469ad166757"
+    },
+    {
       "name": "PacketFiles.txt",
-      "bytes": 425,
-      "sha256": "f593f5d60d389d5133580081c020db7306f4a8e06610ea7aa0039ead196cf56b"
+      "bytes": 562,
+      "sha256": "9d15a805dc0c818ac50e4eb60d68b6020d99fc1b4191acae3f6dc387487e9002"
     }
   ],
   "manifest_self_hashed": false,
   "excluded": [
     "lint-work/",
-    "unrelated rejected-scout source snapshots"
+    "unrelated rejected-scout source snapshots",
+    "ReviewPacket.zip (archive of selected files)"
   ],
   "published_pr": 52005,
   "published_head": "700f36c4a81723bc9ca0336027068f5e69ca19a3",
-  "official_ci_status": "queued; 01:18 UTC snapshot",
-  "official_verdict": null
+  "official_ci_status": "Accepted at 2026-11-29 01:26:36.9634494 UTC.",
+  "official_verdict": "accepted",
+  "official_run_id": 46210270733,
+  "official_job_id": 141182195224,
+  "official_ci_accepted": true,
+  "description_update_status": "Published and API verified at 2026-11-29 01:37:15 UTC; current PRDescription.md mirrors PRDescription-accepted.md."
 }

@@ -1,0 +1,28 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R2.H3",
+  "lease": "4fe99687-e1b8-47df-a905-bd9839dde283",
+  "source": "SeedPrimeBudget128.lean",
+  "source_sha256": "71553c4bb19fc81f6c930196b69f385a46fcd455d758a8ba069c922f410f7398",
+  "kernel_check": "SeedPrimeBudget128.check1.json",
+  "done_note_ids": [
+    252543,
+    252555,
+    252565,
+    252578
+  ],
+  "deadend_note_id": 252625,
+  "release": {
+    "utc": "2026-11-29T01:34:53.951140+00:00",
+    "http_status": "200",
+    "curl_exit": 0,
+    "stderr": "",
+    "reason": "missing_lemma",
+    "remaining_gap": "A uniform restriction on the total nonseed valuation contribution T or the unbounded Fermat layer; the checked estimate bounds T only from below in terms of a."
+  },
+  "release_response": {
+    "ok": true
+  },
+  "publication_manifest": "PublicationManifest.json",
+  "publication_by_parent_pending": true,
+  "no_further_local_compiles": true
+}

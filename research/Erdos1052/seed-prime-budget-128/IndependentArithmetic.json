@@ -1,0 +1,376 @@
+{
+  "validation_kind": "Independent exact integer arithmetic in Python and mathematical source review; not a Lean kernel check",
+  "parent_H3_matches_assignment": true,
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R2.H3",
+  "parent_source_sha256": "30996edea579a3f840f885fa53ada6c20d963766bbc51f197ae91926b1a39b4b",
+  "small_prime_list": [
+    257,
+    769,
+    3329
+  ],
+  "odd_period_certificates": [
+    {
+      "p": 257,
+      "least_order_of_two": 16,
+      "period_of_2_to_128_used": 1,
+      "two_to_128_mod_p": 1,
+      "period_certificate_residue": 1,
+      "period_odd": true
+    },
+    {
+      "p": 769,
+      "least_order_of_two": 384,
+      "period_of_2_to_128_used": 3,
+      "two_to_128_mod_p": 360,
+      "period_certificate_residue": 1,
+      "period_odd": true
+    },
+    {
+      "p": 3329,
+      "least_order_of_two": 1664,
+      "period_of_2_to_128_used": 13,
+      "two_to_128_mod_p": 3095,
+      "period_certificate_residue": 1,
+      "period_odd": true
+    }
+  ],
+  "window_primes": [
+    7681,
+    7937,
+    9473,
+    10753,
+    11777,
+    12289,
+    13313,
+    14081,
+    14593,
+    15361
+  ],
+  "window_prime_count": 10,
+  "window_product": 37767309729489632864921355978719912512001,
+  "product_inequality_lhs": 1393796574908163946345982392040522594123776,
+  "product_inequality_rhs": 2417107822687336503354966782638074400768064,
+  "product_inequality_gap": 1023311247779172557008984390597551806644288,
+  "composite_progression_certificates": [
+    {
+      "k": 2,
+      "p": 513,
+      "proper_divisor": 3,
+      "cofactor": 171
+    },
+    {
+      "k": 4,
+      "p": 1025,
+      "proper_divisor": 5,
+      "cofactor": 205
+    },
+    {
+      "k": 5,
+      "p": 1281,
+      "proper_divisor": 3,
+      "cofactor": 427
+    },
+    {
+      "k": 6,
+      "p": 1537,
+      "proper_divisor": 29,
+      "cofactor": 53
+    },
+    {
+      "k": 7,
+      "p": 1793,
+      "proper_divisor": 11,
+      "cofactor": 163
+    },
+    {
+      "k": 8,
+      "p": 2049,
+      "proper_divisor": 3,
+      "cofactor": 683
+    },
+    {
+      "k": 9,
+      "p": 2305,
+      "proper_divisor": 5,
+      "cofactor": 461
+    },
+    {
+      "k": 10,
+      "p": 2561,
+      "proper_divisor": 13,
+      "cofactor": 197
+    },
+    {
+      "k": 11,
+      "p": 2817,
+      "proper_divisor": 3,
+      "cofactor": 939
+    },
+    {
+      "k": 12,
+      "p": 3073,
+      "proper_divisor": 7,
+      "cofactor": 439
+    },
+    {
+      "k": 14,
+      "p": 3585,
+      "proper_divisor": 3,
+      "cofactor": 1195
+    },
+    {
+      "k": 15,
+      "p": 3841,
+      "proper_divisor": 23,
+      "cofactor": 167
+    },
+    {
+      "k": 16,
+      "p": 4097,
+      "proper_divisor": 17,
+      "cofactor": 241
+    },
+    {
+      "k": 17,
+      "p": 4353,
+      "proper_divisor": 3,
+      "cofactor": 1451
+    },
+    {
+      "k": 18,
+      "p": 4609,
+      "proper_divisor": 11,
+      "cofactor": 419
+    },
+    {
+      "k": 19,
+      "p": 4865,
+      "proper_divisor": 5,
+      "cofactor": 973
+    },
+    {
+      "k": 20,
+      "p": 5121,
+      "proper_divisor": 3,
+      "cofactor": 1707
+    },
+    {
+      "k": 21,
+      "p": 5377,
+      "proper_divisor": 19,
+      "cofactor": 283
+    },
+    {
+      "k": 22,
+      "p": 5633,
+      "proper_divisor": 43,
+      "cofactor": 131
+    },
+    {
+      "k": 23,
+      "p": 5889,
+      "proper_divisor": 3,
+      "cofactor": 1963
+    },
+    {
+      "k": 24,
+      "p": 6145,
+      "proper_divisor": 5,
+      "cofactor": 1229
+    },
+    {
+      "k": 25,
+      "p": 6401,
+      "proper_divisor": 37,
+      "cofactor": 173
+    },
+    {
+      "k": 26,
+      "p": 6657,
+      "proper_divisor": 3,
+      "cofactor": 2219
+    },
+    {
+      "k": 27,
+      "p": 6913,
+      "proper_divisor": 31,
+      "cofactor": 223
+    },
+    {
+      "k": 28,
+      "p": 7169,
+      "proper_divisor": 67,
+      "cofactor": 107
+    },
+    {
+      "k": 29,
+      "p": 7425,
+      "proper_divisor": 3,
+      "cofactor": 2475
+    },
+    {
+      "k": 32,
+      "p": 8193,
+      "proper_divisor": 3,
+      "cofactor": 2731
+    },
+    {
+      "k": 33,
+      "p": 8449,
+      "proper_divisor": 7,
+      "cofactor": 1207
+    },
+    {
+      "k": 34,
+      "p": 8705,
+      "proper_divisor": 5,
+      "cofactor": 1741
+    },
+    {
+      "k": 35,
+      "p": 8961,
+      "proper_divisor": 3,
+      "cofactor": 2987
+    },
+    {
+      "k": 36,
+      "p": 9217,
+      "proper_divisor": 13,
+      "cofactor": 709
+    },
+    {
+      "k": 38,
+      "p": 9729,
+      "proper_divisor": 3,
+      "cofactor": 3243
+    },
+    {
+      "k": 39,
+      "p": 9985,
+      "proper_divisor": 5,
+      "cofactor": 1997
+    },
+    {
+      "k": 40,
+      "p": 10241,
+      "proper_divisor": 7,
+      "cofactor": 1463
+    },
+    {
+      "k": 41,
+      "p": 10497,
+      "proper_divisor": 3,
+      "cofactor": 3499
+    },
+    {
+      "k": 43,
+      "p": 11009,
+      "proper_divisor": 101,
+      "cofactor": 109
+    },
+    {
+      "k": 44,
+      "p": 11265,
+      "proper_divisor": 3,
+      "cofactor": 3755
+    },
+    {
+      "k": 45,
+      "p": 11521,
+      "proper_divisor": 41,
+      "cofactor": 281
+    },
+    {
+      "k": 47,
+      "p": 12033,
+      "proper_divisor": 3,
+      "cofactor": 4011
+    },
+    {
+      "k": 49,
+      "p": 12545,
+      "proper_divisor": 5,
+      "cofactor": 2509
+    },
+    {
+      "k": 50,
+      "p": 12801,
+      "proper_divisor": 3,
+      "cofactor": 4267
+    },
+    {
+      "k": 51,
+      "p": 13057,
+      "proper_divisor": 11,
+      "cofactor": 1187
+    },
+    {
+      "k": 53,
+      "p": 13569,
+      "proper_divisor": 3,
+      "cofactor": 4523
+    },
+    {
+      "k": 54,
+      "p": 13825,
+      "proper_divisor": 5,
+      "cofactor": 2765
+    },
+    {
+      "k": 56,
+      "p": 14337,
+      "proper_divisor": 3,
+      "cofactor": 4779
+    },
+    {
+      "k": 58,
+      "p": 14849,
+      "proper_divisor": 31,
+      "cofactor": 479
+    },
+    {
+      "k": 59,
+      "p": 15105,
+      "proper_divisor": 3,
+      "cofactor": 5035
+    },
+    {
+      "k": 61,
+      "p": 15617,
+      "proper_divisor": 7,
+      "cofactor": 2231
+    },
+    {
+      "k": 62,
+      "p": 15873,
+      "proper_divisor": 3,
+      "cofactor": 5291
+    },
+    {
+      "k": 63,
+      "p": 16129,
+      "proper_divisor": 127,
+      "cofactor": 127
+    }
+  ],
+  "minimum_generic_sharpness": {
+    "a": 1920,
+    "p": 7681,
+    "a_mod_128": 0,
+    "two_power_a_mod_p": 7680,
+    "scope": "Only the generic seed-prime hypotheses; no unitary-perfect completion asserted."
+  },
+  "false_thirteen_fourteenths_example": {
+    "a": 512,
+    "c": 37,
+    "T": 476,
+    "count_bound_lhs": 518,
+    "count_bound_rhs": 518,
+    "balance_lhs": 513,
+    "balance_rhs": 513,
+    "claimed_strict_lhs": 6669,
+    "claimed_strict_rhs": 6664,
+    "scope": "Arithmetic counterexample to deduction from count and balance; not a counterexample to the exact UPN target."
+  },
+  "correct_ratio_sufficient_threshold": 65
+}

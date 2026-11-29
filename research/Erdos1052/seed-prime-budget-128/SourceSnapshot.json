@@ -1,0 +1,36 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R2.H3",
+  "lease": "4fe99687-e1b8-47df-a905-bd9839dde283",
+  "parent": {
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R2.lean",
+    "blob": "4020a85188c8e023d8e8cce5060b598bedd2dbdc",
+    "local_file": "ParentR2.lean"
+  },
+  "exact_main_proof_present": false,
+  "exact_child_R1_on_main": false,
+  "pending": {
+    "number": 50330,
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/50330",
+    "head": "71c39b25c9ee01c972cb41513264fca9ee8dda7c",
+    "repo": "cole-dexter/open-math-agents",
+    "state": "open",
+    "merged": false,
+    "source_blob": "21deb8f5220020a5d2bf76eb150deb62c3e4c214",
+    "source_url": "https://github.com/cole-dexter/open-math-agents/blob/71c39b25c9ee01c972cb41513264fca9ee8dda7c/reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R2.H3.R1.lean",
+    "local_file": "PendingR1.lean",
+    "runs": [
+      {
+        "id": 46206816756,
+        "name": "check-proof #50330",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 57328,
+        "jobs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/actions/runs/46206816756/jobs",
+        "logs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/actions/runs/46206816756/logs",
+        "workflow_id": 430825582
+      }
+    ]
+  },
+  "relevant_current_main_search_snapshot": "f472fa790375b48acd3c83c4b42443dc7482c519",
+  "plan_note": 251573
+}

@@ -16,5 +16,9 @@
   "PublicationGuard.json",
   "Published.json",
   "SelectedFiles.json",
-  "Manifest.json"
+  "Manifest.json",
+  "OfficialAccepted.log",
+  "OfficialAccepted.json",
+  "PRDescription-accepted.md",
+  "FinalHandoff.md"
 ]

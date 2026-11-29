@@ -8,7 +8,7 @@ Target: `Erdos101.erdos_101.R1.H2.R1.H2.R3.H1`, the finite intersection bound fo
 
 Official proof-length measurements: **7088 → 6538**, saving **550 significant characters (7.759594%)**. The sole exact pending competitor has **13416**. Both shortening thresholds are satisfied without any renaming or whitespace-only changes.
 
-The exact changed helper passed its only local Lean check. Full canonical validation remains for official CI.
+The exact changed helper passed its only local Lean check. The full canonical proof and original imports have since passed official CI at the exact submitted head; details and the saved acceptance log are recorded below.
 
 ## Immutable sources and prior work
 
@@ -45,7 +45,7 @@ Its sole run passed with pinned Lean 4.33.1, `-j1 -M2048 -DwarningAsError=true`,
 
 Static canonical lint also passed in an isolated proof path with the exact defining parent. `SourceGuard.json` records the unchanged statement, imports, remaining proof code, and exact helper extraction. `Candidate.diff` contains the full change. No build, dependency download, compiler retry, or public mutation occurred.
 
-The isolated check validates the replaced helper. It does **not** compile the full resultant proof or its canonical ancestor chain; official CI must validate the complete candidate.
+The isolated check validates the replaced helper. It does **not** compile the full resultant proof or its canonical ancestor chain. That separate full-file validation has now been completed by official CI, as recorded below.
 
 ## Other bounded inspections
 
@@ -59,4 +59,16 @@ These are three bounded source inspections, not an exhaustive claim about all ev
 
 Root submitted the unchanged candidate as [PR #52005](https://github.com/lefttosolve2/open-math-agents/pull/52005) at **2026-11-29T01:14:48Z**, head `700f36c4a81723bc9ca0336027068f5e69ca19a3`, proof blob `0a06ff936916fa05022d0174ffda8668107ed13a`. The one-file diff has 15 additions and 26 deletions. Root verified the exact source, diff, and public body; the existing `PRDescription.md` is unchanged, with only GitHub trailing-newline trimming ignored by the body guard.
 
-[Official run 46210270733](https://github.com/lefttosolve2/open-math-agents/actions/runs/46210270733) was **queued at the 01:18 UTC snapshot**. No official acceptance or merge is claimed. `Published.json` preserves the reported identities and status. The successful isolated helper check and its narrower scope remain exactly as recorded above; no further compiler run, build, or download was performed.
+[Official run 46210270733](https://github.com/lefttosolve2/open-math-agents/actions/runs/46210270733) was initially queued at the 01:18 UTC snapshot, preserved in `Published-submitted.json`. Its check-proof job **141182195224** subsequently accepted the complete canonical file at **2026-11-29T01:26:36.9634494Z**, with only `propext`, `Classical.choice` and `Quot.sound`. No new merge confirmation was obtained. `Published.json` records the accepted current status and retains the earlier queued snapshot as history. The successful isolated local check and its narrower scope remain exactly as recorded above; no further local compiler run, build or download was performed.
+
+## Official acceptance evidence and description update
+
+`OfficialAccepted.log` contains the checked-out merge description with submitted head `700f36c4a81723bc9ca0336027068f5e69ca19a3`, the exact canonical proof path, the official shortening result **6538 against 7088**, and this final verdict line:
+
+```text
+2026-11-29T01:26:36.9634494Z accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound
+```
+
+`OfficialAccepted.json` identifies run 46210270733, job 141182195224 and the same submitted head. These saved records were supplied by the coordinator; this update inspected them locally and did not request another run. The candidate SHA-256 and Git blob still match the frozen submission.
+
+`PRDescription-submitted.md` preserves the original body. The revised `PRDescription-accepted.md` changes only the final validation bullet to report the full official check. The coordinator published it and confirmed an exact API match at **2026-11-29 01:37:15 UTC**, with unchanged source head and the PR open and unmerged. `PRDescription.md` now mirrors that verified public body.

@@ -1,0 +1,5 @@
+'Erdos1052SeedPrimeBudget128.seed_mod_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedPrimeBudget128.seed_prime_minimum128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedPrimeBudget128.seed_product_budget128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedPrimeBudget128.seed_count_budget128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedPrimeBudget128.complement_twelve_thirteenths' depends on axioms: [propext, Classical.choice, Quot.sound]

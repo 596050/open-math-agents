@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7606,
+      "sha256": "87df4d00423fc4dd2fcccb80013c44faecf8a3062518e48d33b721eb23b85b43"
+    },
+    {
+      "path": "SeedPrimeBudget128.lean",
+      "bytes": 9805,
+      "sha256": "71553c4bb19fc81f6c930196b69f385a46fcd455d758a8ba069c922f410f7398"
+    },
+    {
+      "path": "SeedPrimeBudget128.check1.log",
+      "bytes": 554,
+      "sha256": "5f4222a38a698b6e482ed37ab52bde90c51a634a6574b34dc657edf40d46e96b"
+    },
+    {
+      "path": "SeedPrimeBudget128.check1.json",
+      "bytes": 1712,
+      "sha256": "787995a5b9c65f2fa2a0afecf578e6f76e95bdb5b31fb85882c4d1b865d64e4d"
+    },
+    {
+      "path": "IndependentAudit.md",
+      "bytes": 6811,
+      "sha256": "553d9de7b5360c3573ec9562b942646e020b9ef63feac6df534d2c8792e46699"
+    },
+    {
+      "path": "IndependentArithmetic.json",
+      "bytes": 6886,
+      "sha256": "d3be258cc826f95bf45cd022f1353a22dfceb2f33a5e80327016186e673005aa"
+    },
+    {
+      "path": "Step0Audit.md",
+      "bytes": 3987,
+      "sha256": "4e1b01a2089a1cbcea0e31d4b7411556767c558a86f50c8750d45a466263d13b"
+    },
+    {
+      "path": "SourceSnapshot.json",
+      "bytes": 1500,
+      "sha256": "0e0a52ef03927707a858cdc3af1f0d48f3e8baa0be6b12b45539f0cb1710bab8"
+    },
+    {
+      "path": "StatementGuard.json",
+      "bytes": 1208,
+      "sha256": "cad38788613587b5d9b106abd4eec7ed714ae6de537bce0ace9a016a47e10921"
+    }
+  ],
+  "accepted_source": "SeedPrimeBudget128.lean",
+  "all_five_axiom_audits_allowed_only": true,
+  "full_ancestor_import_checked": false,
+  "uniform_exponent_bound_proved": false
+}

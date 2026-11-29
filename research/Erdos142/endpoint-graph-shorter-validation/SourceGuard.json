@@ -67,5 +67,21 @@
     "exact_changed_lines_preserved": true,
     "executed": false,
     "status_file": "LocalCheckStatus.json"
+  },
+  "official_kernel_validation": {
+    "verdict": "accepted",
+    "head": "89ee5b2f9f104c5999583bc33274aa0df3e49aa4",
+    "run_id": 46210359152,
+    "job_id": 141182463460,
+    "accepted_at_utc": "2026-11-29T01:27:40.2621468Z",
+    "full_original_imports": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "metadata_file": "OfficialAccepted.json",
+    "log_file": "OfficialAccepted.log",
+    "local_check_status_unchanged": true
   }
 }

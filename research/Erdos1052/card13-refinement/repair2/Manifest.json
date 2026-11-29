@@ -4,14 +4,14 @@
   "head": "242569fe6c4bb769d2ccff74782e683b465c0cb4",
   "canonical_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R2.H2.R1.lean",
   "canonical_sha256": "59fcfa4436240f7bc2c1ab503f1724f7d0abe5d2d90c0eab839aa600f87e3e65",
-  "official_ci_status": "queued",
+  "official_ci_status": "accepted",
   "official_run_id": 46210181077,
-  "status_snapshot_at_utc": "2026-11-29T01:18Z",
+  "status_snapshot_at_utc": "2026-11-29T01:36:49Z",
   "files": [
     {
       "name": "README.md",
-      "bytes": 3497,
-      "sha256": "f81e0c164282262f6377347ab4656667564b1b389d3c069ea52d00d72eee083f"
+      "bytes": 3791,
+      "sha256": "d2e48921c82d443a1872d3b6c27d9f9a90d6f566b0c78fb0dca656772aa49a74"
     },
     {
       "name": "ReductionR1.lean",
@@ -85,17 +85,38 @@
     },
     {
       "name": "Published.json",
-      "bytes": 2519,
-      "sha256": "1c8189daca71de150f6c3eac07674648676497efd93716f43602ee6a10735b7a"
+      "bytes": 2888,
+      "sha256": "22787747f092ee500d728fe8883c1b541b7b17bc0aa297487165bb49ac1b2b01"
     },
     {
       "name": "SelectedFiles.json",
-      "bytes": 434,
-      "sha256": "e66e9e44025110f515dc969168fcf8633dcae93b20718fa369ac1d2cc72ff6a9"
+      "bytes": 539,
+      "sha256": "022f3cfd57cd8e22c652011a8717ebedc4a52942b7aa74cd88dd6cc2e8956f47"
+    },
+    {
+      "name": "OfficialAccepted.log",
+      "bytes": 34036,
+      "sha256": "d616101903e65d3900977cd31c0e2be96f8da1ed739f9231bb5526276f7c6849"
+    },
+    {
+      "name": "OfficialAccepted.json",
+      "bytes": 513,
+      "sha256": "b6b4aaca03c3bb77dfaa8e429c28a53189d08b7c5a61a3c112da4a0bac5da391"
+    },
+    {
+      "name": "PRDescription-accepted.md",
+      "bytes": 6259,
+      "sha256": "9f9c1648716e4cb3158e13ba2c924230cdd1ab0c434c9c58d612b86af04b6ad1"
+    },
+    {
+      "name": "FinalHandoff.md",
+      "bytes": 1073,
+      "sha256": "c5bdffa5b1fe4bbd22dea511d8c17c46dc8e90418e24cf3afdf67d59fb7a58c2"
     }
   ],
   "manifest_self_hashed": false,
   "excluded": [
     "Repair2Packet.zip (archive of selected files)"
-  ]
+  ],
+  "official_job_id": 141181923550
 }

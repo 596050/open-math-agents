@@ -1,0 +1,44 @@
+{
+  "source_sha256": "71553c4bb19fc81f6c930196b69f385a46fcd455d758a8ba069c922f410f7398",
+  "imports": [
+    "Mathlib.Data.Nat.Totient",
+    "Mathlib.Data.Nat.Factorization.Basic",
+    "Mathlib.GroupTheory.OrderOfElement",
+    "Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.NormNum.Prime",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "missing_direct_imports": [],
+  "small_primes": [
+    7681,
+    7937,
+    9473,
+    10753,
+    11777,
+    12289,
+    13313,
+    14081,
+    14593,
+    15361
+  ],
+  "product": 37767309729489632864921355978719912512001,
+  "budget_gap": 1023311247779172557008984390597551806644288,
+  "rejected_endpoint_counterexample": {
+    "a": 512,
+    "c": 37,
+    "T": 476,
+    "balance": true,
+    "count_bound": true,
+    "false_13_over_14": false
+  },
+  "claimed_endpoint": "12*(a+1)<13*T under explicit balance, 0<a and128|a",
+  "no_uniform_bound_claim": true,
+  "accepted_check": "SeedPrimeBudget128.check1.json",
+  "exit_code": 0,
+  "all_five_axiom_audits_allowed_only": true,
+  "source_frozen": true
+}

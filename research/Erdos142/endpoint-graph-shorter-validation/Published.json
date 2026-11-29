@@ -16,16 +16,14 @@
   "source_readback_exact": true,
   "body_readback_exact": true,
   "body_file": "PRDescription.md",
-  "body_sha256": "50621810550f0c7c02304c600d4ff45a7e3f6336dd29b7223cd63ac01201d152",
+  "body_sha256": "27d0f8d5426cf30b4f86e15cf85eecc73282cda65801f27f8cddd37ed5d77236",
   "publication_evidence_basis": "Submission time, head, blob, file statistics and exact source/body API readbacks reported by the submission coordinator; local source hash and Git blob independently verified during packaging.",
   "official_ci_head": "89ee5b2f9f104c5999583bc33274aa0df3e49aa4",
-  "official_ci_status": "queued",
-  "official_ci_conclusion": null,
+  "official_ci_status": "completed",
+  "official_ci_conclusion": "success",
   "official_run_id": 46210359152,
   "official_run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46210359152",
-  "official_run_snapshot_at_utc": "2026-11-29T01:18Z",
-  "official_run_snapshot_precision": "minute",
-  "official_ci_status_basis": "Verified queued status reported by the submission coordinator; no new workflow lookup by packet preparer.",
+  "official_ci_status_basis": "Saved official check-proof job log and coordinator-confirmed acceptance.",
   "significant_characters": {
     "baseline": 2784,
     "candidate": 2634,
@@ -36,8 +34,53 @@
   "local_compiler_status": "not started: missing cached imports",
   "local_compiler_invoked": false,
   "local_axiom_audit_ran": false,
-  "full_official_acceptance_pending": true,
+  "full_official_acceptance_pending": false,
   "local_check_evidence": "LocalCheckStatus.json",
   "user_edited_142_paths_overlap": false,
-  "recorded_at_utc": "2026-11-29T01:21:19.273134+00:00"
+  "recorded_at_utc": "2026-11-29T01:21:19.273134+00:00",
+  "submission_ci_snapshot": {
+    "official_ci_status": "queued",
+    "official_ci_conclusion": null,
+    "official_run_id": 46210359152,
+    "official_run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46210359152",
+    "official_run_snapshot_at_utc": "2026-11-29T01:18Z",
+    "official_run_snapshot_precision": "minute",
+    "official_ci_status_basis": "Verified queued status reported by the submission coordinator; no new workflow lookup by packet preparer."
+  },
+  "official_verdict": "accepted",
+  "official_ci_accepted": true,
+  "official_job_id": 141182463460,
+  "official_accepted_at_utc": "2026-11-29T01:27:40.2621468Z",
+  "official_acceptance_evidence": {
+    "metadata": "OfficialAccepted.json",
+    "log": "OfficialAccepted.log",
+    "full_original_imports": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "submitted_description": {
+    "file": "PRDescription-submitted.md",
+    "sha256": "50621810550f0c7c02304c600d4ff45a7e3f6336dd29b7223cd63ac01201d152",
+    "public_match": "Original submitted body, exact API-readback verified at publication."
+  },
+  "accepted_description": {
+    "file": "PRDescription-accepted.md",
+    "sha256": "27d0f8d5426cf30b4f86e15cf85eecc73282cda65801f27f8cddd37ed5d77236",
+    "status": "published; exact API readback confirmed by root",
+    "public_update_confirmed": true,
+    "public_updated_at_utc": "2026-11-29T01:37:37Z",
+    "api_readback_exact": true,
+    "current_copy": "PRDescription.md"
+  },
+  "merge_status": "Open and unmerged at the confirmed 2026-11-29T01:37:37Z update.",
+  "updated_at_utc": "2026-11-29T01:37:37Z",
+  "pr_state_snapshot": {
+    "state": "open",
+    "merged": false,
+    "reported_at_utc": "2026-11-29T01:37:37Z",
+    "basis": "Root exact public-body/head/state API readback"
+  }
 }

@@ -1,0 +1,15 @@
+{
+  "verdict": "accepted",
+  "run_id": 46210181077,
+  "job_id": 141181923550,
+  "head": "242569fe6c4bb769d2ccff74782e683b465c0cb4",
+  "acceptance_line": "2026-11-29T01:30:25.1576075Z accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "workflow_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46210181077",
+  "full_original_imports": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source": "Official check-proof job log"
+}

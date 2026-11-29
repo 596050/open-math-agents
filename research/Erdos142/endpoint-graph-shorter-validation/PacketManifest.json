@@ -4,17 +4,17 @@
   "target": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2",
   "canonical_path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2.lean",
   "local_compiler_status": "not started: missing cached imports",
-  "official_ci_status": "queued",
+  "official_ci_status": "accepted",
   "files": [
     {
       "name": "README.md",
-      "bytes": 3183,
-      "sha256": "fb1ea685f84ea9f0211a81a7c06a88127a5ff3c94ef3017fe754f2bfa33960b8"
+      "bytes": 4027,
+      "sha256": "e80f3f726771c81c686e6c2fe3ca5934cbe833f07a86195d678362f10ec9a102"
     },
     {
       "name": "Audit.md",
-      "bytes": 9180,
-      "sha256": "afb73b5fc868e417d2c35bbab7949e89637c8011f2fe412c659e56bbd634dbad"
+      "bytes": 10086,
+      "sha256": "8c330fef0445d6df6db1455ca8d60d6a701b0ec34b85dc9f367a7f6976916bd9"
     },
     {
       "name": "Candidate.lean",
@@ -83,8 +83,8 @@
     },
     {
       "name": "SourceGuard.json",
-      "bytes": 2912,
-      "sha256": "9772e5b8c82870ff871c33d3616f0432c906af1f1c4b2d718495e836726950e1"
+      "bytes": 3391,
+      "sha256": "543078b9f36568249c4d7e8c8766541fb103a82fa3f869ed5afb6f06a24e5cfe"
     },
     {
       "name": "LintInvocation.json",
@@ -123,8 +123,8 @@
     },
     {
       "name": "PRDescription.md",
-      "bytes": 2649,
-      "sha256": "50621810550f0c7c02304c600d4ff45a7e3f6336dd29b7223cd63ac01201d152"
+      "bytes": 2959,
+      "sha256": "27d0f8d5426cf30b4f86e15cf85eecc73282cda65801f27f8cddd37ed5d77236"
     },
     {
       "name": "PRTitle.txt",
@@ -133,13 +133,38 @@
     },
     {
       "name": "Published.json",
-      "bytes": 2262,
-      "sha256": "4022d81555e6802b78d0f491aa82da2f017e47c87248920daf070ec704cce5bb"
+      "bytes": 3966,
+      "sha256": "a19c95eb8e053f4cd24bca3a83e3d0b233459836fe5cb1de806dbfb96312edef"
+    },
+    {
+      "name": "OfficialAccepted.json",
+      "bytes": 513,
+      "sha256": "0e996fff7be9411f02e348949ec5c1888f3cca47ead5ecfe5853dbda1fb0064e"
+    },
+    {
+      "name": "OfficialAccepted.log",
+      "bytes": 33737,
+      "sha256": "1c35e6f25b5ca9bd70608bb02695af8118275c6d7b7305271c0b019bd6e167ef"
+    },
+    {
+      "name": "PRDescription-submitted.md",
+      "bytes": 2649,
+      "sha256": "50621810550f0c7c02304c600d4ff45a7e3f6336dd29b7223cd63ac01201d152"
+    },
+    {
+      "name": "PRDescription-accepted.md",
+      "bytes": 2959,
+      "sha256": "27d0f8d5426cf30b4f86e15cf85eecc73282cda65801f27f8cddd37ed5d77236"
+    },
+    {
+      "name": "FinalHandoff.md",
+      "bytes": 2125,
+      "sha256": "8ea027bfb156664ad025b6c04955a08315cc4333c834885f40ae6228146acd4a"
     },
     {
       "name": "PacketFiles.txt",
-      "bytes": 457,
-      "sha256": "ab5ce0d73b7dedb16b8bca05040924e7d6f9e2c2ef843e30854b716aa2169b0e"
+      "bytes": 569,
+      "sha256": "8e2acf18abe37b4c2ceb6ca3851b2c51325526cb7430d47aff8efaf9c1ad40d2"
     }
   ],
   "manifest_self_hashed": false,
@@ -150,5 +175,7 @@
   "pr": 52045,
   "head": "89ee5b2f9f104c5999583bc33274aa0df3e49aa4",
   "official_run_id": 46210359152,
-  "official_run_snapshot_at_utc": "2026-11-29T01:18Z"
+  "official_accepted_at_utc": "2026-11-29T01:27:40.2621468Z",
+  "official_job_id": 141182463460,
+  "public_description_updated_at_utc": "2026-11-29T01:37:37Z"
 }

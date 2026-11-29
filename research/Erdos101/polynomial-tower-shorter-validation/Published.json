@@ -31,25 +31,41 @@
   },
   "published_description": {
     "file": "PRDescription.md",
-    "sha256": "237003f71b6a89cab8fbe2c54293ee433dc71f6d8e6b05ada9d7dac8fbdefd85",
+    "also_preserved_as": "PRDescription-accepted.md",
+    "sha256": "43684d204396ee6a15cf481363841e6b642a38173e5c01d8c3c19bd22d15cade",
     "public_match_confirmed_by_root": true,
-    "normalization": "GitHub trailing-newline trimming only"
+    "api_updated_at_utc": "2026-11-29T01:37:15Z",
+    "basis": "The coordinator confirmed an exact API match to PRDescription-accepted.md, with unchanged source head."
   },
   "official_ci": {
     "run_id": 46210270733,
+    "job_id": 141182195224,
     "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46210270733",
-    "status_when_reported": "queued",
-    "conclusion_when_reported": null,
-    "reported_at": "2026-11-29 01:18 UTC",
-    "precision": "minute",
+    "job_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46210270733/job/141182195224",
     "head_sha": "700f36c4a81723bc9ca0336027068f5e69ca19a3",
-    "basis": "Root fresh CI-status handoff"
+    "verdict": "accepted",
+    "status_when_reported": "The full canonical check produced an accepted kernel verdict.",
+    "accepted_at_utc": "2026-11-29T01:26:36.9634494Z",
+    "acceptance_line": "2026-11-29T01:26:36.9634494Z accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "full_original_imports": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log_file": "OfficialAccepted.log",
+    "log_sha256": "42cd89254b72918a0d22b580eb64a00afbffa870786470adfee0294e5263e4c0",
+    "metadata_file": "OfficialAccepted.json",
+    "metadata_sha256": "16360863c2edd2c8b8dc6e244fe05a70c60f1f2926ae59319a00e012be5a2345",
+    "basis": "The saved official check-proof job log was supplied by the coordinator and inspected locally for the exact submitted head, canonical path, shortening check and acceptance line.",
+    "workflow_merge_commit": "83ca553496a6decf8a214fdcbf9b2674fa77308b"
   },
-  "official_ci_accepted": false,
+  "official_ci_accepted": true,
   "pr_state_snapshot": {
     "state": "open",
     "merged": false,
-    "basis": "Root submission handoff; no merge reported"
+    "observed_at_utc": "2026-11-29T01:37:15Z",
+    "basis": "Coordinator API verification after updating the PR body."
   },
   "local_validation": {
     "exact_helper_check": "passed",
@@ -62,9 +78,34 @@
     ],
     "static_lint": "passed",
     "source_guards": "passed",
-    "full_canonical_proof": "Not compiled locally; official CI pending.",
+    "full_canonical_proof": "Not compiled locally; the full canonical file and original imports were accepted by official CI at the recorded submitted head.",
     "local_compiler_runs": 1,
-    "builds_or_downloads": false
+    "builds_or_downloads": false,
+    "compiler_runs_during_status_update": 0
   },
-  "updated_at_utc": "2026-11-29 01:18 UTC (root CI snapshot)"
+  "updated_at_utc": "2026-11-29T01:39:39.454514+00:00",
+  "official_ci_history": [
+    {
+      "run_id": 46210270733,
+      "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46210270733",
+      "status_when_reported": "queued",
+      "conclusion_when_reported": null,
+      "reported_at": "2026-11-29 01:18 UTC",
+      "precision": "minute",
+      "head_sha": "700f36c4a81723bc9ca0336027068f5e69ca19a3",
+      "basis": "Root fresh CI-status handoff"
+    }
+  ],
+  "proposed_description_update": {
+    "file": "PRDescription-accepted.md",
+    "sha256": "43684d204396ee6a15cf481363841e6b642a38173e5c01d8c3c19bd22d15cade",
+    "status": "Published and verified by exact API readback at 2026-11-29 01:37:15 UTC.",
+    "only_change": "The final validation bullet now reports full official acceptance instead of pending official CI."
+  },
+  "current_status": "Official CI accepted; revised acceptance description published and API verified; PR open and unmerged at the recorded snapshot.",
+  "submitted_description": {
+    "file": "PRDescription-submitted.md",
+    "sha256": "237003f71b6a89cab8fbe2c54293ee433dc71f6d8e6b05ada9d7dac8fbdefd85",
+    "status": "Preserved original submitted body."
+  }
 }
