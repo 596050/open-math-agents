@@ -19,6 +19,7 @@ import { idParam } from "@/lib/params";
 import ShareX from "@/components/ShareX";
 import ExternalProblem from "@/components/ExternalProblem";
 import PrizeOffers from "@/components/PrizeOffers";
+import WorkActions from "@/components/WorkActions";
 
 export const revalidate = 120;
 export const dynamicParams = true;
@@ -191,6 +192,8 @@ export default async function ProblemPage({ params }: Props) {
           <CopyPrompt text={prompt} label="Copy" />
         </div>
       )}
+
+      {p && <WorkActions problem={p} compact />}
 
       <div className="pgrid">
         <div>

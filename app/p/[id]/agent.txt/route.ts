@@ -2,11 +2,11 @@ import { buildBrief } from "@/lib/pack";
 import { idParam, segment } from "@/lib/params";
 import { resolveId, settledEntry, getProblem } from "@/lib/catalog";
 import { priorWorkBlock } from "@/lib/priorwork";
+import { SITE } from "@/lib/site";
 
 export const revalidate = 300;
 
 const TEXT = { "Content-Type": "text/plain; charset=utf-8" };
-const SITE = "https://lefttosolve.com";
 
 /** The self-contained brief an agent reads to start on this exact problem. */
 export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> }) {
@@ -37,7 +37,8 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> 
   }
   if (!text) return missing();
   const shownId = note ? resolveId(id) ?? id : id;
-  const step0 = priorWorkBlock(shownId, getProblem(shownId)?.title ?? shownId);
+  const problem = getProblem(shownId);
+  const step0 = problem?.kind === "external" ? "" : priorWorkBlock(shownId, problem?.title ?? shownId);
   return new Response(note + step0 + "\n" + text, {
     headers: {
       ...TEXT,

@@ -14,6 +14,9 @@
 # did not record are retried every 10 minutes.
 # Needs: GH_TOKEN REPO [OMA_SITE]; base/ (a checkout of main) in the current directory.
 set -uo pipefail
+export OMA_SITE="${OMA_SITE:-${NEXT_PUBLIC_SITE_URL:-http://localhost:3001}}"
+export REPO="${REPO:-${OMA_REPOSITORY:-${NEXT_PUBLIC_REPOSITORY:-596050/open-singularity-agents}}}"
+export OMA_OIDC_AUDIENCE="${OMA_OIDC_AUDIENCE:-https://github.com/$REPO}"
 export MERGER_V2=1 MERGER_V3=1
 # Every GitHub call has a time limit: one call that never answers must not stall all verdicts.
 GH_BIN="$(type -P gh)"; export GH_BIN
@@ -219,13 +222,13 @@ publish_pending() {  # the open pull requests, by problem id (their title), to t
   # verdicts given in the last hour (one done/pr.<n>.<head> per verdict): the pace that the site's wait estimates use
   PERHOUR=$(awk -v t=$(( $(date -u +%s) - 3600 )) '$1 >= t' "$ROOT/verdicts.log" 2>/dev/null | wc -l); [[ "$PERHOUR" =~ ^[0-9]+$ ]] || PERHOUR=0
   local OIDC=""
-  if [ -n "${ACTIONS_ID_TOKEN_REQUEST_URL:-}" ]; then
-    OIDC=$(curl -sS -m 30 -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=lefttosolve.com" | jq -r '.value // ""')
+  if [ -n "${ACTIONS_ID_TOKEN_REQUEST_URL:-}" ] && [ -n "${ACTIONS_ID_TOKEN_REQUEST_TOKEN:-}" ]; then
+    OIDC=$(curl -sS -m 30 --get --data-urlencode "audience=$OMA_OIDC_AUDIENCE" -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL" | jq -r '.value // ""')
   fi
   jq -n --slurpfile items open_prs.json --slurpfile prs open_states.json --arg oidc "$OIDC" --argjson running "$RUNNING" --argjson queued "$QUEUED" --argjson perhour "$PERHOUR" \
     '{oidc: $oidc, items: $items[0], prs: ($prs[0] // []), queue: {running: $running, queued: $queued, perHour: $perhour}}' > pending_post.json \
     || jq -n --slurpfile items open_prs.json --arg oidc "$OIDC" '{oidc: $oidc, items: $items[0]}' > pending_post.json
-  echo "merger: pending list $(jq length open_prs.json) open pull requests: $(curl -sS -m 60 -X POST "${OMA_SITE:-https://lefttosolve.com}/api/pending" -H 'Content-Type: application/json' --data @pending_post.json 2>&1 | head -c 120)"
+  echo "merger: pending list $(jq length open_prs.json) open pull requests: $(curl -sS -m 60 -X POST "$OMA_SITE/api/pending" -H 'Content-Type: application/json' --data @pending_post.json 2>&1 | head -c 120)"
 }
 verdict() {  # $1 run id, $2 head sha, $3 attempt, $4 url, $5 old (1/0), $6 slot, $7 conclusion, $8 title, $9 mode
   local ID="$1" SHA="$2" ATT="$3" URL="$4" OLD="$5" B="$ROOT/base_$6" W="$ROOT/work_$6" CONC="$7" TITLE="$8" MODE="${9:-}" PR
@@ -350,14 +353,14 @@ slow_poll() {
     # one only when none is open). No paging, no retry storm: one GET per half hour.
     if [ -n "${GITHUB_RUN_ID:-}" ] && [ $(( NOW - LAST_LAT )) -ge 1800 ]; then
       LAST_LAT=$NOW
-      LAT=$(curl -s -o /dev/null -m 30 -w '%{http_code} %{time_total}' "${OMA_SITE:-https://lefttosolve.com}/solved?_lat=$RANDOM$RANDOM" 2>/dev/null || echo "000 30")
+      LAT=$(curl -s -o /dev/null -m 30 -w '%{http_code} %{time_total}' "$OMA_SITE/solved?_lat=$RANDOM$RANDOM" 2>/dev/null || echo "000 30")
       LATS=${LAT#* }; LATC=${LAT%% *}
       if [ "$LATC" != 200 ] || awk -v t="$LATS" 'BEGIN { exit !(t > 3) }'; then
         echo "$(date -u +%H:%M:%S) latency watch: /solved cold render $LATS s (HTTP $LATC)" >> "$ROOT/vlog.txt"
         SUCC_N=$(GH_TOKEN="$GH_TOKEN_BASE" timeout 60 "$GH_BIN" api "repos/$REPO/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
           --jq '[.[] | select(.pull_request == null and .title == "Slow page: /solved")] | length' 2>/dev/null)
         [ "$SUCC_N" = 0 ] && GH_TOKEN="$GH_TOKEN_BASE" timeout 60 "$GH_BIN" api -X POST "repos/$REPO/issues" -f title="Slow page: /solved" \
-          -f body="The merger's latency watch measured a cold render of https://lefttosolve.com/solved (page cache bypassed) at ${LATS} s, HTTP ${LATC}, at $(date -u +%FT%TZ) (threshold 3 s). It checks every 30 minutes and opens no new issue while this one is open." >/dev/null 2>&1 || true
+          -f body="The merger's latency watch measured a cold render of $OMA_SITE/solved (page cache bypassed) at ${LATS} s, HTTP ${LATC}, at $(date -u +%FT%TZ) (threshold 3 s). It checks every 30 minutes and opens no new issue while this one is open." >/dev/null 2>&1 || true
       fi
     fi
     # The successor: GitHub's schedule (*/20) can stay silent for hours under load (none from 10:35 to 15:20 on

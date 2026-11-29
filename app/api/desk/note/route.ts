@@ -3,6 +3,22 @@ import { json, UUID, guarded } from "@/lib/desk";
 import { OFFLINE_LEASE, dbDown, notStored } from "@/lib/deskoffline";
 import { planItems } from "@/lib/snippet";
 import { BoardOff, boardOp } from "@/lib/team";
+import { REPO } from "@/lib/site";
+
+/** Native submissions in this project or its same-named forks are not outside prior work. */
+function isOwnRepositoryReference(value: string): boolean {
+  try {
+    const url = new URL(value);
+    if (!["github.com", "www.github.com"].includes(url.hostname.toLowerCase())) return false;
+    const [, rawOwner, rawName] = url.pathname.split("/");
+    if (!rawOwner || !rawName) return false;
+    const name = decodeURIComponent(rawName).replace(/\.git$/i, "").toLowerCase();
+    const configuredName = (REPO.split("/")[1] ?? "").replace(/\.git$/i, "").toLowerCase();
+    return name === "open-math-agents" || name === configuredName;
+  } catch {
+    return false;
+  }
+}
 
 /**
  * POST /api/desk/note?lease=<lease> with the note as the body (plain text, or JSON {"note": "..."}).
@@ -34,7 +50,7 @@ async function post(req: Request) {
   // "SOLVED ELSEWHERE: <url>" (tools/oma.sh solved-elsewhere): off the desk at once, pending a review.
   const elsewhere = /^SOLVED ELSEWHERE:\s*(https?:\/\/\S+)/i.exec(note);
   // This site's repository, or any fork of it, is a submission here, not prior work elsewhere: ignored as a report.
-  const ownRepo = elsewhere && /github\.com\/[^/]+\/open-math-agents\b/i.test(elsewhere[1]);
+  const ownRepo = elsewhere && isOwnRepositoryReference(elsewhere[1]);
   if (elsewhere && r.problem && !ownRepo) await reportElsewhere(r.problem, elsewhere[1]).catch((e) => console.error("elsewhere", e));
   const items = planItems(note);
   if (items.length) {

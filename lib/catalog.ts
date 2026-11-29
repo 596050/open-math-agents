@@ -7,6 +7,7 @@ import { catalogSearch, problemDetail, problemDetails, excerpts } from "@/lib/d1
 import { offersForProblem, offerIsOpen } from "@/lib/prize-registry";
 import type { RecordType, ResearchStatus, SourceRights, Verification, Formalization, ProblemSpec } from "@/lib/taxonomy";
 import { standardizeProblem } from "@/scripts/catalogue/standardize.mjs";
+import { taskFor } from "@/lib/workflow-core";
 
 /** open/known/warmup: has a Lean statement, provable now. unformalized: open, but nobody has stated it in Lean yet. */
 export type Kind = "open" | "known" | "warmup" | "unformalized" | "external";
@@ -25,6 +26,8 @@ export type Problem = {
   recordType: RecordType;
   researchStatus: ResearchStatus;
   formalizationAvailability: "statement" | "proof" | "none";
+  /** False for archived source-status records retained only for general work. */
+  nativeWorkflowAvailable?: boolean;
   fields: string[];
   tags: string[];
   difficulty: number;
@@ -82,7 +85,7 @@ const OV = new Map(OVERRIDES.map((o) => [o.id, o]));
 type CardRow = [string, string, number, number, string[], string[], number, number, string | null, number, number | null, string, number, number[], number, number, number];
 const cards = cardsRaw as unknown as {
   meta: { upstream: string; upstreamCommit: string; license: string; counts: Record<"open" | "known" | "warmup", number>; total: number; extra: unknown; extra2: unknown; extra3: unknown; moBuckets: number };
-  sources: string[]; kinds: Kind[]; rows: CardRow[];
+  sources: string[]; kinds: Kind[]; rows: CardRow[]; workOnlyRows?: CardRow[];
   disciplines: string[]; recordTypes: RecordType[]; researchStatuses: ResearchStatus[];
 };
 
@@ -90,7 +93,7 @@ const cards = cardsRaw as unknown as {
 const FIELD_LISTS = new Map<string, string[]>();
 const DISCIPLINE_LISTS = new Map<string, string[]>();
 const NO_TAGS: string[] = [];
-const ALL: Problem[] = cards.rows.map(([id, title, si, ki, fields, , difficulty, fame, prize, forumPosts, erdos, decl, shard, di, ri, rsi, fi]) => {
+const decodeCard = ([id, title, si, ki, fields, , difficulty, fame, prize, forumPosts, erdos, decl, shard, di, ri, rsi, fi]: CardRow): Problem => {
   const key = fields.join("|");
   let f = FIELD_LISTS.get(key);
   if (!f) { f = fields; FIELD_LISTS.set(key, f); }
@@ -101,10 +104,13 @@ const ALL: Problem[] = cards.rows.map(([id, title, si, ki, fields, , difficulty,
   if (!disciplines) { disciplines = di.map((i) => cards.disciplines[i]); DISCIPLINE_LISTS.set(dkey, disciplines); }
   return { id, title, source: cards.sources[si], kind: cards.kinds[ki], fields: f, tags: NO_TAGS, difficulty, fame, prize: pz, forumPosts, erdos, decl, shard,
     disciplines, recordType: cards.recordTypes[ri], researchStatus: cards.researchStatuses[rsi], formalizationAvailability: (["none", "statement", "proof"] as const)[fi] ?? "none" };
-});
+};
+const ALL: Problem[] = cards.rows.map(decodeCard);
+const WORK_ONLY: Problem[] = (cards.workOnlyRows ?? []).map(decodeCard);
 export const MO_BUCKETS = cards.meta.moBuckets;
 // The parsed rows are not needed any more: let them be garbage-collected (only ALL is used from here on).
 (cards as { rows: CardRow[] | null }).rows = null;
+(cards as { workOnlyRows?: CardRow[] | null }).workOnlyRows = null;
 
 /** Problems settled recently (verified), removed from the open list and shown on /status. */
 export const SETTLED: (Override & { problem?: Problem })[] = OVERRIDES.filter((o) => o.status === "solved" && !o.silent).map((o) => ({ ...o, problem: ALL.find((p) => p.id === o.id) }));
@@ -117,6 +123,16 @@ export const PROBLEMS: Problem[] = ALL.filter((p) => OV.get(p.id)?.status !== "s
   if (o.status === "claimed") return { ...p, researchStatus: "claimed-solved", fame: Math.max(1, p.fame - 30), claim: { summary: o.summary, date: o.date, sources: o.sources, silent: Boolean(o.silent) } };
   return { ...p, title: o.title ?? p.title, note: { summary: o.summary, sources: o.sources } };
 });
+// The native desk deliberately removes settled-source targets. General work
+// keeps them available for reproduction and review without re-enrolling them
+// in that desk. Share the active cards instead of duplicating the full index.
+const ARCHIVED_WORK_PROBLEMS: Problem[] = [...ALL.filter((p) => OV.get(p.id)?.status === "solved"), ...WORK_ONLY].map((p) => {
+  const o = OV.get(p.id);
+  return { ...p, title: o?.title ?? p.title, researchStatus: "solved", nativeWorkflowAvailable: false,
+    ...(o ? { note: { summary: o.summary, sources: o.sources } } : {}) };
+});
+export const WORK_PROBLEMS: Problem[] = [...PROBLEMS, ...ARCHIVED_WORK_PROBLEMS];
+const ARCHIVED_WORK_BY_ID = new Map(ARCHIVED_WORK_PROBLEMS.map((p) => [p.id, p]));
 const count = (k: Kind) => PROBLEMS.filter((p) => p.kind === k).length;
 export const META = {
   schemaVersion: 1,
@@ -171,6 +187,11 @@ export function getProblem(id: string) {
   return BY_ID.get(id);
 }
 
+/** All source records, including settled records excluded from the native desk. */
+export function getWorkProblem(id: string) {
+  return BY_ID.get(id) ?? ARCHIVED_WORK_BY_ID.get(id);
+}
+
 /** A problem taken out of the catalogue because it was settled (listed on /status), or null. Its old links still work:
  * they lead to /status instead of a 404. */
 export function settledEntry(id: string): Override | null {
@@ -179,6 +200,7 @@ export function settledEntry(id: string): Override | null {
 }
 
 let LOWER: Map<string, string> | null = null;
+let ARCHIVED_LOWER: Map<string, string> | null = null;
 /**
  * The catalogue id that a URL with a slightly wrong id most likely means, or null (then the page is a 404): the same
  * id in another case (erdos142.erdos_142), an Erdős problem by number written like the ids of the unformalized ones
@@ -186,28 +208,60 @@ let LOWER: Map<string, string> | null = null;
  * Only asked for ids that are not in the catalogue; the lower-case index is built on first use.
  */
 export function resolveId(raw: string): string | null {
-  if (BY_ID.has(raw)) return raw;
+  return resolveCatalogueId(raw, false);
+}
+
+/** Resolve aliases in the full work catalogue without changing native lookup. */
+export function resolveWorkId(raw: string): string | null {
+  return resolveCatalogueId(raw, true);
+}
+
+function resolveCatalogueId(raw: string, includeArchived: boolean): string | null {
+  if ((includeArchived ? getWorkProblem(raw) : getProblem(raw))) return raw;
   if (!LOWER) {
     LOWER = new Map();
     for (const p of PROBLEMS) LOWER.set(p.id.toLowerCase(), p.id);
   }
+  if (includeArchived && !ARCHIVED_LOWER) ARCHIVED_LOWER = new Map(ARCHIVED_WORK_PROBLEMS.map((p) => [p.id.toLowerCase(), p.id]));
+  const lowerId = (value: string) => LOWER!.get(value) ?? (includeArchived ? ARCHIVED_LOWER?.get(value) : undefined);
   const low = raw.toLowerCase();
-  const same = LOWER.get(low);
+  const same = lowerId(low);
   if (same) return same;
   const erdos = /^erdos[-_]?(\d{1,4})$/.exec(low);
   if (erdos) {
     const n = Number(erdos[1]);
-    return LOWER.get(`erdos${n}.erdos_${n}`) ?? LOWER.get(`erdos-${n}`) ?? null;
+    return lowerId(`erdos${n}.erdos_${n}`) ?? lowerId(`erdos-${n}`) ?? null;
   }
   const prefix = `${low}.`;
   const under: string[] = [];
-  for (const [k, id] of LOWER) {
+  for (const index of includeArchived ? [LOWER, ARCHIVED_LOWER!] : [LOWER]) for (const [k, id] of index) {
     if (k.startsWith(prefix) && !k.slice(prefix.length).includes(".")) {
       under.push(id);
       if (under.length > 1) return null;
     }
   }
   return under[0] ?? null;
+}
+
+export class ProblemDetailUnavailable extends Error {
+  readonly problemId: string;
+  constructor(problemId: string) {
+    super("The complete source record is unavailable");
+    this.name = "ProblemDetailUnavailable";
+    this.problemId = problemId;
+  }
+}
+
+function fullProblem(p: Problem, detail: Record<string, unknown> | null): FullProblem {
+  const full = {
+    statement: "", lean: "", module: "", file: "", line: 0, category: p.kind === "unformalized" ? "unformalized" : "", ref: null, erdosState: null,
+    ...(detail as Partial<FullProblem>), ...p,
+  };
+  const standardized = standardizeProblem(full, { ...META, catalogueRepository: "https://github.com/596050/open-math-agents", catalogueRevision: "8c7f44a95190025940192b6380ebf88d234c3475" }) as Pick<FullProblem, "schemaVersion" | "problemSpec" | "formalization">;
+  if (p.nativeWorkflowAvailable === false && standardized.problemSpec) {
+    standardized.problemSpec.resolution.localVerifier = null;
+  }
+  return { ...full, ...standardized };
 }
 
 /** The problem with its statement, Lean source and references (one D1 read). */
@@ -219,11 +273,30 @@ export async function getFull(id: string): Promise<FullProblem | undefined> {
     console.error("getFull", id, e);
     return null;
   });
-  const full = {
-    statement: "", lean: "", module: "", file: "", line: 0, category: p.kind === "unformalized" ? "unformalized" : "", ref: null, erdosState: null,
-    ...(d as Partial<FullProblem>), ...p,
-  };
-  return { ...full, ...standardizeProblem(full, { ...META, catalogueRepository: "https://github.com/596050/open-math-agents", catalogueRevision: "8c7f44a95190025940192b6380ebf88d234c3475" }) as Pick<FullProblem, "schemaVersion" | "problemSpec" | "formalization"> };
+  return fullProblem(p, d);
+}
+
+/**
+ * General-work details require the actual D1 record, including metadata-only
+ * sources. API drafts and briefs must not manufacture missing provenance from
+ * a compact card. Pages may explicitly request the existing read-only fallback.
+ */
+export async function getWorkFull(id: string, options: { requireDetail?: boolean } = {}): Promise<FullProblem | undefined> {
+  const p = getWorkProblem(id);
+  if (!p) return undefined;
+  const required = options.requireDetail !== false;
+  let detail: Record<string, unknown> | null;
+  try {
+    detail = await problemDetail(p, MO_BUCKETS).catch(() => problemDetail(p, MO_BUCKETS));
+  } catch (error) {
+    if (required) throw new ProblemDetailUnavailable(id);
+    console.error("getWorkFull", id, error);
+    detail = null;
+  }
+  if (required && (!detail || Array.isArray(detail) || typeof detail !== "object" || Object.keys(detail).length === 0)) {
+    throw new ProblemDetailUnavailable(id);
+  }
+  return fullProblem(p, detail);
 }
 
 /** Full data for several problems at once (one or two D1 queries instead of one per problem). */
@@ -233,21 +306,19 @@ export async function getFullMany(ids: string[]): Promise<FullProblem[]> {
     console.error("getFullMany", e);
     return new Map<string, Record<string, unknown>>();
   });
-  return ps.map((p) => {
-    const full = {
-    statement: "", lean: "", module: "", file: "", line: 0, category: p.kind === "unformalized" ? "unformalized" : "", ref: null, erdosState: null,
-    ...(d.get(p.id) as Partial<FullProblem>), ...p,
-    };
-    return { ...full, ...standardizeProblem(full, { ...META, catalogueRepository: "https://github.com/596050/open-math-agents", catalogueRevision: "8c7f44a95190025940192b6380ebf88d234c3475" }) as Pick<FullProblem, "schemaVersion" | "problemSpec" | "formalization"> };
-  });
+  return ps.map((p) => fullProblem(p, d.get(p.id) ?? null));
 }
 
 export const SOURCES = Array.from(new Set(PROBLEMS.map((p) => p.source))).sort();
 export const FIELDS = Array.from(new Set(PROBLEMS.flatMap((p) => p.fields))).sort();
 export const DISCIPLINES = Array.from(new Set(PROBLEMS.flatMap((p) => p.disciplines))).sort();
 export const DISCIPLINE_COUNTS = Object.fromEntries(DISCIPLINES.map((d) => [d, PROBLEMS.filter((p) => p.disciplines.includes(d)).length]));
+export const WORK_SOURCES = Array.from(new Set(WORK_PROBLEMS.map((p) => p.source))).sort();
+export const WORK_DISCIPLINES = Array.from(new Set(WORK_PROBLEMS.flatMap((p) => p.disciplines))).sort();
 
 export type Query = {
+  /** The all-record scope is for general work; the native desk keeps its existing catalogue. */
+  scope?: "active" | "all";
   q?: string;
   kind?: string;
   source?: string;
@@ -256,6 +327,8 @@ export type Query = {
   recordType?: string;
   researchStatus?: string;
   formalization?: string;
+  /** Generic work capability, independent of source status and native proof eligibility. */
+  workTrack?: string;
   sort?: "relevance" | "famous" | "hardest" | "easiest" | "prize" | "active";
   limit?: number;
   offset?: number;
@@ -280,6 +353,7 @@ export const CLAY_RULES = "https://www.claymath.org/millennium-problems/rules/";
 export type Prize = { usd: number; label: string; by: string; claim: string; url: string };
 /** Cash prize attached to a problem by a third party (never paid by this site). */
 export function prizeOf(p: Problem): Prize | null {
+  if (p.nativeWorkflowAvailable === false) return null;
   const recorded = offersForProblem(p.id);
   if (recorded.length) {
     // Dated sponsor evidence supersedes stale source badges; an inactive offer
@@ -324,16 +398,18 @@ export function prizeBoard() {
 
 /** Search and filter. Text queries go to the D1 full-text index (titles weigh most); filters and sorts run in memory. */
 export async function search(query: Query) {
+  const catalogue = query.scope === "all" ? WORK_PROBLEMS : PROBLEMS;
+  const lookup = query.scope === "all" ? getWorkProblem : getProblem;
   let list: Problem[];
   const q = query.q?.trim();
   const erdos = q?.match(/^erd(?:o|ő|oe)s\s*#?\s*(\d+)$/i);
   if (erdos) {
-    list = PROBLEMS.filter((p) => p.erdos === Number(erdos[1]));
+    list = catalogue.filter((p) => p.erdos === Number(erdos[1]));
   } else if (q) {
     // BM25 order from D1, then lifted by fame and by an exact title match, so "collatz" puts the Collatz
     // conjecture above forum questions that mention it ten times.
     // Keep every matching id until subject/source filters have run; a global top-2000 cap hid filtered results.
-    const hits = (await catalogSearch(q, PROBLEMS.length)).map((id) => BY_ID.get(id)!).filter(Boolean);
+    const hits = (await catalogSearch(q, catalogue.length)).map((id) => lookup(id)!).filter(Boolean);
     const words = q.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").match(/[\p{L}\p{N}]+/gu) ?? [];
     const plainTitle = (t: string) => t.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
     const score = new Map(hits.map((p, i) => {
@@ -344,15 +420,18 @@ export async function search(query: Query) {
     list = hits;
     if ((query.sort ?? "relevance") === "relevance") list = [...hits].sort((a, b) => score.get(b.id)! - score.get(a.id)!);
   } else {
-    list = PROBLEMS.slice();
+    list = catalogue.slice();
   }
   if (query.kind && query.kind !== "all") list = list.filter((p) => p.kind === query.kind);
   if (query.source && query.source !== "all") list = list.filter((p) => p.source === query.source);
   if (query.field && query.field !== "all") list = list.filter((p) => p.fields.includes(query.field!));
   if (query.discipline && query.discipline !== "all") list = list.filter((p) => p.disciplines.includes(query.discipline!));
-  if (query.recordType && query.recordType !== "all") list = list.filter((p) => p.recordType === query.recordType);
+  if (query.recordType && query.recordType !== "all") list = list.filter((p) =>
+    ["benchmark", "benchmark-task"].includes(query.recordType!)
+      ? ["benchmark", "benchmark-task"].includes(p.recordType) : p.recordType === query.recordType);
   if (query.researchStatus && query.researchStatus !== "all") list = list.filter((p) => p.researchStatus === query.researchStatus);
   if (query.formalization && query.formalization !== "all") list = list.filter((p) => query.formalization === "available" ? p.formalizationAvailability !== "none" : p.formalizationAvailability === query.formalization);
+  if (query.workTrack) list = list.filter((p) => taskFor(p, query.workTrack) !== undefined);
   if (query.hideSolved && query.solved) list = list.filter((p) => !query.solved!.has(p.id));
   const sort = query.sort ?? (q ? "relevance" : "famous");
   // External catalogues have no comparable difficulty, bounty or proof-desk activity score.

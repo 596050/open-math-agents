@@ -1,0 +1,8 @@
+# Review identity and contribution acceptance belong to the fork's maintainers.
+/work/reviewers.json @596050
+/work/reviews/ @596050
+/scripts/work/ @596050
+/catalogue/schemas/contribution.schema.json @596050
+/catalogue/schemas/review.schema.json @596050
+/.github/workflows/academic-work.yml @596050
+/.github/CODEOWNERS @596050

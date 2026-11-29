@@ -4,6 +4,7 @@ import { env as cfEnv } from "cloudflare:workers";
 import * as cfWorkers from "cloudflare:workers";
 import type { Mate, TeamNote } from "@/lib/collab";
 import { joinFlight, type Flight } from "@/lib/edgecache";
+import { SITE } from "@/lib/site";
 
 /** Coordination desk client. Every call goes through one Postgres function, oma_api, which checks
  * OMA_DB_SECRET server-side (see supabase/migrations/002_api_gate.sql). The Supabase key only
@@ -132,7 +133,7 @@ async function rpcOnce<T>(fn: string, args: Record<string, unknown>, timeoutMs: 
  */
 const MEM = new Map<string, { at: number; value: unknown }>();
 const INFLIGHT = new Map<string, Flight>();
-const CACHE_ORIGIN = (process.env.SITE_URL ?? process.env.NEXT_PUBLIC_SITE_URL ?? "https://lefttosolve.com").replace(/\/$/, "");
+const CACHE_ORIGIN = (process.env.SITE_URL ?? SITE).replace(/\/$/, "");
 function edgeCache(): Cache | null {
   try {
     return (globalThis as unknown as { caches?: { default?: Cache } }).caches?.default ?? null;

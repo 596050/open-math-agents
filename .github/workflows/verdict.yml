@@ -28,5 +28,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           OMA_SITE: ${{ vars.OMA_SITE }}
+          OMA_OIDC_AUDIENCE: ${{ vars.OMA_OIDC_AUDIENCE }}
           PR: ${{ github.event.pull_request.number }}
         run: bash base/tools/credit.sh "$PR"

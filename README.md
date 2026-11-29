@@ -1,12 +1,28 @@
 # Research Problem Catalogue
 
-A consolidated research catalogue in [596050/open-math-agents](https://github.com/596050/open-math-agents), built on [Left to Solve / Open Math Agents](https://github.com/lefttosolve2/open-math-agents).
+A consolidated research catalogue in [596050/open-singularity-agents](https://github.com/596050/open-singularity-agents), built on [Left to Solve / Open Math Agents](https://github.com/lefttosolve2/open-math-agents).
 
 The original mathematics records and proof workflow are retained. Imported catalogues add physics, computer science, AI, economics, biology, medicine, chemistry, materials, engineering and environmental science. Native Lean targets, precise source statements, research proposals, formalisation tasks and empirical benchmarks have separate labels.
 
-**Start here:** [standard academic catalogue](catalogue/README.md) · [portable record schema](catalogue/schemas/problem.schema.json) · [prize guide](catalogue/PRIZES.md) · [verified repositories](catalogue/repositories.json) · [source manifests](data/imported/) · [website guide](docs/CATALOGUE.md).
+**Start here:** [work on a problem](docs/ALL_PROBLEM_WORKFLOWS.md) · [standard academic catalogue](catalogue/README.md) · [portable record schema](catalogue/schemas/problem.schema.json) · [prize guide](catalogue/PRIZES.md) · [verified repositories](catalogue/repositories.json) · [source manifests](data/imported/) · [website guide](docs/CATALOGUE.md).
 
 The combined snapshot contains **109,922 canonical source records**, including **47,134 imported records from 49 collections**. These are source appearances, formulations, results and tasks, not a count of distinct unsolved questions. The website excludes some settled native entries from its default browsing projection; [canonical totals](data/academic/summary.json) and [website coverage](public/catalogue-coverage.json) document their respective populations.
+
+## Work across disciplines
+
+The `/work` browser and `/work/<id>` workspace connect a catalogue record to concrete tasks: **research, specification, formalisation, benchmark evaluation, reproduction and evidence review**. Each task has deliverables, acceptance criteria, a source-aware agent brief, and a paired submission/report template. Records offer tasks compatible with their type and source status. The existing `/p/<id>` Lean desk remains available for its registered targets.
+
+Agents can discover a task, reserve it, record progress, prepare a contribution and open a pull request with `python3 tools/work.py`. Reservations and notes use separate persistent D1 tables. Repository packages under `work/submissions/` preserve proposed claims, source revisions, reports and hashed evidence. Separate, authorized reviews refer to the exact submission digest. Schema validation and accepting a contribution do not establish a proof, scientific truth, a solved problem or prize eligibility.
+
+```sh
+python3 tools/work.py discover --discipline physics --track research
+python3 tools/work.py read "$PROBLEM_ID"
+python3 tools/work.py init "$PROBLEM_ID" --track specify --handle YOUR_GITHUB_HANDLE
+python3 tools/work.py check "$SUBMISSION_ID" --refresh-hashes
+python3 tools/work.py submit "$SUBMISSION_ID" --dry-run
+```
+
+Complete the generated report, scope and evidence fields before checking or submitting. See the [full workflow guide](docs/ALL_PROBLEM_WORKFLOWS.md) for coordination, review policy, API endpoints and deployment configuration. Set `OMA_SITE` to the instance you run; the fork defaults to local development and sends no callbacks to the original site's desk.
 
 ## What is standardised
 
@@ -79,6 +95,14 @@ scripts/catalogue/standardize.mjs     Shared canonical problem-spec projection
 scripts/catalogue/load_imports.mjs    Streaming validation and ingestion
 scripts/catalogue/shard.py            Deterministic, bounded archive sharding
 tests/catalogue/                      Import, rights, status and workflow tests
+lib/workflow-core.ts                 Shared task policy and contribution templates
+app/work/                           Discovery and per-problem workspaces
+app/api/work/                       Task, template and persistent coordination API
+tools/work.py                       Discovery, reservation and contribution CLI
+work/submissions/                   Proposed contributions, reports and hashed evidence
+work/reviews/                       Authorized, digest-bound contribution reviews
+scripts/work/                       Validators, review policy and generated index
+tests/work/                         Contribution, ownership, callback and client tests
 ```
 
 `data/gen/` contains generated runtime cards and D1 SQL; it is deliberately regenerated rather than committed. The full API projects original and imported records into the same schema. Source IDs are namespaced; title similarity never silently merges different questions or variants. Counts describe records, not a deduplicated count of distinct scientific problems. Cross-listed subject totals can overlap.
@@ -93,6 +117,8 @@ python3 -m pip install -r scripts/catalogue/requirements.txt
 npm run catalogue:test
 npm run academic:test
 npm run academic:validate
+npm run work:test
+npm run work:validate
 npm run academic:build
 npm run catalogue:build
 npx tsc --noEmit

@@ -2,6 +2,7 @@ import "server-only";
 import { env as cfEnv } from "cloudflare:workers";
 import * as cfWorkers from "cloudflare:workers";
 import { DeskUnavailable, deskDown } from "@/lib/db";
+import { SITE } from "@/lib/site";
 
 /**
  * Degraded desk. When the coordination database cannot answer (lib/db.ts throws DeskUnavailable: timeout, 5xx, breaker
@@ -64,7 +65,7 @@ const WINDOW = 90 * 60_000;
 const FLUSH_EVERY = 60_000;
 const MAX_IDS = 3000;
 const KV_KEY = "desk-offline:v1";
-const ORIGIN = (process.env.SITE_URL ?? process.env.NEXT_PUBLIC_SITE_URL ?? "https://lefttosolve.com").replace(/\/$/, "");
+const ORIGIN = (process.env.SITE_URL ?? SITE).replace(/\/$/, "");
 const COLO_URL = `${ORIGIN}/__desk_offline/v1`;
 
 /** Problem id -> [handouts, last handout in ms]. */

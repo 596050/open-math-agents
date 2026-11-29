@@ -11,6 +11,7 @@ import zlib from "node:zlib";
 import ts from "typescript";
 import { loadImports, loadImportsAsync } from "../../scripts/catalogue/load_imports.mjs";
 import { standardizeProblem } from "../../scripts/catalogue/standardize.mjs";
+import { taskFor, workProfile } from "../../lib/workflow-core.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const REVISION = "a".repeat(40);
@@ -187,13 +188,13 @@ test("the actual detail API preserves all three formalization classes without en
     fields: p.fields, tags: p.tags, recordType: p.recordType, researchStatus: p.researchStatus,
     formalizationAvailability: p.formalization.availability,
   }]));
-  const { getFull } = production("lib/catalog.ts", ["getFull"], {
+  const { getFull } = production("lib/catalog.ts", ["fullProblem", "getFull"], {
     BY_ID: cards, MO_BUCKETS: 1, META: { upstream: "https://github.com/example/source", upstreamCommit: REVISION },
     problemDetail: async (p) => details.get(p.id), standardizeProblem,
   });
   const unexpectedLedgerRead = () => assert.fail("An external record must not query the Lean proof ledger");
   const { build } = production("app/api/problems/[id]/route.ts", ["build"], {
-    getFull, getStats: unexpectedLedgerRead, getLiveMap: unexpectedLedgerRead, getSolution: unexpectedLedgerRead,
+    getFull, workProfile, getStats: unexpectedLedgerRead, getLiveMap: unexpectedLedgerRead, getSolution: unexpectedLedgerRead,
   });
   for (const availability of ["none", "statement", "proof"]) {
     const response = await build(`ext-fixture-${availability}`, undefined, 1);
@@ -217,8 +218,8 @@ test("missing external scores do not rank as easiest tasks or proof-desk activit
     { id: "hard", kind: "open", difficulty: 80, fame: 50, prizeUsd: 100 },
     { id: "easy", kind: "warmup", difficulty: 10, fame: 10, prizeUsd: 0 },
   ];
-  const { search } = production("lib/catalog.ts", ["search"], {
-    PROBLEMS: problems, BY_ID: new Map(problems.map((p) => [p.id, p])),
+  const { search } = production("lib/catalog.ts", ["getProblem", "getWorkProblem", "search"], {
+    PROBLEMS: problems, WORK_PROBLEMS: problems, BY_ID: new Map(problems.map((p) => [p.id, p])), ARCHIVED_WORK_BY_ID: new Map(), taskFor,
     catalogSearch: async () => problems.map((p) => p.id), prizeValue: (p) => p.prizeUsd,
   });
   for (const sort of ["easiest", "hardest", "prize", "active"]) {
