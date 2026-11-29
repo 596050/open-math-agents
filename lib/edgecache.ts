@@ -1,3 +1,5 @@
+import { SITE } from "@/lib/site";
+
 /**
  * Caches a computed JSON value for `ttl` seconds: in this isolate's memory, then in the data centre's Cache API
  * (shared by every isolate there; not billed, unlike Workers Cache). Identical concurrent computations run once.
@@ -30,7 +32,7 @@ export function joinFlight<T>(flights: Map<string, Flight>, key: string, again: 
     return again();
   });
 }
-const ORIGIN = (process.env.SITE_URL ?? process.env.NEXT_PUBLIC_SITE_URL ?? "https://lefttosolve.com").replace(/\/$/, "");
+const ORIGIN = (process.env.SITE_URL ?? SITE).replace(/\/$/, "");
 
 function edgeCache(): Cache | null {
   try {

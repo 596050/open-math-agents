@@ -4,6 +4,7 @@ import { META, search, withExcerpts, getFullMany, DISCIPLINES } from "@/lib/cata
 import { DISCIPLINE_LABEL, RECORD_TYPE_LABEL, RESEARCH_STATUS_LABEL, FORMALIZATION_LABEL } from "@/lib/taxonomy";
 import { getLiveMap, getStats } from "@/lib/db";
 import { cachedJSON } from "@/lib/edgecache";
+import { workProfile } from "@/lib/workflow-core";
 
 export async function GET(req: NextRequest) {
   const sp = new URLSearchParams([...req.nextUrl.searchParams].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
@@ -55,6 +56,8 @@ async function compute(sp: URLSearchParams) {
       ...(details ? details.get(p.id) ?? p : cards!.get(p.id)),
       liveAgents: live.get(p.id) ?? 0,
       solved: shownSolved(solved, p.kind, p.id),
+      workProfile: workProfile(p),
+      workLinks: { workspace: `/work/${encodeURIComponent(p.id)}`, brief: `/work/${encodeURIComponent(p.id)}/agent.txt`, api: `/api/work/${encodeURIComponent(p.id)}` },
     })),
   };
 }

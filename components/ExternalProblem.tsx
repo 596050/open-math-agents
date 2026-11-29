@@ -1,9 +1,11 @@
 import Link from "@/components/Link";
 import { getProblem, type FullProblem } from "@/lib/catalog";
-import { renderStatement, renderTitle } from "@/lib/render";
+import { renderTitle } from "@/lib/render";
 import { DISCIPLINE_LABEL, RECORD_TYPE_LABEL, RESEARCH_STATUS_LABEL } from "@/lib/taxonomy";
 import PrizeOffers from "@/components/PrizeOffers";
 import FormalizationProfile from "@/components/FormalizationProfile";
+import WorkActions from "@/components/WorkActions";
+import SourceText from "@/components/SourceStatement";
 
 type ExternalRecord = FullProblem & {
   sourceKey?: string;
@@ -36,30 +38,15 @@ function label(labels: Readonly<Record<string, string>>, value: string | undefin
   return value ? labels[value] ?? value.replace(/[-_]/g, " ") : fallback;
 }
 
-function SourceText({ text, format }: { text: string; format?: string }) {
-  if (["lean", "tptp", "turing-machine", "smtlib", "ari"].includes(format ?? "")) return <pre className="lean" style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>{text}</pre>;
-  if (format === "text") return <div className="statement" style={{ whiteSpace: "pre-wrap" }}>{text}</div>;
-  // renderStatement escapes prose and uses KaTeX with trust=false. Only notation
-  // delimiters are normalized; imported HTML is never passed through unchanged.
-  const normalized = format === "latex"
-    ? text.replace(/\\\(([\s\S]*?)\\\)/g, (_match, tex: string) => `$${tex}$`)
-      .replace(/\\begin\{(equation\*?|align\*?|gather\*?)\}([\s\S]*?)\\end\{\1\}/g,
-        (_match, environment: string, tex: string) => environment.startsWith("align")
-          ? `$$\\begin{aligned}${tex}\\end{aligned}$$` : `$$${tex}$$`)
-    : text;
-  const blocks = normalized.replace(/```math\s*\n([\s\S]*?)\n```/g, (_match, tex: string) => `$$${tex}$$`)
-    .split(/^#{1,6}\s+(.+)$/m);
-  return <div className="statement">{blocks.map((block, i) => i % 2
-    ? <h3 key={i} style={{ fontSize: "1.12rem", fontFamily: "var(--sans)", margin: "24px 0 12px" }} dangerouslySetInnerHTML={{ __html: renderTitle(block) }} />
-    : <div key={i} dangerouslySetInnerHTML={{ __html: renderStatement(block) }} />)}</div>;
-}
-
 const TYPE_CONTEXT: Record<string, string> = {
   "research-question": "A research question indexed from its source catalogue. Its status reflects the source’s assessment.",
   "research-proposal": "A proposed research question. The source’s formulation and assessment are retained so you can evaluate its scope and novelty.",
   "research-result": "A published research result reported by the source. Its publication status and available evidence remain separate from independent verification.",
   "formalization-task": "A task for completing a formal definition, proof, or scientific software library. Its research status is separate from the remaining formalization work.",
   benchmark: "A benchmark task with a source-defined evaluation protocol. Follow the original dataset, metric, and submission requirements.",
+  "benchmark-task": "A benchmark task with a source-defined evaluation protocol. Follow the original dataset, metric, and submission requirements.",
+  "computational-challenge": "A computational challenge whose target, evidence and acceptance conditions are defined by its source.",
+  "dataset-membership": "A record of dataset membership. Inspect its source and scope before proposing a research or evaluation target.",
   "research-agenda": "A research direction or agenda that may contain several distinct questions and evaluation criteria.",
 };
 
@@ -148,6 +135,8 @@ export default function ExternalProblem({ p }: { p: ExternalRecord }) {
         <a className="btn" href={`/api/problems/${encodeURIComponent(p.id)}`} download={`${p.id}.json`}>Download record</a>
         <Link className="btn" href="/#problems">Browse catalogue</Link>
       </div>
+
+      <WorkActions problem={p} />
 
       <div className="pgrid">
         <div>

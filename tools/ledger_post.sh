@@ -9,6 +9,9 @@
 #                            replaces ID in ledger_loop.id
 # State next to $LEDGER_FILE: ledger.sent (lines confirmed), ledger.resent, ledger_loop.id.
 set -uo pipefail
+SITE="${OMA_SITE:-${NEXT_PUBLIC_SITE_URL:-http://localhost:3001}}"
+REPO="${REPO:-${OMA_REPOSITORY:-${NEXT_PUBLIC_REPOSITORY:-596050/open-singularity-agents}}}"
+OIDC_AUDIENCE="${OMA_OIDC_AUDIENCE:-https://github.com/$REPO}"
 [ -n "${LEDGER_FILE:-}" ] || exit 0
 D=$(dirname "$LEDGER_FILE")
 if [ "${1:-once}" = loop ]; then
@@ -26,11 +29,11 @@ FROM=$(( S - 199 )); [ "$FROM" -lt 1 ] && FROM=1
 TO=$(( FROM + 999 )); [ "$TO" -gt "$N" ] && TO=$N
 OIDC=""
 if [ -n "${ACTIONS_ID_TOKEN_REQUEST_URL:-}" ] && [ -n "${ACTIONS_ID_TOKEN_REQUEST_TOKEN:-}" ]; then
-  OIDC=$(curl -sS -m 30 -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=lefttosolve.com" | jq -r '.value // ""')
+  OIDC=$(curl -sS -m 30 --get --data-urlencode "audience=$OIDC_AUDIENCE" -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL" | jq -r '.value // ""')
 fi
 sed -n "${FROM},${TO}p" "$LEDGER_FILE" | jq -cR 'fromjson? | select(type == "object")' \
   | jq -sc --arg oidc "$OIDC" '{oidc: $oidc, entries: .}' > "$D/ledger_post.json" || exit 0
-OUT=$(curl -sS -m 60 -X POST "${OMA_SITE:-https://lefttosolve.com}/api/ledger" -H 'Content-Type: application/json' --data @"$D/ledger_post.json" 2>&1 | head -c 200)
+OUT=$(curl -sS -m 60 -X POST "$SITE/api/ledger" -H 'Content-Type: application/json' --data @"$D/ledger_post.json" 2>&1 | head -c 200)
 echo "merger: ledger lines $FROM-$TO of $N: $OUT"
 if printf '%s' "$OUT" | grep -qE '"ok": ?true' && [ "$TO" -gt "$S" ]; then echo "$TO" > "$D/ledger.sent"; fi
 exit 0

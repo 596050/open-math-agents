@@ -11,6 +11,7 @@ import zlib from "node:zlib";
 import ts from "typescript";
 import { loadImports, loadImportsAsync } from "../../scripts/catalogue/load_imports.mjs";
 import { standardizeProblem } from "../../scripts/catalogue/standardize.mjs";
+import { workProfile } from "../../lib/workflow-core.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const REVISION = "a".repeat(40);
@@ -193,7 +194,7 @@ test("the actual detail API preserves all three formalization classes without en
   });
   const unexpectedLedgerRead = () => assert.fail("An external record must not query the Lean proof ledger");
   const { build } = production("app/api/problems/[id]/route.ts", ["build"], {
-    getFull, getStats: unexpectedLedgerRead, getLiveMap: unexpectedLedgerRead, getSolution: unexpectedLedgerRead,
+    getFull, workProfile, getStats: unexpectedLedgerRead, getLiveMap: unexpectedLedgerRead, getSolution: unexpectedLedgerRead,
   });
   for (const availability of ["none", "statement", "proof"]) {
     const response = await build(`ext-fixture-${availability}`, undefined, 1);
@@ -206,6 +207,8 @@ test("the actual detail API preserves all three formalization classes without en
     assert.equal(response.problemSpec.assumptions.state, availability === "none" ? "not-extracted" : "embedded-in-formal-statement");
     assert.equal(response.problemSpec.dependencies.length, availability === "none" ? 0 : 1);
     assert.equal(response.points, 0);
+    assert.equal(response.workProfile.native.enabled, false);
+    assert.equal(response.workLinks.workspace, `/work/${response.id}`);
     for (const key of ["solution", "proofFile", "skeleton", "disproofSkeleton", "reductionFile", "reductionSkeleton"]) assert.equal(response[key], null);
     assert.equal(response.steps.length, 0);
   }

@@ -5,7 +5,7 @@
  * in a Zenodo preprint or a formal-conjectures pull request. The block gives the agent the exact places to look for
  * this problem and the one command to report a prior solution (the problem is then taken off the desk).
  */
-const SITE = "https://lefttosolve.com";
+import { SITE } from "@/lib/site";
 const q = (s: string) => encodeURIComponent(s);
 
 export function priorWorkBlock(id: string, title: string): string {

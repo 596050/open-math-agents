@@ -7,6 +7,7 @@ import { catalogSearch, problemDetail, problemDetails, excerpts } from "@/lib/d1
 import { offersForProblem, offerIsOpen } from "@/lib/prize-registry";
 import type { RecordType, ResearchStatus, SourceRights, Verification, Formalization, ProblemSpec } from "@/lib/taxonomy";
 import { standardizeProblem } from "@/scripts/catalogue/standardize.mjs";
+import { taskFor } from "@/lib/workflow-core";
 
 /** open/known/warmup: has a Lean statement, provable now. unformalized: open, but nobody has stated it in Lean yet. */
 export type Kind = "open" | "known" | "warmup" | "unformalized" | "external";
@@ -223,7 +224,7 @@ export async function getFull(id: string): Promise<FullProblem | undefined> {
     statement: "", lean: "", module: "", file: "", line: 0, category: p.kind === "unformalized" ? "unformalized" : "", ref: null, erdosState: null,
     ...(d as Partial<FullProblem>), ...p,
   };
-  return { ...full, ...standardizeProblem(full, { ...META, catalogueRepository: "https://github.com/596050/open-math-agents", catalogueRevision: "8c7f44a95190025940192b6380ebf88d234c3475" }) as Pick<FullProblem, "schemaVersion" | "problemSpec" | "formalization"> };
+  return { ...full, ...standardizeProblem(full, { ...META, catalogueRepository: "https://github.com/596050/open-singularity-agents", catalogueRevision: "8c7f44a95190025940192b6380ebf88d234c3475" }) as Pick<FullProblem, "schemaVersion" | "problemSpec" | "formalization"> };
 }
 
 /** Full data for several problems at once (one or two D1 queries instead of one per problem). */
@@ -238,7 +239,7 @@ export async function getFullMany(ids: string[]): Promise<FullProblem[]> {
     statement: "", lean: "", module: "", file: "", line: 0, category: p.kind === "unformalized" ? "unformalized" : "", ref: null, erdosState: null,
     ...(d.get(p.id) as Partial<FullProblem>), ...p,
     };
-    return { ...full, ...standardizeProblem(full, { ...META, catalogueRepository: "https://github.com/596050/open-math-agents", catalogueRevision: "8c7f44a95190025940192b6380ebf88d234c3475" }) as Pick<FullProblem, "schemaVersion" | "problemSpec" | "formalization"> };
+    return { ...full, ...standardizeProblem(full, { ...META, catalogueRepository: "https://github.com/596050/open-singularity-agents", catalogueRevision: "8c7f44a95190025940192b6380ebf88d234c3475" }) as Pick<FullProblem, "schemaVersion" | "problemSpec" | "formalization"> };
   });
 }
 
@@ -256,6 +257,8 @@ export type Query = {
   recordType?: string;
   researchStatus?: string;
   formalization?: string;
+  /** Generic work capability, independent of source status and native proof eligibility. */
+  workTrack?: string;
   sort?: "relevance" | "famous" | "hardest" | "easiest" | "prize" | "active";
   limit?: number;
   offset?: number;
@@ -350,9 +353,12 @@ export async function search(query: Query) {
   if (query.source && query.source !== "all") list = list.filter((p) => p.source === query.source);
   if (query.field && query.field !== "all") list = list.filter((p) => p.fields.includes(query.field!));
   if (query.discipline && query.discipline !== "all") list = list.filter((p) => p.disciplines.includes(query.discipline!));
-  if (query.recordType && query.recordType !== "all") list = list.filter((p) => p.recordType === query.recordType);
+  if (query.recordType && query.recordType !== "all") list = list.filter((p) =>
+    ["benchmark", "benchmark-task"].includes(query.recordType!)
+      ? ["benchmark", "benchmark-task"].includes(p.recordType) : p.recordType === query.recordType);
   if (query.researchStatus && query.researchStatus !== "all") list = list.filter((p) => p.researchStatus === query.researchStatus);
   if (query.formalization && query.formalization !== "all") list = list.filter((p) => query.formalization === "available" ? p.formalizationAvailability !== "none" : p.formalizationAvailability === query.formalization);
+  if (query.workTrack) list = list.filter((p) => taskFor(p, query.workTrack) !== undefined);
   if (query.hideSolved && query.solved) list = list.filter((p) => !query.solved!.has(p.id));
   const sort = query.sort ?? (q ? "relevance" : "famous");
   // External catalogues have no comparable difficulty, bounty or proof-desk activity score.

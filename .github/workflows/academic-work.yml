@@ -1,0 +1,57 @@
+name: academic-work
+# Trusted data validation. The workflow, Python code, schemas, source catalogue
+# and reviewer policy come from the base commit. Candidate artifacts are only read.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - "work/**"
+      - "scripts/work/**"
+      - "catalogue/schemas/contribution.schema.json"
+      - "catalogue/schemas/review.schema.json"
+      - ".github/workflows/academic-work.yml"
+      - ".github/CODEOWNERS"
+permissions:
+  contents: read
+concurrency:
+  group: academic-work-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout trusted base
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+      - name: Checkout candidate data without credentials
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: candidate
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install trusted validator dependencies
+        run: python3 -m pip install -r trusted/scripts/catalogue/requirements.txt
+      - name: Validate authors, reviewer authority and exact evidence
+        env:
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          set -euo pipefail
+          if [ ! -f trusted/scripts/work/review_policy.py ]; then
+            # Bootstrap introduces the validator, never candidate submissions/reviews.
+            if [ -n "$(git -C candidate ls-files -- work/submissions work/reviews)" ]; then
+              echo '::error::Merge the trusted work validator before accepting contributions or reviews.'
+              exit 1
+            fi
+            echo 'No candidate submissions or reviews; validator bootstrap is covered by the implementation test job.'
+            exit 0
+          fi
+          python3 -I trusted/scripts/work/review_policy.py --base trusted --candidate candidate --author "$PR_AUTHOR" --json
+          python3 -I trusted/scripts/work/validate.py --root candidate --catalogue-root trusted --all --json

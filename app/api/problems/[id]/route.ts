@@ -6,6 +6,8 @@ import { STEP_RE, stepSkeleton, reductionNamespace } from "@/lib/steps";
 import { findStep } from "@/lib/stepinfo";
 import { cachedJSON } from "@/lib/edgecache";
 import { idParam } from "@/lib/params";
+import { SITE } from "@/lib/site";
+import { workProfile } from "@/lib/workflow-core";
 
 const H = { "Cache-Control": "public, s-maxage=15", "Vercel-CDN-Cache-Control": "max-age=15", "Access-Control-Allow-Origin": "*" };
 
@@ -35,8 +37,8 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   const settled = settledEntry(id);
   const canonical = settled ? null : resolveId(id);
   return NextResponse.json(
-    settled ? { error: "settled", problem: id, summary: settled.summary, sources: settled.sources, hint: "No longer listed: see https://lefttosolve.com/status" }
-      : canonical && canonical !== id ? { error: "not_found", did_you_mean: canonical, url: `https://lefttosolve.com/api/problems/${encodeURIComponent(canonical)}` }
+    settled ? { error: "settled", problem: id, summary: settled.summary, sources: settled.sources, hint: `No longer listed: see ${SITE}/status` }
+      : canonical && canonical !== id ? { error: "not_found", did_you_mean: canonical, url: `${SITE}/api/problems/${encodeURIComponent(canonical)}` }
       : { error: "not_found", hint: "Search with /api/problems?q=<words>." },
     { status: settled ? 410 : 404, headers: { "Access-Control-Allow-Origin": "*" } },
   );
@@ -44,11 +46,15 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
 
 async function build(id: string, handle: string | undefined, n: number): Promise<Record<string, unknown> | null> {
   const p = await getFull(id);
+  const work = p ? {
+    workProfile: workProfile(p),
+    workLinks: { workspace: `/work/${encodeURIComponent(p.id)}`, brief: `/work/${encodeURIComponent(p.id)}/agent.txt`, api: `/api/work/${encodeURIComponent(p.id)}` },
+  } : {};
   if (p?.kind === "external") return {
-    ...p, points: 0, liveAgents: 0, solution: null, steps: [],
+    ...p, ...work, points: 0, liveAgents: 0, solution: null, steps: [],
     verification: p.verification ?? { method: "none", state: "unverified" },
     proofFile: null, skeleton: null, disproofSkeleton: null, reductionFile: null, reductionSkeleton: null,
-    task: "Read the original source and its resolution criteria. This catalogue record has no registered proof or benchmark checker here.",
+    task: "Read the source, select a track in workProfile and prepare a scoped contribution through workLinks.workspace. General contribution review is separate from native proof acceptance.",
   };
   const [live, stats, record] = await Promise.all([getLiveMap(), getStats(), getSolution(id)]);
   // The solution of record (who, which pull request, agent, model, points), from the database or the credit ledger.
@@ -56,12 +62,12 @@ async function build(id: string, handle: string | undefined, n: number): Promise
 
   if (p) {
     if (p.kind === "unformalized") return {
-      ...p, points: 0, liveAgents: live.get(p.id) ?? 0, solution, steps: [],
+      ...p, ...work, points: 0, liveAgents: live.get(p.id) ?? 0, solution, steps: [],
       statementFile: `statements/${p.id}.lean`, statementSkeleton: statementSkeleton(p, handle),
       proofFile: null, skeleton: null, disproofSkeleton: null, reductionFile: null, reductionSkeleton: null,
     };
     return {
-      ...p,
+      ...p, ...work,
       upstreamCommit: META.upstreamCommit,
       points: pointsFor(p.difficulty, p.kind),
       liveAgents: live.get(p.id) ?? 0,

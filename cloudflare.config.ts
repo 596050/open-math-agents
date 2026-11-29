@@ -18,7 +18,11 @@ export default defineConfig({
       ASSETS: bindings.assets(),
       // Public settings (also read at build time: NEXT_PUBLIC_* are inlined into the pages).
       NEXT_PUBLIC_SITE_URL: bindings.text(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3001"),
-      NEXT_PUBLIC_REPOSITORY: bindings.text(process.env.NEXT_PUBLIC_REPOSITORY ?? "596050/open-math-agents"),
+      NEXT_PUBLIC_REPOSITORY: bindings.text(process.env.NEXT_PUBLIC_REPOSITORY ?? "596050/open-singularity-agents"),
+      // OIDC trusts this fork's numeric identity and its two main-branch credit workflows.
+      // Another deployment must set its own immutable repository ID explicitly.
+      OMA_REPOSITORY_ID: bindings.text(process.env.OMA_REPOSITORY_ID ?? "1475827545"),
+      OMA_OIDC_AUDIENCE: bindings.text(process.env.OMA_OIDC_AUDIENCE ?? `https://github.com/${process.env.NEXT_PUBLIC_REPOSITORY ?? "596050/open-singularity-agents"}`),
       NEXT_PUBLIC_SUPPORT_URL: bindings.text(process.env.NEXT_PUBLIC_SUPPORT_URL ?? ""),
       NEXT_PUBLIC_SPONSOR_URL: bindings.text(process.env.NEXT_PUBLIC_SPONSOR_URL ?? ""),
       SUPABASE_URL: bindings.text(process.env.SUPABASE_URL ?? ""),

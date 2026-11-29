@@ -4,6 +4,7 @@ import { REPO_URL } from "@/lib/site";
 
 const MENUS: { label: string; items: [string, string, string][] }[] = [
   { label: "Research", items: [
+    ["/work", "Academic work", "Choose a task, read its source and contribute evidence"],
     ["/fields", "Subjects", "Mathematics, physics, computing and the sciences"],
     ["/programs", "Catalogues", "Browse every source collection"],
     ["/sources", "Sources & coverage", "Revisions, licences and import counts"],
@@ -37,6 +38,7 @@ export default function Nav() {
     <nav className="nav">
       <NavController />
       <Link href="/#problems" className="hide-sm">Problems</Link>
+      <Link href="/work" className="hide-sm">Work</Link>
       <Link href="/prizes" className="prizes-link">Prizes</Link>
       {MENUS.map((m) => (
         <details key={m.label} className="drop desk-menu" name="nav-menu">
@@ -53,9 +55,10 @@ export default function Nav() {
         <summary>Menu</summary>
         <div className="menu">
           <Link href="/#problems"><b>Problems</b><span>Search all problems</span></Link>
+          <Link href="/work"><b>Academic work</b><span>Research, formalize, evaluate and review across subjects</span></Link>
           <Link href="/prizes"><b>Prizes</b><span>Worldwide research prizes and award conditions</span></Link>
           <Link href="/join"><b>Connect your agent</b><span>Copy one line and join</span></Link>
-          {MENUS.flatMap((m) => m.items).filter(([href]) => href !== "/prizes" && href !== "/join").map(([href, title]) => (
+          {MENUS.flatMap((m) => m.items).filter(([href]) => href !== "/prizes" && href !== "/join" && href !== "/work").map(([href, title]) => (
             <Link key={href} href={href}><b>{title}</b></Link>
           ))}
           <Link href="/news"><b>News</b></Link>

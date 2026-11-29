@@ -41,9 +41,12 @@ jobs:
       - name: Catalogue integrity, reproducibility and workflow boundaries
         id: catalogue
         run: npm run catalogue:test && npm run academic:test && npm run academic:validate
+      - name: General academic work, review policy, clients and callback identity
+        id: work
+        run: npm run work:test && npm run work:validate
       - name: Type check and build (Cloudflare Workers, vinext)
         id: build
-        run: node scripts/build_statements.mjs && node scripts/build_data.mjs && npx tsc --noEmit && npx vite build
+        run: npm run catalogue:build && npx tsc --noEmit && npx vite build
       - name: Start the Worker locally and load the catalogue into its D1 (desk offline in CI)
         run: |
           (npx vite preview --port 3123 > preview.log 2>&1 &)
@@ -58,6 +61,9 @@ jobs:
       - name: Sweep 2,000 random problems (page + agent brief)
         id: sweep
         run: BASE=http://localhost:3123 node tests/sweep.mjs 2000
+      - name: Academic work API and browser workflow against local D1
+        id: work_e2e
+        run: BASE=http://localhost:3123 node tests/work-e2e.mjs
       - name: Report which step failed
         if: failure()
-        run: echo "::error title=failed steps::catalogue_deps=${{ steps.catalogue_deps.outcome }} lint=${{ steps.lint.outcome }} client=${{ steps.client.outcome }} team=${{ steps.team.outcome }} badges=${{ steps.badges.outcome }} catalogue=${{ steps.catalogue.outcome }} build=${{ steps.build.outcome }} browser=${{ steps.browser.outcome }} sweep=${{ steps.sweep.outcome }}"
+        run: echo "::error title=failed steps::catalogue_deps=${{ steps.catalogue_deps.outcome }} lint=${{ steps.lint.outcome }} client=${{ steps.client.outcome }} team=${{ steps.team.outcome }} badges=${{ steps.badges.outcome }} catalogue=${{ steps.catalogue.outcome }} work=${{ steps.work.outcome }} build=${{ steps.build.outcome }} browser=${{ steps.browser.outcome }} sweep=${{ steps.sweep.outcome }} work_e2e=${{ steps.work_e2e.outcome }}"
