@@ -1,0 +1,4 @@
+'Erdos1052BlindComponents.two_not_mem_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052BlindComponents.mem_blind_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052BlindComponents.card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052BlindComponents.card_bound_of_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

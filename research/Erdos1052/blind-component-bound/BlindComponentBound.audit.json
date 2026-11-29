@@ -1,0 +1,106 @@
+{
+  "recorded_at_utc": "2026-11-29T00:05:40.010216+00:00",
+  "status": "accepted by direct pinned Lean check 3; scoped helper only, not a uniform H3 solution",
+  "final_source": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.lean",
+  "final_sha256": "51e5ffe0d12d8f53f989755fbc701e303fd779759d8399605644690acf880ed0",
+  "second_check_input": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.check2-input.lean",
+  "second_check_input_sha256": "82add8d61f5de2709bbb41651a532037e5d908ff1347d784028142772bacf1f4",
+  "code_identical_after_comment_whitespace_removal": false,
+  "parent_source": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/ParentR2.lean",
+  "parent_sha256": "8bb85126874eb8824fe2a30a45795dafe629718e6af1ebbc2c8a94e6d11c1f9a",
+  "parent_pr": "https://github.com/lefttosolve2/open-math-agents/pull/43670",
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R2.H3",
+  "check1": {
+    "command": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+      "-j1",
+      "-M2048",
+      "-DwarningAsError=true",
+      "-o",
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.olean",
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.lean"
+    ],
+    "timeout_seconds": 150,
+    "exit_code": 1,
+    "timed_out": false,
+    "elapsed_seconds": 110.125,
+    "sha256": "3914634e8a8f6d2ea36b44982e93aa3ea2acbe4bd57a8949ede5f1c06a06b852",
+    "lean_path_file": ".oma/round4-nowrap/lean-path.txt"
+  },
+  "check2": {
+    "command": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+      "-j1",
+      "-M2048",
+      "-DwarningAsError=true",
+      "-o",
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.olean",
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.lean"
+    ],
+    "timeout_seconds": 150,
+    "exit_code": 124,
+    "timed_out": true,
+    "elapsed_seconds": 150.116,
+    "sha256": "82add8d61f5de2709bbb41651a532037e5d908ff1347d784028142772bacf1f4",
+    "lean_path_file": ".oma/round4-nowrap/lean-path.txt"
+  },
+  "kernel_accepted": true,
+  "axiom_audit_passed": true,
+  "independent_scope_review": "shorter_event_proof: clean; no build or edits",
+  "public_actions": false,
+  "builds_or_downloads": false,
+  "changes_after_second_check": [
+    "Docstring clarifies residueOne.card is uncontrolled, without equality or necessity claim.",
+    "Replaced simpa using hm by exact Finset.notMem_empty q hm, using the actual pinned declaration."
+  ],
+  "final_api_declaration": "Mathlib/Data/Finset/Empty.lean: theorem notMem_empty (a : \u03b1) : a \u2209 (\u2205 : Finset \u03b1)",
+  "followup_check_owner": "root completed check 3; no further check required",
+  "check3": {
+    "command": [
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+      "-j1",
+      "-M2048",
+      "-DwarningAsError=true",
+      "-o",
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.olean",
+      "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.lean"
+    ],
+    "timeout_seconds": 240,
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 217.499,
+    "sha256": "51e5ffe0d12d8f53f989755fbc701e303fd779759d8399605644690acf880ed0",
+    "started_at_utc": "2026-11-29T00:00:42.338578+00:00",
+    "lean_path_file": ".oma/round4-nowrap/lean-path.txt"
+  },
+  "accepted_check_owner": "root",
+  "source_unchanged_after_accepted_check": true,
+  "axioms_by_export": {
+    "Erdos1052BlindComponents.two_not_mem_blind": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos1052BlindComponents.mem_blind_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos1052BlindComponents.card_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos1052BlindComponents.card_bound_of_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "pins": {
+    "lean": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "formal_conjectures_workspace": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "code_comparison_reference": "The false comment-stripped-identity field compares final source with check 2, before the explicit API correction; check 3 accepted the exact final hash."
+}

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.olean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.lean"
+  ],
+  "timeout_seconds": 240,
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 217.499,
+  "sha256": "51e5ffe0d12d8f53f989755fbc701e303fd779759d8399605644690acf880ed0",
+  "started_at_utc": "2026-11-29T00:00:42.338578+00:00",
+  "lean_path_file": ".oma/round4-nowrap/lean-path.txt"
+}

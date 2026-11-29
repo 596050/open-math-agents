@@ -1,0 +1,5 @@
+/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-root/BlindComponentBound.lean:62:12: error(lean.unknownIdentifier): Unknown constant `Finset.not_mem_empty`
+'Erdos1052BlindComponents.two_not_mem_blind' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos1052BlindComponents.mem_blind_cases' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos1052BlindComponents.card_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos1052BlindComponents.card_bound_of_budget' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
