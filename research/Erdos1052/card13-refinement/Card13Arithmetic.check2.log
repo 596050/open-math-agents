@@ -1,0 +1,16 @@
+/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-next/second/Card13Arithmetic.lean:49:56: error: unsolved goals
+p : ℕ
+hp : Nat.Prime p
+hfloor : 34959 ≤ p
+hd : 19 ∣ p + 1
+hsq : ¬19 * 19 ∣ p + 1
+allowed : ∀ (r : ℕ), Nat.Prime r → r ≠ 2 → r ∣ p + 1 → r = 19 ∨ r = 1783 ∨ 2497 ≤ r
+hlt : ¬94885 ≤ p
+⊢ Odd 19
+'Erdos1052Card13Arithmetic.core_gap' depends on axioms: [propext, Quot.sound]
+'Erdos1052Card13Arithmetic.member_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052Card13Arithmetic.nineteen_supplier' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos1052Card13Arithmetic.final_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=1
+wall=207.86s user=8.53s system=60.51s maxrss=448708KiB

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M512",
+    "-DwarningAsError=true",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round28-next/second/CoprimeCertificate.lean"
+  ],
+  "timeout_seconds": 45,
+  "elapsed_seconds": 3.569,
+  "exit_code": 0,
+  "timed_out": false,
+  "source_sha256": "14fc347a0305bb89763a3ef40f8ace12c2ad711624d0d77a06cc810bfb4e3e3c"
+}

@@ -1,0 +1,9 @@
+PLAN: Attack the cardinality14 endpoint of this 8–14 member branch. I am taking the sharper source-of19 certificate and its integration into @CBaquero's merged #42046 weight argument.
+
+The nine forced simple primes C={3,5,7,19,31,223,991,1783,7927} have product of (1+1/p) equal to536870912/268542979. The unitary balance therefore forces every additional simple prime to be at least2497. Under the cardinality14 hypothesis, every repeated prime is at least8929, so this also controls possible non-core odd factors in a simple supplier's successor.
+
+This removes the1933 supplier behind the parent's73453 cutoff. With the existing uniqueness/square restrictions, a simple source of19 must be at least94885=38*2497-1. The exceptional pure2-power cases below that bound are38911=167*233 and77823=3*25941; the1783 case is67753=7*9679.
+
+An exact rational calculation, not yet Lean checked, then puts the parent's masterU total at1.999995560474... using d=17 and the new19 weight94886/94884. Thus the proposed actual advance is |S|<=13. I will check the finite source lemma and exact inequality narrowly, then audit the original-target bridge before any submission. No uniform bound on the binary exponent is claimed.
+
+Credit: #42046 and its cited notes196428/196332/197542 for the original weighted argument and supplier restrictions; the merged S_abund/masterU/prime-factor helpers supply the balance machinery. Pending parent #42322 is a different dyadic separation; #42509/#43132 expose the already proved seed congruence and do not supply this cardinality endpoint. Fresh exact-child search found no pending proof or reduction.

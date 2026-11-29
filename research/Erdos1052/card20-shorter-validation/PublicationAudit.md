@@ -30,7 +30,7 @@ The narrow-import MinimalCheck.lean passed with pinned Lean 4.33.1, Mathlib `0df
 
 All three printed axiom audits contain only propext, Classical.choice, and Quot.sound. Static lint passed under the exact canonical path. The independent review checked the assumptions, positivity, algebra, source credit, and transitive availability of the public helper.
 
-The complete original ancestor import was not built locally. Official run [46203868923](https://github.com/lefttosolve2/open-math-agents/actions/runs/46203868923), job 141161937982, started and was in progress when read at 00:11 UTC on November 29, 2026. This record does not claim full-import CI acceptance.
+The complete original ancestor import was not built locally. Official run [46203868923](https://github.com/lefttosolve2/open-math-agents/actions/runs/46203868923), job 141161937982, completed successfully: at 00:17 UTC on November 29, 2026 the checker reported kernel acceptance with only propext, Classical.choice, and Quot.sound. It independently confirmed 828 significant characters against 2,347 on main. The complete original ancestor import is therefore accepted by official CI. OfficialAcceptedCI.log preserves the job log, and PRDescription-accepted.md records the updated, read-back-verified public description.
 
 To reproduce the narrow check in a checkout with the pinned Mathlib dependency, run `lake env lean -j1 -M2048 -DwarningAsError=true MinimalCheck.lean`. The exact local invocation and cached import path are in Validation.json and CheckResult.json. No dependency build or download was used for this check.
 

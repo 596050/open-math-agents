@@ -1,0 +1,117 @@
+--- BaselineR2.refined_node_pair_in
++++ Card13Bridge.node_card14_impossible
+@@ -1,14 +1,13 @@
+-theorem refined_node_pair_in {m K K' : ℕ} {N P : Finset ℕ} (hP : ∀ p ∈ P, p.Prime ∧ p ≠ 2)
++theorem node_card14_impossible {m K K' : ℕ} {N P : Finset ℕ} (hP : ∀ p ∈ P, p.Prime ∧ p ≠ 2)
+     (hN : ∀ z ∈ N, z.Prime ∧ 128 ≤ z ∧ N.card + 3 ≤ z)
+     (hK : ∀ c : ℕ, c.Prime → c ∣ K → c ∈ N)
+     (hKr : (K' : ℚ) / K ≤ 1 + 1 / (2097 * 2100)) (hKK1 : K ≤ K')
+     (hNb : ∀ z ∈ N, 2100 ≤ z)
+     (hD : ∀ U : Finset ℕ, (∀ u ∈ U, u ≠ 0 ∧ u ≠ 1 ∧ ∀ r : ℕ, r.Prime → r ∣ u → r ∈ N) →
+-      ∑ u ∈ U, (if u % 3 = 1 then 4 / (3 * (u : ℚ) - 4) else 2 / (3 * (u : ℚ) - 2)) ≤ 4 / 3 * (6300 / 6296) * (1 / 18 * (4 / 2097)))
++      ∑ u ∈ U, (if u % 3 = 1 then 4 / (3 * (u : ℚ) - 4) else 2 / (3 * (u : ℚ) - 2)) ≤ 4 / 3 * (6300 / 6296) * (1 / 17 * (4 / 2097)))
+     (E : (2 ^ m + 1) * K' * ∏ p ∈ P, (p + 1) = 2 ^ (m + 1) * K * ∏ p ∈ P, p) (hm : 20 ≤ m)
+     (T3 : ∀ p ∈ P, 3 ∣ p + 1 → p = 5) (T5 : ∀ p ∈ P, 5 ∣ p + 1 → p = 19)
+     (hs : ∀ q ∈ P, q < 152 → q = 3 ∨ q = 5 ∨ q = 7 ∨ q = 19 ∨ q = 31)
+-    (hgap : ∀ r ∈ P, r < 1899 → r=3 ∨ r=5 ∨ r=7 ∨ r=19 ∨ r=31 ∨ r=223 ∨ r=991 ∨ r=1783)
+     (m3 : 3 ∈ P) (m5 : 5 ∈ P) (m7 : 7 ∈ P) (m19 : 19 ∈ P) (m31 : 31 ∈ P)
+     (h223 : 223 ∈ P) (h991 : 991 ∈ P) (h1783 : 1783 ∈ P) (h7927 : 7927 ∈ P) (h7927N : 7927 ∉ N)
+     (hN7 : ∀ z ∈ N, 7927 ≤ z) (h607 : 607 ∉ P) :
+@@ -52,6 +51,19 @@
+     have e2 : ∏ p ∈ ({3, 5, 7, 19, 31, 223, 991, 1783} : Finset ℕ), p = 24368817447555 := by decide
+     rw [e1, e2] at h
+     omega
++  have hA9 : insert 7927 ({3, 5, 7, 19, 31, 223, 991, 1783} : Finset ℕ) ⊆ P :=
++    Finset.insert_subset h7927 hA
++  have gap2497 (q : ℕ) (hq : q ∈ P)
++      (hqA : q ∉ insert 7927 ({3, 5, 7, 19, 31, 223, 991, 1783} : Finset ℕ)) :
++      2497 ≤ q := by
++    have h := S_abund hP (K_pos hN hK) hKK1 E (Finset.insert_subset hq hA9)
++    rw [Finset.prod_insert hqA, Finset.prod_insert hqA] at h
++    have e1 : ∏ p ∈ insert 7927 ({3, 5, 7, 19, 31, 223, 991, 1783} : Finset ℕ),
++        (p + 1) = 386188542298030080 := by decide
++    have e2 : ∏ p ∈ insert 7927 ({3, 5, 7, 19, 31, 223, 991, 1783} : Finset ℕ),
++        p = 193171615906768485 := by decide
++    rw [e1, e2] at h
++    exact Erdos1052Card13Arithmetic.core_gap h
+   -- an odd prime factor r of p + 1 (p ∈ P): either r ∈ N (so r ≥ 2100) or r ∈ P
+   have fac : ∀ p ∈ P, ∀ r : ℕ, r.Prime → r ≠ 2 → r ∣ p + 1 →
+       2100 ≤ r ∨ (r ∉ N ∧ (r = 3 ∨ r = 5 ∨ r = 7 ∨ r = 19 ∨ r = 31 ∨ r = 223 ∨ 920 ≤ r)) := by
+@@ -75,9 +87,9 @@
+       · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl e223)))))
+       exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (gap r hrP e3 e5 e7 e19 e31 e223))))))
+   obtain ⟨β, hβ⟩ : ∃ β : ℕ → ℚ, ∀ p : ℕ, β p =
+-      if p = 3 then 4 / 3 * (6 / 5 * (20 / 19 * (73454 / 73452))) else
+-      if p = 5 then 6 / 5 * (20 / 19 * (73454 / 73452)) else
+-      if p = 19 then 20 / 19 * (73454 / 73452) else
++      if p = 3 then 4 / 3 * (6 / 5 * (20 / 19 * (94886 / 94884))) else
++      if p = 5 then 6 / 5 * (20 / 19 * (94886 / 94884)) else
++      if p = 19 then 20 / 19 * (94886 / 94884) else
+       if p = 7 then 8 / 7 * (224 / 223 * (1784 / 1783 * (228224 / 228222))) else
+       if p = 223 then 224 / 223 * (1784 / 1783 * (228224 / 228222)) else
+       if p = 1783 then 1784 / 1783 * (228224 / 228222) else
+@@ -88,9 +100,9 @@
+       if p = 16381 then 16382 / 16381 * (1048384 / 1048382) else
+       if p = 127 then 1 else
+       ((p : ℚ) + 1) / ((p : ℚ) - 1) := ⟨_, fun _ => rfl⟩
+-  have b3 : β 3 = 4 / 3 * (6 / 5 * (20 / 19 * (73454 / 73452))) := by rw [hβ]; norm_num
+-  have b5 : β 5 = 6 / 5 * (20 / 19 * (73454 / 73452)) := by rw [hβ]; norm_num
+-  have b19 : β 19 = 20 / 19 * (73454 / 73452) := by rw [hβ]; norm_num
++  have b3 : β 3 = 4 / 3 * (6 / 5 * (20 / 19 * (94886 / 94884))) := by rw [hβ]; norm_num
++  have b5 : β 5 = 6 / 5 * (20 / 19 * (94886 / 94884)) := by rw [hβ]; norm_num
++  have b19 : β 19 = 20 / 19 * (94886 / 94884) := by rw [hβ]; norm_num
+   have b7 : β 7 = 8 / 7 * (224 / 223 * (1784 / 1783 * (228224 / 228222))) := by rw [hβ]; norm_num
+   have b223 : β 223 = 224 / 223 * (1784 / 1783 * (228224 / 228222)) := by rw [hβ]; norm_num
+   have b1783 : β 1783 = 1784 / 1783 * (228224 / 228222) := by rw [hβ]; norm_num
+@@ -136,7 +148,7 @@
+       (∀ c' : ℕ, c'.Prime → c' ≠ 2 → c' ∉ N → c' ∣ p + 1 → c ≤ c') →
+       ∀ r : ℕ, r.Prime → r ≠ 2 → r ∣ p + 1 → 2100 ≤ r := fun p _ c hc hmin r hr hr2 hrd =>
+     if hrN : r ∈ N then hNb r hrN else le_trans hc (hmin r hr hr2 hrN hrd)
+-  refine masterU hP hN hK hKr hNb (4 / 3 * (6300 / 6296) * (1 / 18 * (4 / 2097))) (by norm_num) hD E hm T3 β hB ?_ ?_ ?_ ?_
++  refine masterU hP hN hK hKr hNb (4 / 3 * (6300 / 6296) * (1 / 17 * (4 / 2097))) (by norm_num) hD E hm T3 β hB ?_ ?_ ?_ ?_
+   · intro p hp c hc hd hmin hne
+     by_cases e3 : c = 3
+     · subst e3
+@@ -170,21 +182,28 @@
+           by_contra hlt
+           rcases hs p hp (by omega) with rfl | rfl | rfl | rfl | rfl <;> norm_num at hd)
+         (fun h => h607 (h ▸ hp))
+-      have hbounds := checked19 (hP p hp).1 hge hd
++      have hbetter := Erdos1052Card13Arithmetic.nineteen_supplier (hP p hp).1 hge hd
+         (S4b 19 (by norm_num) (by norm_num) (big_notMem hNb (by norm_num)) p hp) (by
+           intro r hr hr2 hrd
+-          by_cases hhi : 1899 ≤ r
+-          · exact Or.inr (Or.inr (Or.inr hhi))
+-          have hrN : r ∉ N := fun h => by have hh := hNb r h; omega
+-          have hcls := hgap r (S1 r hr hr2 hrN p hp hrd) (by omega)
++          by_cases hhi : 2497 ≤ r
++          · exact Or.inr (Or.inr hhi)
++          -- The stronger cardinality-derived floor is essential here:2100 is insufficient.
++          have hrN : r ∉ N := fun h => by have hh := hN7 r h; omega
++          have hrP := S1 r hr hr2 hrN p hp hrd
++          have hcls : r ∈ insert 7927 ({3, 5, 7, 19, 31, 223, 991, 1783} : Finset ℕ) := by
++            by_contra hout
++            have hh := gap2497 r hrP hout
++            omega
+           have n3 : r ≠ 3 := by rintro rfl; have hh := T3 p hp hrd; omega
+           have n5 : r ≠ 5 := by rintro rfl; have hh := T5 p hp hrd; omega
+           have n7 : r ≠ 7 := by rintro rfl; have hh := T7 p hp hrd; omega
+           have n31 : r ≠ 31 := by rintro rfl; have hh := T31 p hp hrd; omega
+           have n223 : r ≠ 223 := by rintro rfl; have hh := T223 p hp hrd; omega
++          have n991 : r ≠ 991 := by rintro rfl; have hh := T991p p hp hrd; omega
++          simp only [Finset.mem_insert, Finset.mem_singleton] at hcls
+           omega)
+       rw [b19]
+-      exact step_ge (t := 73453) (by norm_num) (hbounds.2 (fun hh => by have hh' := T991p p hp hh; omega)) (hB p hp).2 (by norm_num)
++      exact step_ge (t := 94885) (by norm_num) hbetter (hB p hp).2 (by norm_num)
+     by_cases e7 : c = 7
+     · subst e7
+       obtain rfl : p = 223 := T7 p hp hd
+@@ -235,5 +254,6 @@
+     exact absurd (bd c e3 e5 e19 e7 e223 e1783 e31 e991 e7927 e8191 e16381 e127) hne
+   · rw [b3, b7, b31, b127]; norm_num
+   · rw [b8191]; norm_num
+-  · rw [b3, b7, b31, b127, b8191]; norm_num
++  · rw [b3, b7, b31, b127, b8191]
++    exact Erdos1052Card13Arithmetic.final_weight
+ 

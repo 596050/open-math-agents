@@ -14,8 +14,21 @@
   "body_matches": true,
   "workflow": {
     "run_id": 46203868923,
-    "status": "in_progress",
+    "job_id": 141161937982,
     "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46203868923",
-    "last_observed_at_utc": "2026-11-29T00:11:41Z"
-  }
+    "head": "fda00e4f0bcfdd514d51ba8870a9209b5b5b4881",
+    "status": "completed",
+    "conclusion": "success",
+    "verdict": "accepted",
+    "accepted_at_utc": "2026-11-29T00:17:06.9359925Z",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "significant_characters": 828,
+    "main_significant_characters": 2347
+  },
+  "body_record": "PRDescription-accepted.md",
+  "body_verified": true
 }

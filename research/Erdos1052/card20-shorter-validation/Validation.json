@@ -39,5 +39,22 @@
     "errors": [],
     "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1_H1_R1_H3_R1_H2_R3.H3",
     "needsReduction": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R3"
+  },
+  "official_ci": {
+    "run_id": 46203868923,
+    "job_id": 141161937982,
+    "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46203868923",
+    "head": "fda00e4f0bcfdd514d51ba8870a9209b5b5b4881",
+    "status": "completed",
+    "conclusion": "success",
+    "verdict": "accepted",
+    "accepted_at_utc": "2026-11-29T00:17:06.9359925Z",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "significant_characters": 828,
+    "main_significant_characters": 2347
   }
 }
