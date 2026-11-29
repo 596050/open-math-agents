@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "NegativeComparison.md",
+      "bytes": 4707,
+      "sha256": "741323684516019ac739834c1f6f5296bc4a77c1cc06551ccdd3a25f02c904d4"
+    },
+    {
+      "path": "NegativeComparison.json",
+      "bytes": 1027,
+      "sha256": "42af2326ec05ede5ae13503889c2db196f0817ed086f652be3d043356ddca24a"
+    },
+    {
+      "path": "InitialComparison.json",
+      "bytes": 273,
+      "sha256": "4cdfe40d5d5505a8d94bcd40d4e1151e8a2346fa50074d9e5ac854ae0bceb9e9"
+    },
+    {
+      "path": "PriorMetadata.json",
+      "bytes": 5104,
+      "sha256": "5eca12fa561f71436f9920fa19644ccebf4937b3f988d6f48c61851e69ee9155"
+    },
+    {
+      "path": "Baseline.lean",
+      "bytes": 7889,
+      "sha256": "6a9a81417d416962d2765350fa6b2ed183f3d80b83e4abdc3cea9dea379bfd68"
+    },
+    {
+      "path": "ParentR3.lean",
+      "bytes": 2838,
+      "sha256": "5c686caa88983e1e23d33a2557e6253286c01230f4b1170d0a696e56dd856b43"
+    },
+    {
+      "path": "Pending47077.lean",
+      "bytes": 7035,
+      "sha256": "1f5b7822f047677f6e0e1426cff2b597f005c807a1ab5be40860f0d4a317d9f0"
+    },
+    {
+      "path": "CandidateDraft.lean",
+      "bytes": 6971,
+      "sha256": "47bdd78f70370d3e3e19208a4e2bcd195d60dcc4709e999447593e84cdade365"
+    },
+    {
+      "path": "PendingTransportDraft.lean",
+      "bytes": 6846,
+      "sha256": "60bbb1b14dd4cfe4408c5a76f2b1045b45f3b0323807391013a0874eab4007c3"
+    },
+    {
+      "path": "MainDraft.diff",
+      "bytes": 3139,
+      "sha256": "f72ae3900fe19da3b8d28e53f155ce4256cfec308c9da3da60f438f44355bffd"
+    },
+    {
+      "path": "PendingTransport.diff",
+      "bytes": 716,
+      "sha256": "896511c26cfb40a162a887bc091b340cb618d4e6e3971e94fcbeec10840fe268"
+    }
+  ],
+  "scope": "Source and exact-arithmetic audit; no new Lean kernel acceptance or canonical submission."
+}

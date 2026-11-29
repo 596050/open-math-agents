@@ -1,0 +1,17 @@
+--- Pending47077.lean
++++ PendingTransportDraft.lean
+@@ -128,11 +128,9 @@
+         field_simp [h2a_pos.ne']
+         ring
+       rw [hfac2, hfacS]
+-      have hcast : (((1 + 2 ^ a) * v * ∏ p ∈ S, (1 + p) : ℕ) : ℝ) =
+-          ((2 * (2 ^ a * c) * ∏ p ∈ S, p : ℕ) : ℝ) := by
+-        have hnat : (1 + 2 ^ a) * v * ∏ p ∈ S, (1 + p) = 2 * (2 ^ a * c) * ∏ p ∈ S, p := by
+-          rw [← hu_eq]; exact heq
+-        exact_mod_cast hnat
++      have hcast := congrArg (fun t : ℕ => (t : ℝ)) heq
++      rw [hu_eq] at hcast
++      dsimp only [b] at hcast
+       push_cast at hcast
+       dsimp [r]
+       rw [div_mul_div_comm, div_eq_div_iff (mul_ne_zero h2a_pos.ne' hprodS_pos.ne') hv_pos.ne']

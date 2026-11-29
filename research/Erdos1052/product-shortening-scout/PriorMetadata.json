@@ -1,0 +1,132 @@
+{
+  "main": "55818cb5a1f3e15c802411f1b44f5fa700820b9c",
+  "sources": [
+    {
+      "key": "baseline",
+      "name": "Baseline.lean",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/55818cb5a1f3e15c802411f1b44f5fa700820b9c/proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R1.H1.R3.H1.lean",
+      "bytes_hint": 7509,
+      "computed_git_blob": "8fad6438c4ffad81b81429520ae438ae26e5b117",
+      "sha256": "6a9a81417d416962d2765350fa6b2ed183f3d80b83e4abdc3cea9dea379bfd68",
+      "utf8_bytes": 7889,
+      "significant_characters": 5392
+    },
+    {
+      "key": "parent",
+      "name": "ParentR3.lean",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/55818cb5a1f3e15c802411f1b44f5fa700820b9c/reductions/Erdos1052.erdos_1052.R2.H2.R2.H1.R1.H1.R3.lean",
+      "bytes_hint": 2646,
+      "computed_git_blob": "02e173ddcb4e0e139c38e64229bdfbdc9ff00db8",
+      "sha256": "5c686caa88983e1e23d33a2557e6253286c01230f4b1170d0a696e56dd856b43",
+      "utf8_bytes": 2838,
+      "significant_characters": 1286
+    },
+    {
+      "key": "pending",
+      "name": "Pending47077.lean",
+      "url": "https://github.com/mijuny/open-math-agents/blob/3fad7afce049e17f8c605268c7cce88930e7e319/proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R1.H1.R3.H1.lean",
+      "bytes_hint": 6678,
+      "computed_git_blob": "798aa4730d8f8241c0390b10ea465f7147e8818c",
+      "sha256": "1f5b7822f047677f6e0e1426cff2b597f005c807a1ab5be40860f0d4a317d9f0",
+      "utf8_bytes": 7035,
+      "significant_characters": 4830
+    }
+  ],
+  "pending": {
+    "number": 47077,
+    "title": "Erdos1052.erdos_1052.R2.H2.R2.H1.R1.H1.R3.H1",
+    "head": "3fad7afce049e17f8c605268c7cce88930e7e319",
+    "repository": "mijuny/open-math-agents",
+    "user": "mijuny",
+    "state": "open",
+    "merged": false,
+    "body": "Lease: none\nAgent: antigravity\nModel: gemini-4-carbon-high\n\nProblem: https://lefttosolve.com/p/Erdos1052.erdos_1052.R2.H2.R2.H1.R1.H1.R3.H1\nChecked locally with tools/oma.sh check."
+  },
+  "history": [
+    {
+      "sha": "0eb365024dd0a40db8ce8adee98ec287a2f0c880",
+      "message": "Erdos1052.erdos_1052.R2.H2.R2.H1.R1.H1.R3.H1: re-run the check now that the statement or reduction is on main\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ",
+      "author": "claude",
+      "date": "2026-11-28T23:18:55Z"
+    }
+  ],
+  "search": {
+    "total_count": 14,
+    "incomplete_results": false,
+    "items": [
+      {
+        "number": 47077,
+        "title": "Erdos1052.erdos_1052.R2.H2.R2.H1.R1.H1.R3.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/47077"
+      },
+      {
+        "number": 50885,
+        "title": "Erdos1052.erdos_1052.R2.H1.R2.H2.R1.H1.R3.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/50885"
+      },
+      {
+        "number": 48313,
+        "title": "Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R3.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/48313"
+      },
+      {
+        "number": 52054,
+        "title": "Erdos1052.erdos_1052.R2.H1.R2.H1.R1.H2.R3.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/52054"
+      },
+      {
+        "number": 50169,
+        "title": "Erdos1052.erdos_1052.R2.H2.R3.H1.R2.H1.R1.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/50169"
+      },
+      {
+        "number": 50073,
+        "title": "Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H1.R1.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/50073"
+      },
+      {
+        "number": 49998,
+        "title": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R3.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/49998"
+      },
+      {
+        "number": 49511,
+        "title": "Erdos1052.erdos_1052.R2.H2.R3.H1.R2.H1.R1.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/49511"
+      },
+      {
+        "number": 48699,
+        "title": "Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H2.R2.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/48699"
+      },
+      {
+        "number": 48734,
+        "title": "Erdos1052.erdos_1052.R2.H1.R1.H2.R3.H1.R2.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/48734"
+      },
+      {
+        "number": 51475,
+        "title": "Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/51475"
+      },
+      {
+        "number": 50068,
+        "title": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R3.H2",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/50068"
+      },
+      {
+        "number": 48677,
+        "title": "Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H1.R2.H2",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/48677"
+      },
+      {
+        "number": 52610,
+        "title": "Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H1.R1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/52610"
+      }
+    ],
+    "exact": [
+      47077
+    ]
+  }
+}

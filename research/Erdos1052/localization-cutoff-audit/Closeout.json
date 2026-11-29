@@ -1,0 +1,19 @@
+{
+  "lease": "dca14b80-0755-4cea-ae88-921be25cf07a",
+  "terminal_note_id": 255403,
+  "release": {
+    "utc": "2026-11-29T01:53:31.440429+00:00",
+    "http_status": "200",
+    "curl_exit": 0,
+    "stderr": "",
+    "reason": "missing_lemma"
+  },
+  "release_body": {
+    "ok": true
+  },
+  "new_Lean_proof": false,
+  "compiler_run": false,
+  "assigned_target_proved": false,
+  "outcome": "Merged-child source map and independently verified diagnosis of negligible localization slack.",
+  "numerical_subset_diagnostic_only": true
+}

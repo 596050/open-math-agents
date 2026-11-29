@@ -1,0 +1,35 @@
+{
+  "card": 298,
+  "distinct": true,
+  "min": 47155019,
+  "max": 47160287,
+  "all_prime_by_independent_trial_division": true,
+  "all_ge_25000": true,
+  "all_ge_card_plus_3": true,
+  "Y_gt_lower": true,
+  "Y_le_upper": true,
+  "X_le_upper": true,
+  "sum_gt_stronger_parent_bound": true,
+  "published_cutoff_holds": true,
+  "previous_integer_fails": true,
+  "reciprocal_bound_fraction": "298000000000000/6318829",
+  "reciprocal_integer_cutoff": 47160637,
+  "cutoff_decrease": 1586,
+  "numeric_set_min_residue_mod3_2": 47155019,
+  "source_hashes": {
+    "ParentR1.lean": "865f2d81b74c66dd13d630fddf62cada76dbb805a1a8d788dca8235d899e656f",
+    "ChildR1.lean": "b8d7d99f3b33dbdae9b07626de7231376da8668bce752b4e639ee5d220d55753",
+    "LocalizationArithmetic.json": "1eee3a953f380c87908ee35f9bf25d5d0d0a1c0f4a8ad2755ca000f15807a5a2"
+  },
+  "decimal_values": {
+    "sum": "0.000006319235250611854839935718600607053377777",
+    "sum_lower": "0.000006318829",
+    "Y": "1.000031596673742409792925371978638916685",
+    "Y_lower": "1.000031593580184506508277518008340705169",
+    "Y_upper": "1.0002",
+    "X": "1.001903905972296285239568437960358561664",
+    "X_upper": "1.001907486886027658559847401049117787315",
+    "reciprocal_cutoff": "47160636.88382768389522805570462501833805",
+    "relative_improvement": "0.00003362860991518571972317759491532025536625"
+  }
+}

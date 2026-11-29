@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "path": "Step0Audit.md",
+      "bytes": 3873,
+      "sha256": "082073639b8dd0395cd00ef0c1cfc942117c89979be12404498aa4a4e21a961d"
+    },
+    {
+      "path": "SourceSnapshot.json",
+      "bytes": 943,
+      "sha256": "a1fa849fbcd16c497f8b5d315f637f4489f2cfb979126d8c74777ee9a6185868"
+    },
+    {
+      "path": "ParentR1.lean",
+      "bytes": 69784,
+      "sha256": "865f2d81b74c66dd13d630fddf62cada76dbb805a1a8d788dca8235d899e656f"
+    },
+    {
+      "path": "ChildR1.lean",
+      "bytes": 13959,
+      "sha256": "b8d7d99f3b33dbdae9b07626de7231376da8668bce752b4e639ee5d220d55753"
+    },
+    {
+      "path": "LocalizationArithmetic.json",
+      "bytes": 5521,
+      "sha256": "1eee3a953f380c87908ee35f9bf25d5d0d0a1c0f4a8ad2755ca000f15807a5a2"
+    },
+    {
+      "path": "IndependentAudit.md",
+      "bytes": 4381,
+      "sha256": "ffbb1dff7abe2a102a625d2bb24ead9892147029b967085ae99320ad326c09b6"
+    },
+    {
+      "path": "IndependentArithmetic.json",
+      "bytes": 1356,
+      "sha256": "babca60469b8e78aca504540f6f2f3c8acd6f9182b9dae6266a9b84b8316e3aa"
+    },
+    {
+      "path": "DEADEND.txt",
+      "bytes": 1803,
+      "sha256": "fbab68ff09b59aaf2dd0ee1c2228d3c4f8894184b14838e62156d730b5d45c6c"
+    },
+    {
+      "path": "deadend-response.json",
+      "bytes": 104,
+      "sha256": "5139b146b4636145f0117203ecfcb1f28d154cff19da375d840594eb53707d01"
+    },
+    {
+      "path": "deadend-metadata.json",
+      "bytes": 128,
+      "sha256": "da709681e72d1c177ce6bbd8cb0c8143451e272433e6f95c759e4c95e5147cdc"
+    },
+    {
+      "path": "Closeout.json",
+      "bytes": 527,
+      "sha256": "8e08dbe2e4f32ce8adc320d032591d09181a45692e167d3629b9fe3c8f1c4e9a"
+    },
+    {
+      "path": "FinalHandoff.md",
+      "bytes": 980,
+      "sha256": "8c300ae65aaff9005a295d2871078632ec1e6c29ac1fd0d716b1b4a865e1152f"
+    }
+  ],
+  "scope": "Source and exact-arithmetic audit; no new Lean kernel acceptance or canonical submission."
+}

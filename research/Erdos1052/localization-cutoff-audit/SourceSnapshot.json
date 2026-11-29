@@ -1,0 +1,22 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3",
+  "lease": "dca14b80-0755-4cea-ae88-921be25cf07a",
+  "parent_blob": "3bcee34bb5116e42312871f94fc82059c0a71a42",
+  "exact_main_proof_found": false,
+  "exact_main_proof_http_status": 404,
+  "exact_prefix_open_pr_matches": [],
+  "exact_api_search_total_count": 8,
+  "exact_api_search_incomplete_results": false,
+  "child": {
+    "pr": 47139,
+    "merged": true,
+    "merged_at": "2026-11-29T01:03:51Z",
+    "head": "a82d3f4570d37bb368a0dd23a28101a746b493ca",
+    "merge": "e9f37f1b6184f6fdab3eacd9afa8271d8138136b",
+    "blob": "59949336a728b33a9f57d7e8902fa15bdcf2e048",
+    "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/e9f37f1b6184f6fdab3eacd9afa8271d8138136b/reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3.R1.lean",
+    "author": "cbastean"
+  },
+  "compiler_run": false,
+  "new_proof_claim": false
+}

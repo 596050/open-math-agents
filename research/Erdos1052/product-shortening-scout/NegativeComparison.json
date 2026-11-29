@@ -1,0 +1,33 @@
+{
+  "target": "Erdos1052.erdos_1052.R2.H2.R2.H1.R1.H1.R3.H1",
+  "decision": "stop_no_qualifying_improvement",
+  "compiler_run": false,
+  "canonical_mutation": false,
+  "public_mutation": false,
+  "pending_author": "mijuny",
+  "pending_pr": 47077,
+  "pending_head": "3fad7afce049e17f8c605268c7cce88930e7e319",
+  "counts": {
+    "baseline": 5392,
+    "pending": 4830,
+    "main_route_draft": 4847,
+    "pending_transport_draft": 4748,
+    "old_transport_block": 154,
+    "new_transport_block": 72,
+    "saved_vs_pending": 82,
+    "saved_percent_vs_pending": 1.6977225672877847,
+    "qualifies_vs_pending": false
+  },
+  "qualifying_maximum_vs_pending": 4588,
+  "additional_characters_needed": 160,
+  "drafts": {
+    "CandidateDraft.lean": {
+      "sha256": "47bdd78f70370d3e3e19208a4e2bcd195d60dcc4709e999447593e84cdade365",
+      "validation": "uncompiled"
+    },
+    "PendingTransportDraft.lean": {
+      "sha256": "60bbb1b14dd4cfe4408c5a76f2b1045b45f3b0323807391013a0874eab4007c3",
+      "validation": "uncompiled"
+    }
+  }
+}
