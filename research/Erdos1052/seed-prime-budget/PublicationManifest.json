@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5612,
+      "sha256": "5cb3c1220b8c2fed5d5b398fc8f18c37935b96f81cb7aa09369e4d943243491e"
+    },
+    {
+      "path": "SeedPrimeBudget.lean",
+      "bytes": 5084,
+      "sha256": "8530ff41198e82c20de661ee476a4dd1c0bb798760717201efa6b161219f3646"
+    },
+    {
+      "path": "SeedPrimeBudget.check3.log",
+      "bytes": 406,
+      "sha256": "72e9254f24462d63955daa0f0ccc44965573513b77a80308e8c7962d76c70b68"
+    },
+    {
+      "path": "SeedPrimeBudget.check3.json",
+      "bytes": 1803,
+      "sha256": "992a064b58b9403462916baa467710b2cb981871319a770b8004cf1c117c41f0"
+    },
+    {
+      "path": "SeedPrimeBudgetBridge.lean",
+      "bytes": 3747,
+      "sha256": "a41a4ce5f6fd28251bd3a571104ea33a9f9c8d2980bfd18e2028b43b3b4ca1ac"
+    },
+    {
+      "path": "MathematicalAudit.md",
+      "bytes": 3575,
+      "sha256": "0b986dd39fa194ac4b19b716c51739b1d4b46728a5637c622469f7e93f52e247"
+    },
+    {
+      "path": "IndependentAudit.md",
+      "bytes": 4054,
+      "sha256": "e924e88517a30f730430f4f52cad3baaafd536021bf4c20f7719494db8acc0ee"
+    },
+    {
+      "path": "Step0Audit.md",
+      "bytes": 2233,
+      "sha256": "ac721dfcdb9dda9a191a7f004aea76b335b4db86c0c51133a0a3bc75a2121c65"
+    },
+    {
+      "path": "StatementGuard.json",
+      "bytes": 1538,
+      "sha256": "1ddd28cfd4ab6cc6e4cdca6e57cdb98f800ae2fe7c772ba211df696faa20a920"
+    }
+  ],
+  "accepted_source": "SeedPrimeBudget.lean",
+  "original_parent_bridge_checked": false,
+  "all_sources_frozen": true
+}

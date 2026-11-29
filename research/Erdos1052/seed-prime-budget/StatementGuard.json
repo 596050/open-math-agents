@@ -1,0 +1,43 @@
+{
+  "imports": [
+    "Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Data.Nat.Prime.Basic",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.NormNum.Prime",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "missing_direct_imports": [],
+  "small_primes": [
+    5,
+    13,
+    17,
+    29,
+    37,
+    41,
+    53,
+    61,
+    73,
+    89,
+    97,
+    101,
+    109,
+    113
+  ],
+  "small_prime_product": 123214686833351935572985,
+  "exact_certificate_gap": 199887203786818006407337476096,
+  "scope": "Explicit prime-class, seed-product, exponent-congruence and valuation-balance premises; no uniform bound on E.",
+  "initial_source_sha256": "220e3a60a57a5c6ecae1e41e2783510fbca36ff177ca767cd9e65ea6e6a6f415",
+  "source_sha256": "8530ff41198e82c20de661ee476a4dd1c0bb798760717201efa6b161219f3646",
+  "check1_diagnostics": "Primality norm_num and Nat.cast_prod modules were missing; add two already cached imports only.",
+  "check2_source_sha256": "da1350d0fa5e609d167147647358d7be4a6ee44a00e25d857ebe2307d53d72d9",
+  "check2_diagnostic": "Final exact_mod_cast leaves the product of casts; add explicit reverse Nat.cast_prod rewrite.",
+  "accepted_check": "SeedPrimeBudget.check3.json",
+  "exit_code": 0,
+  "axioms_allowed_only": true,
+  "proof_body_unchanged_except_explicit_cast": true,
+  "bridge_sha256": "a41a4ce5f6fd28251bd3a571104ea33a9f9c8d2980bfd18e2028b43b3b4ca1ac",
+  "bridge_full_import_checked": false
+}

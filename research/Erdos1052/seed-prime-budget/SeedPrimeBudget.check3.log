@@ -1,0 +1,4 @@
+'Erdos1052SeedPrimeBudget.seed_product_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedPrimeBudget.seed_count_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052SeedPrimeBudget.complement_five_sixths' depends on axioms: [propext, Quot.sound]
+'Erdos1052SeedPrimeBudget.excess_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
