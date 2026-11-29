@@ -8,30 +8,30 @@ The formal source is [DyadicRemainderBound.lean](DyadicRemainderBound.lean). It 
 
 Let the finite sequence of odd primes x(0), ..., x(k) increase strictly, with x(0) = p, and suppose
 
-\[
+$$
 x(i+1)+1=2^{b(i)}x(i)\qquad(0\le i<k).
-\]
+$$
 
 Suppose natural-number states c(i) and a fixed M satisfy
 
-\[
+$$
 1\le c(i)\le M\quad(0\le i\le k),\qquad
 c(i+1)+M=2^{b(i)}c(i)\quad(0\le i<k).
-\]
+$$
 
 Then
 
-\[
+$$
 \boxed{k<M+Mp(2M)^M.}
-\]
+$$
 
 The Lean endpoint is `OMA.DyadicRemainderBound.bounded_remainder_depth`. Its parameter called `B` is the M displayed here; it is **not** the repeated-support bound in the registered UPN target. The theorem needs no Mersenne assumption on p and no UPN assumption. All its hypotheses are explicit finite-prefix conditions.
 
 The second public endpoint, `dyadic_exponent_unique`, proves that the inequalities
 
-\[
+$$
 M<2^b c\le 2M
-\]
+$$
 
 determine b uniquely for a fixed c. Doubling a value already larger than M would exceed 2M.
 
@@ -41,9 +41,9 @@ The state recurrence gives the inequalities above and the coefficient bound 2^{b
 
 Among c(0), ..., c(M), two states agree, at indices s < t <= M. Put d = t-s. The deterministic transition makes the subsequent multiplier word periodic with period d for as long as the finite sequence is available. Meanwhile,
 
-\[
+$$
 x(s)\le p(2M)^s\le p(2M)^M.
-\]
+$$
 
 If k reached M + Mp(2M)^M, there would be at least d*x(s) periodic transitions after index s. The periodic multiplier obstruction from [PR54618](https://github.com/lefttosolve2/open-math-agents/pull/54618) would then force a later, larger prime to be divisible by x(s), which is impossible. Oddness ensures that powers of two are coprime to x(s).
 
@@ -64,15 +64,15 @@ This is a locally checked helper. It has not been submitted as a solution of the
 
 For an infinite dyadic chain, put K(0)=0 and K(i+1)=K(i)+b(i). The recurrence gives
 
-\[
+$$
 \frac{x(i)}{2^{K(i)}}=p-\sum_{j=1}^{i}2^{-K(j)}.
-\]
+$$
 
 Here b(i)>=1, so the positive limit alpha exists and the tail after index i, multiplied by 2^{K(i)}, lies in (0,1]. If alpha=A/M were rational, then
 
-\[
+$$
 c(i)=Mx(i)-A2^{K(i)}
-\]
+$$
 
 would be an integer in {1,...,M} obeying the checked state recurrence. Applying the finite bound to arbitrarily long prefixes is impossible. Thus such an infinite dyadic prime chain, if it exists, has irrational normalized limit. Its prefix abundancy products telescope to (p+1)*2^{K(i)}/x(i), so their limit is irrational too.
 
@@ -82,18 +82,18 @@ The real-limit argument in this section is **not formalized in the Lean file**. 
 
 A separate mathematical construction makes the remaining scope precise. Given increasing odd primes x(0), ..., x(j), choose the next prime r with
 
-\[
+$$
 r\equiv x(j)-1\pmod{x(j)^2},\quad
 r\equiv1\pmod{x(i)}\ (i<j),\quad r\equiv1\pmod2.
-\]
+$$
 
 The Chinese remainder theorem gives a residue coprime to the product modulus. Dirichlet's theorem gives primes in that class above any chosen bound. Then x(j) divides r+1 exactly once, and (r+1)/x(j) is coprime to all previous chain primes. Recursion produces an infinite increasing prime chain. The relevant formal library interface is `Nat.forall_exists_prime_gt_and_modEq` in [Mathlib's pinned PrimesInAP source](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/LSeries/PrimesInAP.lean).
 
 Take p=7, q=5, t=6, support bound B=3, width W=1, and R={5,73}. Choose x(1)>730. For each prefix define
 
-\[
+$$
 n_k=2\cdot3^6\cdot5^2\cdot73^2\prod_{i=0}^{k}x(i).
-\]
+$$
 
 The repeated odd support is {3,5,73}; the simple odd support is exactly the chain; and the only terminal is 7. Every odd seed divisor of 3^6+1=730 is in R. Thus R is a valid seed-path barrier and is contained in the actual repeated support. The finite packing filters at (t,p)=(6,7) also hold. General and Mersenne periodic-word obstructions apply to this chain, so they do not eliminate it.
 
