@@ -60,7 +60,8 @@ export default async function WorkProblemPage({ params, searchParams }: Props) {
   const profile = workProfile(p);
   const selectedTask = taskFor(p, requestedTrack);
   const task = selectedTask ?? taskFor(p)!;
-  const recordUrl = `/p/${encodeURIComponent(p.id)}`;
+  const recordUrl = p.nativeWorkflowAvailable === false ? null : `/p/${encodeURIComponent(p.id)}`;
+  const workspaceDataUrl = `/api/work/${encodeURIComponent(p.id)}?track=${task.id}`;
   const brief = `/work/${encodeURIComponent(p.id)}/agent.txt?track=${task.id}`;
   const source = webUrl(p.sourceUrl ?? p.problemSpec?.statement.sourceUrl ?? p.ref);
   const sourceRepository = webUrl(p.sourceRepository);
@@ -78,7 +79,7 @@ export default async function WorkProblemPage({ params, searchParams }: Props) {
   const nonAtomic = sourceMetadata.atomic_target === false || supplement.assetOnly === true;
 
   return <main className="wrap">
-    <div className="crumbs"><Link href="/work">Academic work</Link> / <Link href={recordUrl}>Catalogue record</Link></div>
+    <div className="crumbs"><Link href="/work">Academic work</Link> / {recordUrl ? <Link href={recordUrl}>Catalogue record</Link> : p.source}</div>
     <h1 className="ptitle" dangerouslySetInnerHTML={{ __html: renderTitle(p.title) }} />
     <div className={styles.badges}>
       {p.disciplines.map((discipline) => <Link className="badge" href={`/work?discipline=${encodeURIComponent(discipline)}`} key={discipline}>{label(DISCIPLINE_LABEL, discipline)}</Link>)}
@@ -133,8 +134,8 @@ export default async function WorkProblemPage({ params, searchParams }: Props) {
             : <p className={styles.muted}>The catalogue retains metadata for this record. Read the source for the complete statement, and cite its exact scope and revision in your contribution.</p>}
           <div className={styles.actions} style={{ marginTop: 18 }}>
             {source && <a className="btn" href={source} target="_blank" rel="noopener noreferrer">Read original source ↗</a>}
-            <Link href={recordUrl}>Full catalogue record →</Link>
-            <a href={`/api/problems/${encodeURIComponent(p.id)}`} download={`${p.id}.json`}>Download record</a>
+            {recordUrl && <Link href={recordUrl}>Full catalogue record →</Link>}
+            <a href={workspaceDataUrl} download={`${p.id}-workspace.json`}>Download workspace data</a>
           </div>
         </section>
 

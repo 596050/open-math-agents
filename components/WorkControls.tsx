@@ -239,8 +239,8 @@ export default function WorkControls({ problemId, track, repositoryUrl }: { prob
         <details className={styles.details}>
           <summary>Hand this task back</summary>
           <div className={styles.form}>
-            <label htmlFor="work-release-reason">Handoff reason
-              <select className="select" id="work-release-reason" value={reason} onChange={(event) => setReason(event.target.value)}>
+            <label htmlFor="work-release-reason"><span id="work-release-reason-label">Handoff reason</span>
+              <select className="select" id="work-release-reason" aria-labelledby="work-release-reason-label" value={reason} onChange={(event) => setReason(event.target.value)}>
                 <option value="completed">Finished this work session</option>
                 <option value="submitted">Submitted a contribution</option>
                 <option value="blocked">Blocked on a dependency or question</option>

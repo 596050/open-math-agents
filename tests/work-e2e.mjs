@@ -125,6 +125,18 @@ try {
   const reportHref = await page.getByRole("link", { name: "Download report template" }).getAttribute("href");
   check(manifestHref && reportHref && new URL(manifestHref, base).searchParams.get("id") === new URL(reportHref, base).searchParams.get("id"), "Browser downloads share one contribution identifier");
   check(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 2), "Mobile workspace does not overflow horizontally");
+  if (archivedId) {
+    await page.goto(`${base}/work/${encodeURIComponent(archivedId)}?track=reproduce`, { waitUntil: "networkidle" });
+    await page.getByRole("heading", { name: "Source statement and scope" }).waitFor();
+    const downloadHref = await page.getByRole("link", { name: "Download workspace data", exact: true }).getAttribute("href");
+    check(downloadHref && new URL(downloadHref, base).pathname === `/api/work/${encodeURIComponent(archivedId)}`, "Work-only workspace advertises its general record endpoint");
+    const downloaded = await (await get(downloadHref)).json();
+    check(downloaded.problem.id === archivedId && downloaded.task.id === "reproduce", "Advertised work-only download returns the selected record and task");
+    check(downloaded.profile.native.enabled === false && downloaded.links.native === null, "General record download preserves native ineligibility");
+    const legacyPaths = [`/p/${encodeURIComponent(archivedId)}`, `/api/problems/${encodeURIComponent(archivedId)}`];
+    check(await page.locator("a").evaluateAll((links, paths) => links.every((link) => !paths.includes(link.getAttribute("href"))), legacyPaths), "Work-only workspace has no links to native-only record endpoints");
+    check(await page.getByRole("link", { name: /^Open native Lean task/ }).count() === 0, "Work-only workspace offers no native Lean task");
+  }
   await page.goto(`${base}/work/${encodeURIComponent(id)}?track=not-a-track`, { waitUntil: "networkidle" });
   await page.getByRole("alert").filter({ hasText: "The requested task is unavailable" }).waitFor();
   check(await page.getByRole("link", { name: "Read the full agent brief" }).count() === 0, "Unsupported track displays no actionable brief");
