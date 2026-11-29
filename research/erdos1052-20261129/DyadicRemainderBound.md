@@ -9,20 +9,20 @@ The formal source is [DyadicRemainderBound.lean](DyadicRemainderBound.lean). It 
 Let the finite sequence of odd primes x(0), ..., x(k) increase strictly, with x(0) = p, and suppose
 
 $$
-x(i+1)+1=2^{b(i)}x(i)\qquad(0\le i<k).
+x(i+1)+1=2^{b(i)}x(i)\qquad(0\le i\lt k).
 $$
 
 Suppose natural-number states c(i) and a fixed M satisfy
 
 $$
 1\le c(i)\le M\quad(0\le i\le k),\qquad
-c(i+1)+M=2^{b(i)}c(i)\quad(0\le i<k).
+c(i+1)+M=2^{b(i)}c(i)\quad(0\le i\lt k).
 $$
 
 Then
 
 $$
-\boxed{k<M+Mp(2M)^M.}
+\boxed{k\lt M+Mp(2M)^M.}
 $$
 
 The Lean endpoint is `OMA.DyadicRemainderBound.bounded_remainder_depth`. Its parameter called `B` is the M displayed here; it is **not** the repeated-support bound in the registered UPN target. The theorem needs no Mersenne assumption on p and no UPN assumption. All its hypotheses are explicit finite-prefix conditions.
@@ -30,7 +30,7 @@ The Lean endpoint is `OMA.DyadicRemainderBound.bounded_remainder_depth`. Its par
 The second public endpoint, `dyadic_exponent_unique`, proves that the inequalities
 
 $$
-M<2^b c\le 2M
+M\lt 2^b c\le 2M
 $$
 
 determine b uniquely for a fixed c. Doubling a value already larger than M would exceed 2M.
@@ -84,7 +84,7 @@ A separate mathematical construction makes the remaining scope precise. Given in
 
 $$
 r\equiv x(j)-1\pmod{x(j)^2},\quad
-r\equiv1\pmod{x(i)}\ (i<j),\quad r\equiv1\pmod2.
+r\equiv1\pmod{x(i)}\ (i\lt j),\quad r\equiv1\pmod2.
 $$
 
 The Chinese remainder theorem gives a residue coprime to the product modulus. Dirichlet's theorem gives primes in that class above any chosen bound. Then x(j) divides r+1 exactly once, and (r+1)/x(j) is coprime to all previous chain primes. Recursion produces an infinite increasing prime chain. The relevant formal library interface is `Nat.forall_exists_prime_gt_and_modEq` in [Mathlib's pinned PrimesInAP source](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/LSeries/PrimesInAP.lean).
