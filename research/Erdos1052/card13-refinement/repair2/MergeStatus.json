@@ -1,0 +1,10 @@
+{
+  "pr": 49708,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/49708",
+  "head": "242569fe6c4bb769d2ccff74782e683b465c0cb4",
+  "merged": true,
+  "merged_at": "2026-11-29T02:03:44Z",
+  "merge_commit_sha": "81149ed58787f1b85ee766e47e7b8c1f80749816",
+  "observed_at": "2026-11-29T02:12:30Z",
+  "scope": "Card13 branch refinement merged; residual H1/H2 exponent-bound goals remain open."
+}

@@ -27,5 +27,9 @@ PriorAcceptedCI.log
 Published.json
 PRDescription-published.md
 PRDescription-draft.md
+OfficialAccepted.log
+OfficialAccepted.json
+PRDescription-accepted.md
+Published-submitted.json
 PacketFiles.txt
 PacketManifest.json

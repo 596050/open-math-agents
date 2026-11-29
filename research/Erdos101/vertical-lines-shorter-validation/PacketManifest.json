@@ -1,29 +1,29 @@
 {
   "candidate_sha256": "ad106cf8c5039d9e9b6ac72a6a455aeb0952a219a5cb914a9e1f8e2417fbb161",
   "candidate_git_blob": "5013ed3731a5d97e368fa0c582bff2c008204540",
-  "validation": "Static source guards, independent review and canonical lint passed; submitted PR53736; no local Lean and own official CI pending. Prior source acceptance is recorded separately.",
+  "validation": "Full official canonical CI accepted at the unchanged exact head with permitted axioms. Static guards, independent review, and canonical lint also passed; no local Lean run.",
   "prepared_head": "12aa16c941f10dc122c436c446ac05cdb6e80cc0",
   "manifest_self_hashed": false,
   "files": [
     {
       "name": "README.md",
-      "bytes": 4514,
-      "sha256": "d53fdc918fabaafde81b84221c09317af0cf7d3cbfd212b513cf2149c3956b4e"
+      "bytes": 5379,
+      "sha256": "f30c202b5fceb337aae9190302fe84b40d46b9ea4b755440ed4f54e85bdb7878"
     },
     {
       "name": "Audit.md",
-      "bytes": 7367,
-      "sha256": "285b2b49fb5f9bf4ccfa86a65552c521f1e42e6afcb14650414550d32fa7f241"
+      "bytes": 8261,
+      "sha256": "e1cd51ccddc6c56fb34c5b3497ef88c5be58d835aa88cfad71747ccd7d0277cf"
     },
     {
       "name": "FinalHandoff.md",
-      "bytes": 2142,
-      "sha256": "ddd2e35de48db0d30f819725a762de9d2bdf910a77c99aba2ba6080b69c8fbbd"
+      "bytes": 2768,
+      "sha256": "06707c1ab3b43a75e0f72cb76ddb98b09f5f6551e7a8f9779d28ed81f4d9bce8"
     },
     {
       "name": "PRDescription.md",
-      "bytes": 2341,
-      "sha256": "ee13a1b2b66e753ac121274c9794762c1f89f8ca6c2c6e61649d6b0248b7a4c6"
+      "bytes": 2809,
+      "sha256": "4271bb7ff17532deff007b68922c5419b51581faa4a402ce6dcd613e5053b1ed"
     },
     {
       "name": "IndependentReview.md",
@@ -137,8 +137,8 @@
     },
     {
       "name": "Published.json",
-      "bytes": 3306,
-      "sha256": "fc1c4e3c6f151a51250353db273b21c08b1f7a2978545b82fded6a3242506175"
+      "bytes": 4690,
+      "sha256": "7f1924cc78669d2bf6687c07053e7c38d4e702b966719c184bc35eda4a370015"
     },
     {
       "name": "PRDescription-published.md",
@@ -151,15 +151,40 @@
       "sha256": "031b3b6389ec68e7dc87f813db842beee130bbf0349d519e7ba0827a6914a560"
     },
     {
+      "name": "OfficialAccepted.log",
+      "bytes": 33391,
+      "sha256": "cc534cbce6e1bd7325fc3c9cd92208dd29a03a06f23fc04fd7d3b85c1618eab6"
+    },
+    {
+      "name": "OfficialAccepted.json",
+      "bytes": 593,
+      "sha256": "b83c5b54466bbf7ae15c70306187c4a0831bc5cabbd4deed1c48b1d3a607ccb2"
+    },
+    {
+      "name": "PRDescription-accepted.md",
+      "bytes": 2809,
+      "sha256": "4271bb7ff17532deff007b68922c5419b51581faa4a402ce6dcd613e5053b1ed"
+    },
+    {
+      "name": "Published-submitted.json",
+      "bytes": 3306,
+      "sha256": "fc1c4e3c6f151a51250353db273b21c08b1f7a2978545b82fded6a3242506175"
+    },
+    {
       "name": "PacketFiles.txt",
-      "bytes": 587,
-      "sha256": "b5c8cb30aec8bf5fe27a892694a0be27316100ba108587230ef3a9f5a4c68ee0"
+      "bytes": 681,
+      "sha256": "1e962a11bd6433be6cc741b562b37826699b73b8b940dc57e05857c02d7a7a6b"
     }
   ],
   "pr": 53736,
   "head": "12aa16c941f10dc122c436c446ac05cdb6e80cc0",
-  "status": "submitted_official_ci_pending",
+  "status": "official_ci_accepted_pr_open_unmerged",
   "official_run_id": 46214112736,
-  "official_ci_status": "queued",
-  "official_ci_observed_at_utc": "2026-11-29 02:06–02:07 UTC"
+  "official_ci_status": "accepted",
+  "official_ci_observed_at_utc": "2026-11-29T02:18:07.453644+00:00",
+  "official_job_id": 141194158453,
+  "official_ci_accepted_at_utc": "2026-11-29T02:11:55.2338831Z",
+  "public_body_api_verified_at_utc": "2026-11-29T02:13:44Z",
+  "observed_pr_state": "open",
+  "observed_merged": false
 }

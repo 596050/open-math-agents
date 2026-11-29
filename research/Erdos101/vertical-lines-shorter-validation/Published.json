@@ -1,6 +1,6 @@
 {
-  "recorded_at_utc": "2026-11-29T02:07:36.162900+00:00",
-  "status": "Submitted; new candidate official CI acceptance pending.",
+  "recorded_at_utc": "2026-11-29T02:18:07.453644+00:00",
+  "status": "Full official CI accepted at the unchanged submission head; PR observed open and unmerged.",
   "pr": 53736,
   "url": "https://github.com/lefttosolve2/open-math-agents/pull/53736",
   "created_at_utc": "2026-11-29T02:04:56Z",
@@ -24,10 +24,12 @@
   "single_file_change_verified": true,
   "publication_evidence_basis": "Coordinator supplied the verified public PR/body/head/one-file diff metadata; packet preparer preserved matching local source hash without public writes.",
   "published_description": {
-    "file": "PRDescription-published.md",
+    "file": "PRDescription-accepted.md",
     "current_file": "PRDescription.md",
-    "sha256": "ee13a1b2b66e753ac121274c9794762c1f89f8ca6c2c6e61649d6b0248b7a4c6",
-    "change_from_draft": "Adds coordinator audit of all 98 matching PR changed-file lists and exact fresh base."
+    "sha256": "4271bb7ff17532deff007b68922c5419b51581faa4a402ce6dcd613e5053b1ed",
+    "api_readback_exact": true,
+    "api_verified_at_utc": "2026-11-29T02:13:44Z",
+    "change_from_initial_public_body": "Adds full official acceptance for this exact candidate while preserving credit, scope, counts, and the no-local-compile history."
   },
   "original_prepared_description": {
     "file": "PRDescription-draft.md",
@@ -35,8 +37,8 @@
     "preserved_unchanged": true
   },
   "official_run_id": 46214112736,
-  "official_ci_status": "queued",
-  "full_official_acceptance_confirmed": false,
+  "official_ci_status": "accepted",
+  "full_official_acceptance_confirmed": true,
   "significant_characters": {
     "main": 2912,
     "shortest_pending": 2446,
@@ -65,7 +67,32 @@
   "source_unchanged_since_review": true,
   "public_mutations_by_packet_preparer": false,
   "official_run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46214112736",
-  "official_ci_observed_at_utc": "2026-11-29 02:06–02:07 UTC",
-  "official_ci_snapshot_precision": "Coordinator-supplied approximate time range.",
-  "official_ci_evidence_basis": "Coordinator verified check-proof #53736 run46214112736 attached to exact head12aa16c941f10dc122c436c446ac05cdb6e80cc0; no acceptance yet."
+  "official_ci_observed_at_utc": "2026-11-29T02:18:07.453644+00:00",
+  "official_ci_snapshot_precision": "Exact acceptance timestamp from the saved official log; this record gives the local evidence-review time separately.",
+  "official_ci_evidence_basis": "Saved actual official log identifies the exact submitted head and canonical path, reports 1623 characters versus 2912 on main, and records kernel acceptance with only the permitted axioms.",
+  "official_job_id": 141194158453,
+  "official_workflow_status": "completed",
+  "official_ci_accepted_at_utc": "2026-11-29T02:11:55.2338831Z",
+  "official_job_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46214112736/job/141194158453",
+  "official_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "official_evidence_files": [
+    "OfficialAccepted.json",
+    "OfficialAccepted.log"
+  ],
+  "public_body_api_verified_at_utc": "2026-11-29T02:13:44Z",
+  "public_body_verification_basis": "Coordinator reported exact API readback of PRDescription-accepted.md at the unchanged head.",
+  "observed_pr_state": "open",
+  "observed_merged": false,
+  "pr_state_observed_at_utc": "2026-11-29T02:13:44Z",
+  "preserved_submission_record": "Published-submitted.json",
+  "initial_published_description": {
+    "file": "PRDescription-published.md",
+    "sha256": "ee13a1b2b66e753ac121274c9794762c1f89f8ca6c2c6e61649d6b0248b7a4c6",
+    "preserved_unchanged": true,
+    "scope": "Exact initial public submission body, before the acceptance update."
+  }
 }

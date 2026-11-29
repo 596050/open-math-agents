@@ -59,7 +59,7 @@ All static source guards passed. The unchanged official `tools/lint.py` passed o
 
 #50140's official decoded log proves more than workflow completion: at `2026-11-29T00:40:45.5298689Z` it reports `accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound`. The same log's checkout line explicitly merges `ae98819b7c039aeff3ef40bb045c2ed5b2e5c461` into `d69a3458774843f38d71477dfa0bc52f5a0024b1`. Its check-runs metadata attaches the same job 141169654122 to that exact head. Run URL: https://github.com/lefttosolve2/open-math-agents/actions/runs/46206298241/job/141169654122.
 
-This is prior-proof evidence only. The new candidate has not been compiled locally, and no claim of new-candidate kernel acceptance is made. Full geometry/import-chain cache is unavailable; no build, download or compiler attempt was undertaken. The official checker remains the final gate, including warnings and the axiom audit.
+At the initial source audit, this was prior-proof evidence only. The new candidate was not compiled locally because the full geometry/import-chain cache was unavailable; no build, download or local compiler attempt was undertaken. Its subsequent full official acceptance is recorded below.
 
 ## Primary source links
 
@@ -71,4 +71,10 @@ This is prior-proof evidence only. The new candidate has not been compiled local
 
 ## Submitted revision
 
-The coordinator submitted [PR #53736](https://github.com/lefttosolve2/open-math-agents/pull/53736) at `2026-11-29T02:04:56Z`, unchanged candidate head `12aa16c941f10dc122c436c446ac05cdb6e80cc0`, tree `7b66d089ed3a7543e95e21b31b2e7916f89b14b9`, and source blob `5013ed3731a5d97e368fa0c582bff2c008204540`. Exact public body and one-file 58-addition/80-deletion diff were verified through the API. Current `PRDescription.md` matches the published body; the draft is preserved separately. Full new-candidate official CI remains pending: root verified queued run 46214112736, `check-proof #53736`, attached to the exact submission head at approximately 02:06–02:07 UTC. Prior #50140 acceptance is not substituted for that gate. No local compiler or public mutation was performed by the packet preparer.
+The coordinator submitted [PR #53736](https://github.com/lefttosolve2/open-math-agents/pull/53736) at `2026-11-29T02:04:56Z`, unchanged candidate head `12aa16c941f10dc122c436c446ac05cdb6e80cc0`, tree `7b66d089ed3a7543e95e21b31b2e7916f89b14b9`, and source blob `5013ed3731a5d97e368fa0c582bff2c008204540`. Exact public body and one-file 58-addition/80-deletion diff were verified through the API. The initial body remains in `PRDescription-published.md`, and the original prepared draft remains in `PRDescription-draft.md`. Run 46214112736 was initially queued at the exact submission head at approximately 02:06–02:07 UTC; `Published-submitted.json` preserves that historical state. No local compiler or public mutation was performed by the packet preparer.
+
+## Subsequent official acceptance
+
+The unchanged candidate head `12aa16c941f10dc122c436c446ac05cdb6e80cc0` passed [official run 46214112736, job 141194158453](https://github.com/lefttosolve2/open-math-agents/actions/runs/46214112736/job/141194158453) at `2026-11-29T02:11:55.2338831Z`. `OfficialAccepted.log` identifies that exact head in its checkout line, the canonical target path, and the 1,623-character proof against 2,912 on main. It reports `accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound`. This is the new candidate's full canonical acceptance, independently of the prior #50140 result.
+
+Root updated the public description to `PRDescription-accepted.md` and verified its exact API readback at `2026-11-29T02:13:44Z`; the head was unchanged and the PR was still open/unmerged. Current `PRDescription.md` now mirrors that verified body. Source bytes, initial public/draft bodies, and historical validation evidence remain preserved.
