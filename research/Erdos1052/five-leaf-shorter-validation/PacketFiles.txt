@@ -28,5 +28,10 @@ FreshnessGuard.json
 PRDescription-published.md
 Published.json
 FinalHandoff.md
+OfficialAccepted.json
+OfficialAccepted.log
+PRDescription-accepted.md
+PRDescription-draft.md
+AcceptanceUpdateGuard.json
 PacketFiles.txt
 PacketManifest.json

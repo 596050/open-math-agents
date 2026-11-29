@@ -1,0 +1,17 @@
+{
+  "pr": 50140,
+  "head": "ae98819b7c039aeff3ef40bb045c2ed5b2e5c461",
+  "run": 46206298241,
+  "job": 141169654122,
+  "accepted_at": "2026-11-29T00:40:45.5298689Z",
+  "verdict": "2026-11-29T00:40:45.5298689Z accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46206298241/job/141169654122",
+  "head_association": "Exact-head check-runs endpoint returned job141169654122; the saved decoded job log independently identifies PR50140 and the target path.",
+  "head_association_log_lines": [
+    "2026-11-29T00:37:11.9118038Z HEAD is now at 551f788e Merge ae98819b7c039aeff3ef40bb045c2ed5b2e5c461 into d69a3458774843f38d71477dfa0bc52f5a0024b1",
+    "2026-11-29T00:37:12.1988876Z   FILE: proofs/Erdos101.erdos_101.R1.H2.R2.H2.R1.H1.lean",
+    "2026-11-29T00:37:12.6558206Z   FILE: proofs/Erdos101.erdos_101.R1.H2.R2.H2.R1.H1.lean",
+    "2026-11-29T00:37:55.3401643Z   FILE: proofs/Erdos101.erdos_101.R1.H2.R2.H2.R1.H1.lean"
+  ],
+  "scope": "Acceptance of the reused prior proof; the new CandidateParentReuse.lean still requires its own official CI."
+}

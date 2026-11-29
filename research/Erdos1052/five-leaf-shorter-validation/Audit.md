@@ -63,7 +63,7 @@ The invocation produced a 21,144-byte compiled `.olean` and a `#print axioms` re
 
 The subsequent Python wrapper failed while parsing the private theorem's axiom report, which had wrapped across three lines. A single-line regular expression returned no match, causing `AttributeError` before the wrapper wrote final metadata. **The Lean return code and exact elapsed runtime were not retained.** The wrapper process exited 1; this is not reported as a Lean exit code. The original running record is preserved in `CheckResult-before-recovery.json`, the observed exception in `CheckWrapperError.log`, and the recovery from existing source/log/artifact files in `CheckResult.json`.
 
-No compiler retry, dependency build or download was performed. The source hash stayed unchanged. The full canonical product proof and original ancestor imports have not been compiled locally; **official CI is the decisive gate for the complete candidate**. This packet does not overstate the isolated evidence as full-file acceptance.
+No compiler retry, dependency build or download was performed. The source hash stayed unchanged. The full canonical product proof and original ancestor imports were not compiled locally. The later official run accepted the complete candidate; that separate evidence is recorded below. The isolated evidence is not presented as the basis for full-file acceptance.
 
 ## Frozen source
 
@@ -78,6 +78,14 @@ At approximately **2026-11-29 01:45 UTC**, the coordinator refreshed main at `2a
 
 ## Submitted revision
 
-The coordinator submitted [PR #53099](https://github.com/lefttosolve2/open-math-agents/pull/53099) at **2026-11-29 01:48:04 UTC**, head `abe2ae9aa14826af59059be291ad3854779bd472`, tree `ec67cac268d89bf1bc451d82c31e515f9573e568`, and unchanged candidate blob `ad9996fb0f1cc74f81f4fe06e0a6a3398e09c6b7`. It changes one file with 7 additions and 50 deletions. The source was verified before submission; the exact public body, head and file change were verified afterward. `PRDescription-published.md` is the actual public body; the original prepared description is preserved.
+The coordinator submitted [PR #53099](https://github.com/lefttosolve2/open-math-agents/pull/53099) at **2026-11-29 01:48:04 UTC**, head `abe2ae9aa14826af59059be291ad3854779bd472`, tree `ec67cac268d89bf1bc451d82c31e515f9573e568`, and unchanged candidate blob `ad9996fb0f1cc74f81f4fe06e0a6a3398e09c6b7`. It changes one file with 7 additions and 50 deletions. The source was verified before submission; the exact public body, head and file change were verified afterward. `PRDescription-published.md` preserves the originally submitted public body; the original prepared description is preserved as `PRDescription-draft.md`.
 
-[Official run 46212840041](https://github.com/lefttosolve2/open-math-agents/actions/runs/46212840041) was **queued at approximately 01:49 UTC**. `Published.json` records the coordinator-reported publication and queued status. This is not full canonical acceptance. No compiler run or public mutation was performed by the packet preparer for this handoff.
+[Official run 46212840041](https://github.com/lefttosolve2/open-math-agents/actions/runs/46212840041) was initially **queued at approximately 01:49 UTC**. This initial state is preserved in `Published.json`; it was superseded by the exact acceptance evidence below. No compiler run or public mutation was performed by the packet preparer for this handoff.
+
+## Official full-file acceptance
+
+At `2026-11-29T02:01:18.7844294Z`, run **46212840041**, job **141190170054**, reported `accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound`. `OfficialAccepted.log` preserves the complete decoded log and `OfficialAccepted.json` preserves the structured coordinator evidence. The same log explicitly checks out `Merge abe2ae9aa14826af59059be291ad3854779bd472 into 28a6782616b90855ce6915033e65ca3179f1bfd8`, binding that verdict to the unchanged submitted head. The local candidate hash still matches the accepted source hash.
+
+This is full canonical acceptance with the original imports and axiom audit. The supplied PR snapshot is open/unmerged; acceptance is not a merge claim. It does not change the historical local-check facts: the isolated artifact and permitted-axiom report were produced, the post-run wrapper failed, and neither the Lean subprocess return code nor its exact runtime was retained. Those original records remain byte-for-byte unchanged, and there was no retry.
+
+The accepted-status description in `PRDescription-accepted.md` was published at `2026-11-29T02:05:27Z`. The coordinator verified exact API body readback, the unchanged submission head, and open/unmerged state. Current `PRDescription.md` matches the accepted body. The originally submitted and original draft descriptions remain preserved separately.

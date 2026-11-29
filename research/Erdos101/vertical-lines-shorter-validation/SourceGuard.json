@@ -1,0 +1,77 @@
+{
+  "target": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H1",
+  "candidate": "CandidateParentReuse.lean",
+  "hashes": {
+    "Baseline.lean": {
+      "sha256": "9c36fd234d12feba46d42d2d07d16952be2c9b2454b5ff972c5caa2839211051",
+      "git_blob": "0882e71e3650c2039120858dd101fdda66230391",
+      "bytes": 4375
+    },
+    "Pending50290.lean": {
+      "sha256": "dc6a197db8ebf50c2a2d26696da54ec9071d734df2ebfcb5046251bae0c73cf9",
+      "git_blob": "a68982a2f7c22c48b30a17c8b933ee549e8dfb8c",
+      "bytes": 4122
+    },
+    "Pending50140.lean": {
+      "sha256": "6abdc176bd44d4a31615affeb1bd9917ad784bc91bb870a39aa1a8d1e79643f4",
+      "git_blob": "1ba738d47d379e8147f66d8365211eb8ce79626f",
+      "bytes": 4309
+    },
+    "ParentR1.lean": {
+      "sha256": "bc63ff8fcaf165797970102e0025edd4c3b13fbfc70caeaba0b432e63b2f2ff7",
+      "git_blob": "cbf6438ffea8552801e7eb8df36f36a77f339444",
+      "bytes": 4359
+    },
+    "AncestorR2.lean": {
+      "sha256": "02428ef0c6b9f6c22239c9501fa3a4f8295d582cf24beab1cf780de98bdd31fb",
+      "git_blob": "a1fadc1162f3b55c9cd9cc92ea38d89dc22cb24d",
+      "bytes": 4817
+    },
+    "AncestorRootR1.lean": {
+      "sha256": "3990e622e71240d954a7d0de3e9bc27b2d10dc04b4e4994188d6219268197998",
+      "git_blob": "2a248dc3a627d1cac790dd49d5fd759cc994ddcf",
+      "bytes": 34886
+    },
+    "CandidateParentReuse.lean": {
+      "sha256": "ad106cf8c5039d9e9b6ac72a6a455aeb0952a219a5cb914a9e1f8e2417fbb161",
+      "git_blob": "5013ed3731a5d97e368fa0c582bff2c008204540",
+      "bytes": 3180
+    }
+  },
+  "guards": {
+    "same_canonical_first_import": true,
+    "same_solution_type": true,
+    "expected_solution_type": true,
+    "span_vertical_byte_identical": true,
+    "disjointness_and_counting_suffix_byte_identical": true,
+    "original_author_credit_retained": true,
+    "ancestor_credit_recorded": true,
+    "removed_helpers_absent": true,
+    "ancestor_four_points_complete": true,
+    "ancestor_line_through_complete": true
+  },
+  "exact_parent_H1": "def H1 : Prop :=\n  ∀ S : Finset ℝ², ∀ A : Finset (AffineSubspace ℝ ℝ²),\n    (∀ L ∈ A, L ∈ linesWithPointsFor 4 (S : Set ℝ²)) →\n    4 * (A.filter (fun L => ∃ p ∈ S, ∃ q ∈ S, p ∈ L ∧ q ∈ L ∧ p ≠ q ∧ p 0 = q 0)).card ≤ S.card",
+  "import_chain": [
+    "OMAReductions.R_Erdos101_erdos_101_R1_H2_R2_H2_R1",
+    "OMAReductions.R_Erdos101_erdos_101_R1_H2_R2",
+    "OMAReductions.R_Erdos101_erdos_101_R1",
+    "FormalConjectures.ErdosProblems.«101»"
+  ],
+  "validation": "Static source/signature review only; no local Lean or new official CI run.",
+  "pending_search": {
+    "total_count": 98,
+    "incomplete_results": false,
+    "exact_matches": [
+      50290,
+      50140
+    ]
+  },
+  "prior_official_acceptance": {
+    "pr": 50140,
+    "head": "ae98819b7c039aeff3ef40bb045c2ed5b2e5c461",
+    "run": 46206298241,
+    "job": 141169654122,
+    "accepted_at": "2026-11-29T00:40:45.5298689Z",
+    "applies_to_new_candidate": false
+  }
+}

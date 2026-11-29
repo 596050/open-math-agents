@@ -1,0 +1,27 @@
+{
+  "candidate_unchanged": true,
+  "original_execution_and_source_files_unchanged": true,
+  "no_compiler_retry": true,
+  "preserved_files_sha256": {
+    "Candidate.lean": "e998b46ea7d497a77321e68bc2c50eaff7378e49fe54906dfb1ec821034d0b2d",
+    "Candidate.diff": "285f6934139251e95c5053a31bec5439487b0179d7c7c8f78e74b6e315bc149a",
+    "ClassificationBlock.lean": "275c88a0b9cfd4740c14ad8d698bcff06fb53fb0f1ce8fa398e7bf3a8a3b2cd7",
+    "ClassificationCheck.lean": "2a2f64a408efdfb41b98e5993c47c6a1d0af581f5ebd5e8bf20f27d4e7c1d7e8",
+    "ClassificationCheck.olean": "468b59a075a466143c3bd80b7ea862b9469e6a1f9e4dad0746dc0da4dd4343eb",
+    "CheckResult.json": "1de8a60d86d87e017f00b0c0edb79f119b0399c19cfb1d7696d8e6b467ec7402",
+    "CheckResult-before-recovery.json": "568fb40aced82a7c3d6d12603b094edcef27ffcf717199a0133dcbb04f64cc10",
+    "CheckWrapperError.log": "cfb4418669e7bea19da8af5fdea6fda5c789e8c276b40eaf2e58cf4780f3079b",
+    "Check.log": "b9786f19d66c1cd67ca7c4f3d07a03110670fbda33ea685d2e82453ba7eaec81",
+    "IndependentAudit.md": "ef4b926655be968219d2f21ccd0afd5eefff471a854575e962de8530994e72bf",
+    "IndependentFiniteCases.json": "2f1ef54117b5c40a2027ed0fb396fbf108ba1affde1946ea9a45cb418ba76790",
+    "PRDescription-published.md": "2f8d99d1d00abd29f67d9dd859196eb805d776aabe46c5bdcde02f23809f76a0",
+    "ReviewPacket.zip": "fd33e3d099c00dd45b6107e6bed48dcfd4430f2cc611900be8e543a71fa8fec4"
+  },
+  "official_head_matches_submission": true,
+  "official_source_matches_candidate": true,
+  "accepted_verdict_and_head_observed_in_log": true,
+  "public_body_update_confirmed": true,
+  "recorded_at_utc": "2026-11-29T02:07:11.320465+00:00",
+  "public_body_updated_at_utc": "2026-11-29T02:05:27Z",
+  "current_description_matches_accepted_body": true
+}

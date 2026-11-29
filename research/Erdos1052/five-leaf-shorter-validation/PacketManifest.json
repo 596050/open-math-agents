@@ -5,17 +5,17 @@
   "candidate_git_blob": "ad9996fb0f1cc74f81f4fe06e0a6a3398e09c6b7",
   "local_evidence_status": "The compiled isolated classifier and permitted-axiom report are preserved. The post-run wrapper failed; the Lean return code and exact runtime are not retained.",
   "full_canonical_candidate_compiled_locally": false,
-  "official_acceptance_status": "Submitted; full official acceptance is pending.",
+  "official_acceptance_status": "Accepted at unchanged submitted head; PR open/unmerged.",
   "files": [
     {
       "name": "README.md",
-      "bytes": 3701,
-      "sha256": "fb7639b622deb9fae682abbce281b50946e7df8b6605cd7b570b7303153895ba"
+      "bytes": 4772,
+      "sha256": "c103ab3bf37f08bc4f3e25244e21f400b3495d9ee4a2d52875915cb04b4be531"
     },
     {
       "name": "Audit.md",
-      "bytes": 8289,
-      "sha256": "a16775331b02e8bfc69846793d11cd64c8e38f85a3757e1ce3cc3d92cbcf0037"
+      "bytes": 9765,
+      "sha256": "2c5413a7fca8312a544569a0ec696fce949f2b92b873d3d5866d3d689f3ceb78"
     },
     {
       "name": "IndependentAudit.md",
@@ -129,8 +129,8 @@
     },
     {
       "name": "PRDescription.md",
-      "bytes": 2816,
-      "sha256": "b7ce5021448be1d54dc59b6033ef67a39066409b4ba58eab86d186649d526d72"
+      "bytes": 3567,
+      "sha256": "08c6a881bf0bdbfc32df1e9e749faee01ca8fac2dbfbfb307ee29fc545ecbac1"
     },
     {
       "name": "PRTitle.txt",
@@ -149,18 +149,43 @@
     },
     {
       "name": "Published.json",
-      "bytes": 3260,
-      "sha256": "e60c7fdb81206159c3fb9e60a0299a7da11ba9db1d2a9f6a803316f94ba1ac4e"
+      "bytes": 5147,
+      "sha256": "ee2c08cd01aa8e6fca6ff7c273e8033ef2b38a7261555b99a263821225fd85f2"
     },
     {
       "name": "FinalHandoff.md",
-      "bytes": 3165,
-      "sha256": "cc2d47033811c7ff535de1cb23c322d6f3861b016ab37967f39d390546b03696"
+      "bytes": 3984,
+      "sha256": "3a35422b80718ccb4225a5e14fedc9aa26c34e7cf68eb7963008452275f0059e"
+    },
+    {
+      "name": "OfficialAccepted.json",
+      "bytes": 593,
+      "sha256": "b1655751a3973f4fc8ec6d6a1f5c1cd8e0bb3b53fea70da04a7b78b81637c012"
+    },
+    {
+      "name": "OfficialAccepted.log",
+      "bytes": 33555,
+      "sha256": "4107189296c782fe2991f71c32a05b69dbdb68484bde6c36c85550596ca556f2"
+    },
+    {
+      "name": "PRDescription-accepted.md",
+      "bytes": 3567,
+      "sha256": "08c6a881bf0bdbfc32df1e9e749faee01ca8fac2dbfbfb307ee29fc545ecbac1"
+    },
+    {
+      "name": "PRDescription-draft.md",
+      "bytes": 2816,
+      "sha256": "b7ce5021448be1d54dc59b6033ef67a39066409b4ba58eab86d186649d526d72"
+    },
+    {
+      "name": "AcceptanceUpdateGuard.json",
+      "bytes": 1757,
+      "sha256": "f5655d0576f82c0bb7fd35719f212763f6d08aab5b4c8f6b7bfc6249f344a2d1"
     },
     {
       "name": "PacketFiles.txt",
-      "bytes": 564,
-      "sha256": "f3f2d0ac11e3c459767f455f2b3fae8468749d437c3fb48c6aead906e64978e8"
+      "bytes": 683,
+      "sha256": "0e54520005550b5737b554f56124f4bafb552981514efbd6c9273f0089eb95e2"
     }
   ],
   "manifest_self_hashed": false,
@@ -173,5 +198,9 @@
   "published_head": "abe2ae9aa14826af59059be291ad3854779bd472",
   "official_run_id": 46212840041,
   "official_ci_status": "Queued at approximately 2026-11-29 01:49 UTC.",
-  "full_official_acceptance_confirmed": false
+  "full_official_acceptance_confirmed": false,
+  "official_job_id": 141190170054,
+  "official_accepted_at_utc": "2026-11-29T02:01:18.7844294Z",
+  "public_body_updated_at_utc": "2026-11-29T02:05:27Z",
+  "public_body_readback_exact": true
 }

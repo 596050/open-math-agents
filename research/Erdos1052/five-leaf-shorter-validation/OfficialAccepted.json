@@ -1,0 +1,13 @@
+{
+  "pr": 53099,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/53099",
+  "head": "abe2ae9aa14826af59059be291ad3854779bd472",
+  "run_id": 46212840041,
+  "job_id": 141190170054,
+  "accepted_at": "2026-11-29T02:01:18.7844294Z",
+  "verdict": "accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "source_sha256": "e998b46ea7d497a77321e68bc2c50eaff7378e49fe54906dfb1ec821034d0b2d",
+  "run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46212840041/job/141190170054",
+  "observed_pr_state": "open",
+  "observed_merged": false
+}

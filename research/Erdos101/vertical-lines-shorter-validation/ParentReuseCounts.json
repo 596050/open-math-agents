@@ -1,0 +1,13 @@
+{
+  "Baseline.lean": 2912,
+  "Pending50290.lean": 2446,
+  "Pending50140.lean": 2491,
+  "CandidateVertical.lean": 1951,
+  "CandidateParentReuse.lean": 1623,
+  "saved_vs_shortest": 823,
+  "percent_vs_shortest": 33.64677023712183,
+  "qualifies_vs_shortest": true,
+  "candidate_sha256": "ad106cf8c5039d9e9b6ac72a6a455aeb0952a219a5cb914a9e1f8e2417fbb161",
+  "candidate_blob": "5013ed3731a5d97e368fa0c582bff2c008204540",
+  "candidate_bytes": 3180
+}

@@ -1,0 +1,9 @@
+{
+  "status": "not_attempted",
+  "reason": "Full geometry/import-chain cache unavailable; no dependency build/download authorized.",
+  "compiler_run": false,
+  "static_lint_exit": 0,
+  "candidate_sha256": "ad106cf8c5039d9e9b6ac72a6a455aeb0952a219a5cb914a9e1f8e2417fbb161",
+  "official_ci_required": true,
+  "prior_proof_acceptance_is_not_candidate_acceptance": true
+}

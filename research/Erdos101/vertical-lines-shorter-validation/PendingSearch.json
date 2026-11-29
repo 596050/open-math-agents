@@ -1,0 +1,692 @@
+{
+  "total_count": 98,
+  "incomplete_results": false,
+  "items": [
+    {
+      "number": 46638,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:13:21Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/46638"
+    },
+    {
+      "number": 50290,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:30:16Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50290"
+    },
+    {
+      "number": 50140,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:25:15Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50140"
+    },
+    {
+      "number": 48212,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R1.H1.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:43:36Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48212"
+    },
+    {
+      "number": 52530,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T01:29:53Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/52530"
+    },
+    {
+      "number": 51476,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T01:02:11Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51476"
+    },
+    {
+      "number": 51386,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:59:58Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51386"
+    },
+    {
+      "number": 47089,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:33:42Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47089"
+    },
+    {
+      "number": 46983,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:17:16Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/46983"
+    },
+    {
+      "number": 49500,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:26:44Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49500"
+    },
+    {
+      "number": 48937,
+      "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:00:23Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48937"
+    },
+    {
+      "number": 48713,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:55:30Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48713"
+    },
+    {
+      "number": 51868,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:12:07Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51868"
+    },
+    {
+      "number": 46643,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:09:23Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/46643"
+    },
+    {
+      "number": 50604,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:39:37Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50604"
+    },
+    {
+      "number": 49595,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R3.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:14:37Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49595"
+    },
+    {
+      "number": 49563,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:14:00Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49563"
+    },
+    {
+      "number": 49516,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:13:00Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49516"
+    },
+    {
+      "number": 48906,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:59:42Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48906"
+    },
+    {
+      "number": 48112,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R1.H1.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:41:30Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48112"
+    },
+    {
+      "number": 48108,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R1.H1.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:41:17Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48108"
+    },
+    {
+      "number": 49892,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H1.R2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:20:11Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49892"
+    },
+    {
+      "number": 49822,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H2.R2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:18:58Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49822"
+    },
+    {
+      "number": 49780,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:34:31Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49780"
+    },
+    {
+      "number": 50021,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:22:31Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50021"
+    },
+    {
+      "number": 49906,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:20:32Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49906"
+    },
+    {
+      "number": 49897,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H1.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:20:18Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49897"
+    },
+    {
+      "number": 49854,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:19:23Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49854"
+    },
+    {
+      "number": 49845,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H1.R1.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:19:16Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49845"
+    },
+    {
+      "number": 49699,
+      "title": "Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:16:32Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49699"
+    },
+    {
+      "number": 49480,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:37:03Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49480"
+    },
+    {
+      "number": 48980,
+      "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:01:10Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48980"
+    },
+    {
+      "number": 51243,
+      "title": "Erdos101.erdos_101.R1.H2.R3.H2.R2.H4.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T01:04:51Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51243"
+    },
+    {
+      "number": 50252,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:29:13Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50252"
+    },
+    {
+      "number": 49507,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:12:51Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49507"
+    },
+    {
+      "number": 49495,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:12:34Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49495"
+    },
+    {
+      "number": 49491,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:12:25Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49491"
+    },
+    {
+      "number": 49447,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R3.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:11:28Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49447"
+    },
+    {
+      "number": 49410,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:10:32Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49410"
+    },
+    {
+      "number": 49398,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:10:21Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49398"
+    },
+    {
+      "number": 49012,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:01:40Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49012"
+    },
+    {
+      "number": 48992,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:01:25Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48992"
+    },
+    {
+      "number": 48975,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:00:57Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48975"
+    },
+    {
+      "number": 48963,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:00:46Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48963"
+    },
+    {
+      "number": 48693,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:46:21Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48693"
+    },
+    {
+      "number": 53213,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:51:10Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/53213"
+    },
+    {
+      "number": 52534,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R3.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:29:57Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/52534"
+    },
+    {
+      "number": 52216,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R3.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:20:14Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/52216"
+    },
+    {
+      "number": 52204,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R3.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T01:20:05Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/52204"
+    },
+    {
+      "number": 50963,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:50:05Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50963"
+    },
+    {
+      "number": 50954,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:49:40Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50954"
+    },
+    {
+      "number": 48830,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:58:13Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48830"
+    },
+    {
+      "number": 48749,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:56:28Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48749"
+    },
+    {
+      "number": 47785,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R3.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:51:47Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47785"
+    },
+    {
+      "number": 47781,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R3.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:50:34Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47781"
+    },
+    {
+      "number": 47663,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R3.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:48:30Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47663"
+    },
+    {
+      "number": 47822,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R3.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:34:15Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47822"
+    },
+    {
+      "number": 47796,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:33:30Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47796"
+    },
+    {
+      "number": 47766,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:32:48Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47766"
+    },
+    {
+      "number": 47760,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:32:42Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47760"
+    },
+    {
+      "number": 47653,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R3.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:30:15Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47653"
+    },
+    {
+      "number": 46719,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:11:31Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/46719"
+    },
+    {
+      "number": 46714,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:11:22Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/46714"
+    },
+    {
+      "number": 50081,
+      "title": "Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:23:33Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50081"
+    },
+    {
+      "number": 49767,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R1.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:17:54Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49767"
+    },
+    {
+      "number": 49634,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:15:18Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49634"
+    },
+    {
+      "number": 50588,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:39:35Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50588"
+    },
+    {
+      "number": 49509,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:28:33Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49509"
+    },
+    {
+      "number": 49583,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R3",
+      "state": "open",
+      "updated_at": "2026-11-29T00:14:24Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49583"
+    },
+    {
+      "number": 49542,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:13:36Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49542"
+    },
+    {
+      "number": 53095,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:47:58Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/53095"
+    },
+    {
+      "number": 52160,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:19:17Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/52160"
+    },
+    {
+      "number": 51712,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R3.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:08:16Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51712"
+    },
+    {
+      "number": 51396,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H1.R3.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:00:17Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/51396"
+    },
+    {
+      "number": 49606,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R3.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:14:49Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49606"
+    },
+    {
+      "number": 49575,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:14:13Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49575"
+    },
+    {
+      "number": 49522,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:13:07Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49522"
+    },
+    {
+      "number": 48919,
+      "title": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:00:02Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48919"
+    },
+    {
+      "number": 47888,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:58:24Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47888"
+    },
+    {
+      "number": 48026,
+      "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R3.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:39:45Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48026"
+    },
+    {
+      "number": 47990,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R3.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:38:31Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47990"
+    },
+    {
+      "number": 47922,
+      "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:36:35Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47922"
+    },
+    {
+      "number": 47724,
+      "title": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R2.H1",
+      "state": "open",
+      "updated_at": "2026-11-28T23:32:03Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47724"
+    },
+    {
+      "number": 47326,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R3.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:35:31Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47326"
+    },
+    {
+      "number": 47199,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:20:56Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47199"
+    },
+    {
+      "number": 47000,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H1.R3.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:17:28Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/47000"
+    },
+    {
+      "number": 46374,
+      "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T23:01:59Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/46374"
+    },
+    {
+      "number": 46280,
+      "title": "Erdos101.erdos_101.R2.H1.R1.H1.R1.H2.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-28T22:59:33Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/46280"
+    },
+    {
+      "number": 50478,
+      "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R1.H2.R1",
+      "state": "open",
+      "updated_at": "2026-11-29T00:36:01Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50478"
+    },
+    {
+      "number": 52309,
+      "title": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R1.H2.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T01:29:54Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/52309"
+    },
+    {
+      "number": 49696,
+      "title": "Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:32:42Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49696"
+    },
+    {
+      "number": 49493,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:12:33Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49493"
+    },
+    {
+      "number": 49711,
+      "title": "Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:16:44Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49711"
+    },
+    {
+      "number": 49518,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:13:01Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49518"
+    },
+    {
+      "number": 48988,
+      "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:01:20Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48988"
+    },
+    {
+      "number": 48942,
+      "title": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:00:29Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/48942"
+    },
+    {
+      "number": 49987,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H2.R2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:21:55Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/49987"
+    },
+    {
+      "number": 50032,
+      "title": "Erdos101.erdos_101.R1.H1.R1.H2.R1.H2.R1.H2.R2.H2",
+      "state": "open",
+      "updated_at": "2026-11-29T00:22:39Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50032"
+    }
+  ]
+}

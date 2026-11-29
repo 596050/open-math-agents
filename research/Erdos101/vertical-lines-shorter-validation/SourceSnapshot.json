@@ -1,0 +1,18 @@
+{
+  "target": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H1",
+  "baseline_blob": "0882e71e3650c2039120858dd101fdda66230391",
+  "pending": [
+    {
+      "number": 50290,
+      "repo": "Cameron-Lyons/open-math-agents",
+      "head": "08c47b504d732baccf64b4231f694cc02217a03b",
+      "blob": "a68982a2f7c22c48b30a17c8b933ee549e8dfb8c"
+    },
+    {
+      "number": 50140,
+      "repo": "cristian-frunze/open-math-agents",
+      "head": "ae98819b7c039aeff3ef40bb045c2ed5b2e5c461",
+      "blob": "1ba738d47d379e8147f66d8365211eb8ce79626f"
+    }
+  ]
+}

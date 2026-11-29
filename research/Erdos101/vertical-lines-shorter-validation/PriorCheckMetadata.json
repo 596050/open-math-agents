@@ -1,0 +1,16 @@
+{
+  "source": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits/ae98819b7c039aeff3ef40bb045c2ed5b2e5c461/check-runs",
+  "head": "ae98819b7c039aeff3ef40bb045c2ed5b2e5c461",
+  "check_runs": [
+    {
+      "id": 141169654122,
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46206298241/job/141169654122",
+      "started_at": "2026-11-29T00:37:05Z",
+      "completed_at": "2026-11-29T00:40:48Z"
+    }
+  ],
+  "scope": "Official workflow metadata for the reused prior proof only; not acceptance of the new candidate."
+}

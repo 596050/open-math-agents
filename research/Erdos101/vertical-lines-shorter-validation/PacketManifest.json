@@ -1,0 +1,165 @@
+{
+  "candidate_sha256": "ad106cf8c5039d9e9b6ac72a6a455aeb0952a219a5cb914a9e1f8e2417fbb161",
+  "candidate_git_blob": "5013ed3731a5d97e368fa0c582bff2c008204540",
+  "validation": "Static source guards, independent review and canonical lint passed; submitted PR53736; no local Lean and own official CI pending. Prior source acceptance is recorded separately.",
+  "prepared_head": "12aa16c941f10dc122c436c446ac05cdb6e80cc0",
+  "manifest_self_hashed": false,
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 4514,
+      "sha256": "d53fdc918fabaafde81b84221c09317af0cf7d3cbfd212b513cf2149c3956b4e"
+    },
+    {
+      "name": "Audit.md",
+      "bytes": 7367,
+      "sha256": "285b2b49fb5f9bf4ccfa86a65552c521f1e42e6afcb14650414550d32fa7f241"
+    },
+    {
+      "name": "FinalHandoff.md",
+      "bytes": 2142,
+      "sha256": "ddd2e35de48db0d30f819725a762de9d2bdf910a77c99aba2ba6080b69c8fbbd"
+    },
+    {
+      "name": "PRDescription.md",
+      "bytes": 2341,
+      "sha256": "ee13a1b2b66e753ac121274c9794762c1f89f8ca6c2c6e61649d6b0248b7a4c6"
+    },
+    {
+      "name": "IndependentReview.md",
+      "bytes": 4949,
+      "sha256": "152f6b299381c241dc00413e4f6263b14b3b771aaf8d55f8c00542945e74386b"
+    },
+    {
+      "name": "IndependentGuards.json",
+      "bytes": 602,
+      "sha256": "9d3dcb9464ae424d200a87bb264c5add2a13dc995ebdd5762d6d4cf80444e8b8"
+    },
+    {
+      "name": "CandidateParentReuse.lean",
+      "bytes": 3180,
+      "sha256": "ad106cf8c5039d9e9b6ac72a6a455aeb0952a219a5cb914a9e1f8e2417fbb161"
+    },
+    {
+      "name": "CandidateParentReuse.diff",
+      "bytes": 3559,
+      "sha256": "a058ae99725c86f080d601c50081976918943d9b26b775bc44591c818ee83c59"
+    },
+    {
+      "name": "Baseline.lean",
+      "bytes": 4375,
+      "sha256": "9c36fd234d12feba46d42d2d07d16952be2c9b2454b5ff972c5caa2839211051"
+    },
+    {
+      "name": "Pending50140.lean",
+      "bytes": 4309,
+      "sha256": "6abdc176bd44d4a31615affeb1bd9917ad784bc91bb870a39aa1a8d1e79643f4"
+    },
+    {
+      "name": "Pending50290.lean",
+      "bytes": 4122,
+      "sha256": "dc6a197db8ebf50c2a2d26696da54ec9071d734df2ebfcb5046251bae0c73cf9"
+    },
+    {
+      "name": "ParentR1.lean",
+      "bytes": 4359,
+      "sha256": "bc63ff8fcaf165797970102e0025edd4c3b13fbfc70caeaba0b432e63b2f2ff7"
+    },
+    {
+      "name": "AncestorR2.lean",
+      "bytes": 4817,
+      "sha256": "02428ef0c6b9f6c22239c9501fa3a4f8295d582cf24beab1cf780de98bdd31fb"
+    },
+    {
+      "name": "AncestorRootR1.lean",
+      "bytes": 34886,
+      "sha256": "3990e622e71240d954a7d0de3e9bc27b2d10dc04b4e4994188d6219268197998"
+    },
+    {
+      "name": "ParentReuseCounts.json",
+      "bytes": 443,
+      "sha256": "e071bc058abdb0581d25c37c48bfe30b7d9f3f03c974660519aeded9b2425e4c"
+    },
+    {
+      "name": "SourceSnapshot.json",
+      "bytes": 537,
+      "sha256": "f6e14f96d39b7703b967c82ab2465d8a3fd0a78f93dd3c07fd0a06b8f147a646"
+    },
+    {
+      "name": "FreshMetadata.json",
+      "bytes": 1055,
+      "sha256": "34dde396f89c72cee2a664cbe2c9470bc7557d3b14bb1a8bcaad8be073d5683f"
+    },
+    {
+      "name": "PendingSearch.json",
+      "bytes": 23518,
+      "sha256": "41e8d33201aba392321d35ef4b76833d29ccbdea0e7fa852a08c6f547769a50c"
+    },
+    {
+      "name": "RootFreshPendingAudit.json",
+      "bytes": 37126,
+      "sha256": "6a147ab7dfebb564c13195c18e0fafa8edc303be08f9c02227b7d8aaf9570930"
+    },
+    {
+      "name": "SourceGuard.json",
+      "bytes": 2953,
+      "sha256": "0a988197bd1fe0cbd8fd0051fbe6cade5f34bf5ca860e42505ec3eaab9f667b0"
+    },
+    {
+      "name": "Lint.json",
+      "bytes": 393,
+      "sha256": "241f20b3d9c2e34beecda90cb39409cd2717b612933658d9b244cdee4f90b4d3"
+    },
+    {
+      "name": "LintStatus.json",
+      "bytes": 445,
+      "sha256": "92b2d454b9662212261c21add95917aed4c3e31d5c221129d99e7818d8f37fa0"
+    },
+    {
+      "name": "LocalCheckStatus.json",
+      "bytes": 368,
+      "sha256": "e82853e80c69ff3ef15cbe7597a697c343044d5e7790baab885734231c8671f4"
+    },
+    {
+      "name": "PriorCheckMetadata.json",
+      "bytes": 650,
+      "sha256": "0e9bf125fc53bb165345dddae8687db0bfdf05d7cf92fe783bb23306fe83ae1a"
+    },
+    {
+      "name": "PriorAcceptance.json",
+      "bytes": 1148,
+      "sha256": "1d68daffa090a288d3b9851a611745bee3db439bfb317a1113d0677b4e12137b"
+    },
+    {
+      "name": "PriorAcceptedCI.log",
+      "bytes": 33569,
+      "sha256": "1ca51b9ba603f0355d498a9970d550b19c7ecde59465915601f3ac0f1f6c55d4"
+    },
+    {
+      "name": "Published.json",
+      "bytes": 3306,
+      "sha256": "fc1c4e3c6f151a51250353db273b21c08b1f7a2978545b82fded6a3242506175"
+    },
+    {
+      "name": "PRDescription-published.md",
+      "bytes": 2341,
+      "sha256": "ee13a1b2b66e753ac121274c9794762c1f89f8ca6c2c6e61649d6b0248b7a4c6"
+    },
+    {
+      "name": "PRDescription-draft.md",
+      "bytes": 2105,
+      "sha256": "031b3b6389ec68e7dc87f813db842beee130bbf0349d519e7ba0827a6914a560"
+    },
+    {
+      "name": "PacketFiles.txt",
+      "bytes": 587,
+      "sha256": "b5c8cb30aec8bf5fe27a892694a0be27316100ba108587230ef3a9f5a4c68ee0"
+    }
+  ],
+  "pr": 53736,
+  "head": "12aa16c941f10dc122c436c446ac05cdb6e80cc0",
+  "status": "submitted_official_ci_pending",
+  "official_run_id": 46214112736,
+  "official_ci_status": "queued",
+  "official_ci_observed_at_utc": "2026-11-29 02:06–02:07 UTC"
+}

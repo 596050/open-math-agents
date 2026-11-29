@@ -12,12 +12,13 @@ The exact `classify_lt_499` statement is unchanged. Every byte from the followin
 
 Validation:
 
+- **Official CI accepted this complete candidate** at exact head `abe2ae9aa14826af59059be291ad3854779bd472` in [run 46212840041, job 141190170054](https://github.com/lefttosolve2/open-math-agents/actions/runs/46212840041/job/141190170054), at `2026-11-29T02:01:18.7844294Z`. The actual decoded log reports kernel acceptance with axioms within `propext`, `Classical.choice`, and `Quot.sound`; its checkout line explicitly identifies the same head.
 - The unchanged repository length tool reports `shorter 3032 4312`.
 - Static lint passes at the exact canonical path with the defining parent.
 - Source guards and independent review confirm the unchanged classifier type, imports, original credit and downstream proof. An independent exact arithmetic check confirms all finite cases and both boundary cases.
-- The complete quoted open-PR query returned 44 fuzzy matches. Actual changed filenames were inspected for all 44; none matched this exact target.
+- The initial complete quoted open-PR query returned 44 fuzzy matches; actual changed filenames were inspected for all 44 and none matched this exact target. A later refresh returned 46 results. The four newly seen PRs and the one updated earlier PR were checked by changed filename; the other 41 were unchanged since the prior audit. There is still no exact competing proof. The baseline and defining-parent blobs are unchanged.
 - One isolated invocation of pinned Lean 4.33.1 on the exact replacement classifier, with `-j1 -M2048 -DwarningAsError=true` and a 240-second hard limit, produced a compiled `.olean` and an axiom report containing only `propext`, `Classical.choice` and `Quot.sound`, without a Lean diagnostic. Both required imports were already cached.
 - The post-run Python metadata wrapper then failed while parsing the multiline axiom report. **The Lean subprocess return code and exact runtime were not retained.** The exception, original record, unchanged source, compiled artifact metadata and complete log are preserved. No Lean retry, dependency build or download was performed.
-- The full canonical file with its original ancestor imports has not been compiled locally. **Official CI must validate the complete candidate and its full axiom audit.**
+- The full canonical file with its original ancestor imports has not been compiled locally. The subsequent official run above accepted the complete canonical candidate and audited its axioms.
 
 Candidate SHA-256: `e998b46ea7d497a77321e68bc2c50eaff7378e49fe54906dfb1ec821034d0b2d`.

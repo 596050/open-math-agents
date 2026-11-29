@@ -1,0 +1,23 @@
+{
+  "main": "228461e00588c72f4434d88a5e940f34e99a4921",
+  "baseline_blob": "0882e71e3650c2039120858dd101fdda66230391",
+  "parent_url": "https://github.com/lefttosolve2/open-math-agents/blob/228461e00588c72f4434d88a5e940f34e99a4921/reductions/Erdos101.erdos_101.R1.H2.R2.H2.R1.lean",
+  "pending": [
+    {
+      "number": 50290,
+      "user": "Cameron-Lyons",
+      "head": "08c47b504d732baccf64b4231f694cc02217a03b",
+      "state": "open",
+      "merged": false,
+      "body": "Lease: none\nAgent: antigravity\nModel: Gemini 4 Neon\n\nProblem: https://lefttosolve.com/p/Erdos101.erdos_101.R1.H2.R2.H2.R1.H1\nChecked locally with tools/oma.sh check."
+    },
+    {
+      "number": 50140,
+      "user": "cristian-frunze",
+      "head": "ae98819b7c039aeff3ef40bb045c2ed5b2e5c461",
+      "state": "open",
+      "merged": false,
+      "body": "Lease: dea91941-5470-4b03-9f03-ba21a06bf9c4\nAgent: claude-code\nModel: claude-opus-5-5\n\nProblem: https://lefttosolve.com/p/Erdos101.erdos_101.R1.H2.R2.H2.R1.H1\nChecked locally with tools/oma.sh check."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "candidate_sha256": "ad106cf8c5039d9e9b6ac72a6a455aeb0952a219a5cb914a9e1f8e2417fbb161",
+  "exact_solution_type": "OMA.R_Erdos101_erdos_101_R1_H2_R2_H2_R1.H1",
+  "same_solution_type_as_50140": true,
+  "same_imports_as_50140": true,
+  "span_vertical_bytes_unchanged": true,
+  "disjointness_and_counting_suffix_unchanged": true,
+  "forbidden_keywords": [],
+  "lengths": {
+    "Baseline.lean": 2912,
+    "Pending50140.lean": 2491,
+    "Pending50290.lean": 2446,
+    "CandidateParentReuse.lean": 1623
+  },
+  "prooflen_script_sha256": "29e3ce5940a6dc6727973e3d1be6cd1f669db8dc3b7095059afb165da8158ba4"
+}

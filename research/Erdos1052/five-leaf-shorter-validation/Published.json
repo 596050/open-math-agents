@@ -1,6 +1,6 @@
 {
-  "recorded_at_utc": "2026-11-29T01:50:11.286510+00:00",
-  "status": "Submitted; official full canonical acceptance is pending.",
+  "recorded_at_utc": "2026-11-29T02:07:11.320465+00:00",
+  "status": "Official full canonical CI accepted at the unchanged submission head; PR open/unmerged.",
   "pr": 53099,
   "url": "https://github.com/lefttosolve2/open-math-agents/pull/53099",
   "created_at_utc": "2026-11-29T01:48:04Z",
@@ -25,23 +25,25 @@
   "single_file_change_verified": true,
   "publication_evidence_basis": "The coordinator verified the exact source before submission and the exact public body, head and single-file change afterward. The packet preparer verified the matching local source SHA-256 and Git blob without a public call.",
   "published_description": {
-    "file": "PRDescription-published.md",
-    "sha256": "2f8d99d1d00abd29f67d9dd859196eb805d776aabe46c5bdcde02f23809f76a0",
-    "change_from_prepared_body": "The prior-work bullet includes the later complete 46-result freshness guard."
+    "file": "PRDescription-accepted.md",
+    "current_file": "PRDescription.md",
+    "sha256": "08c6a881bf0bdbfc32df1e9e749faee01ca8fac2dbfbfb307ee29fc545ecbac1",
+    "updated_at_utc": "2026-11-29T02:05:27Z",
+    "api_readback_exact": true
   },
   "original_prepared_description": {
-    "file": "PRDescription.md",
+    "file": "PRDescription-draft.md",
     "sha256": "b7ce5021448be1d54dc59b6033ef67a39066409b4ba58eab86d186649d526d72",
     "preserved_unchanged": true
   },
   "official_run_id": 46212840041,
   "official_run_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46212840041",
-  "official_ci_status": "Queued at approximately 2026-11-29 01:49 UTC.",
-  "official_ci_snapshot_at_utc": "2026-11-29T01:49Z",
-  "official_ci_snapshot_precision": "Approximately one minute.",
-  "official_ci_evidence_basis": "The coordinator reported the verified workflow identifier and queued status.",
-  "official_ci_conclusion": null,
-  "full_official_acceptance_confirmed": false,
+  "official_ci_status": "accepted",
+  "official_ci_snapshot_at_utc": "2026-11-29T02:01:18.7844294Z",
+  "official_ci_snapshot_precision": "Exact checker log timestamp.",
+  "official_ci_evidence_basis": "Decoded OfficialAccepted.log records the exact accepted verdict and checkout merge naming the unchanged candidate head; OfficialAccepted.json records the matching source hash.",
+  "official_ci_conclusion": "accepted",
+  "full_official_acceptance_confirmed": true,
   "significant_characters": {
     "main": 4312,
     "candidate": 3032,
@@ -66,5 +68,37 @@
     "compiler_retries": 0
   },
   "source_unchanged_since_review": true,
-  "public_mutations_by_packet_preparer": false
+  "public_mutations_by_packet_preparer": false,
+  "initial_submission_ci_snapshot": {
+    "status": "Submitted; official full canonical acceptance is pending.",
+    "official_ci_status": "Queued at approximately 2026-11-29 01:49 UTC.",
+    "official_ci_snapshot_at_utc": "2026-11-29T01:49Z",
+    "official_ci_snapshot_precision": "Approximately one minute.",
+    "official_ci_evidence_basis": "The coordinator reported the verified workflow identifier and queued status.",
+    "official_ci_conclusion": null,
+    "full_official_acceptance_confirmed": false
+  },
+  "original_submission_description": {
+    "file": "PRDescription-published.md",
+    "sha256": "2f8d99d1d00abd29f67d9dd859196eb805d776aabe46c5bdcde02f23809f76a0",
+    "change_from_prepared_body": "The prior-work bullet includes the later complete 46-result freshness guard."
+  },
+  "pr_state": "open",
+  "merged": false,
+  "official_job_id": 141190170054,
+  "official_job_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46212840041/job/141190170054",
+  "official_accepted_at_utc": "2026-11-29T02:01:18.7844294Z",
+  "official_verdict": "accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "official_evidence_files": [
+    "OfficialAccepted.json",
+    "OfficialAccepted.log"
+  ],
+  "public_accepted_body_update_confirmed": true,
+  "prepared_accepted_description": {
+    "file": "PRDescription-accepted.md",
+    "sha256": "08c6a881bf0bdbfc32df1e9e749faee01ca8fac2dbfbfb307ee29fc545ecbac1",
+    "public_update_status": "Published; exact API readback verified by coordinator."
+  },
+  "public_body_updated_at_utc": "2026-11-29T02:05:27Z",
+  "public_body_update_evidence_basis": "Coordinator saved the public body through the browser and verified exact API readback, unchanged head, open/unmerged state."
 }
