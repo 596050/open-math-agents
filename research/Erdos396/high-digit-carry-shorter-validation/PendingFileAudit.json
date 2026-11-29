@@ -1,0 +1,209 @@
+[
+  {
+    "number": 57965,
+    "title": "Erdos396.erdos_396.R2.H2.R1.H2.R2.H3.R1.H2.R1.H1",
+    "updated_at": "2026-11-29T03:26:31Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R2.H2.R1.H2.R2.H3.R1.H2.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 57765,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H1",
+    "updated_at": "2026-11-29T03:23:05Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H1.lean"
+    ],
+    "matches": true
+  },
+  {
+    "number": 58482,
+    "title": "Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1.R1",
+    "updated_at": "2026-11-29T03:36:41Z",
+    "filenames": [
+      "reductions/Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1.R1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 60795,
+    "title": "Erdos396.erdos_396.R2.H2.R1.H2.R1.H2.R2.H2.R1.H1",
+    "updated_at": "2026-11-29T04:15:12Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R2.H2.R1.H2.R1.H2.R2.H2.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 58918,
+    "title": "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1",
+    "updated_at": "2026-11-29T04:14:36Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 59045,
+    "title": "Erdos396.erdos_396.R3.H2.R1.H2.R2.H3.R1.H2.R1.H1",
+    "updated_at": "2026-11-29T03:46:24Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R3.H2.R1.H2.R2.H3.R1.H2.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 61019,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H3.R2.H1",
+    "updated_at": "2026-11-29T04:18:52Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H3.R2.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 59411,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R3.H3.R1.H1",
+    "updated_at": "2026-11-29T03:52:59Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R3.H3.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 59398,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R2.H3.R1.H1",
+    "updated_at": "2026-11-29T03:52:44Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R2.H3.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 50302,
+    "title": "Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H1",
+    "updated_at": "2026-11-29T02:16:28Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 50757,
+    "title": "Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H1",
+    "updated_at": "2026-11-29T02:24:14Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 61292,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H3.R3.H1",
+    "updated_at": "2026-11-29T04:23:20Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H3.R3.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 59062,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R2.H2.R1.H2.R1.H1",
+    "updated_at": "2026-11-29T03:46:46Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R2.H2.R2.H2.R1.H2.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 58891,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R3.H2.R1.H2.R1.H1",
+    "updated_at": "2026-11-29T03:48:42Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R2.H2.R3.H2.R1.H2.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 62723,
+    "title": "Erdos396.erdos_396.R1.H2.R1.H2.R1.H2.R2.H1",
+    "updated_at": "2026-11-29T04:51:51Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R1.H2.R1.H2.R2.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 60282,
+    "title": "Erdos396.erdos_396.R1.H2.R3.H2.R1.H2.R2.H3.R1.H1",
+    "updated_at": "2026-11-29T04:08:07Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R3.H2.R1.H2.R2.H3.R1.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 57667,
+    "title": "reduction: Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R2.H1.R2",
+    "updated_at": "2026-11-29T03:21:24Z",
+    "filenames": [
+      "reductions/Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R2.H1.R2.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 58676,
+    "title": "Erdos396.erdos_396.R1.H2.R3.H2.R1.H2.R1.H3.R2.H1",
+    "updated_at": "2026-11-29T03:48:34Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R3.H2.R1.H2.R1.H3.R2.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 58912,
+    "title": "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1",
+    "updated_at": "2026-11-29T03:44:25Z",
+    "filenames": [
+      "reductions/Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 59404,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R3.H3.R1",
+    "updated_at": "2026-11-29T03:52:52Z",
+    "filenames": [
+      "reductions/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R3.H3.R1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 59394,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R2.H3.R1",
+    "updated_at": "2026-11-29T03:52:37Z",
+    "filenames": [
+      "reductions/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R2.H3.R1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 55221,
+    "title": "Erdos396.erdos_396.R1.H2.R3.H2.R1.H2.R2.H1",
+    "updated_at": "2026-11-29T04:16:52Z",
+    "filenames": [
+      "proofs/Erdos396.erdos_396.R1.H2.R3.H2.R1.H2.R2.H1.lean"
+    ],
+    "matches": false
+  },
+  {
+    "number": 58815,
+    "title": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R4",
+    "updated_at": "2026-11-29T03:42:46Z",
+    "filenames": [
+      "reductions/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R4.lean"
+    ],
+    "matches": false
+  }
+]

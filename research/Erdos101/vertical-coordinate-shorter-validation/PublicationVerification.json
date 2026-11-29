@@ -1,0 +1,26 @@
+{
+  "pr": 63651,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/63651",
+  "created_at": "2026-11-29T05:05:31Z",
+  "state": "open",
+  "merged": false,
+  "head": "72854ee14f0ab76a92c6cbd99bcb87ca0788f4f9",
+  "canonical_file": "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1.lean",
+  "body_exact": true,
+  "source_exact": true,
+  "maintainer_can_modify": false,
+  "additions": 80,
+  "deletions": 69,
+  "workflows": [
+    {
+      "id": 46227628419,
+      "name": "check-proof #63651",
+      "status": "queued",
+      "conclusion": null,
+      "run_number": 72970,
+      "jobs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/actions/runs/46227628419/jobs",
+      "logs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/actions/runs/46227628419/logs",
+      "workflow_id": 430825582
+    }
+  ]
+}

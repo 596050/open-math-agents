@@ -1,0 +1,95 @@
+{
+  "target": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H1",
+  "canonical_path": "proofs/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H1.lean",
+  "candidate_sha256": "b97890c80d285d4e6e2205f6f7b6dd3ca656c6778b9a0ac26d90bd72744090ff",
+  "source_hashes": {
+    "CandidateCarry.lean": {
+      "sha256": "b97890c80d285d4e6e2205f6f7b6dd3ca656c6778b9a0ac26d90bd72744090ff",
+      "git_blob": "99bcaad1445eee38db6d4d0168dfcfb027034b37",
+      "bytes": 845
+    },
+    "Baseline.lean": {
+      "sha256": "9015656e95ee32979bde6877498f5da5b2f01a9edcc6d524dc40517fc5db9117",
+      "git_blob": "b0bb848814078bb1be49224c8350f8a8e90623c7",
+      "bytes": 2178
+    },
+    "Parent.lean": {
+      "sha256": "8e33929b25458a0e457863190507e08756733bd0ddfc07c63e729bd07a5e2f1f",
+      "git_blob": "4003e74545682daf804d1a3d59ca09ddc3ecdacc",
+      "bytes": 2145
+    },
+    "Pending57765.lean": {
+      "sha256": "18791cfe7beaa8265fd896b2248f50c483834d02af9085d6931a46f654246c1c",
+      "git_blob": "21afb92c764e23b7738104da64fba4b29e027442",
+      "bytes": 970
+    }
+  },
+  "same_imports_as_main": true,
+  "imports": [
+    "import OMAReductions.R_Erdos396_erdos_396_R1_H2_R2_H2_R1_H2_R1",
+    "import Mathlib"
+  ],
+  "same_solution_type_as_main_and_pending": true,
+  "solution_type": "OMA.R_Erdos396_erdos_396_R1_H2_R2_H2_R1_H2_R1.H1",
+  "parent_H1_sha256": "3603cb0ec1fef73f2835ba31cb24e38121ef5d8a3ea899a086d827f7e66fd26e",
+  "parent_H1_statement": "∀ n p : ℕ, p.Prime → 1 ≤ n →\n    ((Finset.Icc 1 (Nat.log p (2 * n))).filter (fun j => p ≤ 2 * ((n / p ^ (j - 1)) % p))).card ≤\n      ((Finset.Icc 1 (Nat.log p (2 * n))).filter (fun j => p ^ j ≤ 2 * (n % p ^ j))).card",
+  "new_global_assumptions": false,
+  "forbidden_tokens_found": [],
+  "credits_verified": [
+    "DPS0340 / PR #49570",
+    "dogaozden / PR #57765"
+  ],
+  "counts": {
+    "Baseline.lean": 1465,
+    "Pending57765.lean": 564,
+    "CandidateCarry.lean": 466
+  },
+  "saved_vs_shortest_pending": 98,
+  "percent_vs_shortest_pending": 17.375886524822697,
+  "qualifies_against_main_and_shortest_pending": true,
+  "prior_audit": {
+    "source": "Root-supplied saved search and changed-file metadata, independently checked for complete coverage of the recorded result set. No new remote query by reviewer.",
+    "search_results": 23,
+    "incomplete_results": false,
+    "changed_file_lists_inspected": 23,
+    "exact_matches": [
+      57765
+    ],
+    "pending_head": "5484d27000dae8ce41e98e6c4c7ba3a465b22574",
+    "pending_state": "open",
+    "pending_merged": false,
+    "original_author": "DPS0340",
+    "original_head": "3367b83f6adab211834e12a1b15557b375ea9339",
+    "original_merged": true,
+    "main_revision": "a4e49c2aa46cb090d7bd0b5ac583c7f327113386"
+  },
+  "pinned_core_lemmas": [
+    {
+      "path": ".oma/elan/toolchains/leanprover--lean4---v4.33.1/src/lean/Init/Data/Nat/Mod.lean",
+      "line": 57,
+      "signature": "theorem mod_mul_right_div_self (m n k : Nat) : m % (n * k) / n = m / n % k := by",
+      "positivity_assumptions": false
+    },
+    {
+      "path": ".oma/elan/toolchains/leanprover--lean4---v4.33.1/src/lean/Init/Data/Nat/Div/Basic.lean",
+      "line": 302,
+      "signature": "theorem div_mul_le_self : ∀ (m n : Nat), m / n * n ≤ m",
+      "positivity_assumptions": false
+    }
+  ],
+  "validation_scope": "Independent static mathematical and source review plus inspection of the coordinator's successful exact-H1 check. No Lean invocation by this reviewer; full canonical original-import validation remains official CI.",
+  "exact_harness_definition_and_full_theorem_verified": true,
+  "reviewed_successful_check": {
+    "result_file": "Check1Result.json",
+    "log_file": "Check1.log",
+    "harness_sha256": "79b6f405e6278c4bad71842856b6ea34057a43ece88715b8e4bf244f68fc124c",
+    "exit_code": 0,
+    "wall_seconds": 18.933844,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scope": "Complete unchanged theorem against exact copied H1 under narrow cached imports; original ancestor imports not built."
+  }
+}

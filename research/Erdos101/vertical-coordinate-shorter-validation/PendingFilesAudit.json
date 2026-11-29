@@ -1,0 +1,250 @@
+{
+  "query": "https://api.github.com/search/issues?q=repo%3Alefttosolve2%2Fopen-math-agents%20is%3Apr%20is%3Aopen%20%22Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1%22%20in%3Atitle&per_page=100&page=1",
+  "total": 24,
+  "incomplete": false,
+  "unique": 24,
+  "results": [
+    {
+      "number": 62280,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1",
+      "updated_at": "2026-11-29T04:42:44Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": true
+    },
+    {
+      "number": 51194,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1",
+      "updated_at": "2026-11-29T00:55:55Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": true
+    },
+    {
+      "number": 61806,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H3.R1.H1",
+      "updated_at": "2026-11-29T04:33:16Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H3.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 62263,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R3.H3.R1.H1",
+      "updated_at": "2026-11-29T04:42:26Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R3.H3.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 60619,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H3.R1.H1",
+      "updated_at": "2026-11-29T04:12:14Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H3.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 58227,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R3.H2.R1.H1",
+      "updated_at": "2026-11-29T04:16:46Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R3.H2.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 58927,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R3.H2.R1.H1",
+      "updated_at": "2026-11-29T03:44:42Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R3.H2.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 57988,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R3.H2.R1.H1",
+      "updated_at": "2026-11-29T03:26:52Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R3.H2.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 57969,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.H1",
+      "updated_at": "2026-11-29T03:26:33Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 54153,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R3.H2.R1.H1",
+      "updated_at": "2026-11-29T02:13:44Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R3.H2.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 56644,
+      "title": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R1.H1",
+      "updated_at": "2026-11-29T04:48:53Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 50228,
+      "title": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R1.H1",
+      "updated_at": "2026-11-29T00:28:32Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R1.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 49750,
+      "title": "Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R3.H1",
+      "updated_at": "2026-11-29T00:32:37Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R3.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 62652,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R1.H3.R2.H1",
+      "updated_at": "2026-11-29T04:50:28Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R1.H3.R2.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 49321,
+      "title": "Erdos101.erdos_101.R3.H2.R3.H2.R1.H2.R2.H1",
+      "updated_at": "2026-11-29T00:08:38Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R3.H2.R1.H2.R2.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 62638,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1",
+      "updated_at": "2026-11-29T04:50:09Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 62546,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1",
+      "updated_at": "2026-11-29T04:47:55Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 60810,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1",
+      "updated_at": "2026-11-29T04:15:28Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 55561,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1",
+      "updated_at": "2026-11-29T04:45:58Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 49299,
+      "title": "Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R3.H2",
+      "updated_at": "2026-11-29T00:08:06Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R2.H1.R3.H2.R1.H2.R3.H2.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 49077,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1",
+      "updated_at": "2026-11-29T00:03:05Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 62132,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H3.R2.H1",
+      "updated_at": "2026-11-29T04:40:02Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H3.R2.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 50053,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R3.H1",
+      "updated_at": "2026-11-29T04:32:02Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R3.H1.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    },
+    {
+      "number": 50000,
+      "title": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R3.H2",
+      "updated_at": "2026-11-29T03:50:05Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R3.H2.lean"
+      ],
+      "at_page_limit": false,
+      "matches": false
+    }
+  ],
+  "errors": []
+}
+

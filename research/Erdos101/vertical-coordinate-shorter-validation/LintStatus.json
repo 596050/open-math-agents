@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/tools/lint.py",
+    "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1.lean",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/data/catalog.json"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round37-shorter-scout/vertical-coordinate/lint-root",
+  "returncode": 0,
+  "stderr": ""
+}

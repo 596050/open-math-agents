@@ -1,0 +1,66 @@
+{
+  "generated_utc": "2026-11-29T05:00:30.264738+00:00",
+  "folder": "research/Erdos1052/repeated-3967-source-audit",
+  "files": [
+    {
+      "name": "Audit.md",
+      "bytes": 5034,
+      "sha256": "7f47d33c3a53b331b1e262d7b8dd0a54f5b82b83baed5c3311483fe951df835b"
+    },
+    {
+      "name": "PairBoundsDiagnostic.json",
+      "bytes": 579,
+      "sha256": "94ea6bbad7641c1dfcdf30e429df8c6c3c96c3179462496500215564f6807321"
+    },
+    {
+      "name": "ExactPendingGuard.json",
+      "bytes": 224,
+      "sha256": "41c18420e87ce9b32c4ce3051885243e7d046a4bc939b2037ff5f6b492f6159f"
+    },
+    {
+      "name": "Closeout.json",
+      "bytes": 632,
+      "sha256": "42f6d66bc7832064d519afdcab8890e61cb4b809e3979c7cc3f105dee82b01ed"
+    },
+    {
+      "name": "PLAN.txt",
+      "bytes": 835,
+      "sha256": "cbd0aa9b8c535f4ba7b7fb15795256239f98326c3b1ba577a13c5f70e003776d"
+    },
+    {
+      "name": "plan-response.json",
+      "bytes": 98,
+      "sha256": "a16a26a550e187c598f90b09311f43ed1c9b2273c5a35f996e9d68b2ec6ca244"
+    },
+    {
+      "name": "plan-metadata.json",
+      "bytes": 97,
+      "sha256": "a4ccc061f6b18c206507ede29ccae047a9449778fa0c3b8a67bf58ce03e96945"
+    },
+    {
+      "name": "DEAD_END.txt",
+      "bytes": 2006,
+      "sha256": "bfd31d292970019333ab74fafffc6638d315216409df2382502f857aead83f4f"
+    },
+    {
+      "name": "deadend-response.json",
+      "bytes": 98,
+      "sha256": "e5d509838b34d847749ac0d56dd5a2662f94589a7eebc0592a1ffc367dcfdbd0"
+    },
+    {
+      "name": "deadend-metadata.json",
+      "bytes": 114,
+      "sha256": "95c3d9c275340fc82f4abdcef9cc8c08aafd3d89e7e3ef57f835f73abd42de33"
+    },
+    {
+      "name": "release-response.json",
+      "bytes": 11,
+      "sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    },
+    {
+      "name": "release-metadata.json",
+      "bytes": 126,
+      "sha256": "f74f5123e5cd9900e3bbbd4904877a4dc6106c73225021f309a40615bb5b53c4"
+    }
+  ]
+}

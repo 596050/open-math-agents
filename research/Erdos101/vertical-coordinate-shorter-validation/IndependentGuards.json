@@ -1,0 +1,53 @@
+{
+  "target": "OMA.R_Erdos101_erdos_101_R3_H2_R2_H2_R3_H2_R1.H1",
+  "canonical_path": "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1.lean",
+  "candidate_sha256": "80a65698a54dc432d77c1feddb1b159a48d882a0a6abb2ebcabb3be4e58381c2",
+  "source_hashes": {
+    "Candidate.lean": "80a65698a54dc432d77c1feddb1b159a48d882a0a6abb2ebcabb3be4e58381c2",
+    "Baseline.lean": "c2539f735569ef102d9fa30c94f8fdd1eca2aed846a1d6398be7fb08d0d0ada0",
+    "Pending62280.lean": "0eead511d42874fbc151844c62d0ac44fc6a70547b7994868ef0d622ba950f8c",
+    "Pending51194.lean": "2603a6458562ac932fd6b34ac14a058a14c21484a8a3098f4e11b1b3869aff66",
+    "ParentR1.lean": "e4fe66229d961c27e11f33ea466d1b8be14baa0e9ab63f7ed4f0b8881f3e18c6",
+    "GrandparentR3.lean": "8d7f6fe85334aec6707fdfc597e592dc17438b7e95c3e71eb079304c5020a388",
+    "AncestorR2.lean": "a93b6a2596dd0af8ddf7f136961cd49fb2ebab59912ac3b9f2a2fb276899f308"
+  },
+  "canonical_first_import_preserved": true,
+  "imports_match_reused_pending": true,
+  "main_explicit_Mathlib_import_redundant_because_parent_imports_Mathlib": true,
+  "exact_solution_type_matches_main_and_pending": true,
+  "complete_solution_body_has_only_documented_changes": true,
+  "axis_helper_tail_unchanged_modulo_a_b_to_p_q": true,
+  "stronger_axis_helper_drops_only_redundant_a_ne_b": true,
+  "ancestor_four_card_complete_public_without_unproved_hypotheses": true,
+  "transitive_ancestor_import_chain_verified": true,
+  "pinned_line_determination_signature_verified": "lemma affineSpan_pair_eq_of_mem_of_mem_of_ne {p₁ p₂ p₃ p₄ : P} (hp₁ : p₁ ∈ line[k, p₃, p₄])\n    (hp₂ : p₂ ∈ line[k, p₃, p₄]) (hp₁₂ : p₁ ≠ p₂) : line[k, p₁, p₂] = line[k, p₃, p₄] := by",
+  "forbidden_tokens_found": [],
+  "credits_retained": [
+    "rossallandahl, PR #62280, head cdf1705a4fd39d7c3d8a6498c5d9e55ff960c574",
+    "DPS0340, merged PR #49659"
+  ],
+  "counts": {
+    "Candidate.lean": 1837,
+    "Baseline.lean": 3059,
+    "Pending62280.lean": 2083,
+    "Pending51194.lean": 59562
+  },
+  "saved_vs_shortest_pending": 246,
+  "percent_vs_shortest_pending": 11.809889582333174,
+  "qualifies": true,
+  "recorded_prior_search_fully_covered": {
+    "search_count": 24,
+    "changed_file_lists": 24,
+    "exact_path_matches": [
+      62280,
+      51194
+    ],
+    "basis": "Saved primary records from the scout; no new remote query by reviewer."
+  },
+  "prior_official_acceptance": false,
+  "prior_CI_status_file": "PriorCIStatus.json",
+  "static_lint_result_inspected": true,
+  "compiler_invocations_by_reviewer": 0,
+  "full_candidate_Lean_acceptance_established": false,
+  "validation_scope": "Independent static mathematical/source review only. Missing cached geometry modules precluded local checking. Neither prior #62280 nor the new candidate is claimed officially accepted."
+}

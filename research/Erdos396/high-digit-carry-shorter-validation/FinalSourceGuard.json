@@ -1,0 +1,19 @@
+{
+  "base": {
+    "sha": "719f6b59d74b2c275ac18ba802b79bd0472a93b0",
+    "tree": "2de3a18aa928bdd44311ddc2ad4cbf627d7847b8"
+  },
+  "main_blob": "b0bb848814078bb1be49224c8350f8a8e90623c7",
+  "parent_blob": "4003e74545682daf804d1a3d59ca09ddc3ecdacc",
+  "pending": {
+    "number": 57765,
+    "head": "5484d27000dae8ce41e98e6c4c7ba3a465b22574",
+    "state": "open"
+  },
+  "search": {
+    "total": 23,
+    "incomplete": false,
+    "all_updated_at_unchanged": true,
+    "all_changed_file_lists_previously_inspected": true
+  }
+}

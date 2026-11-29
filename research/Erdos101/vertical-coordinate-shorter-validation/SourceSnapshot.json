@@ -1,0 +1,77 @@
+{
+  "target": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1",
+  "current_main": "a4e49c2aa46cb090d7bd0b5ac583c7f327113386",
+  "current_tree": "403572193bf2ede1317bb98aee4460cc1cf33c96",
+  "baseline_source": "https://github.com/lefttosolve2/open-math-agents/blob/a4e49c2aa46cb090d7bd0b5ac583c7f327113386/proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1.lean",
+  "baseline_merged_PR": 49659,
+  "baseline_author": "DPS0340",
+  "pending": [
+    {
+      "number": 62280,
+      "head": "cdf1705a4fd39d7c3d8a6498c5d9e55ff960c574",
+      "repo": "rossallandahl/open-math-agents",
+      "state": "open",
+      "merged": false,
+      "source_url": "https://github.com/rossallandahl/open-math-agents/blob/cdf1705a4fd39d7c3d8a6498c5d9e55ff960c574/proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1.lean"
+    },
+    {
+      "number": 51194,
+      "head": "07ad9e9d857454b966a6ccff71c9108e424f5741",
+      "repo": "weed1231/open-math-agents",
+      "state": "open",
+      "merged": false,
+      "source_url": "https://github.com/weed1231/open-math-agents/blob/07ad9e9d857454b966a6ccff71c9108e424f5741/proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1.lean"
+    }
+  ],
+  "parent_source": "https://github.com/lefttosolve2/open-math-agents/blob/a4e49c2aa46cb090d7bd0b5ac583c7f327113386/reductions/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.lean",
+  "grandparent_source": "https://github.com/lefttosolve2/open-math-agents/blob/a4e49c2aa46cb090d7bd0b5ac583c7f327113386/reductions/Erdos101.erdos_101.R3.H2.R2.H2.R3.lean",
+  "ancestor_source": "https://github.com/lefttosolve2/open-math-agents/blob/a4e49c2aa46cb090d7bd0b5ac583c7f327113386/reductions/Erdos101.erdos_101.R3.H2.R2.lean",
+  "search_scope": "Complete 24-hit quoted-title inventory plus all 24 changed-file lists; no pagination limit reached. Only #62280 and #51194 touch the exact canonical path.",
+  "local_compile": false,
+  "source_hashes": {
+    "Baseline.lean": {
+      "bytes": 4305,
+      "sha256": "c2539f735569ef102d9fa30c94f8fdd1eca2aed846a1d6398be7fb08d0d0ada0",
+      "git_blob": "bebeb2d4101cc6de29035192622067631a76e44b"
+    },
+    "Pending62280.lean": {
+      "bytes": 3931,
+      "sha256": "0eead511d42874fbc151844c62d0ac44fc6a70547b7994868ef0d622ba950f8c",
+      "git_blob": "770607227c566a342fc35d0bfa4ba7be17c00f8d"
+    },
+    "Pending51194.lean": {
+      "bytes": 91269,
+      "sha256": "2603a6458562ac932fd6b34ac14a058a14c21484a8a3098f4e11b1b3869aff66",
+      "git_blob": "94644fc89cd21086d7f213e3d3f0a94a2d1a471d"
+    },
+    "CandidateReuseOnly.lean": {
+      "bytes": 4031,
+      "sha256": "eb62aa1bc5d43717a5e0832f88ce47f490c9166a1204e6b09055ee11be473098",
+      "git_blob": "8e9e0eef33a3c93b71b1d9c128f012119628f343"
+    },
+    "Candidate.lean": {
+      "bytes": 3852,
+      "sha256": "80a65698a54dc432d77c1feddb1b159a48d882a0a6abb2ebcabb3be4e58381c2",
+      "git_blob": "f5c328e175d55ea730c33d4a215d5c8640785bcb"
+    },
+    "ParentR1.lean": {
+      "bytes": 4197,
+      "sha256": "e4fe66229d961c27e11f33ea466d1b8be14baa0e9ab63f7ed4f0b8881f3e18c6",
+      "git_blob": "9ccc5afe5982d673215e03f170b5cb5d7b316dfd"
+    },
+    "GrandparentR3.lean": {
+      "bytes": 4773,
+      "sha256": "8d7f6fe85334aec6707fdfc597e592dc17438b7e95c3e71eb079304c5020a388",
+      "git_blob": "0434418af586b8481f9d5f8ef979ce574a3d6e9f"
+    },
+    "AncestorR2.lean": {
+      "bytes": 7111,
+      "sha256": "a93b6a2596dd0af8ddf7f136961cd49fb2ebab59912ac3b9f2a2fb276899f308",
+      "git_blob": "d0dc6cfe2d7da8bda8177b44250c23646b5d7e99"
+    }
+  },
+  "final_candidate_sha256": "80a65698a54dc432d77c1feddb1b159a48d882a0a6abb2ebcabb3be4e58381c2",
+  "final_refresh": "RootFinalRefresh.json",
+  "final_main": "4cb995dadfe5e5b942a9770105160fe2f654f31b",
+  "final_search_scope": "27 complete inventory hits, original24 unchanged plus3 additional inventory-hit filelists checked; same2 exact target heads."
+}

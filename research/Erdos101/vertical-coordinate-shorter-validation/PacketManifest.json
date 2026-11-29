@@ -1,0 +1,148 @@
+{
+  "target": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1",
+  "status": "submitted_ci_queued",
+  "candidate_sha256": "80a65698a54dc432d77c1feddb1b159a48d882a0a6abb2ebcabb3be4e58381c2",
+  "selected_files": 35,
+  "hash_scope": "All selected files except PacketManifest.json itself; excludes the lint staging directory.",
+  "files": {
+    "README.md": {
+      "bytes": 3260,
+      "sha256": "dfbd6611c0397cb58d0c59ff8580b9f555b6621eca0cd8539d45904c872825b7"
+    },
+    "Audit.md": {
+      "bytes": 8007,
+      "sha256": "37fc36c9158d0e37595eeb2127d15650d5c43a5323e565996eef584cbf87a67f"
+    },
+    "PRDescription.md": {
+      "bytes": 2965,
+      "sha256": "d6018cdafd8265f1d956aa31bf03ef455a0f37fef3ee1e70474ca303a5423536"
+    },
+    "FinalHandoff.md": {
+      "bytes": 2086,
+      "sha256": "60a09d2b7ca4b806b503c9c5ba864afcfba2038fc36af79502d6aab399f69bce"
+    },
+    "HandoffStatus.json": {
+      "bytes": 1443,
+      "sha256": "58de7b17b40ed823dcbb3725466887d9ba23efb2c574298dd5de4bbe7b400e4b"
+    },
+    "Candidate.lean": {
+      "bytes": 3852,
+      "sha256": "80a65698a54dc432d77c1feddb1b159a48d882a0a6abb2ebcabb3be4e58381c2"
+    },
+    "Candidate.diff": {
+      "bytes": 4085,
+      "sha256": "5d250d8633e5e5ad0f301877ff18ccb8883636426f4d20b89abcf2b91a6108e1"
+    },
+    "Counts.json": {
+      "bytes": 1855,
+      "sha256": "d93fdd4d6301d8e7b6d5af41cd7ee1cf0d3e85fecdd4a27b990903c68d941808"
+    },
+    "Baseline.lean": {
+      "bytes": 4305,
+      "sha256": "c2539f735569ef102d9fa30c94f8fdd1eca2aed846a1d6398be7fb08d0d0ada0"
+    },
+    "Pending62280.lean": {
+      "bytes": 3931,
+      "sha256": "0eead511d42874fbc151844c62d0ac44fc6a70547b7994868ef0d622ba950f8c"
+    },
+    "Pending51194.lean": {
+      "bytes": 91269,
+      "sha256": "2603a6458562ac932fd6b34ac14a058a14c21484a8a3098f4e11b1b3869aff66"
+    },
+    "CandidateReuseOnly.lean": {
+      "bytes": 4031,
+      "sha256": "eb62aa1bc5d43717a5e0832f88ce47f490c9166a1204e6b09055ee11be473098"
+    },
+    "ParentR1.lean": {
+      "bytes": 4197,
+      "sha256": "e4fe66229d961c27e11f33ea466d1b8be14baa0e9ab63f7ed4f0b8881f3e18c6"
+    },
+    "GrandparentR3.lean": {
+      "bytes": 4773,
+      "sha256": "8d7f6fe85334aec6707fdfc597e592dc17438b7e95c3e71eb079304c5020a388"
+    },
+    "AncestorR2.lean": {
+      "bytes": 7111,
+      "sha256": "a93b6a2596dd0af8ddf7f136961cd49fb2ebab59912ac3b9f2a2fb276899f308"
+    },
+    "AncestorR3.lean": {
+      "bytes": 4163,
+      "sha256": "780f9ea704e0349d2baaaea841dcead113eda95c57e4f8ad9b23b3469db002b7"
+    },
+    "SourceSnapshot.json": {
+      "bytes": 3835,
+      "sha256": "61011ed8a493fd096221bc7c63f067ce93e279a5d5ce39a4e45f4360987bbb43"
+    },
+    "SourceGuard.json": {
+      "bytes": 1120,
+      "sha256": "0d4e63f5240f5a02c3e0fc971540d7dc9523b388a0ef0af962cfe8bb95e015dc"
+    },
+    "MathlibSignatures.txt": {
+      "bytes": 1467,
+      "sha256": "8d59d3209b14a553658d1866bf854ea9fc80622fdf0e53e740a0efc7d89dbfb7"
+    },
+    "PendingSearch.json": {
+      "bytes": 85133,
+      "sha256": "26950ac77c71488a9a611feb9adf06ae5e4dd4c748af739a97cfc50522bccb2e"
+    },
+    "PendingFilesAudit.json": {
+      "bytes": 7345,
+      "sha256": "93859a0f49132f2333f86d454068f122938589151a4df9eab0d05b34a5545299"
+    },
+    "PriorCIStatus.json": {
+      "bytes": 377,
+      "sha256": "ef31e24896a8eaa891f7c442fab9015b2e40c290cb3ec83c0109ff3b8a16f947"
+    },
+    "CacheProbe.json": {
+      "bytes": 2050,
+      "sha256": "b97918057390a124263d8f88e55008bbebe4ac520a0d4e116f72b9c76263934c"
+    },
+    "Lint.json": {
+      "bytes": 423,
+      "sha256": "0c48172235d62ec3e93bb2a46e0b15f11972953007dde76a0d8cf0a393bcb49a"
+    },
+    "LintStatus.json": {
+      "bytes": 471,
+      "sha256": "ee13797a7f82237a2b3796a4133dba0969f1e76ccb730b9ce215e4942bb49031"
+    },
+    "IndependentReview.md": {
+      "bytes": 5351,
+      "sha256": "e649100fae3b2ea9d99f926395dc5e2bfc750ce2a3c51c0ef83c36d1c2acf76a"
+    },
+    "IndependentGuards.json": {
+      "bytes": 2807,
+      "sha256": "831ce642c2c044b29cfca571ac3651d1f23866c74a75a7a47de8ad46d8f7f042"
+    },
+    "RootFinalRefresh.json": {
+      "bytes": 1673,
+      "sha256": "3ec68d0c6ca69fc06fe58f5dcb13bdba62f08695d89e21da9b3a1fbf07005b9d"
+    },
+    "Published.json": {
+      "bytes": 1772,
+      "sha256": "7f1381826bfcad4862277b0f23fdc05b6fec77305ccead2834b72d26b23243c0"
+    },
+    "PublishedPRMetadata.json": {
+      "bytes": 22410,
+      "sha256": "6247728a7301ee588eea5fcc852b4df0f1b31115ebc5b7b86c94ec7c63b0e39d"
+    },
+    "PublicationVerification.json": {
+      "bytes": 843,
+      "sha256": "f2de01f6d3c6ae14db7adfcfa3605dcd201a1d33b7af5774e5eda072004570c1"
+    },
+    "PRDescription-published.md": {
+      "bytes": 2965,
+      "sha256": "d6018cdafd8265f1d956aa31bf03ef455a0f37fef3ee1e70474ca303a5423536"
+    },
+    "BranchSnapshot.json": {
+      "bytes": 294,
+      "sha256": "0b7a5848fe843fdc8e9067e9a95fc591ae9ec9839131470d12799ca32531a2c2"
+    },
+    "PacketFiles.txt": {
+      "bytes": 632,
+      "sha256": "dea21ef5902f4d4daa8b9a8f3a3509c1f5ec8f2b1272541cada8d248b80ea934"
+    }
+  },
+  "pr": 63651,
+  "head": "72854ee14f0ab76a92c6cbd99bcb87ca0788f4f9",
+  "official_workflow_run": 46227628419
+}

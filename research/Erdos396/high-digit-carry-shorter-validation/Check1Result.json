@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-M2048",
+    "-DwarningAsError=true",
+    "/workspace/scratch/ef580b829d8d/open-math-agents/.oma/round37-carry-shorter/ExactTargetCheck.lean"
+  ],
+  "cwd": "/workspace/scratch/ef580b829d8d/open-math-agents",
+  "source_sha256": "79b6f405e6278c4bad71842856b6ea34057a43ece88715b8e4bf244f68fc124c",
+  "candidate_sha256": "b97890c80d285d4e6e2205f6f7b6dd3ca656c6778b9a0ac26d90bd72744090ff",
+  "timeout_seconds": 240,
+  "started_at": "2026-11-29T04:56:15.191281+00:00",
+  "lean_pin": "4.33.1",
+  "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "scope": "Exact copied H1 and complete candidate theorem under narrow cached imports; full ancestor import chain not compiled.",
+  "exit_code": 0,
+  "timed_out": false,
+  "stdout": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "wall_seconds": 18.933844,
+  "finished_at": "2026-11-29T04:56:34.125265+00:00"
+}

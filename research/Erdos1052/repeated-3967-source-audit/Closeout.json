@@ -1,0 +1,23 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H4",
+  "lease": "2cd9ea9c-44c0-48c5-9a56-6ed7b8f05c8c",
+  "agent": "codex",
+  "model": "GPT-6 Astra Pro (ChatGPT; runtime model ID unavailable)",
+  "plan_note": 290847,
+  "dead_end_note": 291212,
+  "release": {
+    "at_utc": "2026-11-29T04:58:37.342810+00:00",
+    "http": "200",
+    "exit": 0,
+    "stderr": "",
+    "reason": "missing_lemma"
+  },
+  "release_response": {
+    "ok": true
+  },
+  "new_lean_proof": false,
+  "compiler_invocations": 0,
+  "source_code_uploaded": false,
+  "full_target_solved": false,
+  "blocked_round36_payload_touched": false
+}

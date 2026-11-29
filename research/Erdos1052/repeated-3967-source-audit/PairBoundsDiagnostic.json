@@ -1,0 +1,29 @@
+[
+  {
+    "m": 2,
+    "coefficient": 5367,
+    "constant": 41625948,
+    "rational": "13875316/1789",
+    "least_integer": 7756,
+    "prev_violates": true,
+    "cutoff_pair_satisfies": true
+  },
+  {
+    "m": 3,
+    "coefficient": 3266,
+    "constant": 49941706,
+    "rational": "24970853/1633",
+    "least_integer": 15292,
+    "prev_violates": true,
+    "cutoff_pair_satisfies": true
+  },
+  {
+    "m": 4,
+    "coefficient": 1165,
+    "constant": 58253262,
+    "rational": "250014/5",
+    "least_integer": 50003,
+    "prev_violates": true,
+    "cutoff_pair_satisfies": true
+  }
+]

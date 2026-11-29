@@ -1,0 +1,75 @@
+{
+  "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic": {
+    "source_exists": true,
+    "olean_exists": false,
+    "imports": [
+      "Mathlib.LinearAlgebra.AffineSpace.AffineEquiv",
+      "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+      "Mathlib.Algebra.NoZeroSMulDivisors.Basic"
+    ]
+  },
+  "Mathlib.LinearAlgebra.AffineSpace.Line": {
+    "source_exists": false,
+    "olean_exists": false,
+    "imports": []
+  },
+  "Mathlib.Analysis.InnerProductSpace.PiL2": {
+    "source_exists": true,
+    "olean_exists": false,
+    "imports": [
+      "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
+      "Mathlib.Analysis.Normed.Lp.PiLp",
+      "Mathlib.Analysis.Normed.Lp.Matrix",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.LinearAlgebra.UnitaryGroup",
+      "Mathlib.Tactic.CrossRefAttribute",
+      "Mathlib.Util.Superscript"
+    ]
+  },
+  "Mathlib.Tactic.FinCases": {
+    "source_exists": true,
+    "olean_exists": true,
+    "imports": [
+      "Mathlib.Data.Finset.Attr",
+      "Mathlib.Data.Fintype.Defs"
+    ]
+  },
+  "Mathlib.Tactic.Ring": {
+    "source_exists": true,
+    "olean_exists": true,
+    "imports": [
+      "Mathlib.Tactic.Ring.Basic",
+      "Mathlib.Tactic.Ring.PNat",
+      "Mathlib.Tactic.Ring.RingNF"
+    ]
+  },
+  "Mathlib.Tactic.Linarith": {
+    "source_exists": true,
+    "olean_exists": true,
+    "imports": [
+      "Mathlib.Tactic.Linarith.Frontend",
+      "Mathlib.Tactic.NormNum"
+    ]
+  },
+  "Mathlib.Tactic.FieldSimp": {
+    "source_exists": true,
+    "olean_exists": true,
+    "imports": [
+      "Mathlib.Tactic.FieldSimp.Attr",
+      "Mathlib.Tactic.FieldSimp.Discharger",
+      "Mathlib.Tactic.FieldSimp.Lemmas",
+      "Mathlib.Util.AtomM.Recurse",
+      "Mathlib.Util.SynthesizeUsing",
+      "Mathlib.Data.Ineq"
+    ]
+  },
+  "Mathlib.Data.Real.Basic": {
+    "source_exists": true,
+    "olean_exists": true,
+    "imports": [
+      "Mathlib.Algebra.Order.CauSeq.Completion",
+      "Mathlib.Algebra.Order.Ring.Rat",
+      "Mathlib.Data.Rat.Cast.Defs"
+    ]
+  }
+}

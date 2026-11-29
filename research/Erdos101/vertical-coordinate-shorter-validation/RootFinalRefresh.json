@@ -1,0 +1,62 @@
+{
+  "total": 27,
+  "incomplete": false,
+  "updates": [
+    {
+      "number": 62825,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1",
+      "updated_at": "2026-11-29T04:54:00Z",
+      "filenames": [
+        "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H1.lean"
+      ],
+      "matches": false
+    },
+    {
+      "number": 61799,
+      "title": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H3.R1",
+      "updated_at": "2026-11-29T04:33:10Z",
+      "filenames": [
+        "reductions/Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R2.H3.R1.lean"
+      ],
+      "matches": false
+    },
+    {
+      "number": 62217,
+      "title": "reduction: Erdos101.erdos_101.R1.H1.R3.H2.R2.H4.R2.H2.R2",
+      "updated_at": "2026-11-29T04:41:48Z",
+      "filenames": [
+        "reductions/Erdos101.erdos_101.R1.H1.R3.H2.R2.H4.R2.H2.R2.lean"
+      ],
+      "matches": false
+    }
+  ],
+  "base": {
+    "sha": "4cb995dadfe5e5b942a9770105160fe2f654f31b",
+    "tree": "b15089f82e5c4f1131ebe158e6013ac9ca09dee3"
+  },
+  "expected_exact": [
+    62280,
+    51194
+  ],
+  "source_blobs": [
+    "bebeb2d4101cc6de29035192622067631a76e44b",
+    "9ccc5afe5982d673215e03f170b5cb5d7b316dfd",
+    "0434418af586b8481f9d5f8ef979ce574a3d6e9f",
+    "d0dc6cfe2d7da8bda8177b44250c23646b5d7e99"
+  ],
+  "pending": [
+    {
+      "number": 62280,
+      "head": "cdf1705a4fd39d7c3d8a6498c5d9e55ff960c574",
+      "state": "open",
+      "merged": false
+    },
+    {
+      "number": 51194,
+      "head": "07ad9e9d857454b966a6ccff71c9108e424f5741",
+      "state": "open",
+      "merged": false
+    }
+  ],
+  "search_query": "repo:lefttosolve2/open-math-agents is:pr is:open \"Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1\""
+}

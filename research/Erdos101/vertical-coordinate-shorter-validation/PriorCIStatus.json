@@ -1,0 +1,11 @@
+{
+  "pr": 62280,
+  "head": "cdf1705a4fd39d7c3d8a6498c5d9e55ff960c574",
+  "run_id": 46225998612,
+  "workflow_status": "completed",
+  "conclusion": "action_required",
+  "jobs": [],
+  "official_acceptance_observed": false,
+  "author_body_claim": "Checked locally with tools/oma.sh check.",
+  "scope": "No official kernel acceptance is established for the reused pending proof."
+}

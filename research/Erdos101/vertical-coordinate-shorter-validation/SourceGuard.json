@@ -1,0 +1,24 @@
+{
+  "target": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H1",
+  "candidate_sha256": "80a65698a54dc432d77c1feddb1b159a48d882a0a6abb2ebcabb3be4e58381c2",
+  "canonical_first_import_unchanged": true,
+  "all_imports_match_reused_pending": true,
+  "solution_type_unchanged": true,
+  "expected_solution_type": true,
+  "solution_body_only_documented_changes": true,
+  "parent_four_card_complete_public": true,
+  "new_axis_lemma_removes_redundant_assumption": "a \u2260 b is removed from the helper only; two distinct on-line witnesses already imply it. Exact target hypotheses are unchanged.",
+  "credited_prior_author": "rossallandahl",
+  "credited_prior_head": "cdf1705a4fd39d7c3d8a6498c5d9e55ff960c574",
+  "credited_current_main_approach": "DPS0340, merged #49659",
+  "full_local_compile": false,
+  "local_axis_compile": false,
+  "missing_cached_modules": [
+    "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+    "Mathlib.Analysis.InnerProductSpace.PiL2"
+  ],
+  "official_ci_required": true,
+  "forbidden_source_tokens": [],
+  "independent_review_passed": true,
+  "independent_review_file": "IndependentReview.md"
+}

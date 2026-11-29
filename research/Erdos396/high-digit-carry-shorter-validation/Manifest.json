@@ -1,0 +1,199 @@
+{
+  "recorded_at_utc": "2026-11-29T05:05:40.015025+00:00",
+  "target": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H1",
+  "canonical_path": "proofs/Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R1.H1.lean",
+  "pr": 63341,
+  "status": "Submitted; awaiting official canonical CI. The initial workflow list was empty, so no queued or accepted status is claimed.",
+  "candidate_sha256": "b97890c80d285d4e6e2205f6f7b6dd3ca656c6778b9a0ac26d90bd72744090ff",
+  "files": [
+    {
+      "file": "CandidateCarry.lean",
+      "sha256": "b97890c80d285d4e6e2205f6f7b6dd3ca656c6778b9a0ac26d90bd72744090ff",
+      "bytes": 845,
+      "characters": 833
+    },
+    {
+      "file": "Baseline.lean",
+      "sha256": "9015656e95ee32979bde6877498f5da5b2f01a9edcc6d524dc40517fc5db9117",
+      "bytes": 2178,
+      "characters": 2152
+    },
+    {
+      "file": "Parent.lean",
+      "sha256": "8e33929b25458a0e457863190507e08756733bd0ddfc07c63e729bd07a5e2f1f",
+      "bytes": 2145,
+      "characters": 1989
+    },
+    {
+      "file": "Pending57765.lean",
+      "sha256": "18791cfe7beaa8265fd896b2248f50c483834d02af9085d6931a46f654246c1c",
+      "bytes": 970,
+      "characters": 938
+    },
+    {
+      "file": "Original49570Metadata.json",
+      "sha256": "dfa641a491f604f53099494b8beea78801578fb9c9be9b1033951791a1d4f5fa",
+      "bytes": 20563,
+      "characters": 20563
+    },
+    {
+      "file": "Pending57765Metadata.json",
+      "sha256": "a2444d3e05c3f84562c32e5cfeea0a0fdddd41d58231ca52644918c3153e36fc",
+      "bytes": 19537,
+      "characters": 19537
+    },
+    {
+      "file": "PendingSearch.json",
+      "sha256": "ef3fddf9018f7798fa7c735c171a4b3cb3e3f95c1a19b67f1ef5ae127e3098bf",
+      "bytes": 84450,
+      "characters": 84450
+    },
+    {
+      "file": "PendingFileAudit.json",
+      "sha256": "f3db53a44cd0967204cf522a7baef7d748ff640c604fbd61633bd920fd5c6397",
+      "bytes": 5760,
+      "characters": 5760
+    },
+    {
+      "file": "Counts.json",
+      "sha256": "ac2813d6b13ce7dc106c8217eca6f2af1d8c25b3cc51bf1a81a57471c3648d5f",
+      "bytes": 189,
+      "characters": 189
+    },
+    {
+      "file": "Guards.json",
+      "sha256": "86cff49e60c2501f5f187247809b353832be9b259e3e17c7113f8c345ea7c96a",
+      "bytes": 4039,
+      "characters": 4019
+    },
+    {
+      "file": "IndependentReview.md",
+      "sha256": "22d0748f98c27ca0fda9767d0f186baba0c0803482ca74bff4b24985e24c6fa6",
+      "bytes": 4941,
+      "characters": 4930
+    },
+    {
+      "file": "ExactTargetCheck.lean",
+      "sha256": "79b6f405e6278c4bad71842856b6ea34057a43ece88715b8e4bf244f68fc124c",
+      "bytes": 1061,
+      "characters": 1033
+    },
+    {
+      "file": "ExactTargetGuard.json",
+      "sha256": "496e0ae7892f1c825457e5635392ebe063a459901a8fdafb3cb780404a495a2e",
+      "bytes": 358,
+      "characters": 358
+    },
+    {
+      "file": "Check1Command.json",
+      "sha256": "5445403a5730676c518d128a51474cae2bc5ee273965f9238a0a801f303860f9",
+      "bytes": 827,
+      "characters": 827
+    },
+    {
+      "file": "Check1Result.json",
+      "sha256": "d22217a632f3ae427fa1d976b376373215a383df1b1718e9fbc2ecd0717ee90f",
+      "bytes": 1056,
+      "characters": 1056
+    },
+    {
+      "file": "Check1.log",
+      "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c",
+      "bytes": 74,
+      "characters": 74
+    },
+    {
+      "file": "Candidate-vs-main.diff",
+      "sha256": "a8cf519e05e0bd76901c621c4be753948d57cbe0d819dede7f3f342608bbfe6b",
+      "bytes": 2984,
+      "characters": 2946
+    },
+    {
+      "file": "Candidate-vs-pending.diff",
+      "sha256": "ef565ff278e7689a40d5bbe593b2f37392c1d99dd09ff8dcdc331a56e1d21793",
+      "bytes": 1731,
+      "characters": 1687
+    },
+    {
+      "file": "PRDescription.md",
+      "sha256": "33d7cd40fa2996e4c10c7c6683a7ba93bb0a24f95550eccc59cb78c8e0dad048",
+      "bytes": 1876,
+      "characters": 1871
+    },
+    {
+      "file": "README.md",
+      "sha256": "71529b2d39cb47e023c76ec562b473f20264c1e9026ebdcb299efefe47e26fb1",
+      "bytes": 3885,
+      "characters": 3876
+    },
+    {
+      "file": "Audit.md",
+      "sha256": "6eba08384b303ae932e05dfa23c02b8642db503e7ffab830fb1e3c865656ca3e",
+      "bytes": 3711,
+      "characters": 3708
+    },
+    {
+      "file": "PacketFiles.txt",
+      "sha256": "0b619ff9f1f1ffe40e89aab6553366d3b41d04e98bd2260265f0fd43ced16882",
+      "bytes": 597,
+      "characters": 597
+    },
+    {
+      "file": "PRDescription-draft.md",
+      "sha256": "33d7cd40fa2996e4c10c7c6683a7ba93bb0a24f95550eccc59cb78c8e0dad048",
+      "bytes": 1876,
+      "characters": 1871
+    },
+    {
+      "file": "PRDescription-published.md",
+      "sha256": "33d7cd40fa2996e4c10c7c6683a7ba93bb0a24f95550eccc59cb78c8e0dad048",
+      "bytes": 1876,
+      "characters": 1871
+    },
+    {
+      "file": "Brief.txt",
+      "sha256": "58531dafeaf515d845af026e455e37b74e5b84de8bd412a14d638347af3ac3d1",
+      "bytes": 2009,
+      "characters": 2006
+    },
+    {
+      "file": "FinalSourceGuard.json",
+      "sha256": "8ba71f97cfa8a7f1f9f152fb07bcac40faaf34b3ae8207584a3d476245000753",
+      "bytes": 522,
+      "characters": 522
+    },
+    {
+      "file": "BranchSnapshot.json",
+      "sha256": "c70c1b3d1e098e3ed65090aa21624f0b06c0eebb8b7313487d28c7d917fa444f",
+      "bytes": 291,
+      "characters": 291
+    },
+    {
+      "file": "PublishedPRMetadata.json",
+      "sha256": "544bbd9cdecf6afd414d871a9dd134c1e51c90cd5a842fb0a1866ebc2fc7cf0c",
+      "bytes": 21300,
+      "characters": 21300
+    },
+    {
+      "file": "PublicationVerification.json",
+      "sha256": "bf22ffef2220a7759243b5690e90211a1ad8939e7fc8bed271a7fb3e4d1f9acd",
+      "bytes": 437,
+      "characters": 437
+    },
+    {
+      "file": "Published.json",
+      "sha256": "a4be74bb29502a33919344ca93f119df40c86ee1cb2600ab794dbeeaa5cd97b3",
+      "bytes": 3557,
+      "characters": 3557
+    },
+    {
+      "file": "FinalHandoff.md",
+      "sha256": "d4a082deebd528059a058229ff943b5692dadbc48703e5537bc1e9918074f1d8",
+      "bytes": 1905,
+      "characters": 1903
+    }
+  ],
+  "manifest_self_excluded": true,
+  "public_mutations_by_reviewer": false,
+  "compiler_invocations_by_reviewer": 0
+}
