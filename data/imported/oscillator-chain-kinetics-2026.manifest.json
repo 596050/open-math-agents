@@ -1,0 +1,116 @@
+{
+  "adapterVersion": "curated-research-expansion/1",
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 8242,
+      "compressedSha256": "d13f00bb4ed6d2b077f984ffe2563542f5456c822c4aa183fb94b47bfef2adc1",
+      "count": 9,
+      "file": "oscillator-chain-kinetics-2026.part-00001.jsonl.gz",
+      "payloadSha256": "1eb15a8e698dd28770476b1632f06f8758f82156640b2a26e348cb5ed909490c"
+    }
+  ],
+  "attribution": "Pierre Germain, Joonhyun La and Angeliki Menegaki, A review on the kinetic theory of oscillator chains, arXiv:2606.01358v1 (31 May 2026), CC BY 4.0. Catalogue titles, summaries, scope qualifications and review notes are adaptations.",
+  "authors": [
+    "Pierre Germain",
+    "Joonhyun La",
+    "Angeliki Menegaki"
+  ],
+  "checkedAt": "2026-11-28",
+  "complete": false,
+  "countUnit": "source bullet or explicitly scoped conjectural classification",
+  "countingCaveat": "These are nine source observations, not nine independently established unique unsolved scientific claims. One source bullet can contain several related questions.",
+  "counts": {
+    "independentlyConfirmedCurrentOpen": 0,
+    "provedOrFormallyVerifiedSolutions": 0,
+    "researchAgenda": 8,
+    "researchQuestion": 1,
+    "sourceBulletUnits": 8,
+    "sourceConjectureUnits": 1,
+    "sourceObservations": 9
+  },
+  "coverageAudit": {
+    "catalogue": "596050/open-math-agents; concurrent external source imports checked 2026-11-28",
+    "checkedAt": "2026-11-28",
+    "exactSourceIdentifierMatches": 0,
+    "method": "Read all imported JSONL rows and searched source identifiers, titles and model-specific terms; inspected the three near-match rows in full.",
+    "notAClaim": "This is a scoped catalogue duplicate review, not an exhaustive proof of mathematical novelty.",
+    "relatedExistingIds": [
+      "ext-physics-open-problems-055",
+      "ext-physics-open-problems-079",
+      "ext-we-solve-prb_a7f66bb8e16647ac9c963a183e8cc9c3"
+    ]
+  },
+  "deterministicGzipMtime": 0,
+  "doi": "10.48550/arXiv.2606.01358",
+  "expectedRecords": 9,
+  "format": "arXiv HTML and abstract metadata; HTML parsed as data without executing downloaded code",
+  "htmlUrl": "https://arxiv.org/html/2606.01358v1",
+  "importedCount": 9,
+  "license": "CC-BY-4.0",
+  "licenseEvidence": {
+    "observedHref": "http://creativecommons.org/licenses/by/4.0/",
+    "selector": ".abs-license a",
+    "url": "https://arxiv.org/abs/2606.01358v1"
+  },
+  "licenseEvidenceUrls": [
+    "https://arxiv.org/abs/2606.01358v1",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenses": [
+    "CC-BY-4.0"
+  ],
+  "observationSnapshot": "catalogue/snapshots/unsolved-2026-11-28/observations.json",
+  "payloadSha256": "1eb15a8e698dd28770476b1632f06f8758f82156640b2a26e348cb5ed909490c",
+  "recordTypes": {
+    "research-agenda": 8,
+    "research-question": 1
+  },
+  "researchStatuses": {
+    "open": 9
+  },
+  "retrievedAt": "2026-11-28",
+  "revisionKind": "versioned-preprint",
+  "rightsModes": {
+    "full-text": 9
+  },
+  "role": "Primary authored review, with an explicit open-problem section and a precise earlier conjectural classification",
+  "safeIngestion": "Use the licensed scoped summaries and attribution; retain original source units and explicit review qualifications. Keep agendas non-dispatchable until model specification. Do not flatten source-reported openness into verified current openness.",
+  "selectedScope": "All eight Section 14 bullets, plus the C1 subcase of the Section 7.2 pinned collision-invariant conjecture.",
+  "source": "A review on the kinetic theory of oscillator chains",
+  "sourceDate": "2026-05-31",
+  "sourceDocument": {
+    "edition": "arXiv:2606.01358v1",
+    "format": "html",
+    "sha256": "83c037e2aac38da3fc8d48fac419d516a1dbc985995870b88673c1abf4656769",
+    "url": "https://arxiv.org/html/2606.01358v1"
+  },
+  "sourceKey": "oscillator-chain-kinetics-2026",
+  "sourceRevision": "arXiv:2606.01358v1",
+  "sourceUrl": "https://arxiv.org/abs/2606.01358v1",
+  "statusEvidence": [
+    {
+      "primaryFullTextRead": true,
+      "revision": "arXiv:2605.19308v1",
+      "role": "Subkinetic partial result",
+      "url": "https://arxiv.org/abs/2605.19308"
+    },
+    {
+      "primaryFullTextRead": true,
+      "role": "Published homogeneous stability and local-regularity results",
+      "url": "https://doi.org/10.1007/s00205-026-02223-2"
+    },
+    {
+      "primaryFullTextRead": true,
+      "revision": "arXiv:2610.34636v1",
+      "role": "Later restricted inhomogeneous stability result",
+      "url": "https://arxiv.org/abs/2610.34636"
+    }
+  ],
+  "title": "A review on the kinetic theory of oscillator chains"
+}

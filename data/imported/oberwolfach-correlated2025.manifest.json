@@ -1,0 +1,76 @@
+{
+  "adapterVersion": "curated-research-expansion/1",
+  "additionalUrls": [
+    "https://doi.org/10.4171/OWR/2025/7"
+  ],
+  "archiveFormat": "jsonl-gzip-shards-v1",
+  "archiveLimits": {
+    "maxCompressedBytes": 524288,
+    "maxRecords": 1000
+  },
+  "archives": [
+    {
+      "compressedBytes": 3089,
+      "compressedSha256": "cebac29d6655d4e22b586b324b09e3b9d34778166d757ce51d193dd9cebeba60",
+      "count": 4,
+      "file": "oberwolfach-correlated2025.part-00001.jsonl.gz",
+      "payloadSha256": "68318aa8a4100ce033a7c10dbc81e242109b736ce5f7db378de0823cb88b57d7"
+    }
+  ],
+  "authors": [
+    "Emanuela L. Giacomelli",
+    "Jinyeop Lee",
+    "Marius Lemm"
+  ],
+  "checkedAt": "2026-11-28",
+  "complete": false,
+  "countUnit": "section-scoped research direction",
+  "deterministicGzipMtime": 0,
+  "expectedRecords": 4,
+  "importedCount": 4,
+  "licenseEvidenceUrls": [
+    "https://ems.press/content/serial-article-files/51350",
+    "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  "licenses": [
+    "CC-BY-SA-4.0"
+  ],
+  "observationSnapshot": "catalogue/snapshots/unsolved-2026-11-28/observations.json",
+  "payloadSha256": "68318aa8a4100ce033a7c10dbc81e242109b736ce5f7db378de0823cb88b57d7",
+  "recordTypes": {
+    "research-agenda": 4
+  },
+  "researchStatuses": {
+    "open": 3,
+    "partially-solved": 1
+  },
+  "retrievedAt": "2026-11-28",
+  "revisionKind": "published-document",
+  "rights": {
+    "attribution": "Adapted from Oberwolfach Report7/2025, Mini-Workshop: New Directions in Correlated Quantum Systems, organized by Emanuela L. Giacomelli, Jinyeop Lee and Marius Lemm,16–21 February2025, DOI10.4171/OWR/2025/7. Selected contributions and open-problem session reported by Tom Wessel. CC BY-SA4.0. Editorial titles and paraphrases added; adaptations remain CC BY-SA4.0.",
+    "contentTreatment": "editorial-paraphrase",
+    "evidenceLocator": "Report cover page: unless otherwise noted, content CC BY SA4.0",
+    "evidenceUrl": "https://ems.press/content/serial-article-files/51350",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "mode": "full-text"
+  },
+  "rightsModes": {
+    "full-text": 4
+  },
+  "selectedScope": "Four selected research directions from the open session and Wessel contribution; previously covered workshop questions excluded.",
+  "source": "Oberwolfach Report7/2025",
+  "sourceDate": "2025-02-21",
+  "sourceDatePrecision": "workshop-end-date",
+  "sourceDocument": {
+    "edition": "doi:10.4171/OWR/2025/7; sha256:7eaef18918195d4911ed399f76caec0bbb1fbc1432eacf838e06f403900b09ba",
+    "format": "pdf",
+    "sha256": "7eaef18918195d4911ed399f76caec0bbb1fbc1432eacf838e06f403900b09ba",
+    "url": "https://ems.press/content/serial-article-files/51350"
+  },
+  "sourceKey": "oberwolfach-correlated2025",
+  "sourceRevision": "doi:10.4171/OWR/2025/7; sha256:7eaef18918195d4911ed399f76caec0bbb1fbc1432eacf838e06f403900b09ba",
+  "sourceUrl": "https://ems.press/content/serial-article-files/51350",
+  "title": "Mini-Workshop: New Directions in Correlated Quantum Systems",
+  "upstreamNumberedCount": null
+}

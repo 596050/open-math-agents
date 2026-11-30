@@ -93,6 +93,45 @@
     },
     {
       "disciplines": {
+        "mathematics": 2,
+        "physics": 2
+      },
+      "formalizationStages": {
+        "informal-statement": 1,
+        "statement-needed": 1
+      },
+      "inputFiles": [
+        "data/imported/andrei-lemm-movassagh2026.part-00001.jsonl.gz"
+      ],
+      "key": "andrei-lemm-movassagh2026",
+      "kinds": {
+        "research-agenda": 1,
+        "research-question": 1
+      },
+      "licenses": [
+        "CC-BY-4.0"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Andrei–Lemm–Movassagh2026 §1.7",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 2,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 2
+      },
+      "reuseModes": {
+        "full-text": 2
+      },
+      "revisions": [
+        "arXiv:2204.04517v2; submitted2026-05-23; sha256:609d7fa2b0cf7d7945aae763ebc4ae4afd537b33856296c0deaa7a67b2032b36"
+      ]
+    },
+    {
+      "disciplines": {
         "computer-science": 102,
         "machine-learning": 1,
         "mathematics": 1
@@ -471,6 +510,83 @@
       },
       "revisions": [
         "9f1c0ab5814f8f4be3863c43c11e9cbebf645cc4"
+      ]
+    },
+    {
+      "disciplines": {
+        "computer-science": 4,
+        "mathematics": 4,
+        "physics": 4
+      },
+      "formalizationStages": {
+        "informal-statement": 1,
+        "statement-needed": 3
+      },
+      "inputFiles": [
+        "data/imported/grewal-rudolph-icalp2026.part-00001.jsonl.gz"
+      ],
+      "key": "grewal-rudolph-icalp2026",
+      "kinds": {
+        "research-agenda": 3,
+        "research-question": 1
+      },
+      "licenses": [
+        "CC-BY-4.0"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Grewal–Rudolph, ICALP2026 §6",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 4,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 4
+      },
+      "reuseModes": {
+        "full-text": 4
+      },
+      "revisions": [
+        "doi:10.4230/LIPIcs.ICALP.2026.103; sha256:609268ecc0e95ea4082e1d0bd408e4644f3dd02b324b1302e82893cbfcb7b814"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 1,
+        "physics": 1
+      },
+      "formalizationStages": {
+        "statement-needed": 1
+      },
+      "inputFiles": [
+        "data/imported/hagiwara-deletion2025.part-00001.jsonl.gz"
+      ],
+      "key": "hagiwara-deletion2025",
+      "kinds": {
+        "research-question": 1
+      },
+      "licenses": [
+        "NOASSERTION"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Hagiwara2025 §5",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 1,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 1
+      },
+      "reuseModes": {
+        "metadata-only": 1
+      },
+      "revisions": [
+        "doi:10.1587/transfun.2024TAI0001; final publication2025-03-01; accessed2026-11-28"
       ]
     },
     {
@@ -1673,6 +1789,44 @@
     },
     {
       "disciplines": {
+        "mathematics": 4,
+        "physics": 4
+      },
+      "formalizationStages": {
+        "statement-needed": 4
+      },
+      "inputFiles": [
+        "data/imported/oberwolfach-correlated2025.part-00001.jsonl.gz"
+      ],
+      "key": "oberwolfach-correlated2025",
+      "kinds": {
+        "research-agenda": 4
+      },
+      "licenses": [
+        "CC-BY-SA-4.0"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "Oberwolfach Report7/2025",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 4,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 3,
+        "partially-solved": 1
+      },
+      "reuseModes": {
+        "full-text": 4
+      },
+      "revisions": [
+        "doi:10.4171/OWR/2025/7; sha256:7eaef18918195d4911ed399f76caec0bbb1fbc1432eacf838e06f403900b09ba"
+      ]
+    },
+    {
+      "disciplines": {
         "mathematics": 209
       },
       "formalizationStages": {
@@ -1995,6 +2149,45 @@
       },
       "revisions": [
         "13558d92e57c3743ce3ac5423ba015a6b1bb05c0"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 9,
+        "physics": 9
+      },
+      "formalizationStages": {
+        "informal-statement": 1,
+        "statement-needed": 8
+      },
+      "inputFiles": [
+        "data/imported/oscillator-chain-kinetics-2026.part-00001.jsonl.gz"
+      ],
+      "key": "oscillator-chain-kinetics-2026",
+      "kinds": {
+        "research-agenda": 8,
+        "research-question": 1
+      },
+      "licenses": [
+        "CC-BY-4.0"
+      ],
+      "limitations": [
+        "Source classifications and current research status have not been independently verified."
+      ],
+      "name": "A review on the kinetic theory of oscillator chains",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 9,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 9
+      },
+      "reuseModes": {
+        "full-text": 9
+      },
+      "revisions": [
+        "arXiv:2606.01358v1"
       ]
     },
     {
@@ -2331,6 +2524,48 @@
       },
       "revisions": [
         "sha256:6ea121830dd06c8b033497bb53ae5f3904295c3fea2ce587215e597ffef0c6cb"
+      ]
+    },
+    {
+      "disciplines": {
+        "mathematics": 14,
+        "physics": 14
+      },
+      "formalizationStages": {
+        "informal-statement": 5,
+        "statement-needed": 9
+      },
+      "inputFiles": [
+        "data/imported/soffer-scattering-2024.part-00001.jsonl.gz"
+      ],
+      "key": "soffer-scattering-2024",
+      "kinds": {
+        "research-agenda": 9,
+        "research-question": 5
+      },
+      "licenses": [
+        "CC-BY-4.0"
+      ],
+      "limitations": [
+        "The 14 entries preserve the numbered groups in sections 15–16; section 14 is outside this import.",
+        "Five records have explicit models or operator questions; nine are broad research agendas needing further specification.",
+        "Research openness is attributed to the 2024 source and the recorded targeted literature check, not independently certified.",
+        "No Lean target, proof certificate or native task is registered."
+      ],
+      "name": "Soffer: open problems in scattering theory (2024)",
+      "observedAt": [
+        "2026-11-28"
+      ],
+      "recordCount": 14,
+      "repositories": [],
+      "researchStatuses": {
+        "open": 14
+      },
+      "reuseModes": {
+        "full-text": 14
+      },
+      "revisions": [
+        "arXiv:2408.14269v1"
       ]
     },
     {

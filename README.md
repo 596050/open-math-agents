@@ -6,7 +6,15 @@ The original mathematics records and proof workflow are retained. Imported catal
 
 **Start here:** [work on a problem](docs/ALL_PROBLEM_WORKFLOWS.md) · [standard academic catalogue](catalogue/README.md) · [portable record schema](catalogue/schemas/problem.schema.json) · [prize guide](catalogue/PRIZES.md) · [verified repositories](catalogue/repositories.json) · [source manifests](data/imported/) · [website guide](docs/CATALOGUE.md).
 
-The combined snapshot contains **109,922 canonical source records**, including **47,134 imported records from 49 collections**. These are source appearances, formulations, results and tasks, not a count of distinct unsolved questions. The website excludes some settled native entries from its default browsing projection; [canonical totals](data/academic/summary.json) and [website coverage](public/catalogue-coverage.json) document their respective populations.
+The combined snapshot contains **109,956 canonical source records**, including **47,168 imported records from 55 collections**. These are source appearances, formulations, results and tasks, not a count of distinct unsolved questions. The website excludes some settled native entries from its default browsing projection; [canonical totals](data/academic/summary.json) and [website coverage](public/catalogue-coverage.json) document their respective populations.
+
+## Additional open research sources
+
+The [28 November 2026 research expansion](docs/catalogue/UNSOLVED_EXPANSION_2026_11_28.md) adds **34 source
+records** across scattering, oscillator-chain kinetics, quantum complexity, deletion codes and quantum
+many-body systems: nine research questions and 25 broader research agendas. Source-reported openness,
+partial progress, precise statement needs, licence evidence and exclusions remain explicit. The additions
+are included in the canonical archives and website catalogue inputs, with dated validation and overlap audits.
 
 ## Work across disciplines
 
